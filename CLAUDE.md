@@ -4,7 +4,7 @@ This repo is Techtic's starter template for client proof-of-concept (POC) builds
 For any new POC, use the `poc-builder` skill and follow its six steps and three checkpoints.
 
 ## Stack
-- Backend: Python 3.12, FastAPI, SQLAlchemy 2, PostgreSQL (SQLite fallback for tests) -> `backend/`
+- Backend: Python 3.10+, FastAPI, SQLAlchemy 2, PostgreSQL (SQLite fallback for tests) -> `backend/`
 - Frontend: React + TypeScript + Vite -> `frontend/`
 - AI: Anthropic API via the `anthropic` Python SDK. Model name comes from config, never hard-coded.
 - Local services: `docker compose up -d` (PostgreSQL)
@@ -22,6 +22,7 @@ For any new POC, use the `poc-builder` skill and follow its six steps and three 
 - `data/dev/`   tuning data; `data/test/` held-out data. Never tune prompts or thresholds on `data/test/`.
 - `eval/`       test harness and `results.json`
 - `scripts/`    data generator and utilities
+- `poc/source/` client scope documents (git-ignored); `data/real/` real client samples (git-ignored)
 
 ## Working rules
 1. Test harness before the app. A feature is done only when it is measured by `make eval`.
@@ -39,3 +40,7 @@ For any new POC, use the `poc-builder` skill and follow its six steps and three 
 - Python: ruff (line length 110), type hints on public functions, small modules.
 - TypeScript: functional components, keep API calls in `frontend/src/api.ts`.
 - Write a short test for each new backend endpoint or rule.
+
+## Tooling
+- Create and edit files with the Edit/Write tools, not Bash heredocs or sed, so the lint hook runs on every change.
+- Use Playwright (MCP) to check UI changes in the browser before calling a UI task done.

@@ -15,3 +15,8 @@ data/dev/*.json
 data/test/*.json
 data/ground_truth.json
 eval/results.json
+
+# Client scope documents and real samples (often under NDA). Remove these lines only with approval.
+poc/source/*
+!poc/source/.gitkeep
+data/real/
