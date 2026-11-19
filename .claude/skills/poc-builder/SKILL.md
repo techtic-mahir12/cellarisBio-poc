@@ -16,6 +16,11 @@ Use when the user provides a POC / SOW / scope document and wants a working proo
 - Never use real client data for training. Keep secrets in `.env`, never commit them.
 - If the document is unclear or the POC type does not match a playbook, stop and ask. Do not invent requirements.
 - Things you cannot do (license data, obtain real samples, validate domain rules, legal/security sign-off) go in `poc/blockers.md`, not worked around.
+- Scope must fit the stated budget (people x time). If no budget is given, ask. "Build now" should usually be the core loop plus the 3-4 highest-value rules/features, with one output format (not both PDF and dashboard). Everything else goes to "Second wave" or "Defer".
+- Never simulate a human reviewer, user or expert from ground truth. Report pre-review metrics only, and list post-review metrics as needing a real human.
+- Plant anomalies against an independent reference (for example a fixed "true" benchmark table in the generator), never against a statistic derived from the same generated data. If a benchmark must come from the data, say how many samples per group it rests on and flag it when that number is thin.
+- Deferring security hardening means no real client data is used until that blocker is closed. State this in the brief.
+- Run only as far as the user asks. If they say "stop at Checkpoint N", stop there.
 
 ## Step 1: Brief and scope cut -> `poc/poc_brief.md`
 
@@ -24,13 +29,15 @@ Read the document fully. Write:
 1. Objective (one paragraph)
 2. POC type (pick from the playbooks below)
 3. Success criteria as measurable targets (metric, target, how measured)
-4. Scope split into three lists:
+4. Scope split into four lists:
    - **Build now** (the thinnest end-to-end loop that proves the idea)
+   - **Second wave** (valuable, built only if Build now lands early)
    - **Stub / fake** (present in the demo but mocked)
    - **Defer** (multi-tenant, integrations, security hardening, polish, etc.)
 5. Assumptions
 6. Open questions for the client
 7. External dependencies and blockers (also copy into `poc/blockers.md`)
+8. Throughput and concurrency assumptions, if any target depends on volume
 
 **CHECKPOINT 1:** show the brief and scope cut. Wait for approval before continuing.
 
