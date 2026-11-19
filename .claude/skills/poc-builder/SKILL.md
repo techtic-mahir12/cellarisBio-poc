@@ -38,6 +38,7 @@ Read the document fully. Write:
 6. Open questions for the client
 7. External dependencies and blockers (also copy into `poc/blockers.md`)
 8. Throughput and concurrency assumptions, if any target depends on volume
+9. Database choice: default PostgreSQL (JSONB for semi-structured data, pgvector for embeddings). Use another database only if the scope document or client stack requires it, or the POC will become a pilot on the client's infrastructure. Record the choice and the reason. If switching, follow `docs/recipes/<db>.md`.
 
 **CHECKPOINT 1:** show the brief and scope cut. Wait for approval before continuing.
 

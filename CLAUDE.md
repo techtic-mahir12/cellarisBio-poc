@@ -8,6 +8,7 @@ For any new POC, use the `poc-builder` skill and follow its six steps and three 
 - Frontend: React + TypeScript + Vite -> `frontend/`
 - AI: Anthropic API via the `anthropic` Python SDK. Model name comes from config, never hard-coded.
 - Local services: `docker compose up -d` (PostgreSQL)
+- Database default is PostgreSQL. Alternatives only via `docs/recipes/` and a recorded reason in `poc/poc_brief.md`.
 
 ## Commands
 - `make setup`  install backend and frontend dependencies
