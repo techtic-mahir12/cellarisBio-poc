@@ -1,37 +1,24 @@
 # Recipe: vector search
 
-Default: **pgvector inside the existing PostgreSQL**. One database, no extra service.
-Switch to Qdrant or Pinecone only if the scope names it or the scale needs it, and record the reason in
-`poc/poc_brief.md`.
+Default: **pgvector inside the existing local PostgreSQL**. One database, no extra service, no Docker.
+Use Qdrant or Pinecone only if the scope names it, and record the reason in `poc/poc_brief.md`.
 
 ## Default: pgvector
-- docker-compose: use the image `pgvector/pgvector:pg16` instead of `postgres:16` (same user, password, db, volume).
-- Enable once per database: `CREATE EXTENSION IF NOT EXISTS vector;` (run it at startup in `app/main.py` or in a
-  migration).
+- Enable once per database: `CREATE EXTENSION IF NOT EXISTS vector;` (run it at startup in `app/main.py`).
+  If it fails because the extension is missing, ask an admin to install the `postgresql` pgvector package once.
 - Python: add `pgvector` to `requirements.txt`; use `pgvector.sqlalchemy.Vector(dim)` columns.
-- Query with cosine distance (`Model.embedding.cosine_distance(query_vec)`), and add an HNSW or IVFFlat index
+- Query with cosine distance (`Model.embedding.cosine_distance(query_vec)`). Add an HNSW or IVFFlat index
   only if the data set is large enough to need one.
-- SQLite tests do not support vectors: use the Postgres container for tests that touch embeddings.
+- SQLite does not support vectors: run tests that touch embeddings with `TEST_DATABASE_URL` pointing at
+  Postgres.
 
-## Alternative: Qdrant (local container)
-docker-compose service:
-```yaml
-  qdrant:
-    image: qdrant/qdrant
-    ports:
-      - "6333:6333"
-    volumes:
-      - qdrantdata:/qdrant/storage
+## Alternative: Qdrant or Pinecone (only if the scope names it)
+Use a hosted URL and API key from `.env`, never a local container. Add to `.env.example`:
 ```
-Add `qdrantdata:` under `volumes:`. Env vars in `.env.example`:
-```
-QDRANT_URL=http://localhost:6333
+QDRANT_URL=
 QDRANT_API_KEY=
 QDRANT_COLLECTION=poc
 ```
-Add `qdrant-client` to `requirements.txt`, and keep the embedding and retrieval code behind one small module so
-the store can be swapped.
-
-## Alternative: Pinecone
-Hosted service: add `PINECONE_API_KEY` and `PINECONE_INDEX` to `.env.example`, add the `pinecone` client, and
-use the same retrieval module interface. Real client data goes there only after the security blocker is closed.
+(or `PINECONE_API_KEY` and `PINECONE_INDEX`). Add `qdrant-client` or `pinecone` to `requirements.txt` and keep
+embedding and retrieval code behind one small module so the store can be swapped. Real client data goes to a
+hosted service only after the security blocker is closed.

@@ -7,11 +7,15 @@ For any new POC, use the `poc-builder` skill and follow its six steps and three 
 - Backend: Python 3.10+, FastAPI, SQLAlchemy 2, PostgreSQL (SQLite fallback for tests) -> `backend/`
 - Frontend: React + TypeScript + Vite -> `frontend/`
 - AI: Anthropic API via the `anthropic` Python SDK. Model name comes from config, never hard-coded.
-- Local services: `docker compose up -d` (PostgreSQL)
+- Database: PostgreSQL already installed locally (no Docker). Connection from `DATABASE_URL` in `.env` locally and env vars on servers.
 - Database default is PostgreSQL. Alternatives only via `docs/recipes/` and a recorded reason in `poc/poc_brief.md`.
 
 ## Commands
-- `make setup`  install backend and frontend dependencies
+- `make env`    create `.env` from `.env.example` if missing
+- `make setup`  `env`, then install backend and frontend dependencies
+- `make db-create` create this POC's Postgres database (local only)
+- `make db-check`  test the database connection
+- `make db-reset`  drop and recreate tables from models (local only)
 - `make dev`    run backend (port 8000) and frontend (port 5173)
 - `make test`   backend tests (pytest)
 - `make lint`   ruff for Python
@@ -36,6 +40,9 @@ For any new POC, use the `poc-builder` skill and follow its six steps and three 
 8. If requirements are unclear, ask. Do not invent features or integrations not in `poc/poc_brief.md`.
 9. Anything you cannot do (licensed data, real samples, domain validation, security sign-off) goes in `poc/blockers.md`.
 10. Keep it a POC: thinnest working path first, no premature abstraction, no extra services.
+11. Never hard-code connection strings or credentials; read them from settings.
+12. POC database: tables come from models on startup; run `make db-reset` locally after model changes. Do not add Alembic unless the brief says the POC will become a pilot.
+13. Never run `db-create` or `db-reset` against a non-local database.
 
 ## Code style
 - Python: ruff (line length 110), type hints on public functions, small modules.
