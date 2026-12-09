@@ -115,6 +115,7 @@ export function createReview(form: {
 export const getReview = (id: number) => request<Review>(`/api/reviews/${id}`);
 export const getFindings = (id: number) => request<Findings>(`/api/reviews/${id}/findings`);
 export const reportUrl = (id: number) => `${BASE_URL}/api/reviews/${id}/report.pdf`;
+export const testDataUrl = `${BASE_URL}/api/test-data.zip`;
 
 export const DOC_TYPE_LABELS: Record<string, string> = {
   engineering_drawing: "Engineering drawing",

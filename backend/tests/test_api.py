@@ -146,6 +146,17 @@ def test_uploads_kept_when_cleanup_is_switched_off(client, make_doc, monkeypatch
     assert len(list((settings.upload_dir / str(rid)).iterdir())) == 3
 
 
+def test_test_data_download(client, tmp_path, monkeypatch):
+    monkeypatch.setattr(settings, "test_data_zip", tmp_path / "missing.zip")
+    assert client.get("/api/test-data.zip").status_code == 404
+    z = tmp_path / "t.zip"
+    z.write_bytes(b"PK\x05\x06" + b"\x00" * 18)  # empty zip
+    monkeypatch.setattr(settings, "test_data_zip", z)
+    r = client.get("/api/test-data.zip")
+    assert r.status_code == 200 and r.headers["content-type"] == "application/zip"
+    assert "ppap_test_data.zip" in r.headers["content-disposition"]
+
+
 def test_findings_unknown_review_is_404(client):
     assert client.get("/api/reviews/9999/findings").status_code == 404
     assert client.get("/api/reviews/9999/report.pdf").status_code == 404

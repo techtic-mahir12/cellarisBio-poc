@@ -1,7 +1,8 @@
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 
 from app import models  # noqa: F401  (register models before create_all)
 from app.api_reviews import router as reviews_router
@@ -32,3 +33,11 @@ app.include_router(reviews_router)
 @app.get("/api/health")
 def health() -> dict[str, str]:
     return {"status": "ok", "app": settings.app_name}
+
+
+@app.get("/api/test-data.zip")
+def test_data() -> FileResponse:
+    """Synthetic test packages (with a README of expected findings) for users to try the tool."""
+    if not settings.test_data_zip.is_file():
+        raise HTTPException(404, "Test data not available: run `make data` and `make test-zip` on the server")
+    return FileResponse(settings.test_data_zip, media_type="application/zip", filename="ppap_test_data.zip")
