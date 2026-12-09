@@ -78,8 +78,6 @@ button.secondary:hover { background: #f9fafb; }
 button.link { background: none; color: var(--blue); padding: 0.2rem 0.4rem; font-weight: 600; }
 button.link:hover { text-decoration: underline; background: none; }
 .big-btn { padding: 0.8rem; font-size: 1rem; }
-.test-data { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; background: var(--blue-soft); border-color: #b2ccff; padding: 0.8rem 1.2rem; }
-.test-data .button { white-space: nowrap; }
 
 /* Banners and status */
 .banner { display: flex; align-items: center; gap: 1rem; }

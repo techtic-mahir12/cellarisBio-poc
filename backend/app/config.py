@@ -34,8 +34,6 @@ class Settings(BaseSettings):
     # Temporary storage (doc §5): delete a review's uploaded files once processing has finished.
     # Findings, evidence and the report come from the database, so they stay available.
     delete_uploads_after_review: bool = True
-    # Synthetic test packages offered for download on the Upload screen (built by `make test-zip`)
-    test_data_zip: Path = ROOT_DIR / "data" / "test_data.zip"
 
     @model_validator(mode="after")
     def _check_database_url(self) -> "Settings":

@@ -1,6 +1,6 @@
 import { DragEvent, FormEvent, useState } from "react";
 
-import { createReview, testDataUrl } from "./api";
+import { createReview } from "./api";
 
 const ACCEPT = [".pdf", ".xlsx", ".xls", ".docx", ".json"];
 
@@ -62,19 +62,6 @@ export default function UploadScreen({ onStarted }: { onStarted: (id: number) =>
   }
 
   return (
-    <div className="stack">
-    <div className="card test-data">
-      <div className="grow">
-        <strong>No documents at hand? Try the sample packages.</strong>
-        <div className="muted small">
-          6 synthetic PPAP packages (invented suppliers). The README inside says what to type in each field and which
-          findings each package should produce.
-        </div>
-      </div>
-      <a className="button primary" href={testDataUrl} download data-testid="download-test-data">
-        ⬇ Download test data (ZIP)
-      </a>
-    </div>
     <div className="upload-layout">
       <form className="card form" onSubmit={submit}>
         <h1>Start a PPAP review</h1>
@@ -186,7 +173,6 @@ export default function UploadScreen({ onStarted }: { onStarted: (id: number) =>
           </p>
         </div>
       </aside>
-    </div>
     </div>
   );
 }
