@@ -29,11 +29,7 @@ class Settings(BaseSettings):
     use_llm: bool = True  # LLM steps run only if this is true AND OPENAI_API_KEY is set
     upload_dir: Path = ROOT_DIR / "data" / "uploads"
     max_upload_mb: int = 25
-    # .json = manually verified drawing specification (doc §3 Module 3: allowed stand-in for a drawing)
-    allowed_extensions: list[str] = [".pdf", ".xlsx", ".xls", ".docx", ".json"]
-    # Temporary storage (doc §5): delete a review's uploaded files once processing has finished.
-    # Findings, evidence and the report come from the database, so they stay available.
-    delete_uploads_after_review: bool = True
+    allowed_extensions: list[str] = [".pdf", ".xlsx", ".xls", ".docx"]
 
     @model_validator(mode="after")
     def _check_database_url(self) -> "Settings":

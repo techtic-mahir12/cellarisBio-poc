@@ -28,13 +28,11 @@ header_fields_schema: '{{"part_number": "...|null", "revision": "...|null", "mat
 column_map: |
   The table below is from a {doc_label}. Map each column index to one canonical field, or null if it
   does not match any. Canonical fields: {fields}.
-  Inspection tables: "sample" = a column that holds the MEASURED VALUES of one sample (wide layout,
-  e.g. "S1", "Pc 2"). "sample_ref" = a column that holds the sample NUMBER or ID (long layout, one row
-  per sample). "measured" = the single column of measured values in a long layout.
+  For wide inspection tables, label sample columns as "sample".
 
   First rows (index: cells):
   {rows}
-column_map_schema: '{{"header_row": 6, "columns": {{"0": "characteristic_id", "1": null}}}}  (header_row is an integer; every column value is a quoted field name from the list, or null)'
+column_map_schema: '{{"header_row": <row index>, "columns": {{"0": "<field|null>", "1": "<field|null>"}}}}'
 
 semantic_match: |
   You pair items from two lists of a supplier PPAP package that mean the same thing ({what}).

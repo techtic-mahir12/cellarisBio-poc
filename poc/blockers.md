@@ -19,15 +19,4 @@ domain-rule validation, legal/security sign-off).
 - **LLM fallbacks unmeasured:** no `OPENAI_API_KEY`. Column-mapping, semantic matching and explanation paths are only unit-tested with mocks. Held-out extraction on unseen wording is poor without them (`poc/eval_report.md`).
 - **Real-data decision (JG):** may a real supplier PPAP be sent to the OpenAI API? Until answered, all results are SYNTHETIC.
 - **Risk thresholds, required documents, special-characteristic markers:** still pending JG confirmation (`config/rules.yaml`, `config/special_characteristics.yaml`).
-- ~~**Acceptance criteria wording:**~~ resolved: `poc/eval_report.md` now uses the section 7 wording from JG's PDF.
-
-## Requirements review against JG's plan (2026-12-09)
-- **Manual drawing spec now uploadable:** `.json` added to the allowed upload types (doc section 3 Module 3 allows a
-  manually verified specification instead of a drawing). Scanned and CAD drawings still need one; no OCR (h).
-- **Temporary storage (doc section 5):** uploaded files are deleted once a review finishes
-  (`delete_uploads_after_review` in `backend/app/config.py`). Results stay in the database. The database itself
-  is the remote Postgres server reached through an SSH tunnel; the app fails if the tunnel is down.
-- **No fresh held-out set:** `data/test` was tuned on during the OpenAI fixes. Any accuracy claim on new layouts
-  needs a new unseen set or the real package (a).
-- **Structured JSON shape:** drawing and inspection data are stored separately and linked in the checks, not as one
-  combined list as in the doc's example. Every value still has source document, page and confidence.
+- **Acceptance criteria wording:** the numbered section 7 list was not available when the eval report was written; confirm the mapping.

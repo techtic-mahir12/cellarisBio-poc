@@ -35,7 +35,7 @@ def test_revision(raw, expected):
 
 @pytest.mark.parametrize(
     "raw,expected",
-    [("C01", "C01"), ("C-1", "C01"), ("1", "C01"), ("Balloon 3", "C03"), ("#07", "C07"), ("A12", "C12"), ("2.0", "C02"), ("2.1", "2.1"), (None, None)],
+    [("C01", "C01"), ("C-1", "C01"), ("1", "C01"), ("Balloon 3", "C03"), ("#07", "C07"), ("A12", "C12"), (None, None)],
 )
 def test_char_id(raw, expected):
     assert normalize_char_id(raw) == expected

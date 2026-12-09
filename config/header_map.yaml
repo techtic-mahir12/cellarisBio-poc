@@ -9,13 +9,6 @@ min_header_score: 0.6      # below this a column is treated as unmapped
 min_table_columns: 3       # a header row needs at least this many mapped columns
 header_scan_rows: 20       # how many rows from the top to search for the header row
 
-pdf_borderless:            # PDF tables without ruling lines, rebuilt from word positions (extract.py)
-  cell_gap_pt: 7.0         # words closer than this on one line belong to the same cell
-  line_tolerance_pt: 3.0   # words whose tops differ by less than this are on the same line
-  anchor_tolerance_pt: 4.0 # a cell may start this far left of its column's anchor
-  min_columns: 3           # a line needs this many cells to count as a table row
-  min_rows: 3              # a table needs this many such rows
-
 sample_column_patterns:    # wide inspection layout: one column per sample
   - '^(?:s|smp|sample|sample no|piece|pc|part|unit|obs|specimen|reading|trial)\s*[-_.#]?\s*(\d+)$'
 

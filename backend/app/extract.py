@@ -64,11 +64,7 @@ def _pdf_tables(page) -> list[Table]:  # noqa: ANN001 (pdfplumber page)
     tables = [t for t in raw if t and len(t) >= 2 and max(len(r) for r in t) >= 2]
     if tables:
         return [_clean_rows(t) for t in tables]
-    # No ruling lines: rebuild the table from words first (keeps multi-word cells whole), then fall
-    # back to pdfplumber's text-alignment detection.
-    words_tables = _words_tables(page)
-    if words_tables:
-        return words_tables
+    # No ruling lines: try text-alignment detection and keep only clearly tabular results.
     try:
         raw = page.extract_tables({"vertical_strategy": "text", "horizontal_strategy": "text"})
     except Exception:  # noqa: BLE001 - pdfplumber raises assorted errors on odd layouts
@@ -78,79 +74,6 @@ def _pdf_tables(page) -> list[Table]:  # noqa: ANN001 (pdfplumber page)
         rows = _clean_rows(t)
         if len(rows) >= 3 and max(len(r) for r in rows) >= 3:
             out.append(rows)
-    return out
-
-
-def _words_tables(page) -> list[Table]:  # noqa: ANN001 (pdfplumber page)
-    """Borderless table from word positions. Words closer than cell_gap_pt on a line form one cell.
-
-    pdfplumber's text strategy can draw column edges through words ('Feature N' | 'ame') when
-    left-aligned text above the table lines up with column starts. Column anchors are taken from the
-    line with the most cells (normally the header row) and every cell goes to the last anchor at or left
-    of its start.
-    """
-    cfg = load_yaml("header_map")["pdf_borderless"]
-    words = sorted(page.extract_words(), key=lambda w: (w["top"], w["x0"]))
-    lines: list[list[dict]] = []
-    for w in words:
-        if lines and abs(lines[-1][0]["top"] - w["top"]) <= cfg["line_tolerance_pt"]:
-            lines[-1].append(w)
-        else:
-            lines.append([w])
-    seg_lines: list[list[tuple[float, str]]] = []
-    for line in lines:
-        line.sort(key=lambda w: w["x0"])
-        segs: list[list] = [[line[0]["x0"], line[0]["x1"], line[0]["text"]]]
-        for w in line[1:]:
-            if w["x0"] - segs[-1][1] > cfg["cell_gap_pt"]:
-                segs.append([w["x0"], w["x1"], w["text"]])
-            else:
-                segs[-1][1], segs[-1][2] = w["x1"], f"{segs[-1][2]} {w['text']}"
-        seg_lines.append([(s[0], s[2]) for s in segs])
-    tol = cfg["anchor_tolerance_pt"]
-    runs: list[list[list[tuple[float, str]]]] = []
-    open_run = False
-    for segs in seg_lines:  # consecutive lines with enough cells form one table
-        if len(segs) >= cfg["min_columns"]:
-            if open_run:
-                runs[-1].append(segs)
-            else:
-                runs.append([segs])
-            open_run = True
-        elif open_run and _continues(runs[-1][-1], segs, tol):
-            runs[-1][-1] = _merge_wrapped(runs[-1][-1], segs, tol)  # wrapped cell ("Characteristic / Name")
-        else:
-            open_run = False
-    out: list[Table] = []
-    for run in runs:
-        rows = run
-        if len(rows) < cfg["min_rows"]:
-            continue
-        anchors = [x for x, _ in max(rows, key=len)]
-        table: Table = []
-        for segs in rows:
-            cells = [""] * len(anchors)
-            for x0, text in segs:
-                col = max((i for i, a in enumerate(anchors) if a <= x0 + tol), default=0)
-                cells[col] = f"{cells[col]} {text}".strip()
-            table.append(cells)
-        out.append(table)
-    return out
-
-
-def _continues(prev: list[tuple[float, str]], segs: list[tuple[float, str]], tol: float) -> bool:
-    """A short line whose every cell starts where a cell of the row above starts is wrapped text."""
-    return all(any(abs(x0 - px) <= tol for px, _ in prev) for x0, _ in segs)
-
-
-Segs = list[tuple[float, str]]
-
-
-def _merge_wrapped(prev: Segs, segs: Segs, tol: float) -> Segs:
-    out = list(prev)
-    for x0, text in segs:
-        i = next(i for i, (px, _) in enumerate(out) if abs(x0 - px) <= tol)
-        out[i] = (out[i][0], f"{out[i][1]} {text}")
     return out
 
 

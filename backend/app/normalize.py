@@ -91,13 +91,11 @@ def normalize_material(raw: str | None) -> str | None:
 
 
 def normalize_char_id(raw: str | None) -> str | None:
-    """'C-1', 'c01', '1', 'Balloon 3', '#07', '2.0' -> 'C01', 'C01', 'C01', 'C03', 'C07', 'C02'.
-
-    A sub-balloon such as '2.1' stays distinct ('2.1')."""
+    """'C-1', 'c01', '1', 'Balloon 3', '#07' -> 'C01', 'C01', 'C01', 'C03', 'C07'."""
     if not raw:
         return None
     s = str(raw).strip()
-    m = re.fullmatch(r"(?:[A-Za-z]{1,10}[\s\-_.#]*|#)?0*(\d{1,4})(?:\.0+)?", s)
+    m = re.fullmatch(r"(?:[A-Za-z]{1,10}[\s\-_.#]*|#)?0*(\d{1,4})", s)
     if m:
         return f"C{int(m.group(1)):02d}"
     out = re.sub(r"[^A-Z0-9.]", "", s.upper())
