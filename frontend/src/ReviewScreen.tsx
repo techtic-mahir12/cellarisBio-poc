@@ -225,6 +225,7 @@ export default function ReviewScreen(props: {
           New review
         </button>
       </div>
+      <p className="muted small">AI-assisted review; not a PPAP approval. The final decision is made by an engineer.</p>
     </div>
   );
 }
