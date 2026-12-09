@@ -39,7 +39,6 @@ export default function App() {
           <strong>PPAP Technical Validation Assistant</strong>
           <span className="sub">Cross-checks supplier PPAP documents and points engineers to technical issues</span>
         </div>
-        <span className="pill-note">AI-assisted review · not a PPAP approval</span>
       </header>
       <Stepper current={screen.name} />
       <main>
