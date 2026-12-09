@@ -2,7 +2,7 @@ VENV := backend/.venv
 PY := $(VENV)/bin/python
 RUFF := $(VENV)/bin/ruff
 
-.PHONY: env setup dev test lint data test-zip eval db-create db-check db-reset
+.PHONY: env setup dev test lint data eval db-create db-check db-reset
 
 env:
 	@if [ -f .env ]; then echo ".env already exists."; \
@@ -29,9 +29,6 @@ lint:
 
 data:
 	$(PY) scripts/generate_data.py
-
-test-zip:
-	$(PY) scripts/make_test_zip.py
 
 eval:
 	$(PY) eval/run_eval.py

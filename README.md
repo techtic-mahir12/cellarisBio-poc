@@ -57,7 +57,6 @@ Rules and thresholds: `config/rules.yaml`. Held-out result: rules-only extractio
 table wording yet (see the eval report).
 ```bash
 make data                                   # 14 dev + 6 held-out test synthetic packages
-make test-zip                               # data/test_data.zip for the "Download test data" link (Upload screen)
 make test                                   # unit tests (no real LLM calls)
 make dev                                    # app on :5173 (backend :8000)
 make eval                                   # rules-only score on data/test (held out)
