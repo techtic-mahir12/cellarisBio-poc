@@ -21,11 +21,11 @@ else
   exit 0  # ruff not installed yet; skip quietly
 fi
 
-cfg=()
-[ -f "$root/backend/pyproject.toml" ] && cfg=(--config "$root/backend/pyproject.toml")
+cfg=""
+[ -f "$root/backend/pyproject.toml" ] && cfg="--config $root/backend/pyproject.toml"
 
-"$ruff" check --fix --quiet "${cfg[@]}" "$file" >/dev/null 2>&1
-out="$("$ruff" check "${cfg[@]}" "$file" 2>&1)"
+$ruff check --fix --quiet $cfg "$file" >/dev/null 2>&1
+out="$($ruff check $cfg "$file" 2>&1)"
 if [ $? -ne 0 ]; then
   echo "ruff found issues in $file. Please fix them:" >&2
   echo "$out" >&2

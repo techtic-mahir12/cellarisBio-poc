@@ -6,7 +6,7 @@ For any new POC, use the `poc-builder` skill and follow its six steps and three 
 ## Stack
 - Backend: Python 3.10+, FastAPI, SQLAlchemy 2, PostgreSQL (SQLite fallback for tests) -> `backend/`
 - Frontend: React + TypeScript + Vite -> `frontend/`
-- AI: OpenAI API via the `openai` Python SDK (provider changed from Anthropic by the user). Model name comes from config, never hard-coded.
+- AI: Anthropic API via the `anthropic` Python SDK. Model name comes from config, never hard-coded.
 - Database: PostgreSQL already installed locally (no Docker). Connection from `DATABASE_URL` in `.env` locally and env vars on servers.
 - Database default is PostgreSQL. Alternatives only via `docs/recipes/` and a recorded reason in `poc/poc_brief.md`.
 

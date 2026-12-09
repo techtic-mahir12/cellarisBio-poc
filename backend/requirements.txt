@@ -3,16 +3,8 @@ uvicorn[standard]
 sqlalchemy>=2
 psycopg[binary]
 pydantic-settings
-openai
+anthropic
 python-multipart
 httpx
 pytest
 ruff
-pdfplumber
-pymupdf
-openpyxl
-xlrd
-xlwt
-python-docx
-reportlab
-pyyaml
