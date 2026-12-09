@@ -1,0 +1,88 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - strong [ref=e5]: PPAP Technical Validation Assistant
+    - generic [ref=e6]: AI-assisted review; not a PPAP approval
+  - main [ref=e7]:
+    - generic [ref=e185]:
+      - generic [ref=e186]:
+        - generic [ref=e187]:
+          - heading "Detailed review" [level=1] [ref=e188]
+          - paragraph [ref=e189]: Engineering review required
+        - generic [ref=e190]:
+          - generic [ref=e191]: SYNTHETIC DATA
+          - link "Download Report" [ref=e192] [cursor=pointer]:
+            - /url: http://localhost:8000/api/reviews/1/report.pdf
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - text: Category
+          - combobox "Category" [ref=e195]:
+            - option "All" [selected]
+            - option "Completeness"
+            - option "Consistency"
+            - option "Dimensional"
+            - option "PFMEA vs Control Plan"
+        - generic [ref=e196]:
+          - text: Priority
+          - combobox "Priority" [ref=e197]:
+            - option "All" [selected]
+            - option "High"
+            - option "Medium"
+            - option "Low"
+        - generic [ref=e198]: 2 of 2 findings
+      - table [ref=e200]:
+        - rowgroup [ref=e201]:
+          - row [ref=e202]:
+            - columnheader [ref=e203]
+            - columnheader "Finding" [ref=e204]
+            - columnheader "Category" [ref=e205]
+            - columnheader "Priority" [ref=e206]
+        - rowgroup [ref=e207]:
+          - row [ref=e230] [cursor=pointer]:
+            - cell "▾" [ref=e231]
+            - 'cell "Revision mismatch: Dimensional_Inspection_Report.xlsx shows B, XYZ-2040_Drawing_RevC.pdf shows C" [ref=e210]'
+            - cell "Consistency" [ref=e211]
+            - cell "High" [ref=e212]
+          - row [ref=e232]:
+            - cell [ref=e233]
+            - cell [ref=e234]:
+              - paragraph [ref=e235]:
+                - strong [ref=e236]: "Explanation:"
+                - text: Revision in Dimensional_Inspection_Report.xlsx is B, but XYZ-2040_Drawing_RevC.pdf shows C.
+              - paragraph [ref=e237]:
+                - strong [ref=e238]: "Recommended action:"
+                - text: Confirm which revision is correct and ask the supplier to reissue the inconsistent document.
+              - table [ref=e239]:
+                - rowgroup [ref=e240]:
+                  - row [ref=e241]:
+                    - columnheader "Document" [ref=e242]
+                    - columnheader "Page" [ref=e243]
+                    - columnheader "Values" [ref=e244]
+                - rowgroup [ref=e245]:
+                  - row [ref=e246]:
+                    - cell "XYZ-2040_Drawing_RevC.pdf" [ref=e247]
+                    - cell "1" [ref=e248]
+                    - cell [ref=e249]:
+                      - emphasis [ref=e250]: Reference revision.
+                      - text: "value: C"
+                  - row [ref=e251]:
+                    - cell "Dimensional_Inspection_Report.xlsx" [ref=e252]
+                    - cell "1" [ref=e253]
+                    - cell [ref=e254]:
+                      - emphasis [ref=e255]: Revision differs.
+                      - text: "value: B"
+              - paragraph [ref=e256]: Text written by a template.
+          - row [ref=e214] [cursor=pointer]:
+            - cell "▸" [ref=e215]
+            - 'cell "C11 Chamfer length: 1 of 5 samples out of tolerance (S2 0.03 mm above upper limit)" [ref=e216]'
+            - cell "Dimensional" [ref=e217]
+            - cell "High" [ref=e218]
+      - generic [ref=e220]:
+        - heading "Not checked (3)" [level=2] [ref=e221]
+        - list [ref=e222]:
+          - listitem [ref=e223]: "C08 Position of cross hole: GD&T callout - not evaluated automatically; needs engineering check (XYZ-2040_Drawing_RevC.pdf, page 2)"
+          - listitem [ref=e224]: "C09 Shoulder length: Reference dimension - no tolerance; not in inspection report (XYZ-2040_Drawing_RevC.pdf, page 2)"
+          - listitem [ref=e225]: "C10 Hole spacing: Basic dimension - tolerance is defined by a GD&T frame, not stated here; not in inspection report (XYZ-2040_Drawing_RevC.pdf, page 2)"
+      - generic [ref=e226]:
+        - button "Back to dashboard" [ref=e227] [cursor=pointer]
+        - button "New review" [ref=e228] [cursor=pointer]
+      - paragraph [ref=e229]: AI-assisted review; not a PPAP approval.

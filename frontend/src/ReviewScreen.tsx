@@ -1,92 +1,19 @@
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 
 import { Finding, Findings, getFindings, reportUrl } from "./api";
 
 const CATEGORIES: Record<string, string> = {
+  completeness: "Completeness",
   consistency: "Consistency",
   dimensional: "Dimensional",
   fmea_cp: "PFMEA vs Control Plan",
-  completeness: "Completeness",
 };
 
-const PRIORITY_HELP: Record<string, string> = {
-  High: "Likely affects fit, function or safety; look at it first",
-  Medium: "Needs an engineer's check",
-  Low: "Minor or documentation issue",
-};
-
-function label(key: string): string {
-  return key.replace(/_/g, " ").replace(/^\w/, (c) => c.toUpperCase());
-}
-
-function FindingCard({ f, open, onToggle }: { f: Finding; open: boolean; onToggle: () => void }) {
-  return (
-    <div className={`finding p-${f.priority.toLowerCase()}${open ? " open" : ""}`}>
-      <button className="finding-head" onClick={onToggle} data-testid="finding-row" aria-expanded={open}>
-        <span className={`badge ${f.priority.toLowerCase()}`}>{f.priority}</span>
-        <span className="finding-title">{f.title}</span>
-        <span className="cat">{CATEGORIES[f.category] ?? f.category}</span>
-        <span className="chev">{open ? "▾" : "▸"}</span>
-      </button>
-      {open && (
-        <div className="finding-body" data-testid="finding-detail">
-          <div className="explain">
-            <div>
-              <h3>What was found</h3>
-              <p>{f.explanation}</p>
-            </div>
-            <div className="action">
-              <h3>Recommended action</h3>
-              <p>{f.action}</p>
-            </div>
-          </div>
-          <h3>Evidence</h3>
-          <table className="evidence">
-            <thead>
-              <tr>
-                <th>Document</th>
-                <th>Page</th>
-                <th>Values</th>
-              </tr>
-            </thead>
-            <tbody>
-              {f.evidence.map((e, i) => (
-                <tr key={i}>
-                  <td className="fname">{e.document}</td>
-                  <td>{e.page ?? "-"}</td>
-                  <td>
-                    {e.note && <div className="muted">{e.note}</div>}
-                    {Object.entries(e.values).map(([k, v]) => (
-                      <span className="kv" key={k}>
-                        {label(k)}: <strong>{v}</strong>
-                      </span>
-                    ))}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          <p className="muted small">
-            {f.explanation_source === "llm"
-              ? "Explanation written by AI from the rule result; every number was checked against the documents."
-              : "Explanation generated from a fixed template."}
-          </p>
-        </div>
-      )}
-    </div>
-  );
-}
-
-export default function ReviewScreen(props: {
-  id: number;
-  initialCategory?: string;
-  onBack: () => void;
-  onNew: () => void;
-}) {
+export default function ReviewScreen(props: { id: number; onBack: () => void; onNew: () => void }) {
   const [data, setData] = useState<Findings | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [open, setOpen] = useState<Set<number>>(new Set());
-  const [category, setCategory] = useState(props.initialCategory ?? "all");
+  const [category, setCategory] = useState("all");
   const [priority, setPriority] = useState("all");
 
   useEffect(() => {
@@ -94,138 +21,152 @@ export default function ReviewScreen(props: {
   }, [props.id]);
 
   if (error) return <p className="error">{error}</p>;
-  if (!data) return <p className="muted">Loading...</p>;
+  if (!data) return <p>Loading...</p>;
 
   const shown = data.findings.filter(
     (f) => (category === "all" || f.category === category) && (priority === "all" || f.priority === priority),
   );
-  const count = (p: string) => data.findings.filter((f) => f.priority === p).length;
   const toggle = (id: number) => {
     const next = new Set(open);
     if (next.has(id)) next.delete(id);
     else next.add(id);
     setOpen(next);
   };
-  const allOpen = shown.length > 0 && shown.every((f) => open.has(f.id));
 
   return (
     <div className="stack">
       <div className="row between">
         <div>
-          <h1>Findings</h1>
-          <p className="muted">
-            {data.overall_status} · Review #{data.review_id}
-          </p>
+          <h1>Detailed review</h1>
+          <p className="muted">{data.overall_status}</p>
         </div>
         <div className="row">
           {data.synthetic && <span className="badge synthetic">SYNTHETIC DATA</span>}
-          <a className="button primary" href={reportUrl(props.id)} download data-testid="download-report">
-            ⬇ Download Report (PDF)
+          <a className="button" href={reportUrl(props.id)} download data-testid="download-report">
+            Download Report
           </a>
         </div>
       </div>
 
-      {data.findings.length > 0 && (
-        <div className="prio-row">
-          {(["High", "Medium", "Low"] as const).map((p) => (
-            <button
-              key={p}
-              className={`prio-chip ${p.toLowerCase()}${priority === p ? " active" : ""}`}
-              onClick={() => setPriority(priority === p ? "all" : p)}
-              title={PRIORITY_HELP[p]}
-            >
-              <span className="n">{count(p)}</span>
-              <span>
-                <strong>{p}</strong>
-                <span className="small">{PRIORITY_HELP[p]}</span>
-              </span>
-            </button>
-          ))}
-        </div>
-      )}
+      <div className="card row">
+        <label className="inline">
+          Category
+          <select value={category} onChange={(e) => setCategory(e.target.value)}>
+            <option value="all">All</option>
+            {Object.entries(CATEGORIES).map(([k, v]) => (
+              <option key={k} value={k}>
+                {v}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="inline">
+          Priority
+          <select value={priority} onChange={(e) => setPriority(e.target.value)}>
+            <option value="all">All</option>
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+          </select>
+        </label>
+        <span className="muted">
+          {shown.length} of {data.findings.length} findings
+        </span>
+      </div>
 
-      {data.findings.length > 0 && (
-        <div className="card row filters">
-          <label className="inline">
-            Category
-            <select value={category} onChange={(e) => setCategory(e.target.value)}>
-              <option value="all">All categories</option>
-              {Object.entries(CATEGORIES).map(([k, v]) => (
-                <option key={k} value={k}>
-                  {v}
-                </option>
+      <div className="card">
+        {data.findings.length === 0 ? (
+          <p>No issues detected by the automated checks. Engineering judgement is still required.</p>
+        ) : (
+          <table data-testid="findings-table">
+            <thead>
+              <tr>
+                <th></th>
+                <th>Finding</th>
+                <th>Category</th>
+                <th>Priority</th>
+              </tr>
+            </thead>
+            <tbody>
+              {shown.map((f: Finding) => (
+                <Fragment key={f.id}>
+                  <tr className="clickable" onClick={() => toggle(f.id)} data-testid="finding-row">
+                    <td>{open.has(f.id) ? "▾" : "▸"}</td>
+                    <td>{f.title}</td>
+                    <td>{CATEGORIES[f.category] ?? f.category}</td>
+                    <td>
+                      <span className={`badge ${f.priority.toLowerCase()}`}>{f.priority}</span>
+                    </td>
+                  </tr>
+                  {open.has(f.id) && (
+                    <tr className="detail" data-testid="finding-detail">
+                      <td></td>
+                      <td colSpan={3}>
+                        <p>
+                          <strong>Explanation:</strong> {f.explanation}
+                        </p>
+                        <p>
+                          <strong>Recommended action:</strong> {f.action}
+                        </p>
+                        <table className="evidence">
+                          <thead>
+                            <tr>
+                              <th>Document</th>
+                              <th>Page</th>
+                              <th>Values</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {f.evidence.map((e, i) => (
+                              <tr key={i}>
+                                <td>{e.document}</td>
+                                <td>{e.page ?? "n/a"}</td>
+                                <td>
+                                  {e.note && <em>{e.note}. </em>}
+                                  {Object.entries(e.values)
+                                    .map(([k, v]) => `${k}: ${v}`)
+                                    .join("; ")}
+                                </td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                        <p className="muted">
+                          Text written by {f.explanation_source === "llm" ? "the LLM (numbers verified)" : "a template"}.
+                        </p>
+                      </td>
+                    </tr>
+                  )}
+                </Fragment>
               ))}
-            </select>
-          </label>
-          <label className="inline">
-            Priority
-            <select value={priority} onChange={(e) => setPriority(e.target.value)}>
-              <option value="all">All priorities</option>
-              <option>High</option>
-              <option>Medium</option>
-              <option>Low</option>
-            </select>
-          </label>
-          <span className="muted grow">
-            Showing {shown.length} of {data.findings.length}. Click a finding to see the evidence.
-          </span>
-          {(category !== "all" || priority !== "all") && (
-            <button className="link" onClick={() => (setCategory("all"), setPriority("all"))}>
-              Clear filters
-            </button>
-          )}
-          <button className="link" onClick={() => setOpen(allOpen ? new Set() : new Set(shown.map((f) => f.id)))}>
-            {allOpen ? "Collapse all" : "Expand all"}
-          </button>
-        </div>
-      )}
-
-      {data.findings.length === 0 ? (
-        <div className="card banner ok">
-          <div className="banner-icon">✓</div>
-          <div>
-            <strong>No issues detected by the automated checks.</strong>
-            <div>Engineering judgement is still required before any PPAP decision.</div>
-          </div>
-        </div>
-      ) : (
-        <div className="findings" data-testid="findings-table">
-          {shown.map((f) => (
-            <FindingCard key={f.id} f={f} open={open.has(f.id)} onToggle={() => toggle(f.id)} />
-          ))}
-          {shown.length === 0 && <p className="muted">No findings match these filters.</p>}
-        </div>
-      )}
+            </tbody>
+          </table>
+        )}
+      </div>
 
       {data.not_checked.length > 0 && (
-        <details className="card">
-          <summary>
-            <strong>Not checked automatically ({data.not_checked.length})</strong>
-            <span className="muted"> · need an engineer's check; not counted as passed</span>
-          </summary>
+        <div className="card">
+          <h2>Not checked ({data.not_checked.length})</h2>
           <ul>
             {data.not_checked.map((n, i) => (
               <li key={i}>
-                <strong>{`${n.characteristic_id ?? ""} ${n.name ?? ""}`.trim()}</strong>: {n.reason}{" "}
-                <span className="muted">
-                  ({n.document}
-                  {n.page != null ? `, page ${n.page}` : ""})
-                </span>
+                {`${n.characteristic_id ?? ""} ${n.name ?? ""}`.trim()}: {n.reason} ({n.document}
+                {n.page != null ? `, page ${n.page}` : ""})
               </li>
             ))}
           </ul>
-        </details>
+        </div>
       )}
 
       <div className="row">
         <button className="secondary" onClick={props.onBack}>
-          ← Back to summary
+          Back to dashboard
         </button>
         <button className="secondary" onClick={props.onNew}>
           New review
         </button>
       </div>
-      <p className="muted small">AI-assisted review; not a PPAP approval. The final decision is made by an engineer.</p>
+      <p className="muted">AI-assisted review; not a PPAP approval.</p>
     </div>
   );
 }
