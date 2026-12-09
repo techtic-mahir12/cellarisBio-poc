@@ -1,10 +1,11 @@
 """Runs Module 1 for a stored review and writes results back to the database."""
 
 import logging
+import shutil
 from pathlib import Path
 
 from app import pipeline, validation
-from app.config import load_yaml
+from app.config import load_yaml, settings
 from app.db import SessionLocal
 from app.models import Document, FindingRow, Review
 from app.schemas import DocumentResult
@@ -89,3 +90,5 @@ def run_review(review_id: int) -> None:
             db.commit()
     finally:
         db.close()
+        if settings.delete_uploads_after_review:
+            shutil.rmtree(settings.upload_dir / str(review_id), ignore_errors=True)

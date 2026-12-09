@@ -296,3 +296,20 @@ def test_unreadable_tables_give_one_comparison_finding_not_dozens_of_false_ones(
     chars = [drawing_char(f"C{n:02d}", f"Feature {n}", nominal=D("10"), upper_tol=D("1"), lower_tol=D("-1")) for n in range(5)]
     findings, _ = dim_run(chars, [inspection("Q9", "Other thing", ["1"])])
     assert [f.type for f in findings] == ["comparison_not_possible"]
+
+
+def test_most_characteristics_failing_at_once_is_reported_as_a_misread_not_as_defects():
+    chars = [drawing_char(f"C{n:02d}", f"Feature {n}", nominal=D("20"), upper_tol=D("0.05"), lower_tol=D("-0.05"))
+             for n in range(5)]  # fmt: skip
+    sample_numbers = [inspection(f"C{n:02d}", f"Feature {n}", ["1", "2", "3"]) for n in range(5)]  # misread column
+    findings, _ = dim_run(chars, sample_numbers)
+    assert [f.type for f in findings] == ["comparison_not_possible"]
+    assert "misread" in findings[0].facts["reason"]
+
+
+def test_one_real_out_of_tolerance_among_many_good_characteristics_is_still_reported():
+    chars = [drawing_char(f"C{n:02d}", f"Feature {n}", nominal=D("20"), upper_tol=D("0.05"), lower_tol=D("-0.05"))
+             for n in range(5)]  # fmt: skip
+    results = [inspection(f"C{n:02d}", f"Feature {n}", ["20.01", "20.08" if n == 2 else "20.00"]) for n in range(5)]
+    findings, _ = dim_run(chars, results)
+    assert [(f.type, f.facts["characteristic_id"]) for f in findings] == [("out_of_tolerance", "C02")]

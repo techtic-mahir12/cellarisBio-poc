@@ -97,6 +97,8 @@ def run(results: list[DocumentResult], use_llm: bool = False) -> tuple[list[Find
                                 "drawing characteristics and inspection report lines", use_llm):  # fmt: skip
         pairs[left[m.left]] = right[m.right]
 
+    judged: list[int] = []  # characteristics with at least one sample out of tolerance
+    n_checked = 0
     for i, c in enumerate(draws):
         cid = c.characteristic_id_norm or c.characteristic_id or ""
         label = f"{cid} {c.name or ''}".strip()
@@ -112,11 +114,14 @@ def run(results: list[DocumentResult], use_llm: bool = False) -> tuple[list[Find
             findings.append(_missing(drawing, report, c, cid, label))
             continue
         lower, upper, checks, problem = evaluate(c, insp)
+        n_checked += 0 if problem else 1
         if problem:
             not_checked.append(NotChecked(characteristic_id=cid or None, name=c.name, document=report.filename,
                                           page=insp.source_page, reason=problem))  # fmt: skip
             continue
         bad = [x for x in checks if x.side]
+        if bad:
+            judged.append(i)
         spec = f"{fmt(lower) or 'no lower limit'} to {fmt(upper) or 'no upper limit'} {c.unit or ''}".strip()
         if bad:
             fails = [f"{x.ref}: measured {x.raw}, {fmt(x.deviation)} {c.unit} {x.side}" for x in bad]
@@ -146,6 +151,14 @@ def run(results: list[DocumentResult], use_llm: bool = False) -> tuple[list[Find
                 evidence=[ev(report.filename, insp.source_page, "Result not a number; not guessed",
                              characteristic=label, samples=raws)],
             ))  # fmt: skip
+    # Plausibility: when most checked characteristics fail at once, the likely cause is a misread column
+    # or unit, not the parts. Report one "comparison not possible" instead of a list of defects.
+    oot = [f for f in findings if f.type == "out_of_tolerance"]
+    if n_checked >= cfg["comparison_min_items"] and len(judged) / n_checked >= cfg["comparison_failure_share"]:
+        findings = [f for f in findings if f.type != "out_of_tolerance"]
+        findings.append(not_comparable("dimensional", drawing.filename, report.filename,
+                                       f"{len(oot)} of {n_checked} characteristics would be out of tolerance, which points to a "
+                                       "misread value column or unit rather than the parts; values not judged"))  # fmt: skip
     return findings, not_checked
 
 

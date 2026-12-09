@@ -113,6 +113,39 @@ def test_findings_and_report_endpoints(client, make_doc):
     assert pdf.content.startswith(b"%PDF") and len(pdf.content) > 2000
 
 
+def test_manual_spec_json_upload_is_used_as_the_drawing(client, make_doc, tmp_path):
+    """Doc §3 M3: a manually verified specification (.json) can stand in for a scanned/CAD drawing."""
+    import json
+
+    spec = tmp_path / "Drawing_spec.json"
+    spec.write_text(json.dumps({"part_number": "ABC-100", "revision": "B", "characteristics": [
+        {"characteristic_id": "C01", "name": "Dia", "nominal": "20.00", "upper_tol": "0.05", "lower_tol": "-0.05",
+         "unit": "mm"}]}))  # fmt: skip
+    insp = make_doc("Inspection.xlsx", "Dimensional Inspection Report", META, ["Char ID", "Description", "Unit", "S1"],
+                    [["C01", "Dia", "mm", Decimal("20.08")]])  # fmt: skip
+    r = _upload(client, [spec, insp], part_number="ABC-100")
+    assert r.status_code == 201
+    rid = r.json()["id"]
+    docs = {d["filename"]: d for d in client.get(f"/api/reviews/{rid}").json()["documents"]}
+    assert docs["Drawing_spec.json"]["doc_type"] == "engineering_drawing"
+    oot = next(f for f in client.get(f"/api/reviews/{rid}/findings").json()["findings"] if f["type"] == "out_of_tolerance")
+    assert "Drawing_spec.json" in {e["document"] for e in oot["evidence"]}
+
+
+def test_uploaded_files_are_deleted_after_review_but_report_still_works(client, make_doc):
+    """Doc §5 temporary storage: originals are removed once processed; results live in the database."""
+    rid = _upload(client, _files(make_doc), part_number="ABC-100").json()["id"]
+    assert client.get(f"/api/reviews/{rid}").json()["status"] == "done"
+    assert not (settings.upload_dir / str(rid)).exists()
+    assert client.get(f"/api/reviews/{rid}/report.pdf").content.startswith(b"%PDF")
+
+
+def test_uploads_kept_when_cleanup_is_switched_off(client, make_doc, monkeypatch):
+    monkeypatch.setattr(settings, "delete_uploads_after_review", False)
+    rid = _upload(client, _files(make_doc), part_number="ABC-100").json()["id"]
+    assert len(list((settings.upload_dir / str(rid)).iterdir())) == 3
+
+
 def test_findings_unknown_review_is_404(client):
     assert client.get("/api/reviews/9999/findings").status_code == 404
     assert client.get("/api/reviews/9999/report.pdf").status_code == 404

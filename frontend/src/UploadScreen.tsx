@@ -47,7 +47,7 @@ export default function UploadScreen({ onStarted }: { onStarted: (id: number) =>
         <input
           type="file"
           multiple
-          accept=".pdf,.xlsx,.xls,.docx"
+          accept=".pdf,.xlsx,.xls,.docx,.json"
           data-testid="file-input"
           onChange={(e) => setFiles(Array.from(e.target.files ?? []))}
         />

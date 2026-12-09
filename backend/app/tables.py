@@ -142,6 +142,7 @@ def find_column_map(table: Table, kind: str) -> ColumnMap | None:
             best, best_total = cm, total
     if best is not None:
         _numeric_operation_is_step_no(best, table)
+        _ratings_must_be_numbers(best, table)
     return best
 
 
@@ -167,7 +168,43 @@ def _numeric_operation_is_step_no(cm: ColumnMap, table: Table) -> None:
             break
 
 
-def llm_column_map(table: Table, kind: str) -> ColumnMap | None:
+_RATING_VALUE = re.compile(r"^\d{1,2}$")
+RATING_FIELDS = ("severity", "occurrence", "detection")
+
+
+def _body(cm: ColumnMap, table: Table, idx: int, n: int = 12) -> list[str]:
+    below = table[cm.header_row + 1 : cm.header_row + 1 + n]
+    return [r[idx].strip() for r in below if idx < len(r) and r[idx].strip()]
+
+
+def _is_rating_column(cm: ColumnMap, table: Table, idx: int) -> bool:
+    body = _body(cm, table, idx)
+    return len(body) >= 2 and sum(bool(_RATING_VALUE.match(v)) for v in body) / len(body) >= 0.8
+
+
+def _ratings_must_be_numbers(cm: ColumnMap, table: Table) -> None:
+    """Severity / occurrence / detection columns must hold 1-10 ratings, checked on the cell contents.
+
+    'Current Detection' (control text) and 'Detection Rating' (number) both contain the word
+    'detection'. If the column picked for a rating holds text, a runner-up column that holds numbers
+    takes the rating role, and a text column under a 'detection' header becomes the detection control.
+    A rating column with no numeric alternative is dropped (left empty) rather than read as garbage.
+    """
+    for name in RATING_FIELDS:
+        idx = cm.col(name)
+        if idx is None or _is_rating_column(cm, table, idx):
+            continue
+        score = cm.scores.pop(idx)
+        del cm.cols[idx]
+        if name == "detection" and "detection_controls" not in cm.fields:
+            cm.cols[idx], cm.scores[idx] = "detection_controls", score
+        for sc, alt in cm.alts.get(name, []):
+            if alt not in cm.cols and _is_rating_column(cm, table, alt):
+                cm.cols[alt], cm.scores[alt] = name, sc
+                break
+
+
+def llm_column_map(table: Table, kind: str, require_complete: bool = True) -> ColumnMap | None:
     """Ask the LLM to map columns only. Output is validated; numbers are never read by the LLM."""
     cfg = load_yaml("header_map")
     prompts = load_yaml("prompts")
@@ -188,6 +225,15 @@ def llm_column_map(table: Table, kind: str) -> ColumnMap | None:
             else:
                 continue
             cm.scores[idx] = 0.6
+        if kind == "inspection" and "measured" in cm.fields and cm.samples:
+            # Long layout (one value column): a column the model called "sample" holds sample numbers,
+            # never measurements. Treat it as the sample reference, or drop it if that role is taken.
+            for idx in sorted(cm.samples):
+                if "sample_ref" not in cm.fields:
+                    cm.cols[idx] = "sample_ref"
+                else:
+                    cm.scores.pop(idx, None)
+            cm.samples = {}
         for idx, cell in enumerate(table[header_row]):
             u = UNIT_IN_HEADER.search(cell)
             if u:
@@ -195,7 +241,7 @@ def llm_column_map(table: Table, kind: str) -> ColumnMap | None:
     except Exception as exc:  # noqa: BLE001 - any LLM/parse failure just means "no mapping"
         logger.warning("LLM column mapping failed: %s", exc)
         return None
-    return cm if REQUIRED[kind](cm.fields) else None
+    return cm if (not require_complete or REQUIRED[kind](cm.fields)) else None
 
 
 @dataclass
@@ -214,12 +260,33 @@ def collect_tables(pages: list[Page], kind: str, use_llm: bool) -> list[MappedTa
             cm = find_column_map(table, kind)
             if cm is None and use_llm and len(table) >= 3:
                 cm = llm_column_map(table, kind)
+            elif cm is not None and use_llm and _unmapped_headers(cm, table):
+                _fill_unmapped_with_llm(cm, table, kind)
             if cm is not None:
                 out.append(MappedTable(page.page, cm, table[cm.header_row + 1 :]))
                 last = cm
             elif last is not None and table and max(len(r) for r in table) == _width(last):
                 out.append(MappedTable(page.page, last, table))  # continuation, header not repeated
     return out
+
+
+def _unmapped_headers(cm: ColumnMap, table: Table) -> list[int]:
+    header = table[cm.header_row]
+    return [i for i, c in enumerate(header) if c.strip() and i not in cm.cols and i not in cm.samples]
+
+
+def _fill_unmapped_with_llm(cm: ColumnMap, table: Table, kind: str) -> None:
+    """Rules mapped the table but left some header cells unknown: let the LLM name only those columns.
+
+    Columns the rules mapped are never changed, and a field the rules already found is not added twice.
+    """
+    extra = llm_column_map(table, kind, require_complete=False)
+    if extra is None or extra.header_row != cm.header_row:
+        return
+    for idx in _unmapped_headers(cm, table):
+        name = extra.cols.get(idx)
+        if name and name not in cm.fields:
+            cm.cols[idx], cm.scores[idx] = name, extra.scores.get(idx, 0.6)
 
 
 def _width(cm: ColumnMap) -> int:
