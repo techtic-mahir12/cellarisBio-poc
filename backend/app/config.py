@@ -1,14 +1,18 @@
 import logging
+from functools import lru_cache
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 
+import yaml
 from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 logger = logging.getLogger(__name__)
 
 # Repo root .env, whatever the current working directory is.
-ENV_FILE = Path(__file__).resolve().parents[2] / ".env"
+ROOT_DIR = Path(__file__).resolve().parents[2]
+ENV_FILE = ROOT_DIR / ".env"
+CONFIG_DIR = ROOT_DIR / "config"
 SQLITE_FALLBACK_URL = "sqlite:///./poc.db"
 
 
@@ -20,8 +24,12 @@ class Settings(BaseSettings):
     app_env: Literal["local", "staging", "production"] = "local"
     database_url: str = ""
     cors_origins: list[str] = ["http://localhost:5173"]
-    anthropic_api_key: str = ""
-    llm_model: str = "claude-sonnet-5-5"
+    openai_api_key: str = ""
+    llm_model: str = "gpt-4o"
+    use_llm: bool = True  # LLM steps run only if this is true AND OPENAI_API_KEY is set
+    upload_dir: Path = ROOT_DIR / "data" / "uploads"
+    max_upload_mb: int = 25
+    allowed_extensions: list[str] = [".pdf", ".xlsx", ".xls", ".docx"]
 
     @model_validator(mode="after")
     def _check_database_url(self) -> "Settings":
@@ -40,3 +48,9 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+
+
+@lru_cache
+def load_yaml(name: str) -> dict[str, Any]:
+    """Load config/<name>.yaml (thresholds, synonyms, prompts live there, not in code)."""
+    return yaml.safe_load((CONFIG_DIR / f"{name}.yaml").read_text(encoding="utf-8"))

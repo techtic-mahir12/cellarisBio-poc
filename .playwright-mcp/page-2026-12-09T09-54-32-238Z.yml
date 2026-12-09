@@ -1,0 +1,49 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - strong [ref=e5]: PPAP Technical Validation Assistant
+    - generic [ref=e6]: AI-assisted review; not a PPAP approval
+  - main [ref=e7]:
+    - generic [ref=e8]:
+      - heading "Upload a supplier PPAP package" [level=1] [ref=e9]
+      - paragraph [ref=e10]: PDF, XLSX, XLS or DOCX. The drawing input is a machine-readable specification table (no OCR, no CAD).
+      - generic [ref=e11]:
+        - text: Supplier name
+        - textbox "Supplier name" [ref=e12]:
+          - /placeholder: e.g. Summit Tooling
+      - generic [ref=e13]:
+        - text: Part number
+        - textbox "Part number" [ref=e14]:
+          - /placeholder: e.g. ABC-100
+      - generic [ref=e15]:
+        - text: Project reference
+        - textbox "Project reference" [ref=e16]:
+          - /placeholder: e.g. P-2041
+      - generic [ref=e17]:
+        - text: PPAP documents
+        - button "PPAP documents" [active] [ref=e18]
+      - list [ref=e22]:
+        - listitem [ref=e23]:
+          - text: Control_Plan.xlsx
+          - generic [ref=e24]: (6 KB)
+        - listitem [ref=e25]:
+          - text: Dimensional_Inspection_Report.xlsx
+          - generic [ref=e26]: (6 KB)
+        - listitem [ref=e27]:
+          - text: Material_Test_Cert.pdf
+          - generic [ref=e28]: (43 KB)
+        - listitem [ref=e29]:
+          - text: PFMEA_XYZ-2040.xlsx
+          - generic [ref=e30]: (6 KB)
+        - listitem [ref=e31]:
+          - text: Process_Flow.pdf
+          - generic [ref=e32]: (43 KB)
+        - listitem [ref=e33]:
+          - text: PSW_Cover.docx
+          - generic [ref=e34]: (36 KB)
+        - listitem [ref=e35]:
+          - text: XYZ-2040_Drawing_RevC.pdf
+          - generic [ref=e36]: (44 KB)
+      - generic [ref=e19]:
+        - checkbox "These are synthetic / test documents (label the review and report SYNTHETIC)" [checked] [ref=e20]
+        - text: These are synthetic / test documents (label the review and report SYNTHETIC)
+      - button "Start PPAP Review" [ref=e21] [cursor=pointer]

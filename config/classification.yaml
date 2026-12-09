@@ -1,0 +1,71 @@
+# Keyword fallback classifier (used when the LLM is unavailable or unsure).
+# Score = weight * hits. Hits in the title zone (first title_chars characters + filename) count
+# title_multiplier times. Weights are tunable; nothing here is a per-supplier rule.
+
+title_chars: 120          # the title zone: filename plus the first line(s) of the document
+title_multiplier: 3
+body_weight: 0.5          # keyword hits outside the title count for less (checklists mention other documents)
+min_score: 6.0            # below this the document is classed "other" (readable, but unrecognised)
+min_margin: 2.0           # best score must beat the runner-up by this much, otherwise "other"
+min_text_chars: 20        # fewer characters than this across all pages = "no text extracted"
+llm_min_confidence: 0.5   # LLM answers below this fall back to keywords
+llm_text_chars: 3000      # how much text is sent to the LLM
+
+types:
+  engineering_drawing:
+    - {kw: "engineering drawing", w: 4}
+    - {kw: "drawing", w: 2}
+    - {kw: "nominal", w: 2}
+    - {kw: "tolerance", w: 1.5}
+    - {kw: "title block", w: 2}
+    - {kw: "upper tol", w: 2}
+    - {kw: "lower tol", w: 2}
+    - {kw: "dimension", w: 1}
+    - {kw: "usl", w: 1}
+    - {kw: "lsl", w: 1}
+    - {kw: "basic", w: 0.5}
+  process_flow_diagram:
+    - {kw: "process flow", w: 5}
+    - {kw: "flow diagram", w: 4}
+    - {kw: "flow chart", w: 3}
+    - {kw: "receiving", w: 1}
+    - {kw: "transport", w: 1}
+    - {kw: "storage", w: 1}
+  pfmea:
+    - {kw: "pfmea", w: 5}
+    - {kw: "process fmea", w: 5}
+    - {kw: "failure mode", w: 3}
+    - {kw: "failure effect", w: 2}
+    - {kw: "potential effect", w: 2}
+    - {kw: "severity", w: 2}
+    - {kw: "occurrence", w: 2}
+    - {kw: "detection", w: 1}
+    - {kw: "effect of failure", w: 2}
+  control_plan:
+    - {kw: "control plan", w: 5}
+    - {kw: "reaction plan", w: 4}
+    - {kw: "control method", w: 3}
+    - {kw: "sample size", w: 2}
+    - {kw: "frequency", w: 1}
+    - {kw: "measurement technique", w: 2}
+    - {kw: "evaluation", w: 1}
+    - {kw: "reaction", w: 1.5}
+  dimensional_inspection_report:
+    - {kw: "inspection report", w: 5}
+    - {kw: "dimensional", w: 3}
+    - {kw: "measured", w: 2}
+    - {kw: "actual", w: 1.5}
+    - {kw: "sample", w: 1}
+    - {kw: "gauge", w: 1.5}
+    - {kw: "inspection", w: 1}
+    - {kw: "measurement", w: 1}
+  material_test_report:
+    - {kw: "material test report", w: 6}
+    - {kw: "mill test", w: 5}
+    - {kw: "material certificate", w: 5}
+    - {kw: "heat number", w: 3}
+    - {kw: "chemical composition", w: 3}
+    - {kw: "tensile", w: 2}
+    - {kw: "yield", w: 2}
+    - {kw: "mechanical properties", w: 2}
+    - {kw: "lot", w: 0.5}

@@ -5,6 +5,15 @@ target-version = "py310"
 [tool.ruff.lint]
 select = ["E", "F", "I", "B"]
 
+[tool.ruff.lint.per-file-ignores]
+"**/tests/*.py" = ["E501"]  # long parametrize tables
+"**/test_*.py" = ["E501"]
+"**/app/rules/*.py" = ["E501"]  # long finding titles and evidence strings
+"**/app/explain.py" = ["E501"]  # template sentences
+"**/app/validation.py" = ["E501"]
+"**/app/report.py" = ["E501"]
+"**/app/api_reviews.py" = ["E501"]
+
 [tool.ruff.lint.isort]
 known-first-party = ["app", "eval", "scripts"]
 
