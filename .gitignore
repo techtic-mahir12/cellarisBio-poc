@@ -32,6 +32,7 @@ data/test/*
 !data/test/.gitkeep
 data/uploads/
 data/ground_truth.json
+data/*.zip
 eval/results.json
 
 # Client scope documents and real samples (often under NDA). Remove these lines only with approval.
