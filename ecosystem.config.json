@@ -1,0 +1,28 @@
+{
+  "apps": [
+    {
+      "name": "jg-automotive-backend",
+      "cwd": "./backend",
+      "script": ".venv/bin/uvicorn",
+      "args": "app.main:app --host 0.0.0.0 --port 2530",
+      "interpreter": "none",
+      "autorestart": true,
+      "watch": false,
+      "max_restarts": 10,
+      "restart_delay": 3000,
+      "env": {
+        "APP_ENV": "production"
+      }
+    },
+    {
+      "name": "jg-automotive-frontend",
+      "cwd": "./frontend",
+      "script": "npm",
+      "args": "run preview -- --host 0.0.0.0 --port 9825",
+      "autorestart": true,
+      "watch": false,
+      "max_restarts": 10,
+      "restart_delay": 3000
+    }
+  ]
+}
