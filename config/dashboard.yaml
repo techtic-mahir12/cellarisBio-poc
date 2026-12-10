@@ -7,4 +7,5 @@ prospecting_top_n: 10
 tasks_limit: 50
 chatbot_leads_limit: 50
 # Seconds to reuse a computed dashboard for the same filters (0 = off). Refresh still recomputes.
-cache_ttl_seconds: 120
+# 6 hours — data is synthetic/demo; use Refresh or Run cycle to force a new compute.
+cache_ttl_seconds: 21600
