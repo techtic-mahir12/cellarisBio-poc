@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0104",
+ "contact_email": "vera.isaksen@fieldstone.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0104-m01",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@fieldstone.example",
+   "sent_at": "2026-01-05T16:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Vera,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Fieldstone Contract Sciences.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m02",
+   "thread_id": "th_0104",
+   "from": "vera.isaksen@fieldstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-13T22:36:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Fieldstone Contract Sciences.\n\nRegards,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m03",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@fieldstone.example",
+   "sent_at": "2026-01-17T02:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Vera,\n\nHappy to explain: your OTI technology lets you read out activity directly. I can share a short deck.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m04",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@fieldstone.example",
+   "sent_at": "2026-01-25T05:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Vera,\n\nPlease find our standard confidentiality agreement attached for your review.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m05",
+   "thread_id": "th_0104",
+   "from": "vera.isaksen@fieldstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-31T06:36:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThe CDA is signed and attached; please countersign when you can.\n\n> Please find our standard confidentiality agreement attached for your review.\n\nVera Isaksen\nPostdoctoral Fellow, Fieldstone Contract Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m06",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@fieldstone.example",
+   "sent_at": "2026-02-09T12:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Vera -\n\nI have attached a quote for your OTI technology covering the compounds you described.\n\n> The CDA is signed and attached; please countersign when you can.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m07",
+   "thread_id": "th_0104",
+   "from": "vera.isaksen@fieldstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-15T15:36:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar -\n\nReceived the quote, thank you. Passing it to our procurement team.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI have attached a quote for your OTI technology covering the compounds you described.\n\nBest,\nVera Isaksen\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

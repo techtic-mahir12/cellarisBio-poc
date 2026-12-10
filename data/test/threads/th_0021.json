@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0021",
+ "contact_email": "benedict.galloway@sagebrook.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0021-m01",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.galloway@sagebrook.example",
+   "sent_at": "2026-01-31T14:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Benedict,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Sagebrook Discovery Labs.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0021-m02",
+   "thread_id": "th_0021",
+   "from": "benedict.galloway@sagebrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-06T14:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Sagebrook Discovery Labs.\n\nRegards,\nBenedict\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0021-m03",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.galloway@sagebrook.example",
+   "sent_at": "2026-02-07T17:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Benedict,\n\nGreat, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann"
+  }
+ ]
+}

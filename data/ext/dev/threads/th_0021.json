@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0021",
+ "contact_email": "hana.silva@gladstone-ri.example",
+ "subject": "CellarisBio x University of Gladstone",
+ "messages": [
+  {
+   "id": "th_0021-m01",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.silva@gladstone-ri.example",
+   "sent_at": "2026-07-06T07:46:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x University of Gladstone",
+   "body": "Dear Dr. Silva,\n\nI hope this finds you well. I'm reaching out because University of Gladstone is doing interesting work in T-cell immunology, and MICRO-TAG® Reagents may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk19b66ce7b10ce3416d1ded370b55ca63813892b9ba5aaafe"
+  },
+  {
+   "id": "th_0021-m02",
+   "thread_id": "th_0021",
+   "from": "hana.silva@gladstone-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-10T10:28:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for T-cell immunology work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.\n\nBest,\nHana",
+   "graph_id": "AAMk0e98db4c9aa59d199c952a8c8a62e186748fbdf613dc1bbe"
+  },
+  {
+   "id": "th_0021-m03",
+   "thread_id": "th_0021",
+   "from": "hana.silva@gladstone-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-17T11:12:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nThanks,\nHana\n\nHana Silva\nPrincipal Scientist\nUniversity of Gladstone",
+   "graph_id": "AAMk6d72dd6e60f4eb86533564714541b9f579297309e52b3494"
+  },
+  {
+   "id": "th_0021-m04",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.silva@gladstone-ri.example",
+   "sent_at": "2026-07-22T15:23:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Hi Hana,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMkb308d6f6b1578980c30fe7a586bc94e6642ea3dc7ab046f1",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0021-m05",
+   "thread_id": "th_0021",
+   "from": "hana.silva@gladstone-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-27T13:13:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nHana Silva",
+   "graph_id": "AAMk6002cf813aaedef4dd8ad1b20366a239a7b83c40c6dedabc"
+  },
+  {
+   "id": "th_0021-m06",
+   "thread_id": "th_0021",
+   "from": "hana.silva@gladstone-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-03T12:11:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nRegards,\nHana Silva\nPrincipal Scientist | University of Gladstone\n\nOn 2026-07-27, Hana Silva <hana.silva@gladstone-ri.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Kind regards,",
+   "graph_id": "AAMkf7df23debae982350143055d72fce1a9bb9b43449c162ac8",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0021-m07",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.silva@gladstone-ri.example",
+   "sent_at": "2026-08-06T11:20:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Hi Hana,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk3db854988ecc7c0e2cf048dc6776b905608eb980a033e232",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0021-m08",
+   "thread_id": "th_0021",
+   "from": "hana.silva@gladstone-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-10T11:56:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nHana",
+   "graph_id": "AAMkb91726327953318da7261bc26379a138983f8b551adeabda"
+  },
+  {
+   "id": "th_0021-m09",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.silva@gladstone-ri.example",
+   "sent_at": "2026-09-01T12:55:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Hi Hana,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar",
+   "graph_id": "AAMk6fcc91d0450c5a874253e987358cdfd60d7810f1e642f1a4"
+  },
+  {
+   "id": "th_0021-m10",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.silva@gladstone-ri.example",
+   "sent_at": "2026-09-23T09:10:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Gladstone",
+   "body": "Hi Hana,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-09-01, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Hana,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMk247a91ab2e6973686c621e2b853c27b47d9380a36cc3f8b6"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0008",
+ "contact_email": "brigid.juniper@parkgate.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0008-m01",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.juniper@parkgate.example",
+   "sent_at": "2025-12-23T11:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Brigid -\n\nYour recent publication on ion channel screening caught my eye; the OTI platform may help your team at Parkgate Research Centre.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0008-m02",
+   "thread_id": "th_0008",
+   "from": "brigid.juniper@parkgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-24T17:13:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nInteresting. Could you explain how the OTI platform would fit a project like ours?\n\nRegards,\nBrigid"
+  },
+  {
+   "id": "th_0008-m03",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.juniper@parkgate.example",
+   "sent_at": "2025-12-31T19:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Brigid,\n\nGreat, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0008-m04",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.juniper@parkgate.example",
+   "sent_at": "2026-01-03T23:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Brigid,\n\nI've sent over the paperwork that lets us talk openly about the project.\n\n> Great, I will put together a short note on how we would approach your project.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0008-m05",
+   "thread_id": "th_0008",
+   "from": "brigid.juniper@parkgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T05:13:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\nRegards,\nBrigid"
+  },
+  {
+   "id": "th_0008-m06",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.juniper@parkgate.example",
+   "sent_at": "2026-01-15T11:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Brigid,\n\nAttached is the proposal with timelines and pricing for your review.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0008-m07",
+   "thread_id": "th_0008",
+   "from": "brigid.juniper@parkgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T14:13:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThanks for the proposal; we will review it internally and come back to you.\n\nBest,\nBrigid Juniper\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

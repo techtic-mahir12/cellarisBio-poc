@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0104",
+ "contact_email": "sabine.haverford@pinecrest.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0104-m01",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "sabine.haverford@pinecrest.example",
+   "sent_at": "2025-12-11T21:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Sabine,\n\nWe specialize in supporting groups involved in orphan receptor deorphanization projects. Would it be helpful to arrange a brief conversation regarding your reagents?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m02",
+   "thread_id": "th_0104",
+   "from": "sabine.haverford@pinecrest.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-20T21:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour email addresses an immediate challenge we are facing. Could you explain to me how a pilot project would be executed?\n\nSabine Haverford\nResearch Scientist, Pinecrest Biologics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m03",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "sabine.haverford@pinecrest.example",
+   "sent_at": "2025-12-27T00:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Sabine,\n\nFollowing our discussion, please find attached the commercial proposal for the project, inclusive of the scope and associated fees.\n\n> Your message landed on a live problem for us.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m04",
+   "thread_id": "th_0104",
+   "from": "sabine.haverford@pinecrest.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-30T03:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe're only able to proceed with half of the compounds within this year. Is it possible to modify the offer accordingly?\n\nThanks,\nSabine"
+  },
+  {
+   "id": "th_0104-m05",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "sabine.haverford@pinecrest.example",
+   "sent_at": "2026-01-02T08:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Sabine,\n\nI'll look into the flexibility of our terms and get back to you by tomorrow.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0104-m06",
+   "thread_id": "th_0104",
+   "from": "sabine.haverford@pinecrest.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-08T14:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nWe've made the decision to proceed with the entire program working with your company.\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nBest,\nSabine Haverford\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0104-m07",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "sabine.haverford@pinecrest.example",
+   "sent_at": "2026-01-10T16:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Sabine,\n\nThank you for choosing us. We will confirm the start date and share the details for onboarding soon.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

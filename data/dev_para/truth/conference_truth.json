@@ -1,0 +1,246 @@
+{
+ "images": {
+  "images/card_01.png": {
+   "name": "Wilhelmina Kowalczyk",
+   "affiliation": "Yarrowdale Biosciences Department",
+   "email": "wilhelmina.kowalczyk@yarrowdale.example",
+   "research_topic": "nuclear receptor pharmacology",
+   "matched_true_person_id": "P0070"
+  },
+  "images/card_02.png": {
+   "name": "Tamsin Fairbourne",
+   "affiliation": "Knollcrest Biologics",
+   "email": "tamsin.fairbourne@knollcrest.example",
+   "research_topic": "kinase inhibitor profiling",
+   "matched_true_person_id": null
+  },
+  "images/card_03.png": {
+   "name": "Nadia Vasquez",
+   "affiliation": "Glenhollow Discovery Labs",
+   "email": "nadia.vasquez@glenhollow.example",
+   "research_topic": "membrane transporter assays",
+   "matched_true_person_id": null
+  },
+  "images/card_04.png": {
+   "name": "Margaret Winterbourne",
+   "affiliation": "Stonebridge Life Sciences",
+   "email": "margaret.winterbourne@stonebridge.example",
+   "research_topic": "GPCR signalling in neurons",
+   "matched_true_person_id": null
+  },
+  "images/card_05.png": {
+   "name": "Rosalind Garrity",
+   "affiliation": "Jadeport Pharma Group",
+   "email": "rosalind.garrity@jadeport.example",
+   "research_topic": "phenotypic screening of cardiac cells",
+   "matched_true_person_id": null
+  },
+  "images/card_06.png": {
+   "name": "Evander Nakamura-Reyes",
+   "affiliation": "Bluecliff Contract Sciences",
+   "email": "evander.nakamura-reyes@bluecliff.example",
+   "research_topic": "allosteric modulator discovery",
+   "matched_true_person_id": "P0145"
+  },
+  "images/card_07.png": {
+   "name": "Gideon Kilbride",
+   "affiliation": "Kinloch Preclinical Partners",
+   "email": "gideon.kilbride@kinloch.example",
+   "research_topic": "ligand-gated channel biophysics",
+   "matched_true_person_id": "P0143"
+  },
+  "images/card_08.png": {
+   "name": "Una Fairbourne",
+   "affiliation": "Whinmoor Institute of Molecular Science",
+   "email": "una.fairbourne@whinmoor.example",
+   "research_topic": "orphan receptor deorphanisation",
+   "matched_true_person_id": null
+  },
+  "images/card_09.png": {
+   "name": "Delia Jocelyn-Marsh",
+   "affiliation": "Fallowfield Bio",
+   "email": "delia.jocelyn-marsh@fallowfield.example",
+   "research_topic": "allosteric modulator discovery",
+   "matched_true_person_id": null
+  },
+  "images/card_10.png": {
+   "name": "Neve Oldfield",
+   "affiliation": "Briarwood Biosciences Department",
+   "email": "neve.oldfield@briarwood.example",
+   "research_topic": "kinase selectivity panels",
+   "matched_true_person_id": "P0005"
+  },
+  "images/card_11.png": {
+   "name": "Rosalind Fairbourne",
+   "affiliation": "Quietwater Preclinical Partners",
+   "email": "rosalind.fairbourne@quietwater.example",
+   "research_topic": "nuclear receptor pharmacology",
+   "matched_true_person_id": null
+  },
+  "images/card_12.png": {
+   "name": "Freya Crispin",
+   "affiliation": "Quarrystone Research Services",
+   "email": "freya.crispin@quarrystone.example",
+   "research_topic": "allosteric modulator discovery",
+   "matched_true_person_id": null
+  },
+  "images/card_13.png": {
+   "name": "Gideon Oldfield",
+   "affiliation": "Ironvale Institute of Molecular Science",
+   "email": "gideon.oldfield@ironvale.example",
+   "research_topic": "nuclear receptor pharmacology",
+   "matched_true_person_id": "P0102"
+  },
+  "images/card_14.png": {
+   "name": "Tamsin Tennyson",
+   "affiliation": "Ullswater Biosciences Department",
+   "email": "tamsin.tennyson@ullswater.example",
+   "research_topic": "microbiome metabolite sensing",
+   "matched_true_person_id": "P0223"
+  },
+  "images/card_15.png": {
+   "name": "Sabine Embers",
+   "affiliation": "Vervain Institute of Molecular Science",
+   "email": "sabine.embers@vervain.example",
+   "research_topic": "phenotypic screening of cardiac cells",
+   "matched_true_person_id": null
+  },
+  "images/card_16.png": {
+   "name": "Konrad Zeller",
+   "affiliation": "Vinecroft Pharmaceuticals",
+   "email": "konrad.zeller@vinecroft.example",
+   "research_topic": "membrane transporter assays",
+   "matched_true_person_id": null
+  },
+  "images/card_17.png": {
+   "name": "Quentin Montrose",
+   "affiliation": "Northgate Institute of Molecular Science",
+   "email": "quentin.montrose@northgate.example",
+   "research_topic": "GPCR signalling in neurons",
+   "matched_true_person_id": "P0282"
+  },
+  "images/card_18.png": {
+   "name": "Warren Yarrowby",
+   "affiliation": "Silverfen Preclinical Partners",
+   "email": "warren.yarrowby@silverfen.example",
+   "research_topic": "ligand-gated channel biophysics",
+   "matched_true_person_id": null
+  },
+  "images/card_19.png": {
+   "name": "Ignatius Abernathy",
+   "affiliation": "Aspenvale Research Services",
+   "email": "ignatius.abernathy@aspenvale.example",
+   "research_topic": "microbiome metabolite sensing",
+   "matched_true_person_id": "P0055"
+  },
+  "images/card_20.png": {
+   "name": "Ximena Valdespino",
+   "affiliation": "Quietwater Preclinical Partners",
+   "email": "ximena.valdespino@quietwater.example",
+   "research_topic": "nuclear receptor pharmacology",
+   "matched_true_person_id": null
+  }
+ },
+ "csv_rows": {
+  "csv_001": {
+   "matched_true_person_id": "P0070",
+   "suppressed": false
+  },
+  "csv_002": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_003": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_004": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_005": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_006": {
+   "matched_true_person_id": "P0145",
+   "suppressed": false
+  },
+  "csv_007": {
+   "matched_true_person_id": "P0143",
+   "suppressed": false
+  },
+  "csv_008": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_009": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_010": {
+   "matched_true_person_id": "P0005",
+   "suppressed": false
+  },
+  "csv_011": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_012": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_013": {
+   "matched_true_person_id": "P0102",
+   "suppressed": false
+  },
+  "csv_014": {
+   "matched_true_person_id": "P0223",
+   "suppressed": false
+  },
+  "csv_015": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_016": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_017": {
+   "matched_true_person_id": "P0282",
+   "suppressed": false
+  },
+  "csv_018": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_019": {
+   "matched_true_person_id": "P0055",
+   "suppressed": false
+  },
+  "csv_020": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_021": {
+   "matched_true_person_id": "P0050",
+   "suppressed": true
+  },
+  "csv_022": {
+   "matched_true_person_id": "P0054",
+   "suppressed": true
+  },
+  "csv_023": {
+   "matched_true_person_id": "P0283",
+   "suppressed": true
+  },
+  "csv_024": {
+   "matched_true_person_id": "P0221",
+   "suppressed": true
+  },
+  "csv_025": {
+   "matched_true_person_id": "P0243",
+   "suppressed": true
+  }
+ }
+}

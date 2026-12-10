@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0109",
+ "contact_email": "wilhelmina.ingram@fernbank.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0109-m01",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "wilhelmina.ingram@fernbank.example",
+   "sent_at": "2026-01-02T01:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Wilhelmina,\n\nWould you be open to exchanging insights on ligand-gated channel biophysics? I've noticed your reagents have been employed for similar studies.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0109-m02",
+   "thread_id": "th_0109",
+   "from": "wilhelmina.ingram@fernbank.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T06:36:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are evaluating a few strategies for the next stage of our project. I'm interested in hearing your thoughts.\n\n> Would it make sense to compare notes on ligand-gated channel biophysics? your reagents has been used for similar questions.\n\nWilhelmina Ingram\nHead of Discovery, Fernbank Bio\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0109-m03",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "wilhelmina.ingram@fernbank.example",
+   "sent_at": "2026-01-09T08:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Wilhelmina,\n\nGot it; I'll provide a practical example from a comparable team.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0109-m04",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "wilhelmina.ingram@fernbank.example",
+   "sent_at": "2026-01-14T10:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Wilhelmina,\n\nI've forwarded the CDA to your legal representative using e-signature. If you do not see it, please inform me.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0109-m05",
+   "thread_id": "th_0109",
+   "from": "wilhelmina.ingram@fernbank.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T12:36:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur legal team has given their approval on the CDA, and it's now in the process of being signed on our end.\n\nWilhelmina Ingram\nHead of Discovery, Fernbank Bio"
+  },
+  {
+   "id": "th_0109-m06",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "wilhelmina.ingram@fernbank.example",
+   "sent_at": "2026-01-25T12:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Wilhelmina,\n\nAttached is a proposal for your reagents, addressing the compounds you mentioned.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0109-m07",
+   "thread_id": "th_0109",
+   "from": "wilhelmina.ingram@fernbank.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T15:36:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar -\n\nWe appreciate the quote; we'll evaluate it internally and respond shortly.\n\n> I have attached a quote for your reagents covering the compounds you described.\n\nRegards,\nWilhelmina\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

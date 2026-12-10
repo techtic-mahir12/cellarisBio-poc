@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0066",
+ "contact_email": "amarab@zennor-univ.example",
+ "subject": "CellarisBio x Zennor Institute for Molecular Medicine",
+ "messages": [
+  {
+   "id": "th_0066-m01",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "amarab@zennor-univ.example",
+   "sent_at": "2026-10-05T10:51:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Dear Amara Banerjee,\n\nI hope this finds you well. I'm reaching out because Zennor Institute for Molecular Medicine is doing interesting work in stem cell differentiation, and MICRO-TAG® Reagents may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkbb11f49fff627ef7e828dc9b946c946ee451db22847db0a8"
+  },
+  {
+   "id": "th_0066-m02",
+   "thread_id": "th_0066",
+   "from": "amarab@zennor-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-07T12:07:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for stem cell differentiation work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nBest,\nAmara",
+   "graph_id": "AAMk1cbaea3fc8620bb0de29dbf854e5be585101d395921dc323"
+  },
+  {
+   "id": "th_0066-m03",
+   "thread_id": "th_0066",
+   "from": "amarab@zennor-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T15:15:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nAmara",
+   "graph_id": "AAMkcde958c205fcc6b5de77b7881f9c78eca7d7aaeb6c2260ec"
+  },
+  {
+   "id": "th_0066-m04",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "amarab@zennor-univ.example",
+   "sent_at": "2026-10-19T07:10:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Hi Amara,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-14, Amara Banerjee <amarab@zennor-univ.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Best,",
+   "graph_id": "AAMk6e0e88bcd267c14203be58629cd8947ed163179a2594674e"
+  },
+  {
+   "id": "th_0066-m05",
+   "thread_id": "th_0066",
+   "from": "amarab@zennor-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T16:44:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest wishes,\nAmara",
+   "graph_id": "AAMkc57429ba0e27f2938dc0ccbf809ad6a2c7206ca0d795c77b"
+  },
+  {
+   "id": "th_0066-m06",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "amarab@zennor-univ.example",
+   "sent_at": "2026-11-02T13:55:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Hi Amara,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk119331f91455164b9e9a62c68dd0115ed8aed95b7eee15f9",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0066-m07",
+   "thread_id": "th_0066",
+   "from": "amarab@zennor-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-05T14:00:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nThanks,\nAmara\n\nAmara Banerjee\nResearch Associate\nZennor Institute for Molecular Medicine",
+   "graph_id": "AAMk92c42ef4634535f3765d4e896626dbffa182ecccbb974d71"
+  },
+  {
+   "id": "th_0066-m08",
+   "thread_id": "th_0066",
+   "from": "amarab@zennor-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T13:17:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nAmara",
+   "graph_id": "AAMk63972bd8edeeeabb875a4b3784ba90944341750ab4561632",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0066-m09",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "amarab@zennor-univ.example",
+   "sent_at": "2026-11-13T15:41:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Dear Amara Banerjee,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-10, Amara Banerjee <amarab@zennor-univ.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best,",
+   "graph_id": "AAMkb9a2c0f246245227cd5f03ee4b65621ada28d74ea097eef7",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0066-m10",
+   "thread_id": "th_0066",
+   "from": "amarab@zennor-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T11:36:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Institute for Molecular Medicine",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nThanks,\nAmara\n\nAmara Banerjee\nResearch Associate\nZennor Institute for Molecular Medicine",
+   "graph_id": "AAMk72d3a5f02ee888ebbe63fffb9363ecbc5f17852029e772c8"
+  }
+ ]
+}

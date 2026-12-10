@@ -1,0 +1,4818 @@
+{
+ "summary": {
+  "data_source": "SYNTHETIC",
+  "source_split": "dev",
+  "model": "gpt-4o",
+  "temperature": 0.9,
+  "threads": 122,
+  "messages": 679,
+  "status_counts": {
+   "paraphrased": 659,
+   "reverted_checks": 20
+  },
+  "mean_similarity_of_paraphrased": 71.6,
+  "llm_calls_billed": 291,
+  "llm_calls_from_cache": 0,
+  "tokens_in": 234166,
+  "tokens_out": 70210,
+  "cost_usd": 1.2875,
+  "seconds": 109.7,
+  "prompts": "config/paraphrase.yaml (separate from config/stages.yaml and config/drafting.yaml)"
+ },
+ "messages": [
+  {
+   "thread_id": "th_0001",
+   "id": "th_0001-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.3
+  },
+  {
+   "thread_id": "th_0001",
+   "id": "th_0001-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.3
+  },
+  {
+   "thread_id": "th_0001",
+   "id": "th_0001-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0001",
+   "id": "th_0001-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.1
+  },
+  {
+   "thread_id": "th_0001",
+   "id": "th_0001-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.7
+  },
+  {
+   "thread_id": "th_0001",
+   "id": "th_0001-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.1
+  },
+  {
+   "thread_id": "th_0001",
+   "id": "th_0001-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.4
+  },
+  {
+   "thread_id": "th_0002",
+   "id": "th_0002-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.8
+  },
+  {
+   "thread_id": "th_0002",
+   "id": "th_0002-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.2
+  },
+  {
+   "thread_id": "th_0002",
+   "id": "th_0002-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0002",
+   "id": "th_0002-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.5
+  },
+  {
+   "thread_id": "th_0002",
+   "id": "th_0002-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.9
+  },
+  {
+   "thread_id": "th_0002",
+   "id": "th_0002-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.8
+  },
+  {
+   "thread_id": "th_0002",
+   "id": "th_0002-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.9
+  },
+  {
+   "thread_id": "th_0003",
+   "id": "th_0003-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.2
+  },
+  {
+   "thread_id": "th_0003",
+   "id": "th_0003-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 51.6
+  },
+  {
+   "thread_id": "th_0003",
+   "id": "th_0003-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.8
+  },
+  {
+   "thread_id": "th_0003",
+   "id": "th_0003-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0003",
+   "id": "th_0003-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.0
+  },
+  {
+   "thread_id": "th_0003",
+   "id": "th_0003-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.4
+  },
+  {
+   "thread_id": "th_0004",
+   "id": "th_0004-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.1
+  },
+  {
+   "thread_id": "th_0004",
+   "id": "th_0004-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.3
+  },
+  {
+   "thread_id": "th_0004",
+   "id": "th_0004-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 78.5
+  },
+  {
+   "thread_id": "th_0004",
+   "id": "th_0004-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.1
+  },
+  {
+   "thread_id": "th_0004",
+   "id": "th_0004-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.9
+  },
+  {
+   "thread_id": "th_0004",
+   "id": "th_0004-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.5
+  },
+  {
+   "thread_id": "th_0004",
+   "id": "th_0004-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.8
+  },
+  {
+   "thread_id": "th_0004",
+   "id": "th_0004-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.1
+  },
+  {
+   "thread_id": "th_0005",
+   "id": "th_0005-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.9
+  },
+  {
+   "thread_id": "th_0005",
+   "id": "th_0005-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.7
+  },
+  {
+   "thread_id": "th_0005",
+   "id": "th_0005-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 79.6
+  },
+  {
+   "thread_id": "th_0005",
+   "id": "th_0005-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.8
+  },
+  {
+   "thread_id": "th_0005",
+   "id": "th_0005-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.1
+  },
+  {
+   "thread_id": "th_0005",
+   "id": "th_0005-m06",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> Legal has approved the CDA and it is now under signature o'"
+   ]
+  },
+  {
+   "thread_id": "th_0005",
+   "id": "th_0005-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.4
+  },
+  {
+   "thread_id": "th_0006",
+   "id": "th_0006-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.4
+  },
+  {
+   "thread_id": "th_0006",
+   "id": "th_0006-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.1
+  },
+  {
+   "thread_id": "th_0006",
+   "id": "th_0006-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.0
+  },
+  {
+   "thread_id": "th_0006",
+   "id": "th_0006-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 55.4
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.8
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.3
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.4
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.8
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.8
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.0
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.4
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.3
+  },
+  {
+   "thread_id": "th_0007",
+   "id": "th_0007-m09",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.9
+  },
+  {
+   "thread_id": "th_0008",
+   "id": "th_0008-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.9
+  },
+  {
+   "thread_id": "th_0008",
+   "id": "th_0008-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.1
+  },
+  {
+   "thread_id": "th_0008",
+   "id": "th_0008-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.0
+  },
+  {
+   "thread_id": "th_0008",
+   "id": "th_0008-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.1
+  },
+  {
+   "thread_id": "th_0008",
+   "id": "th_0008-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.2
+  },
+  {
+   "thread_id": "th_0008",
+   "id": "th_0008-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.4
+  },
+  {
+   "thread_id": "th_0008",
+   "id": "th_0008-m07",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 59.1
+  },
+  {
+   "thread_id": "th_0009",
+   "id": "th_0009-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.1
+  },
+  {
+   "thread_id": "th_0009",
+   "id": "th_0009-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.4
+  },
+  {
+   "thread_id": "th_0009",
+   "id": "th_0009-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.0
+  },
+  {
+   "thread_id": "th_0009",
+   "id": "th_0009-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 56.8
+  },
+  {
+   "thread_id": "th_0010",
+   "id": "th_0010-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.1
+  },
+  {
+   "thread_id": "th_0010",
+   "id": "th_0010-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.7
+  },
+  {
+   "thread_id": "th_0010",
+   "id": "th_0010-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.7
+  },
+  {
+   "thread_id": "th_0010",
+   "id": "th_0010-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.5
+  },
+  {
+   "thread_id": "th_0010",
+   "id": "th_0010-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.4
+  },
+  {
+   "thread_id": "th_0010",
+   "id": "th_0010-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.1
+  },
+  {
+   "thread_id": "th_0010",
+   "id": "th_0010-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.4
+  },
+  {
+   "thread_id": "th_0011",
+   "id": "th_0011-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.6
+  },
+  {
+   "thread_id": "th_0012",
+   "id": "th_0012-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.7
+  },
+  {
+   "thread_id": "th_0012",
+   "id": "th_0012-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.8
+  },
+  {
+   "thread_id": "th_0012",
+   "id": "th_0012-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.4
+  },
+  {
+   "thread_id": "th_0012",
+   "id": "th_0012-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.5
+  },
+  {
+   "thread_id": "th_0012",
+   "id": "th_0012-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.6
+  },
+  {
+   "thread_id": "th_0012",
+   "id": "th_0012-m06",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 84.6
+  },
+  {
+   "thread_id": "th_0012",
+   "id": "th_0012-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.4
+  },
+  {
+   "thread_id": "th_0013",
+   "id": "th_0013-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.5
+  },
+  {
+   "thread_id": "th_0013",
+   "id": "th_0013-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.8
+  },
+  {
+   "thread_id": "th_0013",
+   "id": "th_0013-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 72.4
+  },
+  {
+   "thread_id": "th_0014",
+   "id": "th_0014-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.8
+  },
+  {
+   "thread_id": "th_0014",
+   "id": "th_0014-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.5
+  },
+  {
+   "thread_id": "th_0014",
+   "id": "th_0014-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.7
+  },
+  {
+   "thread_id": "th_0014",
+   "id": "th_0014-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.4
+  },
+  {
+   "thread_id": "th_0015",
+   "id": "th_0015-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.0
+  },
+  {
+   "thread_id": "th_0015",
+   "id": "th_0015-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.9
+  },
+  {
+   "thread_id": "th_0015",
+   "id": "th_0015-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.2
+  },
+  {
+   "thread_id": "th_0015",
+   "id": "th_0015-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.6
+  },
+  {
+   "thread_id": "th_0016",
+   "id": "th_0016-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.9
+  },
+  {
+   "thread_id": "th_0016",
+   "id": "th_0016-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.3
+  },
+  {
+   "thread_id": "th_0016",
+   "id": "th_0016-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.5
+  },
+  {
+   "thread_id": "th_0016",
+   "id": "th_0016-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.0
+  },
+  {
+   "thread_id": "th_0016",
+   "id": "th_0016-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.9
+  },
+  {
+   "thread_id": "th_0016",
+   "id": "th_0016-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 59.4
+  },
+  {
+   "thread_id": "th_0017",
+   "id": "th_0017-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.5
+  },
+  {
+   "thread_id": "th_0017",
+   "id": "th_0017-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 59.8
+  },
+  {
+   "thread_id": "th_0017",
+   "id": "th_0017-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.5
+  },
+  {
+   "thread_id": "th_0017",
+   "id": "th_0017-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.5
+  },
+  {
+   "thread_id": "th_0018",
+   "id": "th_0018-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.9
+  },
+  {
+   "thread_id": "th_0018",
+   "id": "th_0018-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.6
+  },
+  {
+   "thread_id": "th_0018",
+   "id": "th_0018-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 59.6
+  },
+  {
+   "thread_id": "th_0019",
+   "id": "th_0019-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.5
+  },
+  {
+   "thread_id": "th_0019",
+   "id": "th_0019-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0019",
+   "id": "th_0019-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.5
+  },
+  {
+   "thread_id": "th_0019",
+   "id": "th_0019-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.3
+  },
+  {
+   "thread_id": "th_0020",
+   "id": "th_0020-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.6
+  },
+  {
+   "thread_id": "th_0020",
+   "id": "th_0020-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.1
+  },
+  {
+   "thread_id": "th_0020",
+   "id": "th_0020-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 80.3
+  },
+  {
+   "thread_id": "th_0020",
+   "id": "th_0020-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.3
+  },
+  {
+   "thread_id": "th_0020",
+   "id": "th_0020-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.4
+  },
+  {
+   "thread_id": "th_0020",
+   "id": "th_0020-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.5
+  },
+  {
+   "thread_id": "th_0020",
+   "id": "th_0020-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.5
+  },
+  {
+   "thread_id": "th_0020",
+   "id": "th_0020-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.0
+  },
+  {
+   "thread_id": "th_0021",
+   "id": "th_0021-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.9
+  },
+  {
+   "thread_id": "th_0021",
+   "id": "th_0021-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.6
+  },
+  {
+   "thread_id": "th_0021",
+   "id": "th_0021-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 58.7
+  },
+  {
+   "thread_id": "th_0022",
+   "id": "th_0022-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.0
+  },
+  {
+   "thread_id": "th_0022",
+   "id": "th_0022-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.5
+  },
+  {
+   "thread_id": "th_0022",
+   "id": "th_0022-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.5
+  },
+  {
+   "thread_id": "th_0022",
+   "id": "th_0022-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.0
+  },
+  {
+   "thread_id": "th_0022",
+   "id": "th_0022-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.5
+  },
+  {
+   "thread_id": "th_0022",
+   "id": "th_0022-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.0
+  },
+  {
+   "thread_id": "th_0022",
+   "id": "th_0022-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.0
+  },
+  {
+   "thread_id": "th_0022",
+   "id": "th_0022-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.1
+  },
+  {
+   "thread_id": "th_0023",
+   "id": "th_0023-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.3
+  },
+  {
+   "thread_id": "th_0023",
+   "id": "th_0023-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.0
+  },
+  {
+   "thread_id": "th_0023",
+   "id": "th_0023-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.8
+  },
+  {
+   "thread_id": "th_0023",
+   "id": "th_0023-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.7
+  },
+  {
+   "thread_id": "th_0023",
+   "id": "th_0023-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.2
+  },
+  {
+   "thread_id": "th_0023",
+   "id": "th_0023-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.7
+  },
+  {
+   "thread_id": "th_0023",
+   "id": "th_0023-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.4
+  },
+  {
+   "thread_id": "th_0024",
+   "id": "th_0024-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.0
+  },
+  {
+   "thread_id": "th_0025",
+   "id": "th_0025-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.3
+  },
+  {
+   "thread_id": "th_0026",
+   "id": "th_0026-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.4
+  },
+  {
+   "thread_id": "th_0026",
+   "id": "th_0026-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.1
+  },
+  {
+   "thread_id": "th_0026",
+   "id": "th_0026-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.1
+  },
+  {
+   "thread_id": "th_0027",
+   "id": "th_0027-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.7
+  },
+  {
+   "thread_id": "th_0027",
+   "id": "th_0027-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.6
+  },
+  {
+   "thread_id": "th_0027",
+   "id": "th_0027-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.5
+  },
+  {
+   "thread_id": "th_0027",
+   "id": "th_0027-m04",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> I have sent the CDA to your legal contact via e-signature;'"
+   ]
+  },
+  {
+   "thread_id": "th_0027",
+   "id": "th_0027-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.5
+  },
+  {
+   "thread_id": "th_0027",
+   "id": "th_0027-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.4
+  },
+  {
+   "thread_id": "th_0027",
+   "id": "th_0027-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.0
+  },
+  {
+   "thread_id": "th_0027",
+   "id": "th_0027-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.0
+  },
+  {
+   "thread_id": "th_0028",
+   "id": "th_0028-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.0
+  },
+  {
+   "thread_id": "th_0028",
+   "id": "th_0028-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.1
+  },
+  {
+   "thread_id": "th_0028",
+   "id": "th_0028-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 76.2
+  },
+  {
+   "thread_id": "th_0028",
+   "id": "th_0028-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.8
+  },
+  {
+   "thread_id": "th_0028",
+   "id": "th_0028-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.8
+  },
+  {
+   "thread_id": "th_0028",
+   "id": "th_0028-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.5
+  },
+  {
+   "thread_id": "th_0029",
+   "id": "th_0029-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.8
+  },
+  {
+   "thread_id": "th_0029",
+   "id": "th_0029-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.5
+  },
+  {
+   "thread_id": "th_0029",
+   "id": "th_0029-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.9
+  },
+  {
+   "thread_id": "th_0029",
+   "id": "th_0029-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.6
+  },
+  {
+   "thread_id": "th_0029",
+   "id": "th_0029-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.8
+  },
+  {
+   "thread_id": "th_0029",
+   "id": "th_0029-m06",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "too close to the template wording (similarity 87)"
+   ]
+  },
+  {
+   "thread_id": "th_0029",
+   "id": "th_0029-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.5
+  },
+  {
+   "thread_id": "th_0030",
+   "id": "th_0030-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.9
+  },
+  {
+   "thread_id": "th_0030",
+   "id": "th_0030-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.6
+  },
+  {
+   "thread_id": "th_0030",
+   "id": "th_0030-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.1
+  },
+  {
+   "thread_id": "th_0030",
+   "id": "th_0030-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.4
+  },
+  {
+   "thread_id": "th_0030",
+   "id": "th_0030-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.1
+  },
+  {
+   "thread_id": "th_0030",
+   "id": "th_0030-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.1
+  },
+  {
+   "thread_id": "th_0030",
+   "id": "th_0030-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.6
+  },
+  {
+   "thread_id": "th_0030",
+   "id": "th_0030-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.5
+  },
+  {
+   "thread_id": "th_0031",
+   "id": "th_0031-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.6
+  },
+  {
+   "thread_id": "th_0031",
+   "id": "th_0031-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 52.5
+  },
+  {
+   "thread_id": "th_0031",
+   "id": "th_0031-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.5
+  },
+  {
+   "thread_id": "th_0032",
+   "id": "th_0032-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.1
+  },
+  {
+   "thread_id": "th_0032",
+   "id": "th_0032-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.8
+  },
+  {
+   "thread_id": "th_0032",
+   "id": "th_0032-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.2
+  },
+  {
+   "thread_id": "th_0032",
+   "id": "th_0032-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.9
+  },
+  {
+   "thread_id": "th_0032",
+   "id": "th_0032-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.1
+  },
+  {
+   "thread_id": "th_0032",
+   "id": "th_0032-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.8
+  },
+  {
+   "thread_id": "th_0032",
+   "id": "th_0032-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.3
+  },
+  {
+   "thread_id": "th_0032",
+   "id": "th_0032-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.7
+  },
+  {
+   "thread_id": "th_0033",
+   "id": "th_0033-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.9
+  },
+  {
+   "thread_id": "th_0033",
+   "id": "th_0033-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.7
+  },
+  {
+   "thread_id": "th_0033",
+   "id": "th_0033-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.2
+  },
+  {
+   "thread_id": "th_0033",
+   "id": "th_0033-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.4
+  },
+  {
+   "thread_id": "th_0033",
+   "id": "th_0033-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.4
+  },
+  {
+   "thread_id": "th_0033",
+   "id": "th_0033-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.4
+  },
+  {
+   "thread_id": "th_0033",
+   "id": "th_0033-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.6
+  },
+  {
+   "thread_id": "th_0034",
+   "id": "th_0034-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.5
+  },
+  {
+   "thread_id": "th_0034",
+   "id": "th_0034-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.5
+  },
+  {
+   "thread_id": "th_0034",
+   "id": "th_0034-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.8
+  },
+  {
+   "thread_id": "th_0034",
+   "id": "th_0034-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.6
+  },
+  {
+   "thread_id": "th_0034",
+   "id": "th_0034-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.5
+  },
+  {
+   "thread_id": "th_0034",
+   "id": "th_0034-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.3
+  },
+  {
+   "thread_id": "th_0034",
+   "id": "th_0034-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.4
+  },
+  {
+   "thread_id": "th_0035",
+   "id": "th_0035-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.8
+  },
+  {
+   "thread_id": "th_0035",
+   "id": "th_0035-m02",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "too close to the template wording (similarity 91)"
+   ]
+  },
+  {
+   "thread_id": "th_0035",
+   "id": "th_0035-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.0
+  },
+  {
+   "thread_id": "th_0035",
+   "id": "th_0035-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 69.6
+  },
+  {
+   "thread_id": "th_0035",
+   "id": "th_0035-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.6
+  },
+  {
+   "thread_id": "th_0035",
+   "id": "th_0035-m06",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 68.8
+  },
+  {
+   "thread_id": "th_0036",
+   "id": "th_0036-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.6
+  },
+  {
+   "thread_id": "th_0036",
+   "id": "th_0036-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.3
+  },
+  {
+   "thread_id": "th_0036",
+   "id": "th_0036-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.6
+  },
+  {
+   "thread_id": "th_0036",
+   "id": "th_0036-m04",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "too close to the template wording (similarity 92)"
+   ]
+  },
+  {
+   "thread_id": "th_0036",
+   "id": "th_0036-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.3
+  },
+  {
+   "thread_id": "th_0036",
+   "id": "th_0036-m06",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "too close to the template wording (similarity 86)"
+   ]
+  },
+  {
+   "thread_id": "th_0036",
+   "id": "th_0036-m07",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 83.8
+  },
+  {
+   "thread_id": "th_0037",
+   "id": "th_0037-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.9
+  },
+  {
+   "thread_id": "th_0037",
+   "id": "th_0037-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.7
+  },
+  {
+   "thread_id": "th_0037",
+   "id": "th_0037-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.6
+  },
+  {
+   "thread_id": "th_0037",
+   "id": "th_0037-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.0
+  },
+  {
+   "thread_id": "th_0037",
+   "id": "th_0037-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.0
+  },
+  {
+   "thread_id": "th_0037",
+   "id": "th_0037-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.8
+  },
+  {
+   "thread_id": "th_0037",
+   "id": "th_0037-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.3
+  },
+  {
+   "thread_id": "th_0038",
+   "id": "th_0038-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.2
+  },
+  {
+   "thread_id": "th_0039",
+   "id": "th_0039-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.4
+  },
+  {
+   "thread_id": "th_0039",
+   "id": "th_0039-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.9
+  },
+  {
+   "thread_id": "th_0039",
+   "id": "th_0039-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.0
+  },
+  {
+   "thread_id": "th_0040",
+   "id": "th_0040-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.7
+  },
+  {
+   "thread_id": "th_0040",
+   "id": "th_0040-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 65.9
+  },
+  {
+   "thread_id": "th_0040",
+   "id": "th_0040-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.0
+  },
+  {
+   "thread_id": "th_0040",
+   "id": "th_0040-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.6
+  },
+  {
+   "thread_id": "th_0041",
+   "id": "th_0041-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.2
+  },
+  {
+   "thread_id": "th_0041",
+   "id": "th_0041-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.0
+  },
+  {
+   "thread_id": "th_0041",
+   "id": "th_0041-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.6
+  },
+  {
+   "thread_id": "th_0041",
+   "id": "th_0041-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.3
+  },
+  {
+   "thread_id": "th_0042",
+   "id": "th_0042-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.1
+  },
+  {
+   "thread_id": "th_0042",
+   "id": "th_0042-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.4
+  },
+  {
+   "thread_id": "th_0042",
+   "id": "th_0042-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.5
+  },
+  {
+   "thread_id": "th_0043",
+   "id": "th_0043-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.8
+  },
+  {
+   "thread_id": "th_0043",
+   "id": "th_0043-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.6
+  },
+  {
+   "thread_id": "th_0043",
+   "id": "th_0043-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.7
+  },
+  {
+   "thread_id": "th_0043",
+   "id": "th_0043-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.5
+  },
+  {
+   "thread_id": "th_0044",
+   "id": "th_0044-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.1
+  },
+  {
+   "thread_id": "th_0044",
+   "id": "th_0044-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 67.8
+  },
+  {
+   "thread_id": "th_0044",
+   "id": "th_0044-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.1
+  },
+  {
+   "thread_id": "th_0045",
+   "id": "th_0045-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.0
+  },
+  {
+   "thread_id": "th_0045",
+   "id": "th_0045-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.1
+  },
+  {
+   "thread_id": "th_0045",
+   "id": "th_0045-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.8
+  },
+  {
+   "thread_id": "th_0045",
+   "id": "th_0045-m04",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> Understood; let me share a worked example from a similar g'"
+   ]
+  },
+  {
+   "thread_id": "th_0045",
+   "id": "th_0045-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.9
+  },
+  {
+   "thread_id": "th_0045",
+   "id": "th_0045-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.2
+  },
+  {
+   "thread_id": "th_0046",
+   "id": "th_0046-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.9
+  },
+  {
+   "thread_id": "th_0046",
+   "id": "th_0046-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.7
+  },
+  {
+   "thread_id": "th_0046",
+   "id": "th_0046-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 84.3
+  },
+  {
+   "thread_id": "th_0046",
+   "id": "th_0046-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 66.9
+  },
+  {
+   "thread_id": "th_0046",
+   "id": "th_0046-m05",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 67.4
+  },
+  {
+   "thread_id": "th_0046",
+   "id": "th_0046-m06",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 72.0
+  },
+  {
+   "thread_id": "th_0046",
+   "id": "th_0046-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.0
+  },
+  {
+   "thread_id": "th_0047",
+   "id": "th_0047-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.7
+  },
+  {
+   "thread_id": "th_0047",
+   "id": "th_0047-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.0
+  },
+  {
+   "thread_id": "th_0047",
+   "id": "th_0047-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.6
+  },
+  {
+   "thread_id": "th_0047",
+   "id": "th_0047-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.9
+  },
+  {
+   "thread_id": "th_0047",
+   "id": "th_0047-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.4
+  },
+  {
+   "thread_id": "th_0047",
+   "id": "th_0047-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.3
+  },
+  {
+   "thread_id": "th_0047",
+   "id": "th_0047-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.3
+  },
+  {
+   "thread_id": "th_0048",
+   "id": "th_0048-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.1
+  },
+  {
+   "thread_id": "th_0048",
+   "id": "th_0048-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.3
+  },
+  {
+   "thread_id": "th_0048",
+   "id": "th_0048-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.2
+  },
+  {
+   "thread_id": "th_0048",
+   "id": "th_0048-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.0
+  },
+  {
+   "thread_id": "th_0048",
+   "id": "th_0048-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.1
+  },
+  {
+   "thread_id": "th_0048",
+   "id": "th_0048-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 59.1
+  },
+  {
+   "thread_id": "th_0049",
+   "id": "th_0049-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.2
+  },
+  {
+   "thread_id": "th_0049",
+   "id": "th_0049-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0049",
+   "id": "th_0049-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.4
+  },
+  {
+   "thread_id": "th_0049",
+   "id": "th_0049-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.3
+  },
+  {
+   "thread_id": "th_0050",
+   "id": "th_0050-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.9
+  },
+  {
+   "thread_id": "th_0050",
+   "id": "th_0050-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 79.3
+  },
+  {
+   "thread_id": "th_0050",
+   "id": "th_0050-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 58.8
+  },
+  {
+   "thread_id": "th_0050",
+   "id": "th_0050-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.4
+  },
+  {
+   "thread_id": "th_0050",
+   "id": "th_0050-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.0
+  },
+  {
+   "thread_id": "th_0050",
+   "id": "th_0050-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.3
+  },
+  {
+   "thread_id": "th_0050",
+   "id": "th_0050-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.9
+  },
+  {
+   "thread_id": "th_0050",
+   "id": "th_0050-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.1
+  },
+  {
+   "thread_id": "th_0051",
+   "id": "th_0051-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.6
+  },
+  {
+   "thread_id": "th_0051",
+   "id": "th_0051-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.2
+  },
+  {
+   "thread_id": "th_0051",
+   "id": "th_0051-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 58.3
+  },
+  {
+   "thread_id": "th_0051",
+   "id": "th_0051-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.0
+  },
+  {
+   "thread_id": "th_0051",
+   "id": "th_0051-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.6
+  },
+  {
+   "thread_id": "th_0051",
+   "id": "th_0051-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.3
+  },
+  {
+   "thread_id": "th_0051",
+   "id": "th_0051-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.0
+  },
+  {
+   "thread_id": "th_0052",
+   "id": "th_0052-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.0
+  },
+  {
+   "thread_id": "th_0052",
+   "id": "th_0052-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.8
+  },
+  {
+   "thread_id": "th_0052",
+   "id": "th_0052-m03",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> A brief reminder in case my earlier message got buried.'"
+   ]
+  },
+  {
+   "thread_id": "th_0053",
+   "id": "th_0053-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.6
+  },
+  {
+   "thread_id": "th_0054",
+   "id": "th_0054-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.8
+  },
+  {
+   "thread_id": "th_0054",
+   "id": "th_0054-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.3
+  },
+  {
+   "thread_id": "th_0054",
+   "id": "th_0054-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.1
+  },
+  {
+   "thread_id": "th_0054",
+   "id": "th_0054-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0054",
+   "id": "th_0054-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.6
+  },
+  {
+   "thread_id": "th_0054",
+   "id": "th_0054-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.9
+  },
+  {
+   "thread_id": "th_0054",
+   "id": "th_0054-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.6
+  },
+  {
+   "thread_id": "th_0055",
+   "id": "th_0055-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.8
+  },
+  {
+   "thread_id": "th_0055",
+   "id": "th_0055-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 80.3
+  },
+  {
+   "thread_id": "th_0055",
+   "id": "th_0055-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.0
+  },
+  {
+   "thread_id": "th_0055",
+   "id": "th_0055-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.8
+  },
+  {
+   "thread_id": "th_0055",
+   "id": "th_0055-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 85.0
+  },
+  {
+   "thread_id": "th_0055",
+   "id": "th_0055-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.1
+  },
+  {
+   "thread_id": "th_0055",
+   "id": "th_0055-m07",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 70.6
+  },
+  {
+   "thread_id": "th_0055",
+   "id": "th_0055-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.7
+  },
+  {
+   "thread_id": "th_0056",
+   "id": "th_0056-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.4
+  },
+  {
+   "thread_id": "th_0056",
+   "id": "th_0056-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.4
+  },
+  {
+   "thread_id": "th_0056",
+   "id": "th_0056-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.8
+  },
+  {
+   "thread_id": "th_0056",
+   "id": "th_0056-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.4
+  },
+  {
+   "thread_id": "th_0056",
+   "id": "th_0056-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.5
+  },
+  {
+   "thread_id": "th_0056",
+   "id": "th_0056-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.7
+  },
+  {
+   "thread_id": "th_0057",
+   "id": "th_0057-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.6
+  },
+  {
+   "thread_id": "th_0057",
+   "id": "th_0057-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.9
+  },
+  {
+   "thread_id": "th_0057",
+   "id": "th_0057-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.1
+  },
+  {
+   "thread_id": "th_0058",
+   "id": "th_0058-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.0
+  },
+  {
+   "thread_id": "th_0058",
+   "id": "th_0058-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.3
+  },
+  {
+   "thread_id": "th_0058",
+   "id": "th_0058-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.1
+  },
+  {
+   "thread_id": "th_0059",
+   "id": "th_0059-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.8
+  },
+  {
+   "thread_id": "th_0059",
+   "id": "th_0059-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 84.8
+  },
+  {
+   "thread_id": "th_0059",
+   "id": "th_0059-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 58.1
+  },
+  {
+   "thread_id": "th_0059",
+   "id": "th_0059-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0060",
+   "id": "th_0060-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.6
+  },
+  {
+   "thread_id": "th_0060",
+   "id": "th_0060-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 72.6
+  },
+  {
+   "thread_id": "th_0060",
+   "id": "th_0060-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 71.7
+  },
+  {
+   "thread_id": "th_0061",
+   "id": "th_0061-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.9
+  },
+  {
+   "thread_id": "th_0061",
+   "id": "th_0061-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 58.3
+  },
+  {
+   "thread_id": "th_0061",
+   "id": "th_0061-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 58.1
+  },
+  {
+   "thread_id": "th_0061",
+   "id": "th_0061-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.5
+  },
+  {
+   "thread_id": "th_0062",
+   "id": "th_0062-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.0
+  },
+  {
+   "thread_id": "th_0062",
+   "id": "th_0062-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.4
+  },
+  {
+   "thread_id": "th_0062",
+   "id": "th_0062-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.5
+  },
+  {
+   "thread_id": "th_0062",
+   "id": "th_0062-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.8
+  },
+  {
+   "thread_id": "th_0062",
+   "id": "th_0062-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.0
+  },
+  {
+   "thread_id": "th_0062",
+   "id": "th_0062-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.6
+  },
+  {
+   "thread_id": "th_0062",
+   "id": "th_0062-m07",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 59.8
+  },
+  {
+   "thread_id": "th_0063",
+   "id": "th_0063-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.0
+  },
+  {
+   "thread_id": "th_0063",
+   "id": "th_0063-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.3
+  },
+  {
+   "thread_id": "th_0063",
+   "id": "th_0063-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.2
+  },
+  {
+   "thread_id": "th_0063",
+   "id": "th_0063-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.2
+  },
+  {
+   "thread_id": "th_0064",
+   "id": "th_0064-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.4
+  },
+  {
+   "thread_id": "th_0064",
+   "id": "th_0064-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.4
+  },
+  {
+   "thread_id": "th_0064",
+   "id": "th_0064-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.9
+  },
+  {
+   "thread_id": "th_0064",
+   "id": "th_0064-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 59.9
+  },
+  {
+   "thread_id": "th_0064",
+   "id": "th_0064-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.0
+  },
+  {
+   "thread_id": "th_0064",
+   "id": "th_0064-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.3
+  },
+  {
+   "thread_id": "th_0064",
+   "id": "th_0064-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.6
+  },
+  {
+   "thread_id": "th_0065",
+   "id": "th_0065-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.8
+  },
+  {
+   "thread_id": "th_0065",
+   "id": "th_0065-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.4
+  },
+  {
+   "thread_id": "th_0065",
+   "id": "th_0065-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.0
+  },
+  {
+   "thread_id": "th_0065",
+   "id": "th_0065-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.0
+  },
+  {
+   "thread_id": "th_0065",
+   "id": "th_0065-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0065",
+   "id": "th_0065-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.9
+  },
+  {
+   "thread_id": "th_0065",
+   "id": "th_0065-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.4
+  },
+  {
+   "thread_id": "th_0066",
+   "id": "th_0066-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.1
+  },
+  {
+   "thread_id": "th_0066",
+   "id": "th_0066-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.6
+  },
+  {
+   "thread_id": "th_0066",
+   "id": "th_0066-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.9
+  },
+  {
+   "thread_id": "th_0066",
+   "id": "th_0066-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.7
+  },
+  {
+   "thread_id": "th_0066",
+   "id": "th_0066-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.2
+  },
+  {
+   "thread_id": "th_0066",
+   "id": "th_0066-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.1
+  },
+  {
+   "thread_id": "th_0066",
+   "id": "th_0066-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 53.5
+  },
+  {
+   "thread_id": "th_0067",
+   "id": "th_0067-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.6
+  },
+  {
+   "thread_id": "th_0067",
+   "id": "th_0067-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.1
+  },
+  {
+   "thread_id": "th_0067",
+   "id": "th_0067-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.3
+  },
+  {
+   "thread_id": "th_0067",
+   "id": "th_0067-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.1
+  },
+  {
+   "thread_id": "th_0067",
+   "id": "th_0067-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.3
+  },
+  {
+   "thread_id": "th_0067",
+   "id": "th_0067-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.2
+  },
+  {
+   "thread_id": "th_0068",
+   "id": "th_0068-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.9
+  },
+  {
+   "thread_id": "th_0068",
+   "id": "th_0068-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0068",
+   "id": "th_0068-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.0
+  },
+  {
+   "thread_id": "th_0068",
+   "id": "th_0068-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 67.4
+  },
+  {
+   "thread_id": "th_0069",
+   "id": "th_0069-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.8
+  },
+  {
+   "thread_id": "th_0069",
+   "id": "th_0069-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.7
+  },
+  {
+   "thread_id": "th_0069",
+   "id": "th_0069-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 66.1
+  },
+  {
+   "thread_id": "th_0069",
+   "id": "th_0069-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.2
+  },
+  {
+   "thread_id": "th_0069",
+   "id": "th_0069-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.2
+  },
+  {
+   "thread_id": "th_0069",
+   "id": "th_0069-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.1
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.4
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.4
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.3
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.9
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m05",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "too close to the template wording (similarity 85)"
+   ]
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.1
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.5
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.3
+  },
+  {
+   "thread_id": "th_0070",
+   "id": "th_0070-m09",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0071",
+   "id": "th_0071-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.2
+  },
+  {
+   "thread_id": "th_0071",
+   "id": "th_0071-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.3
+  },
+  {
+   "thread_id": "th_0071",
+   "id": "th_0071-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.8
+  },
+  {
+   "thread_id": "th_0072",
+   "id": "th_0072-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.6
+  },
+  {
+   "thread_id": "th_0072",
+   "id": "th_0072-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.0
+  },
+  {
+   "thread_id": "th_0072",
+   "id": "th_0072-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.4
+  },
+  {
+   "thread_id": "th_0072",
+   "id": "th_0072-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.4
+  },
+  {
+   "thread_id": "th_0072",
+   "id": "th_0072-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.9
+  },
+  {
+   "thread_id": "th_0072",
+   "id": "th_0072-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.9
+  },
+  {
+   "thread_id": "th_0072",
+   "id": "th_0072-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.7
+  },
+  {
+   "thread_id": "th_0073",
+   "id": "th_0073-m01",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 65.4
+  },
+  {
+   "thread_id": "th_0073",
+   "id": "th_0073-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.6
+  },
+  {
+   "thread_id": "th_0073",
+   "id": "th_0073-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.5
+  },
+  {
+   "thread_id": "th_0073",
+   "id": "th_0073-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.4
+  },
+  {
+   "thread_id": "th_0074",
+   "id": "th_0074-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.2
+  },
+  {
+   "thread_id": "th_0074",
+   "id": "th_0074-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.6
+  },
+  {
+   "thread_id": "th_0074",
+   "id": "th_0074-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 80.6
+  },
+  {
+   "thread_id": "th_0074",
+   "id": "th_0074-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0074",
+   "id": "th_0074-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.6
+  },
+  {
+   "thread_id": "th_0074",
+   "id": "th_0074-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.4
+  },
+  {
+   "thread_id": "th_0074",
+   "id": "th_0074-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0075",
+   "id": "th_0075-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.4
+  },
+  {
+   "thread_id": "th_0075",
+   "id": "th_0075-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.9
+  },
+  {
+   "thread_id": "th_0075",
+   "id": "th_0075-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 66.9
+  },
+  {
+   "thread_id": "th_0075",
+   "id": "th_0075-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.6
+  },
+  {
+   "thread_id": "th_0075",
+   "id": "th_0075-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.2
+  },
+  {
+   "thread_id": "th_0075",
+   "id": "th_0075-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.9
+  },
+  {
+   "thread_id": "th_0075",
+   "id": "th_0075-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.3
+  },
+  {
+   "thread_id": "th_0075",
+   "id": "th_0075-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.0
+  },
+  {
+   "thread_id": "th_0076",
+   "id": "th_0076-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.8
+  },
+  {
+   "thread_id": "th_0076",
+   "id": "th_0076-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.6
+  },
+  {
+   "thread_id": "th_0077",
+   "id": "th_0077-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.2
+  },
+  {
+   "thread_id": "th_0077",
+   "id": "th_0077-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.6
+  },
+  {
+   "thread_id": "th_0077",
+   "id": "th_0077-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.1
+  },
+  {
+   "thread_id": "th_0078",
+   "id": "th_0078-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.9
+  },
+  {
+   "thread_id": "th_0078",
+   "id": "th_0078-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.0
+  },
+  {
+   "thread_id": "th_0078",
+   "id": "th_0078-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.4
+  },
+  {
+   "thread_id": "th_0078",
+   "id": "th_0078-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.5
+  },
+  {
+   "thread_id": "th_0079",
+   "id": "th_0079-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.8
+  },
+  {
+   "thread_id": "th_0079",
+   "id": "th_0079-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 54.7
+  },
+  {
+   "thread_id": "th_0080",
+   "id": "th_0080-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.0
+  },
+  {
+   "thread_id": "th_0080",
+   "id": "th_0080-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.2
+  },
+  {
+   "thread_id": "th_0080",
+   "id": "th_0080-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.6
+  },
+  {
+   "thread_id": "th_0081",
+   "id": "th_0081-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.0
+  },
+  {
+   "thread_id": "th_0081",
+   "id": "th_0081-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 79.6
+  },
+  {
+   "thread_id": "th_0081",
+   "id": "th_0081-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.6
+  },
+  {
+   "thread_id": "th_0081",
+   "id": "th_0081-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.5
+  },
+  {
+   "thread_id": "th_0081",
+   "id": "th_0081-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.3
+  },
+  {
+   "thread_id": "th_0081",
+   "id": "th_0081-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.9
+  },
+  {
+   "thread_id": "th_0081",
+   "id": "th_0081-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.7
+  },
+  {
+   "thread_id": "th_0082",
+   "id": "th_0082-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.8
+  },
+  {
+   "thread_id": "th_0082",
+   "id": "th_0082-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.7
+  },
+  {
+   "thread_id": "th_0082",
+   "id": "th_0082-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.6
+  },
+  {
+   "thread_id": "th_0082",
+   "id": "th_0082-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 57.4
+  },
+  {
+   "thread_id": "th_0082",
+   "id": "th_0082-m05",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 64.8
+  },
+  {
+   "thread_id": "th_0082",
+   "id": "th_0082-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.2
+  },
+  {
+   "thread_id": "th_0082",
+   "id": "th_0082-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.3
+  },
+  {
+   "thread_id": "th_0083",
+   "id": "th_0083-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.4
+  },
+  {
+   "thread_id": "th_0083",
+   "id": "th_0083-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.5
+  },
+  {
+   "thread_id": "th_0083",
+   "id": "th_0083-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.1
+  },
+  {
+   "thread_id": "th_0083",
+   "id": "th_0083-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.4
+  },
+  {
+   "thread_id": "th_0083",
+   "id": "th_0083-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.9
+  },
+  {
+   "thread_id": "th_0083",
+   "id": "th_0083-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.9
+  },
+  {
+   "thread_id": "th_0083",
+   "id": "th_0083-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.7
+  },
+  {
+   "thread_id": "th_0084",
+   "id": "th_0084-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.9
+  },
+  {
+   "thread_id": "th_0084",
+   "id": "th_0084-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.9
+  },
+  {
+   "thread_id": "th_0084",
+   "id": "th_0084-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.7
+  },
+  {
+   "thread_id": "th_0084",
+   "id": "th_0084-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.2
+  },
+  {
+   "thread_id": "th_0084",
+   "id": "th_0084-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.8
+  },
+  {
+   "thread_id": "th_0084",
+   "id": "th_0084-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.9
+  },
+  {
+   "thread_id": "th_0084",
+   "id": "th_0084-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.1
+  },
+  {
+   "thread_id": "th_0085",
+   "id": "th_0085-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.8
+  },
+  {
+   "thread_id": "th_0085",
+   "id": "th_0085-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.5
+  },
+  {
+   "thread_id": "th_0085",
+   "id": "th_0085-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.4
+  },
+  {
+   "thread_id": "th_0085",
+   "id": "th_0085-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.1
+  },
+  {
+   "thread_id": "th_0086",
+   "id": "th_0086-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.9
+  },
+  {
+   "thread_id": "th_0086",
+   "id": "th_0086-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.3
+  },
+  {
+   "thread_id": "th_0086",
+   "id": "th_0086-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0086",
+   "id": "th_0086-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.7
+  },
+  {
+   "thread_id": "th_0086",
+   "id": "th_0086-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.9
+  },
+  {
+   "thread_id": "th_0086",
+   "id": "th_0086-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.4
+  },
+  {
+   "thread_id": "th_0086",
+   "id": "th_0086-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.3
+  },
+  {
+   "thread_id": "th_0087",
+   "id": "th_0087-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.4
+  },
+  {
+   "thread_id": "th_0087",
+   "id": "th_0087-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.0
+  },
+  {
+   "thread_id": "th_0088",
+   "id": "th_0088-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.9
+  },
+  {
+   "thread_id": "th_0088",
+   "id": "th_0088-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.7
+  },
+  {
+   "thread_id": "th_0088",
+   "id": "th_0088-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.0
+  },
+  {
+   "thread_id": "th_0088",
+   "id": "th_0088-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 61.8
+  },
+  {
+   "thread_id": "th_0088",
+   "id": "th_0088-m05",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> The CDA is signed and attached; please countersign when yo'"
+   ]
+  },
+  {
+   "thread_id": "th_0088",
+   "id": "th_0088-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.0
+  },
+  {
+   "thread_id": "th_0088",
+   "id": "th_0088-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.6
+  },
+  {
+   "thread_id": "th_0088",
+   "id": "th_0088-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.3
+  },
+  {
+   "thread_id": "th_0089",
+   "id": "th_0089-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.5
+  },
+  {
+   "thread_id": "th_0089",
+   "id": "th_0089-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.1
+  },
+  {
+   "thread_id": "th_0089",
+   "id": "th_0089-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.2
+  },
+  {
+   "thread_id": "th_0089",
+   "id": "th_0089-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.9
+  },
+  {
+   "thread_id": "th_0089",
+   "id": "th_0089-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.0
+  },
+  {
+   "thread_id": "th_0089",
+   "id": "th_0089-m06",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> Let me check what flexibility we have on the terms and rev'",
+    "too close to the template wording (similarity 87)"
+   ]
+  },
+  {
+   "thread_id": "th_0089",
+   "id": "th_0089-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.3
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.6
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 55.9
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.4
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 77.9
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.2
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.4
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m07",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> The timing does not work for us as written; could you star'"
+   ]
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.4
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m09",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.1
+  },
+  {
+   "thread_id": "th_0090",
+   "id": "th_0090-m10",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.9
+  },
+  {
+   "thread_id": "th_0091",
+   "id": "th_0091-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.8
+  },
+  {
+   "thread_id": "th_0091",
+   "id": "th_0091-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.2
+  },
+  {
+   "thread_id": "th_0091",
+   "id": "th_0091-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.0
+  },
+  {
+   "thread_id": "th_0091",
+   "id": "th_0091-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.3
+  },
+  {
+   "thread_id": "th_0091",
+   "id": "th_0091-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.6
+  },
+  {
+   "thread_id": "th_0091",
+   "id": "th_0091-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.0
+  },
+  {
+   "thread_id": "th_0091",
+   "id": "th_0091-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.5
+  },
+  {
+   "thread_id": "th_0092",
+   "id": "th_0092-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.9
+  },
+  {
+   "thread_id": "th_0092",
+   "id": "th_0092-m02",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "too close to the template wording (similarity 89)"
+   ]
+  },
+  {
+   "thread_id": "th_0092",
+   "id": "th_0092-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.8
+  },
+  {
+   "thread_id": "th_0092",
+   "id": "th_0092-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 76.5
+  },
+  {
+   "thread_id": "th_0092",
+   "id": "th_0092-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.3
+  },
+  {
+   "thread_id": "th_0092",
+   "id": "th_0092-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.3
+  },
+  {
+   "thread_id": "th_0092",
+   "id": "th_0092-m07",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "too close to the template wording (similarity 86)"
+   ]
+  },
+  {
+   "thread_id": "th_0092",
+   "id": "th_0092-m08",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "too close to the template wording (similarity 88)"
+   ]
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.8
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.5
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.4
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.2
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.6
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.8
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.7
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.8
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m09",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.0
+  },
+  {
+   "thread_id": "th_0093",
+   "id": "th_0093-m10",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.6
+  },
+  {
+   "thread_id": "th_0094",
+   "id": "th_0094-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.6
+  },
+  {
+   "thread_id": "th_0094",
+   "id": "th_0094-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 56.5
+  },
+  {
+   "thread_id": "th_0094",
+   "id": "th_0094-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.8
+  },
+  {
+   "thread_id": "th_0094",
+   "id": "th_0094-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.8
+  },
+  {
+   "thread_id": "th_0095",
+   "id": "th_0095-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.9
+  },
+  {
+   "thread_id": "th_0095",
+   "id": "th_0095-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.6
+  },
+  {
+   "thread_id": "th_0095",
+   "id": "th_0095-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.0
+  },
+  {
+   "thread_id": "th_0095",
+   "id": "th_0095-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 66.1
+  },
+  {
+   "thread_id": "th_0095",
+   "id": "th_0095-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.0
+  },
+  {
+   "thread_id": "th_0095",
+   "id": "th_0095-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.6
+  },
+  {
+   "thread_id": "th_0095",
+   "id": "th_0095-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.5
+  },
+  {
+   "thread_id": "th_0095",
+   "id": "th_0095-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.7
+  },
+  {
+   "thread_id": "th_0096",
+   "id": "th_0096-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.3
+  },
+  {
+   "thread_id": "th_0096",
+   "id": "th_0096-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.3
+  },
+  {
+   "thread_id": "th_0096",
+   "id": "th_0096-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.4
+  },
+  {
+   "thread_id": "th_0096",
+   "id": "th_0096-m04",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> Understood; let me share a worked example from a similar g'"
+   ]
+  },
+  {
+   "thread_id": "th_0097",
+   "id": "th_0097-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.0
+  },
+  {
+   "thread_id": "th_0097",
+   "id": "th_0097-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.8
+  },
+  {
+   "thread_id": "th_0097",
+   "id": "th_0097-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.8
+  },
+  {
+   "thread_id": "th_0098",
+   "id": "th_0098-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.4
+  },
+  {
+   "thread_id": "th_0098",
+   "id": "th_0098-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.5
+  },
+  {
+   "thread_id": "th_0098",
+   "id": "th_0098-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.6
+  },
+  {
+   "thread_id": "th_0099",
+   "id": "th_0099-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 59.0
+  },
+  {
+   "thread_id": "th_0099",
+   "id": "th_0099-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.6
+  },
+  {
+   "thread_id": "th_0099",
+   "id": "th_0099-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.4
+  },
+  {
+   "thread_id": "th_0099",
+   "id": "th_0099-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.9
+  },
+  {
+   "thread_id": "th_0099",
+   "id": "th_0099-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.1
+  },
+  {
+   "thread_id": "th_0099",
+   "id": "th_0099-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.5
+  },
+  {
+   "thread_id": "th_0100",
+   "id": "th_0100-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.9
+  },
+  {
+   "thread_id": "th_0100",
+   "id": "th_0100-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.4
+  },
+  {
+   "thread_id": "th_0101",
+   "id": "th_0101-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.5
+  },
+  {
+   "thread_id": "th_0101",
+   "id": "th_0101-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.8
+  },
+  {
+   "thread_id": "th_0101",
+   "id": "th_0101-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 57.9
+  },
+  {
+   "thread_id": "th_0101",
+   "id": "th_0101-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.1
+  },
+  {
+   "thread_id": "th_0102",
+   "id": "th_0102-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.4
+  },
+  {
+   "thread_id": "th_0102",
+   "id": "th_0102-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.3
+  },
+  {
+   "thread_id": "th_0102",
+   "id": "th_0102-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.8
+  },
+  {
+   "thread_id": "th_0102",
+   "id": "th_0102-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.0
+  },
+  {
+   "thread_id": "th_0102",
+   "id": "th_0102-m05",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> Understood; let me share a worked example from a similar g'"
+   ]
+  },
+  {
+   "thread_id": "th_0103",
+   "id": "th_0103-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.0
+  },
+  {
+   "thread_id": "th_0103",
+   "id": "th_0103-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.9
+  },
+  {
+   "thread_id": "th_0103",
+   "id": "th_0103-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 59.4
+  },
+  {
+   "thread_id": "th_0103",
+   "id": "th_0103-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.5
+  },
+  {
+   "thread_id": "th_0103",
+   "id": "th_0103-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.4
+  },
+  {
+   "thread_id": "th_0103",
+   "id": "th_0103-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.5
+  },
+  {
+   "thread_id": "th_0103",
+   "id": "th_0103-m07",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 81.8
+  },
+  {
+   "thread_id": "th_0104",
+   "id": "th_0104-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.5
+  },
+  {
+   "thread_id": "th_0104",
+   "id": "th_0104-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.2
+  },
+  {
+   "thread_id": "th_0104",
+   "id": "th_0104-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.9
+  },
+  {
+   "thread_id": "th_0104",
+   "id": "th_0104-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.1
+  },
+  {
+   "thread_id": "th_0104",
+   "id": "th_0104-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.4
+  },
+  {
+   "thread_id": "th_0104",
+   "id": "th_0104-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.4
+  },
+  {
+   "thread_id": "th_0104",
+   "id": "th_0104-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.2
+  },
+  {
+   "thread_id": "th_0105",
+   "id": "th_0105-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.1
+  },
+  {
+   "thread_id": "th_0105",
+   "id": "th_0105-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.3
+  },
+  {
+   "thread_id": "th_0105",
+   "id": "th_0105-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 58.0
+  },
+  {
+   "thread_id": "th_0105",
+   "id": "th_0105-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.1
+  },
+  {
+   "thread_id": "th_0106",
+   "id": "th_0106-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0106",
+   "id": "th_0106-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.2
+  },
+  {
+   "thread_id": "th_0106",
+   "id": "th_0106-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.4
+  },
+  {
+   "thread_id": "th_0106",
+   "id": "th_0106-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.3
+  },
+  {
+   "thread_id": "th_0107",
+   "id": "th_0107-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.2
+  },
+  {
+   "thread_id": "th_0107",
+   "id": "th_0107-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.0
+  },
+  {
+   "thread_id": "th_0107",
+   "id": "th_0107-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 57.0
+  },
+  {
+   "thread_id": "th_0108",
+   "id": "th_0108-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.5
+  },
+  {
+   "thread_id": "th_0108",
+   "id": "th_0108-m02",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: \"> I'm reaching out because your work on protease substrate m\""
+   ]
+  },
+  {
+   "thread_id": "th_0108",
+   "id": "th_0108-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.3
+  },
+  {
+   "thread_id": "th_0108",
+   "id": "th_0108-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 84.5
+  },
+  {
+   "thread_id": "th_0108",
+   "id": "th_0108-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.0
+  },
+  {
+   "thread_id": "th_0108",
+   "id": "th_0108-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.8
+  },
+  {
+   "thread_id": "th_0108",
+   "id": "th_0108-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.4
+  },
+  {
+   "thread_id": "th_0108",
+   "id": "th_0108-m08",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> We can split the work into two phases to fit your budget.'"
+   ]
+  },
+  {
+   "thread_id": "th_0109",
+   "id": "th_0109-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.4
+  },
+  {
+   "thread_id": "th_0109",
+   "id": "th_0109-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.0
+  },
+  {
+   "thread_id": "th_0109",
+   "id": "th_0109-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 63.8
+  },
+  {
+   "thread_id": "th_0109",
+   "id": "th_0109-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 68.7
+  },
+  {
+   "thread_id": "th_0109",
+   "id": "th_0109-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.2
+  },
+  {
+   "thread_id": "th_0109",
+   "id": "th_0109-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.4
+  },
+  {
+   "thread_id": "th_0109",
+   "id": "th_0109-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.2
+  },
+  {
+   "thread_id": "th_0110",
+   "id": "th_0110-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.9
+  },
+  {
+   "thread_id": "th_0110",
+   "id": "th_0110-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.5
+  },
+  {
+   "thread_id": "th_0110",
+   "id": "th_0110-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.9
+  },
+  {
+   "thread_id": "th_0110",
+   "id": "th_0110-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.8
+  },
+  {
+   "thread_id": "th_0110",
+   "id": "th_0110-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.6
+  },
+  {
+   "thread_id": "th_0110",
+   "id": "th_0110-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0110",
+   "id": "th_0110-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.2
+  },
+  {
+   "thread_id": "th_0111",
+   "id": "th_0111-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.5
+  },
+  {
+   "thread_id": "th_0111",
+   "id": "th_0111-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.5
+  },
+  {
+   "thread_id": "th_0111",
+   "id": "th_0111-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.2
+  },
+  {
+   "thread_id": "th_0111",
+   "id": "th_0111-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 78.9
+  },
+  {
+   "thread_id": "th_0111",
+   "id": "th_0111-m05",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 69.6
+  },
+  {
+   "thread_id": "th_0111",
+   "id": "th_0111-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.1
+  },
+  {
+   "thread_id": "th_0111",
+   "id": "th_0111-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.4
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.4
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.3
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.3
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.1
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 55.6
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.8
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 53.1
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m09",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0112",
+   "id": "th_0112-m10",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.7
+  },
+  {
+   "thread_id": "th_0113",
+   "id": "th_0113-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.4
+  },
+  {
+   "thread_id": "th_0113",
+   "id": "th_0113-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.6
+  },
+  {
+   "thread_id": "th_0113",
+   "id": "th_0113-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.3
+  },
+  {
+   "thread_id": "th_0113",
+   "id": "th_0113-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.4
+  },
+  {
+   "thread_id": "th_0113",
+   "id": "th_0113-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.4
+  },
+  {
+   "thread_id": "th_0113",
+   "id": "th_0113-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.3
+  },
+  {
+   "thread_id": "th_0113",
+   "id": "th_0113-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.8
+  },
+  {
+   "thread_id": "th_0113",
+   "id": "th_0113-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 66.7
+  },
+  {
+   "thread_id": "th_0114",
+   "id": "th_0114-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.5
+  },
+  {
+   "thread_id": "th_0114",
+   "id": "th_0114-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.7
+  },
+  {
+   "thread_id": "th_0114",
+   "id": "th_0114-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.6
+  },
+  {
+   "thread_id": "th_0114",
+   "id": "th_0114-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 64.7
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.5
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.2
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.2
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 69.4
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.4
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.0
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 67.0
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.7
+  },
+  {
+   "thread_id": "th_0115",
+   "id": "th_0115-m09",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 60.5
+  },
+  {
+   "thread_id": "th_0116",
+   "id": "th_0116-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.2
+  },
+  {
+   "thread_id": "th_0116",
+   "id": "th_0116-m02",
+   "status": "reverted_checks",
+   "attempts": 2,
+   "problems": [
+    "quoted line changed or dropped: '> We help screening groups working on GPCR signalling in neu'"
+   ]
+  },
+  {
+   "thread_id": "th_0116",
+   "id": "th_0116-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.6
+  },
+  {
+   "thread_id": "th_0116",
+   "id": "th_0116-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 62.7
+  },
+  {
+   "thread_id": "th_0116",
+   "id": "th_0116-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 61.2
+  },
+  {
+   "thread_id": "th_0116",
+   "id": "th_0116-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.6
+  },
+  {
+   "thread_id": "th_0116",
+   "id": "th_0116-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.9
+  },
+  {
+   "thread_id": "th_0117",
+   "id": "th_0117-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.2
+  },
+  {
+   "thread_id": "th_0117",
+   "id": "th_0117-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 81.6
+  },
+  {
+   "thread_id": "th_0117",
+   "id": "th_0117-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 65.7
+  },
+  {
+   "thread_id": "th_0117",
+   "id": "th_0117-m04",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 78.7
+  },
+  {
+   "thread_id": "th_0117",
+   "id": "th_0117-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.4
+  },
+  {
+   "thread_id": "th_0117",
+   "id": "th_0117-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 58.2
+  },
+  {
+   "thread_id": "th_0118",
+   "id": "th_0118-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 79.3
+  },
+  {
+   "thread_id": "th_0118",
+   "id": "th_0118-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.6
+  },
+  {
+   "thread_id": "th_0118",
+   "id": "th_0118-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.4
+  },
+  {
+   "thread_id": "th_0119",
+   "id": "th_0119-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.2
+  },
+  {
+   "thread_id": "th_0119",
+   "id": "th_0119-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 68.6
+  },
+  {
+   "thread_id": "th_0119",
+   "id": "th_0119-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.3
+  },
+  {
+   "thread_id": "th_0119",
+   "id": "th_0119-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.1
+  },
+  {
+   "thread_id": "th_0119",
+   "id": "th_0119-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.9
+  },
+  {
+   "thread_id": "th_0119",
+   "id": "th_0119-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.3
+  },
+  {
+   "thread_id": "th_0119",
+   "id": "th_0119-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.1
+  },
+  {
+   "thread_id": "th_0120",
+   "id": "th_0120-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 70.0
+  },
+  {
+   "thread_id": "th_0120",
+   "id": "th_0120-m02",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 75.0
+  },
+  {
+   "thread_id": "th_0120",
+   "id": "th_0120-m03",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 75.6
+  },
+  {
+   "thread_id": "th_0120",
+   "id": "th_0120-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.6
+  },
+  {
+   "thread_id": "th_0120",
+   "id": "th_0120-m05",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 58.4
+  },
+  {
+   "thread_id": "th_0120",
+   "id": "th_0120-m06",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 75.7
+  },
+  {
+   "thread_id": "th_0120",
+   "id": "th_0120-m07",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 71.7
+  },
+  {
+   "thread_id": "th_0120",
+   "id": "th_0120-m08",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 79.4
+  },
+  {
+   "thread_id": "th_0121",
+   "id": "th_0121-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.6
+  },
+  {
+   "thread_id": "th_0121",
+   "id": "th_0121-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.6
+  },
+  {
+   "thread_id": "th_0121",
+   "id": "th_0121-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.3
+  },
+  {
+   "thread_id": "th_0121",
+   "id": "th_0121-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 76.9
+  },
+  {
+   "thread_id": "th_0121",
+   "id": "th_0121-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.5
+  },
+  {
+   "thread_id": "th_0121",
+   "id": "th_0121-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 77.4
+  },
+  {
+   "thread_id": "th_0121",
+   "id": "th_0121-m07",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 76.7
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m01",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 82.7
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m02",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 80.2
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m03",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 71.7
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m04",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 73.7
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m05",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 72.1
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m06",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 74.0
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m07",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 75.1
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m08",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 78.9
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m09",
+   "status": "paraphrased",
+   "attempts": 2,
+   "similarity": 63.9
+  },
+  {
+   "thread_id": "th_0122",
+   "id": "th_0122-m10",
+   "status": "paraphrased",
+   "attempts": 1,
+   "similarity": 83.4
+  }
+ ]
+}

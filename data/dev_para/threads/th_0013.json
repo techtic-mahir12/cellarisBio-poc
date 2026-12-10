@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0013",
+ "contact_email": "wilhelmina.xanthos@flintlock.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0013-m01",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "wilhelmina.xanthos@flintlock.example",
+   "sent_at": "2026-02-01T10:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Wilhelmina,\n\nWould it be beneficial for us to exchange insights on nuclear receptor pharmacology? We've applied MICRO-TAG® Reagents to similar issues before.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0013-m02",
+   "thread_id": "th_0013",
+   "from": "wilhelmina.xanthos@flintlock.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T16:33:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nI appreciate your message. We are gearing up for a screening next quarter and require an improved readout; could you provide more details on MICRO-TAG® Reagents?\n\nWilhelmina Xanthos\nGroup Leader, Flintlock Life Sciences"
+  },
+  {
+   "id": "th_0013-m03",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "wilhelmina.xanthos@flintlock.example",
+   "sent_at": "2026-02-05T18:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Wilhelmina,\n\nI'm glad to clarify: MICRO-TAG® Reagents allows for direct activity readings. I can send over a brief presentation.\n\n> Thanks for getting in touch.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

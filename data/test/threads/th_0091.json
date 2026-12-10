@@ -1,0 +1,117 @@
+{
+ "thread_id": "th_0091",
+ "contact_email": "gideon.haverford@jaspermoor.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0091-m01",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.haverford@jaspermoor.example",
+   "sent_at": "2025-10-13T17:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Gideon,\n\nWe help screening groups working on ion channel screening. Would a short call about OTI be useful?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m02",
+   "thread_id": "th_0091",
+   "from": "gideon.haverford@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-17T20:25:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar,\n\nWe are evaluating options for the ion channel screening work and would like to understand OTI.\n\nBest,\nGideon Haverford"
+  },
+  {
+   "id": "th_0091-m03",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.haverford@jaspermoor.example",
+   "sent_at": "2025-10-20T20:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Gideon -\n\nI've sent over the paperwork that lets us talk openly about the project.\n\n> We are evaluating options for the ion channel screening work and would like to understand OTI.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m04",
+   "thread_id": "th_0091",
+   "from": "gideon.haverford@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-26T23:25:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\nGideon Haverford\nSenior Scientist, Jaspermoor Discovery Labs\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m05",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.haverford@jaspermoor.example",
+   "sent_at": "2025-11-03T05:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Gideon,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m06",
+   "thread_id": "th_0091",
+   "from": "gideon.haverford@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-10T07:25:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\nThanks,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m07",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.haverford@jaspermoor.example",
+   "sent_at": "2025-11-18T07:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Gideon,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m08",
+   "thread_id": "th_0091",
+   "from": "gideon.haverford@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-26T08:25:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nRegards,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m09",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.haverford@jaspermoor.example",
+   "sent_at": "2025-11-27T08:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Gideon,\n\nFollowing up on my note below; happy to send a short overview of OTI.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0091-m10",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.haverford@jaspermoor.example",
+   "sent_at": "2025-11-28T10:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Gideon,\n\nA brief reminder in case my earlier message got buried.\n\n> Following up on my note below; happy to send a short overview of OTI.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

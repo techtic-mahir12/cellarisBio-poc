@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0065",
+ "contact_email": "kieran.calloway@hawksworth.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0065-m01",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.calloway@hawksworth.example",
+   "sent_at": "2025-12-13T00:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Kieran,\n\nWould it make sense to compare notes on phenotypic screening of cardiac cells? your reagents has been used for similar questions.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0065-m02",
+   "thread_id": "th_0065",
+   "from": "kieran.calloway@hawksworth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-15T01:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar -\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\nThanks,\nKieran\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0065-m03",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.calloway@hawksworth.example",
+   "sent_at": "2025-12-23T02:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Kieran,\n\nUnderstood; let me share a worked example from a similar group.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0065-m04",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.calloway@hawksworth.example",
+   "sent_at": "2025-12-29T08:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Kieran,\n\nPlease find attached our proposal for the phenotypic screening of cardiac cells work, including scope and a quote.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0065-m05",
+   "thread_id": "th_0065",
+   "from": "kieran.calloway@hawksworth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-04T11:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThank you for the effort, but we have chosen a competitor for this work.\n\nThanks,\nKieran\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0065-m06",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.calloway@hawksworth.example",
+   "sent_at": "2026-01-06T12:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Kieran,\n\nThanks for letting me know; I'll stay in touch in case plans change.\n\n> Thank you for the effort, but we have chosen a competitor for this work.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

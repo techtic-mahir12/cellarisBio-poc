@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0051",
+ "contact_email": "vera.isaksen@greenholme.example",
+ "subject": "Membrane screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0051-m01",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@greenholme.example",
+   "sent_at": "2025-10-29T02:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Vera,\n\nI wanted to get in touch because your expertise in membrane transporter assays seems well-suited to our contract service.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m02",
+   "thread_id": "th_0051",
+   "from": "vera.isaksen@greenholme.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-04T03:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Elmar -\n\nYour email addresses an issue we're currently facing. Could you explain how a pilot would be conducted?\n\nThanks,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m03",
+   "thread_id": "th_0051",
+   "from": "vera.isaksen@greenholme.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-05T04:21:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Elmar -\n\nAutomatic response: I am out of the office with limited email access until next week.\n\nRegards,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m04",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@greenholme.example",
+   "sent_at": "2025-11-10T05:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Vera -\n\nI've included a quote for your contract service that addresses the compounds we've discussed.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m05",
+   "thread_id": "th_0051",
+   "from": "vera.isaksen@greenholme.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-19T07:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Elmar,\n\nCould we revise the payment terms? Our financial department is requesting net 60.\n\n> I have attached a quote for your contract service covering the compounds you described.\n\nThanks,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m06",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@greenholme.example",
+   "sent_at": "2025-11-21T13:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Vera,\n\nI'll verify the flexibility we have regarding the terms and get back to you by tomorrow.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0051-m07",
+   "thread_id": "th_0051",
+   "from": "vera.isaksen@greenholme.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-22T17:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGreat news: we've received approval and will proceed. Purchase order PO-93169 is on its way today.\n\nBest,\nVera Isaksen"
+  },
+  {
+   "id": "th_0051-m08",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@greenholme.example",
+   "sent_at": "2025-11-24T18:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Vera -\n\nThat is excellent news; I'll organize the project team and provide a timeline shortly.\n\nThanks,\nElmar"
+  }
+ ]
+}

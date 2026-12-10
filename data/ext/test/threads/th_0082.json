@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0082",
+ "contact_email": "gandersson@corvanebio.example",
+ "subject": "CellarisBio x Corvane Biologics",
+ "messages": [
+  {
+   "id": "th_0082-m01",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "gandersson@corvanebio.example",
+   "sent_at": "2026-10-16T09:26:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Corvane Biologics",
+   "body": "Dear Gabriel Andersson,\n\nI came across your group's work on T-cell immunology at Corvane Biologics and wanted to reach out. At CellarisBio we support teams working on kinases with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMkb81c67b2043dce0a0a7ca7f499cb0031f49226cec7328bdc"
+  },
+  {
+   "id": "th_0082-m02",
+   "thread_id": "th_0082",
+   "from": "gandersson@corvanebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T14:00:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Corvane Biologics",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nRegards,\nGabriel Andersson\nResearch Associate | Corvane Biologics",
+   "graph_id": "AAMk16f944843e5d514c1b9f2ec4097c72ff268d570736eebe11"
+  },
+  {
+   "id": "th_0082-m03",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "gandersson@corvanebio.example",
+   "sent_at": "2026-10-28T09:52:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Corvane Biologics",
+   "body": "Dear Gabriel Andersson,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk1381fcd1dda798f31e258279fcea948e504004192f559d94",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0082-m04",
+   "thread_id": "th_0082",
+   "from": "gandersson@corvanebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T01:32:44",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Corvane Biologics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nGabriel\n\nGabriel Andersson\nResearch Associate\nCorvane Biologics",
+   "graph_id": "AAMk523074a7c6e055e4521353842c0e25ce680a51703ee0baeb",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0082-m05",
+   "thread_id": "th_0082",
+   "from": "gandersson@corvanebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T12:57:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Corvane Biologics",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nRegards,\nGabriel Andersson\nResearch Associate | Corvane Biologics",
+   "graph_id": "AAMkb7ae7e8aeeba8112d7724aa3d7b68753946016239c77d5cd"
+  }
+ ]
+}

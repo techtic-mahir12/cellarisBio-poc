@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0044",
+ "contact_email": "sebastian.nightingale@halden.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0044-m01",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.nightingale@halden.example",
+   "sent_at": "2026-01-29T11:12:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Sebastian,\n\nYour recent publication on nuclear receptor pharmacology caught my eye; the MICRO-TAG® reagent kits may help your team at Halden Institute of Molecular Science.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0044-m02",
+   "thread_id": "th_0044",
+   "from": "sebastian.nightingale@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-07T13:12:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> Your recent publication on nuclear receptor pharmacology caught my eye; the MICRO-TAG® reagent kits may help your team at Halden Institute of Molecular Science.\n\nThanks,\nSebastian"
+  },
+  {
+   "id": "th_0044-m03",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.nightingale@halden.example",
+   "sent_at": "2026-02-09T16:12:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Sebastian,\n\nThanks for the context. I'll send a summary of how the MICRO-TAG® reagent kits handles this and a few references.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

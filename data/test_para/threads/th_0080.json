@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0080",
+ "contact_email": "yusuf.jocelyn-marsh@everdawn.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0080-m01",
+   "thread_id": "th_0080",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.jocelyn-marsh@everdawn.example",
+   "sent_at": "2026-01-07T10:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Yusuf,\n\nI wanted to get in touch because it seems like OTI would align perfectly with your kinase selectivity panel projects.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0080-m02",
+   "thread_id": "th_0080",
+   "from": "yusuf.jocelyn-marsh@everdawn.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-10T11:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI appreciate your message. We have a screen scheduled for the next quarter and are searching for a more effective readout. Could you provide more details on OTI?\n\nRegards,\nYusuf Jocelyn-Marsh\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0080-m03",
+   "thread_id": "th_0080",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.jocelyn-marsh@everdawn.example",
+   "sent_at": "2026-01-14T12:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Yusuf,\n\nGot it; I'll send you an example from a team with similar work.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0080-m04",
+   "thread_id": "th_0080",
+   "from": "yusuf.jocelyn-marsh@everdawn.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T12:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nBefore we go further, could you send over your CDA so our legal team can review it?\n\n> Understood; let me share a worked example from a similar group.\n\nThanks,\nYusuf\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0077",
+ "contact_email": "gabrielle.oldfield@oakhurst.example",
+ "subject": "Membrane screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0077-m01",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.oldfield@oakhurst.example",
+   "sent_at": "2025-10-24T09:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Gabrielle,\n\nI was intrigued by your latest paper on membrane transporter assays and thought that MICRO-TAG® Services could benefit your team at the Oakhurst Biosciences Department.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0077-m02",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.oldfield@oakhurst.example",
+   "sent_at": "2025-11-02T15:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Gabrielle,\n\nI wanted to provide you with another resource regarding MICRO-TAG® Services. Hope it proves helpful.\n\nRegards,\nElmar"
+  },
+  {
+   "id": "th_0077-m03",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.oldfield@oakhurst.example",
+   "sent_at": "2025-11-11T15:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Gabrielle,\n\nJust sending a quick follow-up in case my prior message went unnoticed.\n\nCheers,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

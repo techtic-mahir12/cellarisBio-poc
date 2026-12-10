@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0107",
+ "contact_email": "gideon.lindqvist@heatherlea.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0107-m01",
+   "thread_id": "th_0107",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.lindqvist@heatherlea.example",
+   "sent_at": "2025-08-26T16:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Gideon,\n\nWould it make sense to compare notes on GPCR signalling in neurons? your contract service has been used for similar questions.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0107-m02",
+   "thread_id": "th_0107",
+   "from": "gideon.lindqvist@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-04T18:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nInteresting. Could you explain how your contract service would fit a project like ours?\n\nRegards,\nGideon"
+  },
+  {
+   "id": "th_0107-m03",
+   "thread_id": "th_0107",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.lindqvist@heatherlea.example",
+   "sent_at": "2025-09-13T00:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Gideon,\n\nI have put the full project plan and costs in the attached document.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0107-m04",
+   "thread_id": "th_0107",
+   "from": "gideon.lindqvist@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-18T04:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe like the scope but would need a volume discount and a later start date.\n\n> I have put the full project plan and costs in the attached document.\n\nRegards,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0107-m05",
+   "thread_id": "th_0107",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.lindqvist@heatherlea.example",
+   "sent_at": "2025-09-23T09:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Gideon,\n\nWe can split the work into two phases to fit your budget.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe like the scope but would need a volume discount and a later start date.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0107-m06",
+   "thread_id": "th_0107",
+   "from": "gideon.lindqvist@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-02T10:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are happy to accept the proposal. Our purchase order PO-53241 is attached.\n\n> We can split the work into two phases to fit your budget.\n\nThanks,\nGideon"
+  },
+  {
+   "id": "th_0107-m07",
+   "thread_id": "th_0107",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.lindqvist@heatherlea.example",
+   "sent_at": "2025-10-03T10:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Gideon,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

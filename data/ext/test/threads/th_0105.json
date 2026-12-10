@@ -1,0 +1,70 @@
+{
+ "thread_id": "th_0105",
+ "contact_email": "oliviae@gladstone-univ.example",
+ "subject": "Ion channels project - OTI",
+ "messages": [
+  {
+   "id": "th_0105-m01",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "oliviae@gladstone-univ.example",
+   "sent_at": "2026-11-02T11:15:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - OTI",
+   "body": "Dear Dr. Engel,\n\nI hope this finds you well. I'm reaching out because University of Gladstone is doing interesting work in RNA therapeutics, and OTI may fit some of the ion channels questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk927f562151b743ca1c63f2583a21f288c5ea73f2d02eedb0"
+  },
+  {
+   "id": "th_0105-m02",
+   "thread_id": "th_0105",
+   "from": "oliviae@gladstone-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T15:24:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for RNA therapeutics work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nBest,\nOlivia",
+   "graph_id": "AAMk180f752c98fb385e9c8f71d46a02094e87f7b9ee85bfc8a6"
+  },
+  {
+   "id": "th_0105-m03",
+   "thread_id": "th_0105",
+   "from": "oliviae@gladstone-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-11T11:14:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "One more question - do you have experience with ion channels in primary cells?\n\nThanks,\nOlivia\n\nOlivia Engel\nStaff Scientist\nUniversity of Gladstone\n\nOn 2026-11-03, Olivia Engel <oliviae@gladstone-univ.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for RNA therapeutics work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.",
+   "graph_id": "AAMk8b0442231fb6a8fdc2882f8e87243f17d477d17d2f56a027"
+  },
+  {
+   "id": "th_0105-m04",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "oliviae@gladstone-univ.example",
+   "sent_at": "2026-11-13T08:35:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Dr. Engel,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkeab48b7bcd4d17297db7bd6715b729c56e69a7462338a57e"
+  },
+  {
+   "id": "th_0105-m05",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "oliviae@gladstone-univ.example",
+   "sent_at": "2026-11-16T16:27:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Olivia,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk6e8e6b31433f568b04cc46eb5df1bae89c47265141dcbeb7",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "thread_id": "th_0042",
+ "contact_email": "kai.abebe@hollins-inst.example",
+ "subject": "Membrane transporters project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0042-m01",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.abebe@hollins-inst.example",
+   "sent_at": "2026-09-09T14:27:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Abebe,\n\nI came across your group's work on membrane protein biology at Hollins University Medical Center and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk56e48e25518a482cc7580db0ff82fcf10aec08911535c66e"
+  },
+  {
+   "id": "th_0042-m02",
+   "thread_id": "th_0042",
+   "from": "kai.abebe@hollins-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T15:23:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nRegards,\nKai Abebe\nAssociate Professor | Hollins University Medical Center\n\nOn 2026-09-09, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Abebe,\n> \n> I came across your group's work on membrane protein biology at Hollins University Medical Center and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk7d0fe9ce42ed1874b4a39aa33d3af17dd2f09d617a753c80"
+  },
+  {
+   "id": "th_0042-m03",
+   "thread_id": "th_0042",
+   "from": "kai.abebe@hollins-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T15:25:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nKai",
+   "graph_id": "AAMk4dd5cf78d45485736e16fa3202e3fe7da95dd2fc1fcf9c10"
+  },
+  {
+   "id": "th_0042-m04",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.abebe@hollins-inst.example",
+   "sent_at": "2026-09-16T19:37:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Kai,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-09-14, Kai Abebe <kai.abebe@hollins-inst.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMkd71f9e07b3d4c98a182e0201bcefeed7dbbf7cddaee1e460"
+  },
+  {
+   "id": "th_0042-m05",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.abebe@hollins-inst.example",
+   "sent_at": "2026-10-12T09:27:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Abebe,\n\nI wanted to check whether my earlier message reached you. If membrane protein biology is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-09-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Kai,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk28423bfa9ac60cc86aea422619e82943b91f2f811b30e337"
+  }
+ ]
+}

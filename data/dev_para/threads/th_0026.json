@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0026",
+ "contact_email": "evander.uzoma@juniperline.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0026-m01",
+   "thread_id": "th_0026",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.uzoma@juniperline.example",
+   "sent_at": "2026-02-10T10:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Evander,\n\nWe specialize in supporting groups involved in nuclear receptor pharmacology research. Would it be beneficial to have a brief discussion regarding MICRO-TAG® Reagents?\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0026-m02",
+   "thread_id": "th_0026",
+   "from": "evander.uzoma@juniperline.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-14T16:20:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour email addresses an issue we’re currently tackling. Could you explain how a pilot program would be structured in practical terms?\n\n> We help screening groups working on nuclear receptor pharmacology.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe help screening groups working on nuclear receptor pharmacology. Would a short call about MICRO-TAG® Reagents be useful?\n\nThanks,\nEvander\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0026-m03",
+   "thread_id": "th_0026",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.uzoma@juniperline.example",
+   "sent_at": "2026-02-15T20:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Evander,\n\nI appreciate the additional details. I’ll provide an overview of how MICRO-TAG® Reagents can address this, along with some reference materials.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

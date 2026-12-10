@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0081",
+ "contact_email": "ktanaka@selby-cro.example",
+ "subject": "CellarisBio x Selby Research Services",
+ "messages": [
+  {
+   "id": "th_0081-m01",
+   "thread_id": "th_0081",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktanaka@selby-cro.example",
+   "sent_at": "2026-10-19T07:29:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Selby Research Services",
+   "body": "Hi Karthik,\n\nI'm Elmar from CellarisBio. Your recent work on structural biology caught my attention, especially the ion channels angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkf47fe3d72b18e59a6f4c9f94bbf4e7305ec320129f6103b3"
+  },
+  {
+   "id": "th_0081-m02",
+   "thread_id": "th_0081",
+   "from": "ktanaka@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T14:24:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for structural biology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nThanks,\nKarthik\n\nKarthik Tanaka\nDirector, Translational Research\nSelby Research Services\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Karthik,\n> \n> I'm Elmar from CellarisBio. Your recent work on structural biology caught my attention, especially the ion channels angle. We work with MICRO-TAG® Reagents on exactly this kind of question.",
+   "graph_id": "AAMk3ef469add5e8d292162a81366d7c7eae098f0c5671d3d729"
+  },
+  {
+   "id": "th_0081-m03",
+   "thread_id": "th_0081",
+   "from": "ktanaka@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T16:03:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "One more question - do you have experience with ion channels in primary cells?\n\nBest wishes,\nKarthik\n\nOn 2026-10-26, Karthik Tanaka <ktanaka@selby-cro.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for structural biology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMk0489bc0f2224b1720d9c1bf6de2d5623e7496c4bbb73c507"
+  },
+  {
+   "id": "th_0081-m04",
+   "thread_id": "th_0081",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktanaka@selby-cro.example",
+   "sent_at": "2026-10-28T11:50:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Dear Dr. Tanaka,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-26, Karthik Tanaka <ktanaka@selby-cro.example> wrote:\n> One more question - do you have experience with ion channels in primary cells?\n> \n> Best wishes,",
+   "graph_id": "AAMk7d61b4fbcb2e07636ca121f47ab9ef6e170e9d595597f4b8"
+  },
+  {
+   "id": "th_0081-m05",
+   "thread_id": "th_0081",
+   "from": "ktanaka@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T07:31:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "If we go further I assume a CDA will be needed at some point. For now, could you share general information?\n\nKind regards,\nKarthik Tanaka\n\nOn 2026-10-28, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Tanaka,\n> \n> Yes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkedb2cec61970657e56230248c0979f22c60b6354974c15f1"
+  },
+  {
+   "id": "th_0081-m06",
+   "thread_id": "th_0081",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktanaka@selby-cro.example",
+   "sent_at": "2026-11-09T13:12:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Hi Karthik,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2026-11-03, Karthik Tanaka <ktanaka@selby-cro.example> wrote:\n> If we go further I assume a CDA will be needed at some point. For now, could you share general information?\n> \n> Kind regards,",
+   "graph_id": "AAMkce265a90e5b4ce02dcd6835296862f1b4534e050c2aeb2dc"
+  }
+ ]
+}

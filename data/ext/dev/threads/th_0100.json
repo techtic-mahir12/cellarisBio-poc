@@ -1,0 +1,103 @@
+{
+ "thread_id": "th_0100",
+ "contact_email": "liesel.ricci@saltmarsh-ri.example",
+ "subject": "CellarisBio x Saltmarsh University Medical Center",
+ "messages": [
+  {
+   "id": "th_0100-m01",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.ricci@saltmarsh-ri.example",
+   "sent_at": "2026-10-26T16:52:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Saltmarsh University Medical Center",
+   "body": "Hi Liesel,\n\nI'm Elmar from CellarisBio. Your recent work on T-cell immunology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk07d52e16ba3470f5f9688e19a2fef1befb0b64229dda883c"
+  },
+  {
+   "id": "th_0100-m02",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.ricci@saltmarsh-ri.example",
+   "sent_at": "2026-10-30T11:14:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Saltmarsh University Medical Center",
+   "body": "Hi Liesel,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Liesel,\n> \n> I'm Elmar from CellarisBio. Your recent work on T-cell immunology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMk2f45b7925ebe6c1980a59c969bf98e6669c103bcb7217bda"
+  },
+  {
+   "id": "th_0100-m03",
+   "thread_id": "th_0100",
+   "from": "liesel.ricci@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T16:50:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Saltmarsh University Medical Center",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for T-cell immunology work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.\n\nThanks,\nLiesel\n\nLiesel Ricci\nDirector of Biology\nSaltmarsh University Medical Center",
+   "graph_id": "AAMk9188ecc181781c6ae8c9365e80d1a5a16df7f2bd5b3a2613"
+  },
+  {
+   "id": "th_0100-m04",
+   "thread_id": "th_0100",
+   "from": "liesel.ricci@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T11:42:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Saltmarsh University Medical Center",
+   "body": "Looping in our lab manager for the practical details.\n\nThanks,\nLiesel\n\nLiesel Ricci\nDirector of Biology\nSaltmarsh University Medical Center\n\nOn 2026-11-02, Liesel Ricci <liesel.ricci@saltmarsh-ri.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for T-cell immunology work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.",
+   "graph_id": "AAMk6a4ec90e4bfefec21b4afd0b31b761c9c14167cabeb11322"
+  },
+  {
+   "id": "th_0100-m05",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.ricci@saltmarsh-ri.example",
+   "sent_at": "2026-11-12T13:08:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Saltmarsh University Medical Center",
+   "body": "Hi Liesel,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-11-04, Liesel Ricci <liesel.ricci@saltmarsh-ri.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Thanks,",
+   "graph_id": "AAMk030da776eeec0196978a8b286d5d47c0ac2d3f7f2598ab7c"
+  },
+  {
+   "id": "th_0100-m06",
+   "thread_id": "th_0100",
+   "from": "liesel.ricci@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-17T13:22:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Saltmarsh University Medical Center",
+   "body": "One more question - do you have experience with cytokine receptors in primary cells?\n\nBest,\nLiesel",
+   "graph_id": "AAMk978ce866567922876b644ce2466fe4a116464e1ae762c820"
+  },
+  {
+   "id": "th_0100-m07",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.ricci@saltmarsh-ri.example",
+   "sent_at": "2026-11-20T08:19:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Saltmarsh University Medical Center",
+   "body": "Dear Dr. Ricci,\n\nYes, we have worked on cytokine receptors in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar\n\nOn 2026-11-17, Liesel Ricci <liesel.ricci@saltmarsh-ri.example> wrote:\n> One more question - do you have experience with cytokine receptors in primary cells?\n> \n> Best,",
+   "graph_id": "AAMk5a9ff83e9b6d297d83668db00fa3b72331d911b5aea0e11c"
+  },
+  {
+   "id": "th_0100-m08",
+   "thread_id": "th_0100",
+   "from": "liesel.ricci@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T10:11:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Saltmarsh University Medical Center",
+   "body": "Hi Elmar,\n\nThank you for your time. After internal discussion we have decided to go with another provider for this project.\n\nBest,\nLiesel\n\nOn 2026-11-20, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Ricci,\n> \n> Yes, we have worked on cytokine receptors in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkd3bcd349c7cecfd531731fb57f1deb856f7ea635513d36c7"
+  }
+ ]
+}

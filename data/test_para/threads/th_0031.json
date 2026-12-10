@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0031",
+ "contact_email": "benedict.abernathy@silverfen.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0031-m01",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.abernathy@silverfen.example",
+   "sent_at": "2025-12-18T16:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Benedict,\n\nI wanted to reach out because your research on antibody-drug target validation seems like it would align well with our MICRO-TAG® reagent kits.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0031-m02",
+   "thread_id": "th_0031",
+   "from": "benedict.abernathy@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-19T18:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour email addresses a current issue we're facing. Could you explain how a pilot program would actually proceed?\n\n> I'm reaching out because your work on antibody-drug target validation looks like a good fit for the MICRO-TAG® reagent kits.\n\nBest regards,\nBenedict\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0031-m03",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.abernathy@silverfen.example",
+   "sent_at": "2025-12-28T19:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Benedict,\n\nI've forwarded the CDA to your legal team via e-signature; please inform me if it does not reach them.\n\n> Your message landed on a live problem for us.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0031-m04",
+   "thread_id": "th_0031",
+   "from": "benedict.abernathy@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T23:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe CDA has been signed and is attached to this email; please add your signature at your earliest convenience.\n\nBenedict Abernathy\nSenior Scientist, Silverfen Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0031-m05",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.abernathy@silverfen.example",
+   "sent_at": "2026-01-08T23:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Benedict,\n\nAs we previously discussed, please find the commercial proposal for the project, including the scope and associated fees.\n\n> The CDA is signed and attached; please countersign when you can.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0031-m06",
+   "thread_id": "th_0031",
+   "from": "benedict.abernathy@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-10T05:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCan we renegotiate the payment terms? Our finance department is requesting net 60.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAttached is the commercial proposal for the project, including scope and associated fees.\n\nBenedict Abernathy\nSenior Scientist, Silverfen Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0031-m07",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.abernathy@silverfen.example",
+   "sent_at": "2026-01-15T11:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Benedict,\n\nI'll review our flexibility regarding the terms and get back to you by tomorrow.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0031-m08",
+   "thread_id": "th_0031",
+   "from": "benedict.abernathy@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T13:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe current timing isn't suitable for us; would it be possible to begin in the second quarter instead?\n\nBest regards,\nBenedict\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

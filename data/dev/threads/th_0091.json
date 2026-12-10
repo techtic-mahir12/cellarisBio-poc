@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0091",
+ "contact_email": "theodora.gladstone@yarrowdale.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0091-m01",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.gladstone@yarrowdale.example",
+   "sent_at": "2026-01-04T09:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Theodora,\n\nI lead outreach for CellarisBio and thought OTI could be relevant to Yarrowdale Biosciences Department.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m02",
+   "thread_id": "th_0091",
+   "from": "theodora.gladstone@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-08T10:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> I lead outreach for CellarisBio and thought OTI could be relevant to Yarrowdale Biosciences Department.\n\nTheodora Gladstone\nSenior Scientist, Yarrowdale Biosciences Department\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m03",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.gladstone@yarrowdale.example",
+   "sent_at": "2026-01-16T10:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Theodora -\n\nPlease find attached our proposal for the allosteric modulator discovery work, including scope and a quote.\n\n> Good timing.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m04",
+   "thread_id": "th_0091",
+   "from": "theodora.gladstone@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T10:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\n> Please find attached our proposal for the allosteric modulator discovery work, including scope and a quote.\n\nRegards,\nTheodora"
+  },
+  {
+   "id": "th_0091-m05",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.gladstone@yarrowdale.example",
+   "sent_at": "2026-01-27T10:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Theodora,\n\nWe can split the work into two phases to fit your budget.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m06",
+   "thread_id": "th_0091",
+   "from": "theodora.gladstone@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T15:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are happy to accept the proposal. Our purchase order PO-39043 is attached.\n\nBest,\nTheodora Gladstone"
+  },
+  {
+   "id": "th_0091-m07",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.gladstone@yarrowdale.example",
+   "sent_at": "2026-02-07T19:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Theodora -\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\n> We are happy to accept the proposal.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

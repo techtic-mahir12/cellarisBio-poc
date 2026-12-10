@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0078",
+ "contact_email": "benedict.fairbourne@fernbank.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0078-m01",
+   "thread_id": "th_0078",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.fairbourne@fernbank.example",
+   "sent_at": "2025-12-08T13:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Benedict,\n\nWe specialize in assisting screening teams with kinase inhibitor profiling. Would you be interested in a brief discussion about our MICRO-TAG® Services?\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0078-m02",
+   "thread_id": "th_0078",
+   "from": "benedict.fairbourne@fernbank.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-10T15:33:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour timing is perfect. We are currently working on a kinase inhibitor profiling project and have allocated some budget for new technologies.\n\n> We help screening groups working on kinase inhibitor profiling.\n\nRegards,\nBenedict\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0078-m03",
+   "thread_id": "th_0078",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.fairbourne@fernbank.example",
+   "sent_at": "2025-12-11T15:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Benedict,\n\nI'm following up on my previous message. I'd be pleased to provide a brief summary of our MICRO-TAG® Services.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0078-m04",
+   "thread_id": "th_0078",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.fairbourne@fernbank.example",
+   "sent_at": "2025-12-12T17:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Benedict,\n\nFollowing up on my previous email; I'm ready to share a short summary of our MICRO-TAG® Services.\n\n> Following up on my note below; happy to send a short overview of MICRO-TAG® Services.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

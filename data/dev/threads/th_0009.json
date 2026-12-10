@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0009",
+ "contact_email": "yusuf.oyelaran@dovedale.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0009-m01",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.oyelaran@dovedale.example",
+   "sent_at": "2025-10-11T13:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Yusuf,\n\nI lead outreach for CellarisBio and thought your reagents could be relevant to Dovedale Biologics.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m02",
+   "thread_id": "th_0009",
+   "from": "yusuf.oyelaran@dovedale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-20T13:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about your reagents.\n\nYusuf Oyelaran\nVP Research, Dovedale Biologics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m03",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.oyelaran@dovedale.example",
+   "sent_at": "2025-10-22T18:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Yusuf,\n\nJust checking whether your reagents is of interest for the work at Dovedale Biologics.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0009-m04",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.oyelaran@dovedale.example",
+   "sent_at": "2025-10-23T23:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Yusuf,\n\nFollowing up on my note below; happy to send a short overview of your reagents.\n\n> Just checking whether your reagents is of interest for the work at Dovedale Biologics.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

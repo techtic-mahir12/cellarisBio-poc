@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0040",
+ "contact_email": "tobias.lombardi@greywell.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0040-m01",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.lombardi@greywell.example",
+   "sent_at": "2025-12-13T10:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Tobias -\n\nWe help screening groups working on protease substrate mapping. Would a short call about the OTI platform be useful?\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0040-m02",
+   "thread_id": "th_0040",
+   "from": "tobias.lombardi@greywell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-21T16:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is timely. We have a project on protease substrate mapping and some budget set aside for new tools.\n\nBest,\nTobias Lombardi\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0040-m03",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.lombardi@greywell.example",
+   "sent_at": "2025-12-29T21:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Dear Tobias,\n\nGreat, I will put together a short note on how we would approach your project.\n\n> This is timely.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0040-m04",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.lombardi@greywell.example",
+   "sent_at": "2025-12-30T21:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Tobias,\n\nPlease find our standard confidentiality agreement attached for your review.\n\n> Great, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0040-m05",
+   "thread_id": "th_0040",
+   "from": "tobias.lombardi@greywell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-04T03:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\nThanks,\nTobias\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0040-m06",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.lombardi@greywell.example",
+   "sent_at": "2026-01-11T06:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Tobias,\n\nI have attached a quote for the OTI platform covering the compounds you described.\n\n> The CDA is signed and attached; please countersign when you can.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThe CDA is signed and attached; please countersign when you can.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0040-m07",
+   "thread_id": "th_0040",
+   "from": "tobias.lombardi@greywell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T12:09:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Dear Elmar,\n\nOut of office: I will respond when I return on the 14th.\n\nThanks,\nTobias\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0040-m08",
+   "thread_id": "th_0040",
+   "from": "tobias.lombardi@greywell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T12:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGot the document. We will read it through this week.\n\n> Out of office: I will respond when I return on the 14th.\n\nBest,\nTobias Lombardi"
+  }
+ ]
+}

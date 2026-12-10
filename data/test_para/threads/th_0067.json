@@ -1,0 +1,18 @@
+{
+ "thread_id": "th_0067",
+ "contact_email": "gareth.dovercourt@tidewell.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0067-m01",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.dovercourt@tidewell.example",
+   "sent_at": "2025-11-19T10:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Gareth,\n\nWe collaborate with screening teams focused on orphan receptor deorphanisation. Would you be interested in a brief discussion regarding the OTI platform?\n\nSincerely,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

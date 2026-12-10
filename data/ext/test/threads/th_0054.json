@@ -1,0 +1,148 @@
+{
+ "thread_id": "th_0054",
+ "contact_email": "nora.dubois@haldenpharma.example",
+ "subject": "OTI for membrane protein biology",
+ "messages": [
+  {
+   "id": "th_0054-m01",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.dubois@haldenpharma.example",
+   "sent_at": "2026-09-23T12:41:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for membrane protein biology",
+   "body": "Dear Dr. Dubois,\n\nI hope this finds you well. I'm reaching out because Halden Pharma is doing interesting work in membrane protein biology, and OTI may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2b2724daaadb3727c9243702f8dab800cd344ea8a527b1cd"
+  },
+  {
+   "id": "th_0054-m02",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.dubois@haldenpharma.example",
+   "sent_at": "2026-09-25T12:04:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Hi Nora,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-09-23, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Dubois,\n> \n> I hope this finds you well. I'm reaching out because Halden Pharma is doing interesting work in membrane protein biology, and OTI may fit some of the epigenetic readers questions your team is working on.",
+   "graph_id": "AAMk7c3d8eab1f0dc5261ae85fdaf0b2b88d64c19d1421a9534d"
+  },
+  {
+   "id": "th_0054-m03",
+   "thread_id": "th_0054",
+   "from": "nora.dubois@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-01T09:20:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nNora Dubois\n\nOn 2026-09-25, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Nora,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk32145150b412358d0632cd06b15cf52aa0a733e2a6df1a11"
+  },
+  {
+   "id": "th_0054-m04",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.dubois@haldenpharma.example",
+   "sent_at": "2026-10-05T14:28:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Thanks Nora. Would Wednesday morning work for a 30-minute call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk924d9df0f731e2deb4fdef10fe811e47814b45aed7ae138d"
+  },
+  {
+   "id": "th_0054-m05",
+   "thread_id": "th_0054",
+   "from": "nora.dubois@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-09T13:09:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Wednesday works. I'll bring my postdoc along as well.\n\nKind regards,\nNora Dubois\n\nOn 2026-10-05, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Nora. Would Wednesday morning work for a 30-minute call?\n> \n> Best regards,",
+   "graph_id": "AAMk1b720ed439cabd43bad7abbac9ffec44b43fe79522faac2d"
+  },
+  {
+   "id": "th_0054-m06",
+   "thread_id": "th_0054",
+   "from": "nora.dubois@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T13:39:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nThanks,\nNora\n\nNora Dubois\nPrincipal Scientist\nHalden Pharma\n\nOn 2026-10-09, Nora Dubois <nora.dubois@haldenpharma.example> wrote:\n> Wednesday works. I'll bring my postdoc along as well.\n> \n> Kind regards,",
+   "graph_id": "AAMk3e6b7585c99a64580f3a94f2fc1fc6824375fa0d0c2b0e66"
+  },
+  {
+   "id": "th_0054-m07",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.dubois@haldenpharma.example",
+   "sent_at": "2026-10-20T13:28:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Dr. Dubois,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMk32f06f65ba60efe839b22a28aa53529755094780db9cbaf4",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0054-m08",
+   "thread_id": "th_0054",
+   "from": "nora.dubois@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T08:49:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nKind regards,\nNora Dubois\n\nOn 2026-10-20, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Dubois,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk888a29f65df8861a0299266489fd21c4e479db51a8a97a68"
+  },
+  {
+   "id": "th_0054-m09",
+   "thread_id": "th_0054",
+   "from": "nora.dubois@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T08:56:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nNora Dubois\n\nOn 2026-10-26, Nora Dubois <nora.dubois@haldenpharma.example> wrote:\n> We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n> \n> Kind regards,",
+   "graph_id": "AAMk64088751546d807b731e5c9a14bff612aeb6b8287ffa93ce",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0054-m10",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.dubois@haldenpharma.example",
+   "sent_at": "2026-10-29T13:54:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Dr. Dubois,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar\n\nOn 2026-10-27, Nora Dubois <nora.dubois@haldenpharma.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Kind regards,",
+   "graph_id": "AAMk43e520abcc446be87e5d9e062b514d851a18122c168efa9e",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0054-m11",
+   "thread_id": "th_0054",
+   "from": "nora.dubois@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T14:55:16",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nThanks,\nNora\n\nNora Dubois\nPrincipal Scientist\nHalden Pharma",
+   "graph_id": "AAMk7ce1923f1f81b2cce37a18fd8210a8d7c946fea576c50a01"
+  }
+ ]
+}

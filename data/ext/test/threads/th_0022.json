@@ -1,0 +1,67 @@
+{
+ "thread_id": "th_0022",
+ "contact_email": "sara_busch@marlow-ri.example",
+ "subject": "Gpcrs project - OTI",
+ "messages": [
+  {
+   "id": "th_0022-m01",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "sara_busch@marlow-ri.example",
+   "sent_at": "2026-06-22T11:33:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - OTI",
+   "body": "Hi Sara,\n\nI'm Elmar from CellarisBio. Your recent work on stem cell differentiation caught my attention, especially the GPCRs angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMka1adcb963352387d905c40b30449b6c301eb49a9695926ad"
+  },
+  {
+   "id": "th_0022-m02",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "sara_busch@marlow-ri.example",
+   "sent_at": "2026-06-24T15:51:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Hi Sara,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar",
+   "graph_id": "AAMk6a1207c9586811c227bc1bbaa19518b1a1f46c8749269e7b"
+  },
+  {
+   "id": "th_0022-m03",
+   "thread_id": "th_0022",
+   "from": "sara_busch@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-01T09:19:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nSara Busch",
+   "graph_id": "AAMka52041ed10bb220d1f0e791384855f4675c6d26cf9411116"
+  },
+  {
+   "id": "th_0022-m04",
+   "thread_id": "th_0022",
+   "from": "sara_busch@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-06T07:43:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Hi Elmar,\n\nThis is interesting, but our priorities shifted. Let's revisit in Q3.\n\nBest wishes,\nSara\n\nOn 2026-07-01, Sara Busch <sara_busch@marlow-ri.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?",
+   "graph_id": "AAMkcdf23a1e8f69ace65aaf331a3d115cf1507965edcfe91e15"
+  },
+  {
+   "id": "th_0022-m05",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "sara_busch@marlow-ri.example",
+   "sent_at": "2026-07-20T07:20:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Hi Sara,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-07-06, Sara Busch <sara_busch@marlow-ri.example> wrote:\n> Hi Elmar,\n> \n> This is interesting, but our priorities shifted. Let's revisit in Q3.",
+   "graph_id": "AAMke415f8b2fdeed83e2ecaca94b7b8ed87268db90f3940a64c"
+  }
+ ]
+}

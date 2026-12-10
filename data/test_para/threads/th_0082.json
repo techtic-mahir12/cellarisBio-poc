@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0082",
+ "contact_email": "ignatius.holloway@quincefield.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0082-m01",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "ignatius.holloway@quincefield.example",
+   "sent_at": "2026-01-31T11:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Ignatius,\n\nI found your recent work on mapping protease substrates fascinating. I believe OTI could be beneficial for your team at Quincefield Pharmaceuticals.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0082-m02",
+   "thread_id": "th_0082",
+   "from": "ignatius.holloway@quincefield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-07T16:20:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThat's great to hear. We typically process around 40 compounds monthly, but our current readout method has its limitations.\n\nBest,\nIgnatius\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0082-m03",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "ignatius.holloway@quincefield.example",
+   "sent_at": "2026-02-08T17:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Ignatius,\n\nI'm happy to clarify: OTI allows for direct activity readout. I can provide a brief presentation.\n\nWarm regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0082-m04",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "ignatius.holloway@quincefield.example",
+   "sent_at": "2026-02-09T18:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Ignatius -\n\nI've attached our CDA for you to sign. Once it's finalized, we can have a detailed discussion about the target.\n\nWarm regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

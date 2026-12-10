@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0100",
+ "contact_email": "vkoch@ellsworthbio.example",
+ "subject": "Ion channels project - OTI",
+ "messages": [
+  {
+   "id": "th_0100-m01",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "vkoch@ellsworthbio.example",
+   "sent_at": "2026-10-28T14:54:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - OTI",
+   "body": "Hi Vincent,\n\nI'm Elmar from CellarisBio. Your recent work on epigenetic regulation caught my attention, especially the ion channels angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk6c6a7c2b594e609f9742be3b11ba8a20d3bcc9f81067040d"
+  },
+  {
+   "id": "th_0100-m02",
+   "thread_id": "th_0100",
+   "from": "vkoch@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T12:40:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for epigenetic regulation work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nThanks,\nVincent\n\nVincent Koch\nPrincipal Scientist\nEllsworth Bio\n\nOn 2026-10-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Vincent,\n> \n> I'm Elmar from CellarisBio. Your recent work on epigenetic regulation caught my attention, especially the ion channels angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMkbeb7ff1f844f724305d4467c94ab15c3f16273595d2c3f45"
+  },
+  {
+   "id": "th_0100-m03",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "vkoch@ellsworthbio.example",
+   "sent_at": "2026-11-06T08:55:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Thanks Vincent. Would Wednesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk0071654058fc3815e5b12340c65880a42be2db3ca2c86355"
+  },
+  {
+   "id": "th_0100-m04",
+   "thread_id": "th_0100",
+   "from": "vkoch@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T10:57:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nThanks,\nVincent\n\nVincent Koch\nPrincipal Scientist\nEllsworth Bio",
+   "graph_id": "AAMkc8039b2e60474ea54ab54b22095149aa72ef13b3f1ce8566"
+  },
+  {
+   "id": "th_0100-m05",
+   "thread_id": "th_0100",
+   "from": "vkoch@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T11:00:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nKind regards,\nVincent Koch",
+   "graph_id": "AAMke90a5f68e4fdc23ee6c5a15cd5fcaa7c0c0e3d360f28be0f"
+  },
+  {
+   "id": "th_0100-m06",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "vkoch@ellsworthbio.example",
+   "sent_at": "2026-11-10T13:40:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Dr. Koch,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk918488c94d4ab6b79145bfa6bacc8acd7bc9dd5d0f5ab9bf"
+  }
+ ]
+}

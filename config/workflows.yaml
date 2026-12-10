@@ -1,0 +1,35 @@
+# Workflow rules W1-W5 (contracts section 3). Identity of an action = (workflow, email_norm, type, key).
+aliases:
+  apollo_instantly: W1
+  ses_campaign: W2
+  zoom_webinar: W3
+  conference_leads: W4
+  chatbot: W5
+eligible_tiers: [1, 2]
+w1:
+  activity_platforms: [apollo, instantly]   # events that count toward the click/reply ranking
+  top_n: 10
+  reply_weight: 3
+  task_kind: follow_up
+  linkedin_key: linkedin
+  draft_voice: elmar
+  draft_tiers: [2]
+w2:
+  campaign: ses_1
+  key: "ses_followup|ses_1|apollo"
+w3:
+  qa_task_kind: qa_follow_up
+  draft_voice: elmar
+w4:
+  tag: conference
+  draft_voice: elmar
+  fallback_tier: 2
+  fallback_stage: Leads
+  fallback_sender: alexa
+  fallback_platform: apollo
+  fallback_deal_type: OTI
+w5:
+  escalation_task_kind: escalation
+  followup_task_kind: chatbot_followup
+  draft_voice: elmar
+  tag: chatbot_lead

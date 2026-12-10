@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0120",
+ "contact_email": "dalia.isaksen@zephyrhill.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0120-m01",
+   "thread_id": "th_0120",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.isaksen@zephyrhill.example",
+   "sent_at": "2025-11-12T08:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Dalia,\n\nA quick intro: At CellarisBio, we create solutions for teams like yours at Zephyrhill Biologics.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0120-m02",
+   "thread_id": "th_0120",
+   "from": "dalia.isaksen@zephyrhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-13T08:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar -\n\nPerfect timing. Our group is funded for a platform choice by summer; please forward the details.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Zephyrhill Biologics.\n\nBest,\nDalia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0120-m03",
+   "thread_id": "th_0120",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.isaksen@zephyrhill.example",
+   "sent_at": "2025-11-15T08:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Dalia,\n\nI wanted to ask if the OTI technology might be relevant for your work at Zephyrhill Biologics.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0120-m04",
+   "thread_id": "th_0120",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.isaksen@zephyrhill.example",
+   "sent_at": "2025-11-16T12:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Dalia,\n\nJust a quick follow-up in case my previous message was missed.\n\n> Just checking whether your OTI technology is of interest for the work at Zephyrhill Biologics.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

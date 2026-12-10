@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0020",
+ "contact_email": "jonathan.elphick@kelpie.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0020-m01",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.elphick@kelpie.example",
+   "sent_at": "2026-02-01T05:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Jonathan,\n\nWe specialize in assisting groups with nuclear receptor pharmacology screening. Would it be beneficial to have a brief call regarding your contract service?\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0020-m02",
+   "thread_id": "th_0020",
+   "from": "jonathan.elphick@kelpie.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T10:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThat sounds intriguing. Can you elaborate on how your contract service could align with a project like ours?\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0020-m03",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.elphick@kelpie.example",
+   "sent_at": "2026-02-10T11:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nI appreciate the details. I will forward a summary outlining how your contract service addresses this area, along with a few references.\n\n> Interesting.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0020-m04",
+   "thread_id": "th_0020",
+   "from": "jonathan.elphick@kelpie.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-13T14:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is promising, however, let's discuss this again in Q2 once our priorities are clear.\n\nRegards,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

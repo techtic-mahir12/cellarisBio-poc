@@ -1,0 +1,262 @@
+{
+ "thread_id": "th_0027",
+ "contact_email": "rhollingsworth@tamworthbio.example",
+ "subject": "E3 ligases project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0027-m01",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-07-31T13:49:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Dear Rosa Hollingsworth,\n\nI hope this finds you well. I'm reaching out because Tamworth Genomics is doing interesting work in single-cell proteomics, and MICRO-TAG® Reagents may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk3cab2452b0582ad45f3f75cc634a063946ce1ccce468a81a"
+  },
+  {
+   "id": "th_0027-m02",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-08-05T09:49:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Rosa,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkc1f3764050d88031c580df5985fb787a6e18bf66d5af0ed8"
+  },
+  {
+   "id": "th_0027-m03",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-11T09:51:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest wishes,\nRosa\n\nOn 2026-08-05, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rosa,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMka5e95d661265bd760eb1943725de3a091da84c5ba44ffcc5"
+  },
+  {
+   "id": "th_0027-m04",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-08-17T16:29:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Rosa,\n\nGreat - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk8eca4b2403789600c1e2e4935523340f3b400af55f385ab7"
+  },
+  {
+   "id": "th_0027-m05",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-18T15:18:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Friday works. I'll bring my postdoc along as well.\n\nBest wishes,\nRosa",
+   "graph_id": "AAMk0f58138a9ab859cc6b2e0e92c886ee7e0d98116d87ebad90"
+  },
+  {
+   "id": "th_0027-m06",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-24T15:20:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Looping in our lab manager for the practical details.\n\nRegards,\nRosa Hollingsworth\nResearch Associate | Tamworth Genomics\n\nOn 2026-08-18, Rosa Hollingsworth <rhollingsworth@tamworthbio.example> wrote:\n> Friday works. I'll bring my postdoc along as well.\n> \n> Best wishes,",
+   "graph_id": "AAMk80245f398ca3234b237a167b4243746f8cb3a066852f304c"
+  },
+  {
+   "id": "th_0027-m07",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-08-31T12:10:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Rosa,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk9813790a0f565d4ee4b3114bc2aab2184f8824a47ed278fc"
+  },
+  {
+   "id": "th_0027-m08",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-04T14:00:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nRosa Hollingsworth\nResearch Associate | Tamworth Genomics",
+   "graph_id": "AAMk707dda13008c3b6d2f4613bb3f9a0e050118751d19a60cc3"
+  },
+  {
+   "id": "th_0027-m09",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-09-07T08:18:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Dear Rosa Hollingsworth,\n\nYes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk1db06be04cfc3a06391e40e25cf97a5c947a2f93cd777e7a"
+  },
+  {
+   "id": "th_0027-m10",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-09-11T12:46:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Thanks Rosa. Would Tuesday morning work for a 30-minute call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkcef624b0561371ea9606bafb313dd06c2ed3628351473696"
+  },
+  {
+   "id": "th_0027-m11",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-17T09:19:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nThanks,\nRosa\n\nRosa Hollingsworth\nResearch Associate\nTamworth Genomics\n\nOn 2026-09-11, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Rosa. Would Tuesday morning work for a 30-minute call?\n> \n> Best regards,",
+   "graph_id": "AAMkd85ca0bc31755894b4eebf785af0ec4da50d260134375d81"
+  },
+  {
+   "id": "th_0027-m12",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-24T09:35:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nKind regards,\nRosa Hollingsworth",
+   "graph_id": "AAMk815ba5fa412b9f9e6246f89135b94608cdbec4c6e198816c"
+  },
+  {
+   "id": "th_0027-m13",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-09-28T11:54:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Dear Rosa Hollingsworth,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk784a10f344189006c3bd4623ee2063105ff8f9d90cbf87ab",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0027-m14",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T12:11:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest wishes,\nRosa\n\nOn 2026-09-28, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Rosa Hollingsworth,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk02cb8ec7a7d5353e540a6092615a80afab2b85a17293ffb6"
+  },
+  {
+   "id": "th_0027-m15",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-06T07:25:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest wishes,\nRosa",
+   "graph_id": "AAMk6757e616b76460820b002853d69c91dd5e84082e6dc8365a",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0027-m16",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-10-12T09:33:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Rosa,\n\nThank you for the detailed discussion. Attached is our proposal for the E3 ligases project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-06, Rosa Hollingsworth <rhollingsworth@tamworthbio.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Best wishes,",
+   "graph_id": "AAMk52739b32a066b0c98f41cff0638e45f734a69ddd5e70c065",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0027-m17",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T09:54:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nRegards,\nRosa Hollingsworth\nResearch Associate | Tamworth Genomics",
+   "graph_id": "AAMke69e5685520c80598d2b1bd3ebebd21a597440e06d5f338c"
+  },
+  {
+   "id": "th_0027-m18",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T11:59:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nRegards,\nRosa Hollingsworth\nResearch Associate | Tamworth Genomics\n\nOn 2026-10-16, Rosa Hollingsworth <rhollingsworth@tamworthbio.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Regards,",
+   "graph_id": "AAMke2dcd9fec3b1f7b63cc3cd6512d1bc524444cefeb81fccc3"
+  },
+  {
+   "id": "th_0027-m19",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "rhollingsworth@tamworthbio.example",
+   "sent_at": "2026-10-26T14:22:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Rosa,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2f91e3850f16f0faf9eb5aac9109f96c1ad444b21deed200",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0027-m20",
+   "thread_id": "th_0027",
+   "from": "rhollingsworth@tamworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T10:06:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nKind regards,\nRosa Hollingsworth\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rosa,\n> \n> Splitting the invoice is fine on our side. I've updated the terms.",
+   "graph_id": "AAMk3abb92b412e8b6574ee0acd2edd164c1d14df8d1e1c22da4",
+   "attachments": [
+    "PO.pdf"
+   ]
+  }
+ ]
+}

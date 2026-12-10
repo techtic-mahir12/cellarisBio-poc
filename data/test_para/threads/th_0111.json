@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0111",
+ "contact_email": "warren.jarvinen@knollcrest.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0111-m01",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.jarvinen@knollcrest.example",
+   "sent_at": "2025-09-11T06:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Warren,\n\nI was intrigued by your recent work on kinase selectivity panels; the MICRO-TAG® reagent kits might be beneficial for your team at Knollcrest Discovery Labs.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m02",
+   "thread_id": "th_0111",
+   "from": "warren.jarvinen@knollcrest.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-18T08:19:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nI appreciate you reaching out. We are planning a screening for next quarter and require a more precise readout; could you provide additional details about the MICRO-TAG® reagent kits?\n\nWarren Jarvinen\nProfessor, Knollcrest Discovery Labs\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m03",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.jarvinen@knollcrest.example",
+   "sent_at": "2025-09-26T08:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Warren,\n\nSounds good, I'll compile a brief on how we can handle your project.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m04",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.jarvinen@knollcrest.example",
+   "sent_at": "2025-10-05T14:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Warren,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\n> Great, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m05",
+   "thread_id": "th_0111",
+   "from": "warren.jarvinen@knollcrest.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-12T14:19:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe've opted for a different approach for this study, so we'll be declining.\n\nWarren Jarvinen\nProfessor, Knollcrest Discovery Labs"
+  },
+  {
+   "id": "th_0111-m06",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.jarvinen@knollcrest.example",
+   "sent_at": "2025-10-13T19:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Warren,\n\nI appreciate the update; I'll keep in touch in case you revisit.\n\nBest regards,\nElmar Hartmann"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "unique_contacts": 305,
+ "pipeline_by_stage": {
+  "Leads": 14,
+  "Qualify": 21,
+  "Sign CDA": 12,
+  "Proposal": 16,
+  "Negotiate": 12,
+  "Win": 13,
+  "Lose": 11,
+  "Silent": 13,
+  "Old clients": 10
+ },
+ "campaign_delivery": {
+  "ses_1": {
+   "delivered": 233,
+   "opens_raw": 39,
+   "opens_adjusted": 35,
+   "clicks_raw": 22,
+   "clicks_adjusted": 5
+  }
+ },
+ "webinar": {
+  "registrants": 60,
+  "attendees": 35,
+  "no_shows": 25,
+  "qa_askers": 8
+ },
+ "chatbot": {
+  "leads": 12,
+  "escalations": 6
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "thread_id": "th_0100",
+ "contact_email": "philippa.nightingale@lindenfold.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0100-m01",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.nightingale@lindenfold.example",
+   "sent_at": "2026-01-01T06:40:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Philippa,\n\nI found your recent paper on GPCR signalling in neurons fascinating. The MICRO-TAG® reagent kits might be beneficial for your team at Lindenfold Discovery Labs.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0100-m02",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.nightingale@lindenfold.example",
+   "sent_at": "2026-01-07T08:40:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Philippa,\n\nJust wanted to follow up in case my prior message was overlooked.\n\nCheers,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "thread_id": "th_0072",
+ "contact_email": "mayam@halden-tx.example",
+ "subject": "OTI for cell therapy",
+ "messages": [
+  {
+   "id": "th_0072-m01",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "mayam@halden-tx.example",
+   "sent_at": "2026-10-12T12:07:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for cell therapy",
+   "body": "Dear Dr. Mensah,\n\nI hope this finds you well. I'm reaching out because Halden Therapeutics is doing interesting work in cell therapy, and OTI may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMke91f077e7b5d55f010801645832056bd8fc4a7c25d1f6959"
+  },
+  {
+   "id": "th_0072-m02",
+   "thread_id": "th_0072",
+   "from": "mayam@halden-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T11:04:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for cell therapy",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for cell therapy work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nKind regards,\nMaya Mensah\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Mensah,\n> \n> I hope this finds you well. I'm reaching out because Halden Therapeutics is doing interesting work in cell therapy, and OTI may fit some of the epigenetic readers questions your team is working on.",
+   "graph_id": "AAMk8a46440ef5dfbc1b9f2e7a8de29202c64d3f75896e9d9120"
+  },
+  {
+   "id": "th_0072-m03",
+   "thread_id": "th_0072",
+   "from": "mayam@halden-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-22T07:26:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for cell therapy",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nMaya Mensah\n\nOn 2026-10-16, Maya Mensah <mayam@halden-tx.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for cell therapy work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.",
+   "graph_id": "AAMkd0eb193fdfc8a25de51e3e60016a217092fcf1155c67ca94"
+  },
+  {
+   "id": "th_0072-m04",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "mayam@halden-tx.example",
+   "sent_at": "2026-10-29T10:00:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for cell therapy",
+   "body": "Dear Dr. Mensah,\n\nYes, we have worked on epigenetic readers in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk24c736f10efe9059065f742a901456460035ffbec6da9abf"
+  },
+  {
+   "id": "th_0072-m05",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "mayam@halden-tx.example",
+   "sent_at": "2026-11-04T11:57:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for cell therapy",
+   "body": "Dear Dr. Mensah,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-29, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Mensah,\n> \n> Yes, we have worked on epigenetic readers in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk7b90c93a68544a2ea575d7660f78b7074e3f3d92d2203ae2",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0072-m06",
+   "thread_id": "th_0072",
+   "from": "mayam@halden-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T08:07:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for cell therapy",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest wishes,\nMaya",
+   "graph_id": "AAMk703d7cf67b5669d2d86046d9fa7988e6d3353f9e5515243a",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0072-m07",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "mayam@halden-tx.example",
+   "sent_at": "2026-11-13T09:07:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for cell therapy",
+   "body": "Dear Dr. Mensah,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar\n\nOn 2026-11-09, Maya Mensah <mayam@halden-tx.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Best wishes,",
+   "graph_id": "AAMkdda98279882621e8dd756ad0405553a77b1ec175c44d21d9",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

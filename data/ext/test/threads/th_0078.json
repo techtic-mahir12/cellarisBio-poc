@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0078",
+ "contact_email": "pokafor@epsom-cro.example",
+ "subject": "CellarisBio x Epsom Discovery Partners",
+ "messages": [
+  {
+   "id": "th_0078-m01",
+   "thread_id": "th_0078",
+   "from": "elmar@cellarisbio.example",
+   "to": "pokafor@epsom-cro.example",
+   "sent_at": "2026-10-13T15:30:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Epsom Discovery Partners",
+   "body": "Dear Dr. Okafor,\n\nI hope this finds you well. I'm reaching out because Epsom Discovery Partners is doing interesting work in T-cell immunology, and MICRO-TAG® Reagents may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk563d729f1d70ba153cb62ec54380021b953cb81bb80c0cd6"
+  },
+  {
+   "id": "th_0078-m02",
+   "thread_id": "th_0078",
+   "from": "elmar@cellarisbio.example",
+   "to": "pokafor@epsom-cro.example",
+   "sent_at": "2026-10-20T08:15:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Epsom Discovery Partners",
+   "body": "Hi Paolo,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-13, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Okafor,\n> \n> I hope this finds you well. I'm reaching out because Epsom Discovery Partners is doing interesting work in T-cell immunology, and MICRO-TAG® Reagents may fit some of the epigenetic readers questions your team is working on.",
+   "graph_id": "AAMk5d45417844ad9913dceee511e1d7168627330aa36cbeea96"
+  },
+  {
+   "id": "th_0078-m03",
+   "thread_id": "th_0078",
+   "from": "elmar@cellarisbio.example",
+   "to": "pokafor@epsom-cro.example",
+   "sent_at": "2026-10-26T12:32:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Epsom Discovery Partners",
+   "body": "Dear Dr. Okafor,\n\nI wanted to check whether my earlier message reached you. If T-cell immunology is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-10-20, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Paolo,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMk13a3144e61642b1e95165b03d276dc0eec28e3eff4847e99"
+  }
+ ]
+}

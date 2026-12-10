@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0115",
+ "contact_email": "oliver.larsen@selby-med.example",
+ "subject": "Kinases project - OTI",
+ "messages": [
+  {
+   "id": "th_0115-m01",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "oliver.larsen@selby-med.example",
+   "sent_at": "2026-11-11T15:56:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinases project - OTI",
+   "body": "Dear Dr. Larsen,\n\nI hope this finds you well. I'm reaching out because University of Selby is doing interesting work in single-cell proteomics, and OTI may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkef9ec902bd8ab29156b801cfeca9f9a44c5e7bb260d9c6a0"
+  },
+  {
+   "id": "th_0115-m02",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "oliver.larsen@selby-med.example",
+   "sent_at": "2026-11-18T11:56:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Oliver,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk7b82cc091be243b8d1bb8f6417561d3d99104d272c57b0cc"
+  }
+ ]
+}

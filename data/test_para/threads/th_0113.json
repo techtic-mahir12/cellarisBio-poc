@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0113",
+ "contact_email": "zelda.dunmore@ambergate.example",
+ "subject": "Membrane screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0113-m01",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "zelda.dunmore@ambergate.example",
+   "sent_at": "2026-01-08T05:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Zelda,\n\nI was impressed by your recent work on membrane transporter assays; our MICRO-TAG® service might be beneficial for your team at Ambergate Institute of Molecular Science.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m02",
+   "thread_id": "th_0113",
+   "from": "zelda.dunmore@ambergate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T11:51:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are currently considering different options for our work on membrane transporter assays and would like more details about your MICRO-TAG® service.\n\nBest,\nZelda Dunmore"
+  },
+  {
+   "id": "th_0113-m03",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "zelda.dunmore@ambergate.example",
+   "sent_at": "2026-01-19T13:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Zelda,\n\nThat's great to hear! I'll prepare a brief overview of our approach to your project.\n\n> We are evaluating options for the membrane transporter assays work and would like to understand your MICRO-TAG® service offering.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m04",
+   "thread_id": "th_0113",
+   "from": "zelda.dunmore@ambergate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T14:51:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe might need a CDA eventually, but not at this stage.\n\n> Great, I will put together a short note on how we would approach your project.\n\nRegards,\nZelda\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

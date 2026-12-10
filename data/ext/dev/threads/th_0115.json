@@ -1,0 +1,91 @@
+{
+ "thread_id": "th_0115",
+ "contact_email": "ivanova@falkirk-med.example",
+ "subject": "OTI for chemical biology",
+ "messages": [
+  {
+   "id": "th_0115-m01",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivanova@falkirk-med.example",
+   "sent_at": "2026-11-09T11:38:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for chemical biology",
+   "body": "Dear Dr. Ivanova,\n\nI hope this finds you well. I'm reaching out because Falkirk Cancer Research Centre is doing interesting work in chemical biology, and OTI may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk673b5dbe64b6f63a0286465a77c73adafc920aa927727ba3"
+  },
+  {
+   "id": "th_0115-m02",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivanova@falkirk-med.example",
+   "sent_at": "2026-11-13T09:22:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Samuel,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Ivanova,\n> \n> I hope this finds you well. I'm reaching out because Falkirk Cancer Research Centre is doing interesting work in chemical biology, and OTI may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMk77839a6c627d4486463f568b5cfc9baaf23ec8fe845d2e7c"
+  },
+  {
+   "id": "th_0115-m03",
+   "thread_id": "th_0115",
+   "from": "ivanova@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-20T16:39:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on E3 ligases this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nSamuel Ivanova\n\nOn 2026-11-13, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Samuel,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk860554b3cc1ee8734d77addd68aab5cd51fa4a3364f05682"
+  },
+  {
+   "id": "th_0115-m04",
+   "thread_id": "th_0115",
+   "from": "ivanova@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T08:36:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for chemical biology",
+   "body": "Looping in our lab manager for the practical details.\n\nBest wishes,\nSamuel",
+   "graph_id": "AAMk3facfce3c1ebadc7db879b3d7c31eb839de07b8bacf5d17e"
+  },
+  {
+   "id": "th_0115-m05",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivanova@falkirk-med.example",
+   "sent_at": "2026-11-27T15:13:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Dear Dr. Ivanova,\n\nYes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2026-11-23, Samuel Ivanova <ivanova@falkirk-med.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best wishes,",
+   "graph_id": "AAMka8124dbe39908124dddef4ba76777e667dd791d32ef0b361"
+  },
+  {
+   "id": "th_0115-m06",
+   "thread_id": "th_0115",
+   "from": "ivanova@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-30T12:42:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nThanks,\nSamuel\n\nSamuel Ivanova\nDirector of Biology\nFalkirk Cancer Research Centre\n\nOn 2026-11-27, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Ivanova,\n> \n> Yes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk301c81d1da61641d09d5cd74faec6c0038aed8042ffcbdc1"
+  },
+  {
+   "id": "th_0115-m07",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivanova@falkirk-med.example",
+   "sent_at": "2026-11-30T12:56:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Samuel,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nBest regards,\nElmar\n\nOn 2026-11-30, Samuel Ivanova <ivanova@falkirk-med.example> wrote:\n> Dear Elmar,\n> \n> We've decided not to pursue this project. Thanks for the proposal and the helpful discussions.",
+   "graph_id": "AAMk3c9628cde85f6fb5ed385e74829330adcfc57eacecb3325b"
+  }
+ ]
+}

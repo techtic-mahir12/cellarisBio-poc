@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0072",
+ "contact_email": "yara.eastvale@alderbrook.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0072-m01",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "yara.eastvale@alderbrook.example",
+   "sent_at": "2026-02-05T13:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Yara,\n\nWe specialize in assisting teams with fragment-based lead discovery. Would you find a brief discussion about the MICRO-TAG® reagent kits beneficial?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m02",
+   "thread_id": "th_0072",
+   "from": "yara.eastvale@alderbrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-08T15:51:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Elmar,\n\nPerfect timing. Our team is planning to decide on a platform by summertime; please send the information.\n\nRegards,\nYara Eastvale\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m03",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "yara.eastvale@alderbrook.example",
+   "sent_at": "2026-02-10T16:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Yara,\n\nI appreciate the information. I'll provide you with an overview of how the MICRO-TAG® reagent kits can assist, along with some references.\n\n> Good timing.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m04",
+   "thread_id": "th_0072",
+   "from": "yara.eastvale@alderbrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T17:51:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis isn't the ideal time. Can we revisit this discussion in Q2?\n\nYara Eastvale\nPostdoctoral Fellow, Alderbrook Bio\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0070",
+ "contact_email": "ravi.fischer@moorgate-tx.example",
+ "subject": "MICRO-TAG® Services for antibody engineering",
+ "messages": [
+  {
+   "id": "th_0070-m01",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fischer@moorgate-tx.example",
+   "sent_at": "2026-10-05T15:30:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for antibody engineering",
+   "body": "Hi Ravi,\n\nI'm Elmar from CellarisBio. Your recent work on antibody engineering caught my attention, especially the E3 ligases angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkd61b6c16c0a23cebafdd1bf351eea1e4d18630c07d174170"
+  },
+  {
+   "id": "th_0070-m02",
+   "thread_id": "th_0070",
+   "from": "ravi.fischer@moorgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-08T12:26:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for antibody engineering",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nKind regards,\nRavi Fischer",
+   "graph_id": "AAMk1f05f8c4dd842522894b491aeecbe5f8133c4e342981f990"
+  },
+  {
+   "id": "th_0070-m03",
+   "thread_id": "th_0070",
+   "from": "ravi.fischer@moorgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T01:35:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for antibody engineering",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nThanks,\nRavi\n\nRavi Fischer\nProfessor\nMoorgate Therapeutics",
+   "graph_id": "AAMkd5ed81340f001e40f3ac2315f861c8dcce2959e39b0feb7d"
+  },
+  {
+   "id": "th_0070-m04",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fischer@moorgate-tx.example",
+   "sent_at": "2026-10-12T11:59:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for antibody engineering",
+   "body": "Hi Ravi,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk74a605831170cca7f498135476e45f221f8f4d44c34aa6d0"
+  },
+  {
+   "id": "th_0070-m05",
+   "thread_id": "th_0070",
+   "from": "ravi.fischer@moorgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T10:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Services for antibody engineering",
+   "body": "Adding my colleague who runs the antibody engineering projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the E3 ligases project.\n\nKind regards,\nRavi Fischer",
+   "graph_id": "AAMkee13b26c1cd5134850caf6788da15fce7a7e006833bdd965"
+  },
+  {
+   "id": "th_0070-m06",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fischer@moorgate-tx.example",
+   "sent_at": "2026-10-15T09:31:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for antibody engineering",
+   "body": "Hi Ravi,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMk79d62be66b75020d111b2ab6ed795797f33562faeed12f14"
+  },
+  {
+   "id": "th_0070-m07",
+   "thread_id": "th_0070",
+   "from": "ravi.fischer@moorgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-22T07:05:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for antibody engineering",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nThanks,\nRavi\n\nRavi Fischer\nProfessor\nMoorgate Therapeutics\n\nOn 2026-10-15, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ravi,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk462a297cb98e34650740f89d1114370b4921fefc0f11420d"
+  },
+  {
+   "id": "th_0070-m08",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fischer@moorgate-tx.example",
+   "sent_at": "2026-10-26T14:07:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for antibody engineering",
+   "body": "Hi Ravi,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk05a1cedc305c1b0eb0ebdae2e7ab514e0be0983c19d0bf04",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

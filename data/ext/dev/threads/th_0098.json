@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0098",
+ "contact_email": "priya.takahashi@ashby-tx.example",
+ "subject": "CellarisBio x Ashby Therapeutics",
+ "messages": [
+  {
+   "id": "th_0098-m01",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.takahashi@ashby-tx.example",
+   "sent_at": "2026-10-26T12:25:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Ashby Therapeutics",
+   "body": "Dear Priya Takahashi,\n\nI hope this finds you well. I'm reaching out because Ashby Therapeutics is doing interesting work in structural biology, and MICRO-TAG® Services may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk17978007f6634254d361c6163ea5ae81ad1ed9b0dbe1ef9c"
+  },
+  {
+   "id": "th_0098-m02",
+   "thread_id": "th_0098",
+   "from": "priya.takahashi@ashby-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T07:07:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest wishes,\nPriya\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Priya Takahashi,\n> \n> I hope this finds you well. I'm reaching out because Ashby Therapeutics is doing interesting work in structural biology, and MICRO-TAG® Services may fit some of the kinases questions your team is working on.",
+   "graph_id": "AAMk51ad5044164729d2793fbeeda371646e38a3ce2852bb0c15"
+  },
+  {
+   "id": "th_0098-m03",
+   "thread_id": "th_0098",
+   "from": "priya.takahashi@ashby-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T11:49:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "One more question - do you have experience with kinases in primary cells?\n\nThanks,\nPriya\n\nPriya Takahashi\nResearch Associate\nAshby Therapeutics\n\nOn 2026-10-27, Priya Takahashi <priya.takahashi@ashby-tx.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk107fcfb751b61c2c34ae68c3db851c8d7890596bfcf4b9af"
+  },
+  {
+   "id": "th_0098-m04",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.takahashi@ashby-tx.example",
+   "sent_at": "2026-11-09T13:27:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "Hi Priya,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf876f377f5bec7dabed859e11f624576df48a733ca56e81f"
+  },
+  {
+   "id": "th_0098-m05",
+   "thread_id": "th_0098",
+   "from": "priya.takahashi@ashby-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T11:14:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nPriya Takahashi\nResearch Associate | Ashby Therapeutics",
+   "graph_id": "AAMk4d0068c9157e5995878cbce88c4e90c3b338d04ce1d45e25"
+  },
+  {
+   "id": "th_0098-m06",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.takahashi@ashby-tx.example",
+   "sent_at": "2026-11-16T07:55:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "Hi Priya,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar\n\nOn 2026-11-12, Priya Takahashi <priya.takahashi@ashby-tx.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Regards,",
+   "graph_id": "AAMk894cd8258dd5d0477fb667c5867fe42781413a0fe6729c17"
+  }
+ ]
+}

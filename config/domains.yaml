@@ -1,0 +1,50 @@
+# Domain check (M8): DNS records per sending domain plus MOCK send metrics. SYNTHETIC: every domain is fictional.
+# mode: fixture -> answers come from the `domains` table below (no network)
+# mode: live    -> dnspython queries real DNS (only for real domains, read-only)
+mode: fixture
+dkim_selector: cellaris1
+# Used when config/senders.yaml has no thresholds block.
+default_thresholds:
+  bounce_rate: 0.05
+  complaint_rate: 0.003
+domains:
+  cellarisbio.example:
+    sender: elmar
+    dns:
+      spf: "v=spf1 include:spf.protection.outlook.example -all"
+      dkim: "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC1"
+      dmarc: "v=DMARC1; p=quarantine; rua=mailto:dmarc@cellarisbio.example"
+      mx: ["10 mail.cellarisbio.example"]
+    metrics: {sent_30d: 420, bounce_rate: 0.008, complaint_rate: 0.0003}
+  cellaris-sci.example:
+    sender: alexa
+    dns:
+      spf: "v=spf1 include:spf.apollo-mail.example ~all"
+      dkim: "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC2"
+      dmarc: "v=DMARC1; p=none; rua=mailto:dmarc@cellaris-sci.example"
+      mx: ["10 mx1.cellaris-sci.example", "20 mx2.cellaris-sci.example"]
+    metrics: {sent_30d: 2900, bounce_rate: 0.021, complaint_rate: 0.0008}
+  # The one unhealthy domain of the POC: bounce and complaint rates over the thresholds (G5).
+  cellarisbio-labs.example:
+    sender: alexa
+    dns:
+      spf: "v=spf1 include:spf.apollo-mail.example ~all"
+      dkim: "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC3"
+      dmarc: "v=DMARC1; p=none"
+      mx: ["10 mx1.cellarisbio-labs.example"]
+    metrics: {sent_30d: 1800, bounce_rate: 0.083, complaint_rate: 0.0052}
+  cellarisbio-research.example:
+    sender: amanda
+    dns:
+      spf: "v=spf1 include:spf.instantly-mail.example ~all"
+      dkim: "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC4"
+      dmarc: "v=DMARC1; p=none"
+      mx: ["10 mx1.cellarisbio-research.example"]
+    metrics: {sent_30d: 2400, bounce_rate: 0.017, complaint_rate: 0.0005}
+  cellarisbio-bio.example:
+    sender: amanda
+    dns:
+      spf: "v=spf1 include:spf.instantly-mail.example ~all"
+      dkim: "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC5"
+      mx: ["10 mx1.cellarisbio-bio.example"]
+    metrics: {sent_30d: 2100, bounce_rate: 0.026, complaint_rate: 0.0011}

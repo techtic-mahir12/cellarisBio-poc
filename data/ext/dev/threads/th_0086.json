@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0086",
+ "contact_email": "jengel@ashgrovepharma.example",
+ "subject": "CellarisBio x Ashgrove Life Sciences",
+ "messages": [
+  {
+   "id": "th_0086-m01",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "jengel@ashgrovepharma.example",
+   "sent_at": "2026-10-20T07:47:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Ashgrove Life Sciences",
+   "body": "Dear Jonas Engel,\n\nI hope this finds you well. I'm reaching out because Ashgrove Life Sciences is doing interesting work in neurodegeneration, and MICRO-TAG® Reagents may fit some of the ion channels questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk5b2d7458366d103fce4cf14ca9b68cd2b65107f386a6f1d6"
+  },
+  {
+   "id": "th_0086-m02",
+   "thread_id": "th_0086",
+   "from": "jengel@ashgrovepharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T08:39:17",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: CellarisBio x Ashgrove Life Sciences",
+   "body": "Thank you for your message. I am out of the office until Monday with limited access to email. For urgent matters please contact the lab office.\n\nBest regards",
+   "graph_id": "AAMk596338ed4d240158cadd58e647852802e88d0e7af2d8ed2c"
+  },
+  {
+   "id": "th_0086-m03",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "jengel@ashgrovepharma.example",
+   "sent_at": "2026-10-26T07:36:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashgrove Life Sciences",
+   "body": "Hi Jonas,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkec00e08540bc1324f07b340a5dcf0f6b92abc08360cc5205"
+  },
+  {
+   "id": "th_0086-m04",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "jengel@ashgrovepharma.example",
+   "sent_at": "2026-10-29T14:49:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashgrove Life Sciences",
+   "body": "Hi Jonas,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk8b75ffa0a32e539dbb4932c92fd960509ded7a94782230a1"
+  }
+ ]
+}

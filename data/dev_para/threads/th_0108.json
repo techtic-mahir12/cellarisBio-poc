@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0108",
+ "contact_email": "una.lindqvist@jaspermoor.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0108-m01",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.lindqvist@jaspermoor.example",
+   "sent_at": "2025-12-11T08:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Una,\n\nI wanted to connect because your expertise in protease substrate mapping seems to align perfectly with our MICRO-TAG® service offering.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0108-m02",
+   "thread_id": "th_0108",
+   "from": "una.lindqvist@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-14T13:53:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThis is timely. We have a project on protease substrate mapping and some budget set aside for new tools.\n\n> I'm reaching out because your work on protease substrate mapping looks like a good fit for your MICRO-TAG® service offering.\n\nThanks,\nUna"
+  },
+  {
+   "id": "th_0108-m03",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.lindqvist@jaspermoor.example",
+   "sent_at": "2025-12-21T15:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Una,\n\nAttached, you'll find our standard confidentiality agreement for your consideration.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0108-m04",
+   "thread_id": "th_0108",
+   "from": "una.lindqvist@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-27T19:53:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe legal team has approved the confidentiality agreement, and it is now ready for signature on our end.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAttached, you'll find our standard confidentiality agreement for your consideration.\n\nUna Lindqvist\nGraduate Student, Jaspermoor Bio\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0108-m05",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.lindqvist@jaspermoor.example",
+   "sent_at": "2025-12-29T00:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Una,\n\nAttached you will see our proposal, including timelines and prices, for your evaluation.\n\nWarm regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0108-m06",
+   "thread_id": "th_0108",
+   "from": "una.lindqvist@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-02T01:53:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe can only proceed with half of the compounds this year. Could the proposal be adjusted accordingly?\n\nThanks,\nUna Lindqvist"
+  },
+  {
+   "id": "th_0108-m07",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.lindqvist@jaspermoor.example",
+   "sent_at": "2026-01-08T05:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Una,\n\nWe can divide the project into two phases to accommodate your budget constraints.\n\nRegards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0108-m08",
+   "thread_id": "th_0108",
+   "from": "una.lindqvist@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T10:53:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe price is above what we budgeted. Is there any room on the fee for a larger batch?\n\n> We can split the work into two phases to fit your budget.\n\nUna Lindqvist\nGraduate Student, Jaspermoor Bio\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

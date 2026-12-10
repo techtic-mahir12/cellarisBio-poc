@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0119",
+ "contact_email": "lkimura@zennorbio.example",
+ "subject": "Ion channels project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0119-m01",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "lkimura@zennorbio.example",
+   "sent_at": "2026-11-23T10:08:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Kimura,\n\nI came across your group's work on T-cell immunology at Zennor Bio and wanted to reach out. At CellarisBio we support teams working on ion channels with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk46b28a7b1dad648b9e120013d28ed23399b27832e262f14e"
+  },
+  {
+   "id": "th_0119-m02",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "lkimura@zennorbio.example",
+   "sent_at": "2026-11-26T15:46:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Kimura,\n\nI wanted to check whether my earlier message reached you. If T-cell immunology is not a priority right now, no problem at all.\n\nBest,\nElmar",
+   "graph_id": "AAMk410d8f2660d980093ff4ba652aa04454c4626636c7d8c05a"
+  }
+ ]
+}

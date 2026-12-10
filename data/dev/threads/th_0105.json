@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0105",
+ "contact_email": "helena.montrose@ottermere.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0105-m01",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.montrose@ottermere.example",
+   "sent_at": "2026-01-29T03:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Helena,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Ottermere Life Sciences.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0105-m02",
+   "thread_id": "th_0105",
+   "from": "helena.montrose@ottermere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-02T07:19:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\nHelena Montrose\nGroup Leader, Ottermere Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0105-m03",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.montrose@ottermere.example",
+   "sent_at": "2026-02-03T11:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Helena -\n\nGreat, I will put together a short note on how we would approach your project.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0105-m04",
+   "thread_id": "th_0105",
+   "from": "helena.montrose@ottermere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T13:19:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nPlease send your standard confidentiality agreement; we cannot share sequence data without one.\n\nThanks,\nHelena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0009",
+ "contact_email": "gabrielle.trevino@lavender.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0009-m01",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.trevino@lavender.example",
+   "sent_at": "2025-12-31T23:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nI wanted to briefly introduce CellarisBio, as we develop solutions tailored for organisations such as the Lavender Research Centre.\n\nWarm regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m02",
+   "thread_id": "th_0009",
+   "from": "gabrielle.trevino@lavender.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-03T01:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Elmar,\n\nWe're considering a couple of strategies for the upcoming phase of our program. I'd like to know what options you have.\n\nRegards,\nGabrielle Trevino\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m03",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.trevino@lavender.example",
+   "sent_at": "2026-01-12T06:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nI've forwarded the documents that facilitate an open discussion regarding the project.\n\n> We are weighing a couple of approaches for the next phase of our programme.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m04",
+   "thread_id": "th_0009",
+   "from": "gabrielle.trevino@lavender.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-14T08:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe CDA is now signed and attached; please add your signature when possible.\n\nRegards,\nGabrielle Trevino"
+  },
+  {
+   "id": "th_0009-m05",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.trevino@lavender.example",
+   "sent_at": "2026-01-17T11:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Gabrielle,\n\nI've included the comprehensive project plan and budget details in the attachment.\n\n> The CDA is signed and attached; please countersign when you can.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m06",
+   "thread_id": "th_0009",
+   "from": "gabrielle.trevino@lavender.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-25T12:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar -\n\nThe funding restrictions limit spend per item significantly below the proposed amount. Can we find a solution?\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThe complete project proposal along with the cost details is included in the attached file.\n\nThank you,\nGabrielle\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m07",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.trevino@lavender.example",
+   "sent_at": "2026-01-27T12:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Gabrielle,\n\nI can provide a 10% discount for bulk orders with an April start. Does that align with your schedule?\n\n> Our funding body caps spend per item well below this.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m08",
+   "thread_id": "th_0009",
+   "from": "gabrielle.trevino@lavender.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T14:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar,\n\nIs it possible to revise the payment terms? Our finance department prefers net 60 payment terms.\n\nGabrielle Trevino\nResearch Associate, Lavender Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

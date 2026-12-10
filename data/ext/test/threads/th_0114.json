@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0114",
+ "contact_email": "nsato@brookhaven-research.example",
+ "subject": "OTI for structural biology",
+ "messages": [
+  {
+   "id": "th_0114-m01",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "nsato@brookhaven-research.example",
+   "sent_at": "2026-11-11T09:57:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for structural biology",
+   "body": "Dear Dr. Sato,\n\nI came across your group's work on structural biology at Brookhaven Research Services and wanted to reach out. At CellarisBio we support teams working on E3 ligases with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk8e8466c95f6cedf5ec364e9122ed2bcac47d80906a87cb10"
+  },
+  {
+   "id": "th_0114-m02",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "nsato@brookhaven-research.example",
+   "sent_at": "2026-11-16T08:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Hi Nora,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-11-11, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Sato,\n> \n> I came across your group's work on structural biology at Brookhaven Research Services and wanted to reach out. At CellarisBio we support teams working on E3 ligases with OTI, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk7ac0e30f6fdfbf6ea72a1fed94d668bae5e3408537ecbf4c"
+  },
+  {
+   "id": "th_0114-m03",
+   "thread_id": "th_0114",
+   "from": "nsato@brookhaven-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T11:51:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest,\nNora\n\nOn 2026-11-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Nora,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk9317a548290ed0998260c61cc23d7ab409ba3f5088b998af"
+  }
+ ]
+}

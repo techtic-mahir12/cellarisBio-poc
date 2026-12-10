@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0048",
+ "contact_email": "anna.rossi@keswick-biosci.example",
+ "subject": "CellarisBio x Keswick Therapeutics",
+ "messages": [
+  {
+   "id": "th_0048-m01",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "anna.rossi@keswick-biosci.example",
+   "sent_at": "2026-09-21T09:23:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Keswick Therapeutics",
+   "body": "Dear Dr. Rossi,\n\nI hope this finds you well. I'm reaching out because Keswick Therapeutics is doing interesting work in tumour microenvironment, and MICRO-TAG® Services may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk04fb2c5430ee742f7cc18183fa9b07cfdc083e0b93160826"
+  },
+  {
+   "id": "th_0048-m02",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "anna.rossi@keswick-biosci.example",
+   "sent_at": "2026-09-25T08:17:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Keswick Therapeutics",
+   "body": "Hi Anna,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka7806483daaffde659b4c844f08596e14afd4ab90c21c921"
+  },
+  {
+   "id": "th_0048-m03",
+   "thread_id": "th_0048",
+   "from": "anna.rossi@keswick-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-02T14:23:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Keswick Therapeutics",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nThanks,\nAnna\n\nAnna Rossi\nSenior Scientist\nKeswick Therapeutics\n\nOn 2026-09-25, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Anna,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMk25c5c4b9ad4528141427637686b5f1f344e2f6840331f956"
+  },
+  {
+   "id": "th_0048-m04",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "anna.rossi@keswick-biosci.example",
+   "sent_at": "2026-10-09T08:00:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Keswick Therapeutics",
+   "body": "Thanks Anna. Would Monday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka9ddd73c0b846b57b90640e699005f17f62855eb92134c6d"
+  },
+  {
+   "id": "th_0048-m05",
+   "thread_id": "th_0048",
+   "from": "anna.rossi@keswick-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T08:00:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Keswick Therapeutics",
+   "body": "Wednesday works. I'll bring my postdoc along as well.\n\nBest,\nAnna\n\nOn 2026-10-09, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Anna. Would Monday morning work for a 30-minute call?\n> \n> Kind regards,",
+   "graph_id": "AAMk7d5d92b11e1c556ccbba7504ed3da1c0100ac9bb9a34caa8"
+  },
+  {
+   "id": "th_0048-m06",
+   "thread_id": "th_0048",
+   "from": "anna.rossi@keswick-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T16:48:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Keswick Therapeutics",
+   "body": "Looping in our lab manager for the practical details.\n\nBest wishes,\nAnna\n\nOn 2026-10-14, Anna Rossi <anna.rossi@keswick-biosci.example> wrote:\n> Wednesday works. I'll bring my postdoc along as well.\n> \n> Best,",
+   "graph_id": "AAMk0295dd59a979ca27a7f95b3b652ea179afa35f958b471675"
+  },
+  {
+   "id": "th_0048-m07",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "anna.rossi@keswick-biosci.example",
+   "sent_at": "2026-10-21T13:36:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Keswick Therapeutics",
+   "body": "Hi Anna,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMk57eb957de61be81a8c164c13d6b2df191b7931782edf091d"
+  },
+  {
+   "id": "th_0048-m08",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "anna.rossi@keswick-biosci.example",
+   "sent_at": "2026-10-26T08:01:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Keswick Therapeutics",
+   "body": "Hi Anna,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-10-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Anna,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMkc2fda87a9afc870ffbe130f6e0618e70c680ed0cee6f0df7",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0048-m09",
+   "thread_id": "th_0048",
+   "from": "anna.rossi@keswick-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T14:15:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Keswick Therapeutics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nRegards,\nAnna Rossi\nSenior Scientist | Keswick Therapeutics",
+   "graph_id": "AAMk9e50a6771d5a96a12cada50a2eb2d617bd22c297aa99d9f9",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0048-m10",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "anna.rossi@keswick-biosci.example",
+   "sent_at": "2026-11-02T07:54:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Keswick Therapeutics",
+   "body": "Dear Dr. Rossi,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar\n\nOn 2026-10-30, Anna Rossi <anna.rossi@keswick-biosci.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Regards,",
+   "graph_id": "AAMk8375461ab6600c8fc9b6af64fbc386105d65a33ce2fda524",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

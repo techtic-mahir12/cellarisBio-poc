@@ -1,0 +1,154 @@
+{
+ "passages": [
+  {
+   "id": "kb_001",
+   "source_doc": "oti_overview.md",
+   "text": "OTI is the CellarisBio target interrogation platform. It reports ligand engagement with a membrane or intracellular target in live cells through a proximity-based luminescent readout, so signalling can be followed without lysing the sample."
+  },
+  {
+   "id": "kb_002",
+   "source_doc": "oti_overview.md",
+   "text": "OTI is configured for GPCRs, kinases, ion channels, nuclear receptors and transporters. Targets outside these classes can be discussed with the application scientists, but are assessed case by case."
+  },
+  {
+   "id": "kb_003",
+   "source_doc": "oti_assay_format.md",
+   "text": "OTI runs in 96-well, 384-well and 1536-well plates with adherent or suspension cells. Cells are engineered to carry a tagged version of the target, or a cell line supplied by CellarisBio is used."
+  },
+  {
+   "id": "kb_004",
+   "source_doc": "oti_overview.md",
+   "text": "Because the OTI readout is non-destructive, it can record binding kinetics in real time, including association and dissociation, rather than a single endpoint."
+  },
+  {
+   "id": "kb_005",
+   "source_doc": "oti_workflow.md",
+   "text": "A typical OTI project has four steps: target and cell system selection, assay setup with a pilot plate, the main screen or profiling run, and data review together with the customer."
+  },
+  {
+   "id": "kb_006",
+   "source_doc": "oti_assay_format.md",
+   "text": "OTI is read on standard plate readers with luminescence detection; no custom optics are needed. A compatibility list for common readers is shared during onboarding."
+  },
+  {
+   "id": "kb_007",
+   "source_doc": "data_formats.md",
+   "text": "OTI results are delivered as CSV tables with plate maps, normalised responses and curve-fit parameters, plus PDF summary reports. Raw plate files are provided on request."
+  },
+  {
+   "id": "kb_008",
+   "source_doc": "oti_use_cases.md",
+   "text": "Typical uses of OTI include GPCR signalling studies, selectivity profiling of kinase inhibitors, ion channel screening and hit confirmation in lead discovery."
+  },
+  {
+   "id": "kb_009",
+   "source_doc": "oti_use_cases.md",
+   "text": "Compared with endpoint lysate assays, OTI keeps cells intact, so the same well can be monitored over time and fewer wells are needed per experiment."
+  },
+  {
+   "id": "kb_010",
+   "source_doc": "reagents_overview.md",
+   "text": "MICRO-TAG® Reagents are ready-to-use labelling kits that attach a small detection tag to a protein of interest, so it can be tracked in OTI or in standard plate-based assays."
+  },
+  {
+   "id": "kb_011",
+   "source_doc": "reagents_overview.md",
+   "text": "MICRO-TAG® Reagents are supplied as kits with the tag substrate, buffer and a positive-control construct. Kits come in pack sizes for pilot work and larger sizes for screening."
+  },
+  {
+   "id": "kb_012",
+   "source_doc": "reagents_handling.md",
+   "text": "MICRO-TAG® Reagents should be stored frozen and protected from light. Once thawed, aliquot the material and avoid repeated freeze-thaw cycles. The kit insert lists the shelf life per component."
+  },
+  {
+   "id": "kb_013",
+   "source_doc": "reagents_handling.md",
+   "text": "The reagents work with common mammalian expression systems and are used with HEK-type and CHO-type cell lines. Primary cells and neurons can be used with extra optimisation."
+  },
+  {
+   "id": "kb_014",
+   "source_doc": "reagents_protocol.md",
+   "text": "The reagent protocol has three parts: express the tagged construct, add the substrate and read luminescence. A protocol sheet and a short video are included with each kit."
+  },
+  {
+   "id": "kb_015",
+   "source_doc": "reagents_support.md",
+   "text": "If the signal is low, check expression level, substrate freshness and cell density first. The technical support team can review plate maps and raw reads sent by email."
+  },
+  {
+   "id": "kb_016",
+   "source_doc": "product_guide.md",
+   "text": "Customers who want to run assays themselves choose MICRO-TAG® Reagents; customers who prefer to hand over the experiment choose MICRO-TAG® Services."
+  },
+  {
+   "id": "kb_017",
+   "source_doc": "services_overview.md",
+   "text": "MICRO-TAG® Services is the CellarisBio contract offering in which our scientists run the assays for you, from construct design to the final report."
+  },
+  {
+   "id": "kb_018",
+   "source_doc": "services_scope.md",
+   "text": "The services cover assay development, pilot studies, screening runs and compound profiling. Each project starts with a scoping call to agree the target, the goals and the deliverables."
+  },
+  {
+   "id": "kb_019",
+   "source_doc": "services_scope.md",
+   "text": "Turnaround for services depends on the target, the cell system and the project size. Pilot studies are the shortest, full screening campaigns take longer, and the project plan sets the schedule once the work is scoped."
+  },
+  {
+   "id": "kb_020",
+   "source_doc": "services_handling.md",
+   "text": "Customer compounds and data are handled under a confidentiality agreement, and a CDA can be put in place before any sample is shared. Samples are tracked from receipt to disposal."
+  },
+  {
+   "id": "kb_021",
+   "source_doc": "services_reporting.md",
+   "text": "A services project ends with a written report: methods, plate maps, normalised data, curve fits and a scientific summary. A review call walks through the findings."
+  },
+  {
+   "id": "kb_022",
+   "source_doc": "services_handling.md",
+   "text": "Compounds are shipped as solutions or dry powder in labelled tubes or plates. A submission sheet lists identity, concentration and solvent for each sample."
+  },
+  {
+   "id": "kb_023",
+   "source_doc": "services_scope.md",
+   "text": "Assays for new targets can be developed as a service. The first step is a feasibility check on the target and a suitable cell system."
+  },
+  {
+   "id": "kb_024",
+   "source_doc": "support.md",
+   "text": "Technical questions go to the support team by email or through the website form. Replies come from application scientists on working days."
+  },
+  {
+   "id": "kb_025",
+   "source_doc": "oti_workflow.md",
+   "text": "New OTI customers receive onboarding: a setup call, a reader compatibility check and a walkthrough of the first plate."
+  },
+  {
+   "id": "kb_026",
+   "source_doc": "data_formats.md",
+   "text": "Raw data from reagent-based assays can be exported from the plate reader as CSV or XLSX. CellarisBio provides analysis templates for common curve-fitting tools."
+  },
+  {
+   "id": "kb_027",
+   "source_doc": "resources.md",
+   "text": "CellarisBio runs periodic webinars on OTI and posts application notes and recorded sessions on its website for registered visitors."
+  },
+  {
+   "id": "kb_028",
+   "source_doc": "quality.md",
+   "text": "Reagent lots are quality-checked for signal window and consistency, and a certificate of analysis is supplied with each lot."
+  },
+  {
+   "id": "kb_029",
+   "source_doc": "quality.md",
+   "text": "OTI, MICRO-TAG® Reagents and MICRO-TAG® Services are for research use only and are not intended for diagnostic or therapeutic procedures."
+  },
+  {
+   "id": "kb_030",
+   "source_doc": "product_guide.md",
+   "text": "A quick guide: choose OTI when live-cell kinetics matter, MICRO-TAG® Reagents for in-house labelling work, and MICRO-TAG® Services when you want CellarisBio to run the study."
+  }
+ ]
+}

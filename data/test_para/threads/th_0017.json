@@ -1,0 +1,128 @@
+{
+ "thread_id": "th_0017",
+ "contact_email": "xavier.aldous@wrenfield.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0017-m01",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.aldous@wrenfield.example",
+   "sent_at": "2025-10-06T21:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Xavier,\n\nI wanted to get in touch because your research on GPCR signalling in neurons seems well-suited for our MICRO-TAG® reagent kits.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m02",
+   "thread_id": "th_0017",
+   "from": "xavier.aldous@wrenfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-13T03:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are considering different options for our GPCR signalling in neurons project and would like more information about the MICRO-TAG® reagent kits.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI wanted to get in touch because your research on GPCR signalling in neurons seems well-suited for our MICRO-TAG® reagent kits.\n\nThanks,\nXavier\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m03",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.aldous@wrenfield.example",
+   "sent_at": "2025-10-15T09:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Xavier,\n\nI've forwarded the documents necessary for us to discuss the project openly.\n\n> We are evaluating options for the GPCR signalling in neurons work and would like to understand the MICRO-TAG® reagent kits.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m04",
+   "thread_id": "th_0017",
+   "from": "xavier.aldous@wrenfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-21T15:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nXavier Aldous\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m05",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.aldous@wrenfield.example",
+   "sent_at": "2025-10-23T16:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Xavier,\n\nI have included the detailed project plan and the cost breakdown in the attached file.\n\n> We have returned the signed agreement.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m06",
+   "thread_id": "th_0017",
+   "from": "xavier.aldous@wrenfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-25T21:34:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nAutomatic reply: I am out of the office until next week with limited access to email.\n\n> I have put the full project plan and costs in the attached document.\n\nBest,\nXavier Aldous"
+  },
+  {
+   "id": "th_0017-m07",
+   "thread_id": "th_0017",
+   "from": "xavier.aldous@wrenfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-02T00:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are only able to commit to half of the compounds for this year. Could the proposal be adjusted accordingly?\n\n> Automatic reply: I am out of the office until next week with limited access to email.\n\nRegards,\nXavier\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m08",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.aldous@wrenfield.example",
+   "sent_at": "2025-11-08T05:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Xavier,\n\nWe can break the project into two stages to align with your budget constraints.\n\n> We can only commit to half the compounds this year.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m09",
+   "thread_id": "th_0017",
+   "from": "xavier.aldous@wrenfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-09T10:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThe proposed schedule doesn't align with our timeline; could you start the project in the second quarter instead?\n\nRegards,\nXavier"
+  },
+  {
+   "id": "th_0017-m10",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.aldous@wrenfield.example",
+   "sent_at": "2025-11-10T12:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Xavier,\n\nI wanted to follow up on my previous message and offer to send a brief summary of the MICRO-TAG® reagent kits.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m11",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.aldous@wrenfield.example",
+   "sent_at": "2025-11-12T16:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Xavier,\n\nJust sending a quick reminder in case my earlier email was overlooked.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

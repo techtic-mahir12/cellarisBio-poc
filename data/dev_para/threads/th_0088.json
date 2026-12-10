@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0088",
+ "contact_email": "margaret.quillfeather@kittiwake.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0088-m01",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.quillfeather@kittiwake.example",
+   "sent_at": "2025-12-29T15:27:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Margaret,\n\nWe collaborate with screening teams researching GPCR signalling in neurons. Would a brief discussion about your reagents be beneficial?\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m02",
+   "thread_id": "th_0088",
+   "from": "margaret.quillfeather@kittiwake.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T16:27:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGreat timing. Our team is funded to make a platform choice by the summer. Please send the information.\n\nBest regards,\nMargaret Quillfeather\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m03",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.quillfeather@kittiwake.example",
+   "sent_at": "2026-01-09T16:27:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Margaret,\n\nI've forwarded the CDA to your legal team via e-signature. Let me know if you don't receive it.\n\nRegards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0088-m04",
+   "thread_id": "th_0088",
+   "from": "margaret.quillfeather@kittiwake.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T20:27:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nI have attached the signed CDA document; kindly add your signature at your earliest convenience.\n\nRegards,\nMargaret Quillfeather\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m05",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.quillfeather@kittiwake.example",
+   "sent_at": "2026-01-16T22:27:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Margaret,\n\nPlease find attached our proposal for the GPCR signalling in neurons work, including scope and a quote.\n\n> The CDA is signed and attached; please countersign when you can.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m06",
+   "thread_id": "th_0088",
+   "from": "margaret.quillfeather@kittiwake.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T04:27:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nCould you revise the payment terms? Our finance department prefers net 60.\n\nThank you,\nMargaret\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m07",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.quillfeather@kittiwake.example",
+   "sent_at": "2026-02-01T06:27:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Margaret,\n\nI am able to offer you a 10% discount for volume and can schedule a start in April. Does that suit your needs?\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m08",
+   "thread_id": "th_0088",
+   "from": "margaret.quillfeather@kittiwake.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T11:27:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are satisfied with the scope but need a volume discount and a delayed start date.\n\n> I can offer a 10% volume discount and a start date in April.\n\nRegards,\nMargaret\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

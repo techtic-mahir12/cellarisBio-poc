@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0119",
+ "contact_email": "kenji.fitzgerald@ravensworthpharma.example",
+ "subject": "Transcription factors project - OTI",
+ "messages": [
+  {
+   "id": "th_0119-m01",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenji.fitzgerald@ravensworthpharma.example",
+   "sent_at": "2026-11-20T07:31:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Transcription factors project - OTI",
+   "body": "Dear Dr. Fitzgerald,\n\nI hope this finds you well. I'm reaching out because Ravensworth Life Sciences is doing interesting work in GPCR pharmacology, and OTI may fit some of the transcription factors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk901d6480a82f90f42b22fe688cb439d04cd8301ebf80667e"
+  },
+  {
+   "id": "th_0119-m02",
+   "thread_id": "th_0119",
+   "from": "kenji.fitzgerald@ravensworthpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-20T16:26:25",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: Transcription factors project - OTI",
+   "body": "Thank you for your message. I am out of the office until Wednesday with limited access to email. For urgent matters please contact the lab office.\n\nBest regards",
+   "graph_id": "AAMk2cda516508022831bda6dd9707d87d1cd268c947affd6fc4"
+  },
+  {
+   "id": "th_0119-m03",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenji.fitzgerald@ravensworthpharma.example",
+   "sent_at": "2026-11-23T11:01:25",
+   "direction": "outbound",
+   "automated": true,
+   "subject": "RE: Transcription factors project - OTI",
+   "body": "Hi Kenji,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-11-20, Kenji Fitzgerald <kenji.fitzgerald@ravensworthpharma.example> wrote:\n> Thank you for your message. I am out of the office until Wednesday with limited access to email. For urgent matters please contact the lab office.\n> \n> Best regards",
+   "graph_id": "AAMk5b19f37effdeab968b1660a9a01aea36ef6a27973b14fe53"
+  },
+  {
+   "id": "th_0119-m04",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenji.fitzgerald@ravensworthpharma.example",
+   "sent_at": "2026-11-26T16:23:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - OTI",
+   "body": "Hi Kenji,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-11-23, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Kenji,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk3c3a2d898d56747d38f7ad22b9a9730b56e9b53d753becc2"
+  }
+ ]
+}

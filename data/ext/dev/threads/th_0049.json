@@ -1,0 +1,148 @@
+{
+ "thread_id": "th_0049",
+ "contact_email": "felix.eriksson@ashgrovepharma.example",
+ "subject": "Ion channels project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0049-m01",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.eriksson@ashgrovepharma.example",
+   "sent_at": "2026-09-21T10:48:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Eriksson,\n\nI came across your group's work on chemical biology at Ashgrove Life Sciences and wanted to reach out. At CellarisBio we support teams working on ion channels with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk646984f9b2b8fbca0ef617babcf2556fe8783c5c8db4525d"
+  },
+  {
+   "id": "th_0049-m02",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.eriksson@ashgrovepharma.example",
+   "sent_at": "2026-09-28T04:52:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Felix,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar\n\nOn 2026-09-21, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Eriksson,\n> \n> I came across your group's work on chemical biology at Ashgrove Life Sciences and wanted to reach out. At CellarisBio we support teams working on ion channels with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk6a31b4900a26e92cc9dfad09630c493acdd4bd2241671ae9"
+  },
+  {
+   "id": "th_0049-m03",
+   "thread_id": "th_0049",
+   "from": "felix.eriksson@ashgrovepharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T08:22:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on ion channels where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nRegards,\nFelix Eriksson\nVP Research | Ashgrove Life Sciences",
+   "graph_id": "AAMk22392eff81f8df1a9c1e346d64decf7e5119acbfd9755ec4"
+  },
+  {
+   "id": "th_0049-m04",
+   "thread_id": "th_0049",
+   "from": "felix.eriksson@ashgrovepharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-30T10:06:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Adding my colleague who runs the chemical biology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the ion channels project.\n\nRegards,\nFelix Eriksson\nVP Research | Ashgrove Life Sciences",
+   "graph_id": "AAMkb8226f2cc110a9f3c4c2ccf28734a03870c47359e2268fca"
+  },
+  {
+   "id": "th_0049-m05",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.eriksson@ashgrovepharma.example",
+   "sent_at": "2026-10-05T07:23:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Felix,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk1526bc653eae6c261c8760719d7df842e7277c00481050b1"
+  },
+  {
+   "id": "th_0049-m06",
+   "thread_id": "th_0049",
+   "from": "felix.eriksson@ashgrovepharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T13:02:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nRegards,\nFelix Eriksson\nVP Research | Ashgrove Life Sciences\n\nOn 2026-10-05, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Felix,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMked59dda6a88db755b8fee1db1fe29a4f78ed48eb90f6e39f"
+  },
+  {
+   "id": "th_0049-m07",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.eriksson@ashgrovepharma.example",
+   "sent_at": "2026-10-12T14:10:27",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Felix,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar\n\nOn 2026-10-12, Felix Eriksson <felix.eriksson@ashgrovepharma.example> wrote:\n> Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n> \n> Regards,",
+   "graph_id": "AAMkb972bad4cb4239ba0491292d37d38b89995d53ea73fe9e35",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0049-m08",
+   "thread_id": "th_0049",
+   "from": "felix.eriksson@ashgrovepharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T16:20:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nRegards,\nFelix Eriksson\nVP Research | Ashgrove Life Sciences\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Felix,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk9cc3f35114e2f4f089040f27fdd9d6edee6a36632ebf7874"
+  },
+  {
+   "id": "th_0049-m09",
+   "thread_id": "th_0049",
+   "from": "felix.eriksson@ashgrovepharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T10:20:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nRegards,\nFelix Eriksson\nVP Research | Ashgrove Life Sciences",
+   "graph_id": "AAMkfb9971c7192022d0d349e3c7ee62500870a359f3d1fdb60c",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0049-m10",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.eriksson@ashgrovepharma.example",
+   "sent_at": "2026-10-26T11:00:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Eriksson,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-20, Felix Eriksson <felix.eriksson@ashgrovepharma.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Regards,",
+   "graph_id": "AAMk5675c1877c5437ed12b733c47ccbc87d6f0981ef4777eb38",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0049-m11",
+   "thread_id": "th_0049",
+   "from": "felix.eriksson@ashgrovepharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T10:59:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nThanks,\nFelix\n\nFelix Eriksson\nVP Research\nAshgrove Life Sciences",
+   "graph_id": "AAMk1339b2fcddf85068ce469257c5d79fb5f0b199c0db3a2b06"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0092",
+ "contact_email": "gideon.zeller@larkspur.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0092-m01",
+   "thread_id": "th_0092",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.zeller@larkspur.example",
+   "sent_at": "2025-12-23T08:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Gideon,\n\nI handle outreach at CellarisBio and believe OTI might be beneficial for Larkspur Institute of Molecular Science.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0092-m02",
+   "thread_id": "th_0092",
+   "from": "gideon.zeller@larkspur.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-29T10:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is timely. We have a project on antibody-drug target validation and some budget set aside for new tools.\n\n> I lead outreach for CellarisBio and thought OTI could be relevant to Larkspur Institute of Molecular Science.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI lead outreach for CellarisBio and thought OTI could be relevant to Larkspur Institute of Molecular Science.\n\nGideon Zeller\nGroup Leader, Larkspur Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0092-m03",
+   "thread_id": "th_0092",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.zeller@larkspur.example",
+   "sent_at": "2026-01-01T13:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Gideon,\n\nAttached is our standard confidentiality agreement for you to review.\n\nWarm regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0092-m04",
+   "thread_id": "th_0092",
+   "from": "gideon.zeller@larkspur.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-04T16:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nThe CDA has passed through our legal department and is with our team for signing.\n\n> Please find our standard confidentiality agreement attached for your review.\n\nGideon Zeller\nGroup Leader, Larkspur Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0092-m05",
+   "thread_id": "th_0092",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.zeller@larkspur.example",
+   "sent_at": "2026-01-09T21:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Gideon,\n\nAttached is the quote for OTI that includes the compounds you mentioned.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0092-m06",
+   "thread_id": "th_0092",
+   "from": "gideon.zeller@larkspur.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T03:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nWe appreciate the proposal's scope but require a discount for volume and a start date further out.\n\nGideon Zeller\nGroup Leader, Larkspur Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0092-m07",
+   "thread_id": "th_0092",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.zeller@larkspur.example",
+   "sent_at": "2026-01-20T08:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Gideon -\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\n> We like the scope but would need a volume discount and a later start date.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe like the scope but would need a volume discount and a later start date.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0092-m08",
+   "thread_id": "th_0092",
+   "from": "gideon.zeller@larkspur.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T12:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\n> I can offer a 10% volume discount and a start date in April.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nBest,\nGideon Zeller\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

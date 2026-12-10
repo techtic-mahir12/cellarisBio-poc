@@ -1,0 +1,12 @@
+{
+ "domain_aliases": {
+  "nutfield-group.example": "nutfield.example",
+  "zinnia-group.example": "zinnia.example",
+  "saltmarsh-group.example": "saltmarsh.example",
+  "fallowfield-group.example": "fallowfield.example",
+  "stonebridge-group.example": "stonebridge.example",
+  "orchardlea-group.example": "orchardlea.example",
+  "everdawn-group.example": "everdawn.example",
+  "meadowsweet-group.example": "meadowsweet.example"
+ }
+}

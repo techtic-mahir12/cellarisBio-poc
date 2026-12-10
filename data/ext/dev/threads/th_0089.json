@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0089",
+ "contact_email": "leila.hahn@wexford-inst.example",
+ "subject": "CellarisBio x Wexford University Medical Center",
+ "messages": [
+  {
+   "id": "th_0089-m01",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila.hahn@wexford-inst.example",
+   "sent_at": "2026-10-21T14:22:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Wexford University Medical Center",
+   "body": "Hi Leila,\n\nI'm Elmar from CellarisBio. Your recent work on epigenetic regulation caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk07ebdb3641e11211b068937d11a4c12434089e2995eee2c2"
+  },
+  {
+   "id": "th_0089-m02",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila.hahn@wexford-inst.example",
+   "sent_at": "2026-10-26T11:36:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford University Medical Center",
+   "body": "Hi Leila,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar",
+   "graph_id": "AAMk110b8ec2229ea4ae81b6e2988dbb6e7e425dcbe3638b8697"
+  },
+  {
+   "id": "th_0089-m03",
+   "thread_id": "th_0089",
+   "from": "leila.hahn@wexford-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T13:38:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford University Medical Center",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nRegards,\nLeila Hahn\nPrincipal Investigator | Wexford University Medical Center",
+   "graph_id": "AAMkc354b1e1afdf976f4576c1f291340914de91b2da622f1ff3"
+  },
+  {
+   "id": "th_0089-m04",
+   "thread_id": "th_0089",
+   "from": "leila.hahn@wexford-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T14:01:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford University Medical Center",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nLeila\n\nOn 2026-10-27, Leila Hahn <leila.hahn@wexford-inst.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?",
+   "graph_id": "AAMkbd2194d507f24f846ae7e6f744e6d7b9cf18b6809c201720"
+  },
+  {
+   "id": "th_0089-m05",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila.hahn@wexford-inst.example",
+   "sent_at": "2026-11-05T13:32:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford University Medical Center",
+   "body": "Hi Leila,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-11-02, Leila Hahn <leila.hahn@wexford-inst.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Best,",
+   "graph_id": "AAMkf1483e9c2fa4b8562a8751da3aeaa5604462a951f7fc209a"
+  },
+  {
+   "id": "th_0089-m06",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila.hahn@wexford-inst.example",
+   "sent_at": "2026-11-12T15:55:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford University Medical Center",
+   "body": "Hi Leila,\n\nGreat - I've sent an invite for Tuesday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk7a3019d4b1a2f56ae99f996c76376fcf04f13c445418a0c7"
+  },
+  {
+   "id": "th_0089-m07",
+   "thread_id": "th_0089",
+   "from": "leila.hahn@wexford-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-18T16:20:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford University Medical Center",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nThanks,\nLeila\n\nLeila Hahn\nPrincipal Investigator\nWexford University Medical Center",
+   "graph_id": "AAMk927f00f4b592e5ba8351dad8fa833a5bf01e0871c2ec8b3a"
+  },
+  {
+   "id": "th_0089-m08",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila.hahn@wexford-inst.example",
+   "sent_at": "2026-11-24T11:54:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford University Medical Center",
+   "body": "Dear Dr. Hahn,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMkda7b12c3cd7e1df5e3fb95e314eb0a117b7b9c3470c8e88e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

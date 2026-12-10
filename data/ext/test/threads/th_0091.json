@@ -1,0 +1,175 @@
+{
+ "thread_id": "th_0091",
+ "contact_email": "teresak@kingsfold-ri.example",
+ "subject": "E3 ligases project - OTI",
+ "messages": [
+  {
+   "id": "th_0091-m01",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "teresak@kingsfold-ri.example",
+   "sent_at": "2026-10-22T13:43:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - OTI",
+   "body": "Hi Teresa,\n\nI'm Elmar from CellarisBio. Your recent work on chemical biology caught my attention, especially the E3 ligases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk1312fbe158439a837de5ee50e2ca2cc5c5493d435607f8d1"
+  },
+  {
+   "id": "th_0091-m02",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "teresak@kingsfold-ri.example",
+   "sent_at": "2026-10-27T10:28:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Dear Dr. Kimura,\n\nI wanted to check whether my earlier message reached you. If chemical biology is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-22, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Teresa,\n> \n> I'm Elmar from CellarisBio. Your recent work on chemical biology caught my attention, especially the E3 ligases angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMk39ce6b95d20e1b06f4e62f89f33dff92827861e8f14e0846"
+  },
+  {
+   "id": "th_0091-m03",
+   "thread_id": "th_0091",
+   "from": "teresak@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T08:12:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest wishes,\nTeresa\n\nOn 2026-10-27, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Kimura,\n> \n> I wanted to check whether my earlier message reached you. If chemical biology is not a priority right now, no problem at all.",
+   "graph_id": "AAMk02cb0603ce7005557f3a07a5836d5d37d9063512168c8d02"
+  },
+  {
+   "id": "th_0091-m04",
+   "thread_id": "th_0091",
+   "from": "teresak@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T14:01:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nTeresa",
+   "graph_id": "AAMk18e1f162648ac151f5be79c644e6fece69c91a14c39b7c00"
+  },
+  {
+   "id": "th_0091-m05",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "teresak@kingsfold-ri.example",
+   "sent_at": "2026-11-09T09:19:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Teresa,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-03, Teresa Kimura <teresak@kingsfold-ri.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMk4dcbe105d290034b8746ea6550077610dc5c61544918257c"
+  },
+  {
+   "id": "th_0091-m06",
+   "thread_id": "th_0091",
+   "from": "teresak@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T07:43:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "One more question - do you have experience with E3 ligases in primary cells?\n\nKind regards,\nTeresa Kimura\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Teresa,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMkd4921227bbd75efa9a921ebefb0ee24697d607acb96a89dd"
+  },
+  {
+   "id": "th_0091-m07",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "teresak@kingsfold-ri.example",
+   "sent_at": "2026-11-16T10:59:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Teresa,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk8e193dbf4e5680114860d9e2740f252b6f947b35b93199e0"
+  },
+  {
+   "id": "th_0091-m08",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "teresak@kingsfold-ri.example",
+   "sent_at": "2026-11-17T12:06:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Teresa,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-11-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Teresa,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk8a758c3b02f720788b7deee4f80921b6d26ed9b2ea76e3c4",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0091-m09",
+   "thread_id": "th_0091",
+   "from": "teresak@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-22T18:27:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest,\nTeresa\n\nOn 2026-11-17, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Teresa,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMkfe9f626895c336414b841d488b87435f05f21c85a1b96f4a",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0091-m10",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "teresak@kingsfold-ri.example",
+   "sent_at": "2026-11-23T07:25:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Dear Dr. Kimura,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkac71f68980a6acf7ddd83e206c9c4d15d43b5c54c3e5910b",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0091-m11",
+   "thread_id": "th_0091",
+   "from": "teresak@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T08:05:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nTeresa\n\nOn 2026-11-23, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Kimura,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMkc189a0e8eba90277ba82351b2c73f298d3ac5743fbc4c9a7"
+  },
+  {
+   "id": "th_0091-m12",
+   "thread_id": "th_0091",
+   "from": "teresak@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T09:29:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nBest wishes,\nTeresa\n\nOn 2026-11-23, Teresa Kimura <teresak@kingsfold-ri.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMk022aa1373a2fcb432addbd3981a67f76bd62e549bf4d57c5"
+  },
+  {
+   "id": "th_0091-m13",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "teresak@kingsfold-ri.example",
+   "sent_at": "2026-11-30T14:42:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Dear Dr. Kimura,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest regards,\nElmar\n\nOn 2026-11-23, Teresa Kimura <teresak@kingsfold-ri.example> wrote:\n> Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n> \n> Best wishes,",
+   "graph_id": "AAMk8ca7fa2d5eb0cf669e2d1ae5ec6f4d5ba315f1463b78e876",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

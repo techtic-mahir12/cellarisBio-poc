@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0039",
+ "contact_email": "warren.haverford@hollowbrook.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0039-m01",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.haverford@hollowbrook.example",
+   "sent_at": "2025-11-21T07:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Warren,\n\nWould it be beneficial to discuss ligand-gated channel biophysics? Your OTI technology has been applied to similar inquiries.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0039-m02",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.haverford@hollowbrook.example",
+   "sent_at": "2025-11-28T12:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Warren,\n\nJust a quick note to check if my previous message was overlooked.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0039-m03",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.haverford@hollowbrook.example",
+   "sent_at": "2025-12-02T17:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Warren,\n\nJust a gentle nudge in case you didn't see my earlier email.\n\n> A brief reminder in case my earlier message got buried.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nJust a gentle nudge in case you didn't see my earlier email.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

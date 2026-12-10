@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0121",
+ "contact_email": "viktor.abernathy@brackenridge.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0121-m01",
+   "thread_id": "th_0121",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.abernathy@brackenridge.example",
+   "sent_at": "2025-12-21T10:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Viktor,\n\nI'm responsible for outreach at CellarisBio and believe that MICRO-TAG® Reagents could be of interest to Brackenridge Therapeutics.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0121-m02",
+   "thread_id": "th_0121",
+   "from": "viktor.abernathy@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-26T15:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nYour timing is excellent; we're currently facing this problem. Could you explain how a pilot project might proceed?\n\nBest,\nViktor Abernathy"
+  },
+  {
+   "id": "th_0121-m03",
+   "thread_id": "th_0121",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.abernathy@brackenridge.example",
+   "sent_at": "2025-12-31T21:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Viktor,\n\nI've attached our CDA for you to sign. Once it's countersigned, we can explore the target further.\n\n> Your message landed on a live problem for us.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0121-m04",
+   "thread_id": "th_0121",
+   "from": "viktor.abernathy@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-03T01:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur Legal team has completed the review of the CDA, and it is currently awaiting signatures on our end.\n\nViktor Abernathy\nProfessor, Brackenridge Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0121-m05",
+   "thread_id": "th_0121",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.abernathy@brackenridge.example",
+   "sent_at": "2026-01-04T04:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hey Viktor -\n\nI've included the project plan and costs in the document attached.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0121-m06",
+   "thread_id": "th_0121",
+   "from": "viktor.abernathy@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T09:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe can only commit to half of the compounds for this year. Could the proposal be adjusted?\n\nRegards,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0121-m07",
+   "thread_id": "th_0121",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.abernathy@brackenridge.example",
+   "sent_at": "2026-01-16T14:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Viktor,\n\nWe can offer a 10% discount on volume and an April start date. Is this acceptable?\n\nWarm regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0121-m08",
+   "thread_id": "th_0121",
+   "from": "viktor.abernathy@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T17:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar -\n\nThe scope is appealing, but we would need both a volume discount and a later start date.\n\nThanks,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

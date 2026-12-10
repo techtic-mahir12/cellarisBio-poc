@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0077",
+ "contact_email": "rosalind.drummond@pinecrest.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0077-m01",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.drummond@pinecrest.example",
+   "sent_at": "2026-02-13T09:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Rosalind,\n\nA brief introduction: CellarisBio creates tools designed for teams such as yours at Pinecrest Biologics.\n\nKind regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0077-m02",
+   "thread_id": "th_0077",
+   "from": "rosalind.drummond@pinecrest.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-16T12:19:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nAppreciate your message. We are scheduling a screen next quarter and require an improved readout; could you provide more details about OTI?\n\nRegards,\nRosalind\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0077-m03",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.drummond@pinecrest.example",
+   "sent_at": "2026-02-17T15:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Rosalind,\n\nPleased to provide more information: OTI enables you to directly read out activity. I can send you a brief deck.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

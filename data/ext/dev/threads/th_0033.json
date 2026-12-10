@@ -1,0 +1,100 @@
+{
+ "thread_id": "th_0033",
+ "contact_email": "ghartmann@eastgate-ri.example",
+ "subject": "Cytokine receptors project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0033-m01",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "ghartmann@eastgate-ri.example",
+   "sent_at": "2026-08-26T10:25:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Grace,\n\nI'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk88ce280530428609bb09b7c80a20fd4db828adae28147071"
+  },
+  {
+   "id": "th_0033-m02",
+   "thread_id": "th_0033",
+   "from": "ghartmann@eastgate-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-31T10:40:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nRegards,\nGrace Hartmann\nScientist | Eastgate Cancer Research Centre\n\nOn 2026-08-26, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Grace,\n> \n> I'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMk68d18376276ec56f85f3b0cb647819ad28f5408e1ce6d841"
+  },
+  {
+   "id": "th_0033-m03",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "ghartmann@eastgate-ri.example",
+   "sent_at": "2026-09-03T15:03:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Dear Grace Hartmann,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar\n\nOn 2026-08-31, Grace Hartmann <ghartmann@eastgate-ri.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk3f5dd00190e70f0014d1c6595a4f675ebe08708a5be7776b",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0033-m04",
+   "thread_id": "th_0033",
+   "from": "ghartmann@eastgate-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-09T15:43:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nGrace\n\nGrace Hartmann\nScientist\nEastgate Cancer Research Centre\n\nOn 2026-09-03, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Grace Hartmann,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk7d023262de6a7abcf125d4d2305584f2014d0397be37ebae",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0033-m05",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "ghartmann@eastgate-ri.example",
+   "sent_at": "2026-09-16T16:04:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Grace,\n\nThank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nBest,\nElmar",
+   "graph_id": "AAMk28a50fc0133c7cd6f947bdc74d1680c5aef0396d26493de2",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0033-m06",
+   "thread_id": "th_0033",
+   "from": "ghartmann@eastgate-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T13:17:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nGrace\n\nOn 2026-09-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Grace,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for MICRO-TAG® Services.",
+   "graph_id": "AAMk378084f82fa7e08110274e6763f57c9a62a8d0838ddc86bf"
+  },
+  {
+   "id": "th_0033-m07",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "ghartmann@eastgate-ri.example",
+   "sent_at": "2026-10-15T14:34:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Grace,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka96a10d46cfbc02aabc05f6b56ed0c04b638d78130ad52c4"
+  }
+ ]
+}

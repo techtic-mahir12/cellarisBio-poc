@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0066",
+ "contact_email": "sebastian.montrose@ravenscar.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0066-m01",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-08-31T08:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Sebastian,\n\nLet me briefly introduce myself: at CellarisBio, we create tools tailored for teams like the one at Ravenscar Discovery Labs.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m02",
+   "thread_id": "th_0066",
+   "from": "sebastian.montrose@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-07T10:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe're considering several strategies for the upcoming phase of our program and are eager to know your proposal.\n\nRegards,\nSebastian Montrose\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m03",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-09-14T14:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Sebastian,\n\nSounds good, I'll prepare a brief outline of our approach to your initiative.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m04",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-09-23T20:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Sebastian,\n\nI've forwarded the necessary documents so we can discuss your project openly.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0066-m05",
+   "thread_id": "th_0066",
+   "from": "sebastian.montrose@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-01T02:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI've attached the signed CDA; please add your signature when you have the chance.\n\nThank you,\nSebastian\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m06",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-10-06T05:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Sebastian,\n\nAttached is our proposal providing details for the contract service related to the compounds you specified.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m07",
+   "thread_id": "th_0066",
+   "from": "sebastian.montrose@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-07T10:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nThe document has been received. We plan to review it by the end of the week.\n\nSebastian Montrose\nPostdoctoral Fellow, Ravenscar Discovery Labs\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m08",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-10-08T10:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Sebastian,\n\nJust checking in regarding the note I sent earlier; I'm ready to provide a brief summary of your contract service.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

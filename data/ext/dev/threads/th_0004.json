@@ -1,0 +1,250 @@
+{
+ "thread_id": "th_0004",
+ "contact_email": "sanjay.koch@clearwater-biosci.example",
+ "subject": "CellarisBio x Clearwater Biologics",
+ "messages": [
+  {
+   "id": "th_0004-m01",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-09-16T14:14:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nI'm Elmar from CellarisBio. Your recent work on cell therapy caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk3ae149ed3a014bb740d3261548ffe61caf393c1faaedb88c"
+  },
+  {
+   "id": "th_0004-m02",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-09-19T11:23:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMke93dca49f11e23a38d6d5e07a0051c124b3024c2da193bd1"
+  },
+  {
+   "id": "th_0004-m03",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-25T16:16:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for cell therapy work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nRegards,\nSanjay Koch\nGroup Leader | Clearwater Biologics",
+   "graph_id": "AAMkbe8f21598c2e3a23aa74d373086e5b3f2f24c1750808bc8a"
+  },
+  {
+   "id": "th_0004-m04",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-30T14:13:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Clearwater Biologics",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nSanjay Koch\n\nOn 2024-09-25, Sanjay Koch <sanjay.koch@clearwater-biosci.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for cell therapy work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMkcf9e04c91e66ee4eafd5d4503303ac45ac0416206cf00e0a"
+  },
+  {
+   "id": "th_0004-m05",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-10-07T09:42:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Dear Dr. Koch,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMkdeb03a42afa1628631ef9ace69e4391ae7043e1bdbc41f2f"
+  },
+  {
+   "id": "th_0004-m06",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-10-11T13:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nGreat - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2024-10-07, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Koch,\n> \n> Yes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkcfda9466478814c995bdc75d4537b26171865ca9dad6c8e8"
+  },
+  {
+   "id": "th_0004-m07",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-14T02:34:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Tuesday works. I'll bring my postdoc along as well.\n\nBest wishes,\nSanjay",
+   "graph_id": "AAMka4d076e002e8881876190af08b149e44907b75458ef7535c"
+  },
+  {
+   "id": "th_0004-m08",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-14T08:48:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nThanks,\nSanjay\n\nSanjay Koch\nGroup Leader\nClearwater Biologics\n\nOn 2024-10-14, Sanjay Koch <sanjay.koch@clearwater-biosci.example> wrote:\n> Tuesday works. I'll bring my postdoc along as well.\n> \n> Best wishes,",
+   "graph_id": "AAMkfd7ca5c1ef3a6285f3cdc56a6c56e4aea2aba3fd2b443153"
+  },
+  {
+   "id": "th_0004-m09",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-10-16T16:29:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar",
+   "graph_id": "AAMkb4396bc199083178a6c592928a508b731dc015ecd48b4615"
+  },
+  {
+   "id": "th_0004-m10",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-21T10:24:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Clearwater Biologics",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nSanjay Koch",
+   "graph_id": "AAMkcedba302007fd4a2f73c9e542503e05352c923ae8d7ec884"
+  },
+  {
+   "id": "th_0004-m11",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-10-22T15:13:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2024-10-21, Sanjay Koch <sanjay.koch@clearwater-biosci.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Kind regards,",
+   "graph_id": "AAMk75161334f53711881e30dee58d3a2118b6282506fcfcace7"
+  },
+  {
+   "id": "th_0004-m12",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-10-29T10:28:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar\n\nOn 2024-10-22, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Sanjay,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk444755f9f9a4f4969082db71c775051eba55c6af6fd53d53",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0004-m13",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-11-05T07:25:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nSanjay\n\nSanjay Koch\nGroup Leader\nClearwater Biologics",
+   "graph_id": "AAMk2c7ac7fac17893248443f727d4b62db6f19cea67e84d01dd",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0004-m14",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-11-07T08:36:27",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nBest,\nElmar",
+   "graph_id": "AAMk5ff3ecb222171cfb360dfbf564b97d3a0a87d2980de4c56d",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0004-m15",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-11-11T15:19:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nKind regards,\nSanjay Koch",
+   "graph_id": "AAMk09eb7d85a51a2e0fe569bd3adc49a44266d2df6a0d182a44"
+  },
+  {
+   "id": "th_0004-m16",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-11-14T15:55:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nBest wishes,\nSanjay\n\nOn 2024-11-11, Sanjay Koch <sanjay.koch@clearwater-biosci.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Kind regards,",
+   "graph_id": "AAMkf8277c59150828a3c4dccc13bde3987bd7334fb1803d9d5e"
+  },
+  {
+   "id": "th_0004-m17",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-11-19T09:31:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk293ca620550c197a116af786ac2a97241b81915e4afd525f",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0004-m18",
+   "thread_id": "th_0004",
+   "from": "sanjay.koch@clearwater-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-11-26T16:17:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n\nBest,\nSanjay\n\nOn 2024-11-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Sanjay,\n> \n> Splitting the invoice is fine on our side. I've updated the terms.",
+   "graph_id": "AAMk94b0fbcd1c5b29c29f6d541d7d7542a8fa615dc361818fba",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0004-m19",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.koch@clearwater-biosci.example",
+   "sent_at": "2024-11-28T17:42:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Clearwater Biologics",
+   "body": "Hi Sanjay,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nBest,\nElmar",
+   "graph_id": "AAMk66747beb95986a02fef62ae575697e84c9858b5dc73f36fb"
+  }
+ ]
+}

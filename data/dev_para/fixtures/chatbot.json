@@ -1,0 +1,240 @@
+{
+ "conversations": [
+  {
+   "id": "conv_001",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Yusuf Whitlock."
+    },
+    {
+     "role": "user",
+     "text": "I work at Yellowstone Discovery Labs on GPCR signalling in neurons."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at OTI. You can reach me at yusuf.whitlock@yellowstone.example."
+    },
+    {
+     "role": "user",
+     "text": "Can OTI follow binding in real time?"
+    },
+    {
+     "role": "user",
+     "text": "Could you send me a quote for this?"
+    }
+   ]
+  },
+  {
+   "id": "conv_002",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Theodora Rasmussen."
+    },
+    {
+     "role": "user",
+     "text": "I work at Nettlebed Contract Sciences on protease substrate mapping."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at the OTI platform. You can reach me at theodora.rasmussen@nettlebed.example."
+    },
+    {
+     "role": "user",
+     "text": "Can OTI follow binding in real time?"
+    },
+    {
+     "role": "user",
+     "text": "Great, thanks for the help."
+    }
+   ]
+  },
+  {
+   "id": "conv_003",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi, this is Philippa Abernathy, Velvetleaf Bio. Research area: ion channel screening."
+    },
+    {
+     "role": "user",
+     "text": "Interested in MICRO-TAG® Reagents. What comes in a reagent kit?"
+    },
+    {
+     "role": "user",
+     "text": "Happy to share my email for follow-up: philippa.abernathy@velvetleaf.example. Thank you!"
+    }
+   ]
+  },
+  {
+   "id": "conv_004",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hello! I'm Neve Ingram from Birchcombe Biologics. My email is neve.ingram@birchcombe.example. We work on kinase inhibitor profiling and I'm interested in your MICRO-TAG® reagent kits. Which cell lines do the reagents work with?"
+    },
+    {
+     "role": "user",
+     "text": "Great, thanks for the help."
+    }
+   ]
+  },
+  {
+   "id": "conv_005",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Gabrielle Vanterpool."
+    },
+    {
+     "role": "user",
+     "text": "I work at Yellowstone Discovery Labs on fragment-based lead discovery."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at OTI. You can reach me at gabrielle.vanterpool@yellowstone.example."
+    },
+    {
+     "role": "user",
+     "text": "Does OTI need a special plate reader?"
+    },
+    {
+     "role": "user",
+     "text": "Could you send me a quote for this?"
+    }
+   ]
+  },
+  {
+   "id": "conv_006",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi, this is Philippa Ashgrove, Yewdale Research Centre. Research area: antibody-drug target validation."
+    },
+    {
+     "role": "user",
+     "text": "Interested in your MICRO-TAG® reagent kits. Which cell lines do the reagents work with?"
+    },
+    {
+     "role": "user",
+     "text": "Happy to share my email for follow-up: philippa.ashgrove@yewdale.example. Thank you!"
+    },
+    {
+     "role": "user",
+     "text": "Before we share details we would need a CDA in place, so could someone send one over?"
+    }
+   ]
+  },
+  {
+   "id": "conv_007",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hello! I'm Anselm Castellan from Tidewell Bio. My email is anselm.castellan@tidewell.example. We work on kinase inhibitor profiling and I'm interested in MICRO-TAG® Reagents. How should the MICRO-TAG® Reagents be stored?"
+    },
+    {
+     "role": "user",
+     "text": "Please arrange a CDA for us to sign first."
+    }
+   ]
+  },
+  {
+   "id": "conv_008",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Zelda Inglis."
+    },
+    {
+     "role": "user",
+     "text": "I work at Redwillow University Laboratory on kinase selectivity panels."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at the OTI platform. You can reach me at zelda.inglis@redwillow.example."
+    },
+    {
+     "role": "user",
+     "text": "Does OTI need a special plate reader?"
+    },
+    {
+     "role": "user",
+     "text": "We also have a custom project in mind and would like someone to scope it with us."
+    }
+   ]
+  },
+  {
+   "id": "conv_009",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Nadia Drummond."
+    },
+    {
+     "role": "user",
+     "text": "I work at Kestrelhill Therapeutics on phenotypic screening of cardiac cells."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at the OTI platform. You can reach me at nadia.drummond@kestrelhill.example."
+    },
+    {
+     "role": "user",
+     "text": "Can OTI follow binding in real time?"
+    },
+    {
+     "role": "user",
+     "text": "We also have a custom project in mind and would like someone to scope it with us."
+    }
+   ]
+  },
+  {
+   "id": "conv_010",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi, this is Leona Isaksen, Rosehaven Institute of Molecular Science. Research area: allosteric modulator discovery."
+    },
+    {
+     "role": "user",
+     "text": "Interested in MICRO-TAG® Reagents. How should the MICRO-TAG® Reagents be stored?"
+    },
+    {
+     "role": "user",
+     "text": "Happy to share my email for follow-up: leona.isaksen@rosehaven.example. Thank you!"
+    },
+    {
+     "role": "user",
+     "text": "Great, thanks for the help."
+    }
+   ]
+  },
+  {
+   "id": "conv_011",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hello! I'm Viktor Ashby from Ottermere Life Sciences. My email is viktor.ashby@ottermere.example. We work on ion channel screening and I'm interested in the OTI platform. What target classes can OTI be used with?"
+    }
+   ]
+  },
+  {
+   "id": "conv_012",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi, this is Evander Yarrowby, Greywell Research Services. Research area: GPCR signalling in neurons."
+    },
+    {
+     "role": "user",
+     "text": "Interested in the OTI platform. Does OTI need a special plate reader?"
+    },
+    {
+     "role": "user",
+     "text": "Happy to share my email for follow-up: evander.yarrowby@greywell.example. Thank you!"
+    }
+   ]
+  }
+ ]
+}

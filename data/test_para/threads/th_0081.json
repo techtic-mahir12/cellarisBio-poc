@@ -1,0 +1,29 @@
+{
+ "thread_id": "th_0081",
+ "contact_email": "lucinda.bannerman@fernbank.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0081-m01",
+   "thread_id": "th_0081",
+   "from": "elmar@cellarisbio.example",
+   "to": "lucinda.bannerman@fernbank.example",
+   "sent_at": "2025-11-24T15:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Lucinda,\n\nI oversee CellarisBio's outreach and believe that Fernbank Research Services might benefit from our MICRO-TAG® reagent kits.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0081-m02",
+   "thread_id": "th_0081",
+   "from": "elmar@cellarisbio.example",
+   "to": "lucinda.bannerman@fernbank.example",
+   "sent_at": "2025-11-30T17:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Lucinda,\n\nJust checking in regarding my previous message; I can provide you with a brief summary of the MICRO-TAG® reagent kits if you're interested.\n\nBest regards,\nElmar Hartmann"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0072",
+ "contact_email": "jonathan.sandoval@northgate.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0072-m01",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.sandoval@northgate.example",
+   "sent_at": "2026-01-22T23:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Jonathan,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Northgate Institute of Molecular Science.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0072-m02",
+   "thread_id": "th_0072",
+   "from": "jonathan.sandoval@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T00:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThis is timely. We have a project on antibody-drug target validation and some budget set aside for new tools.\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m03",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.sandoval@northgate.example",
+   "sent_at": "2026-01-31T00:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nThanks for the context. I'll send a summary of how OTI handles this and a few references.\n\n> This is timely.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m04",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.sandoval@northgate.example",
+   "sent_at": "2026-02-08T05:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nI've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m05",
+   "thread_id": "th_0072",
+   "from": "jonathan.sandoval@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-11T08:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nJonathan Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m06",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.sandoval@northgate.example",
+   "sent_at": "2026-02-15T13:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Jonathan,\n\nI have attached a quote for OTI covering the compounds you described.\n\n> The CDA is signed and attached; please countersign when you can.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m07",
+   "thread_id": "th_0072",
+   "from": "jonathan.sandoval@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-17T14:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are waiting on budget approval and may or may not proceed with this.\n\n> I have attached a quote for OTI covering the compounds you described.\n\nBest,\nJonathan Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

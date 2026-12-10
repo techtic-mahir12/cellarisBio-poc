@@ -1,0 +1,165 @@
+# Style cards for M6 drafting, built by scripts/build_voices.py from SYNTHETIC DEV voice samples.
+voices:
+  elmar:
+    greeting: Hi {first_name},
+    sign_off: 'Best,
+
+      Elmar'
+    signature: Elmar
+    length_words:
+      min: 68
+      max: 79
+      median: 72
+      p10: 70
+      p90: 78
+    tone_words:
+    - direct
+    - warm
+    - scientific
+    - note
+    - quick
+    - happy
+    - best
+    - elmar
+    typical_phrases:
+    - side since your work
+    - since your work on
+    - came up this week
+    - quick note from my
+    - note from my side
+    few_shot:
+    - subject: A short idea for Alderbrook Labs
+      body: 'Hi Warren,
+
+
+        Quick note to follow up on our earlier exchange about hit confirmation. MICRO-TAG®
+        Services covers assay runs handled by our scientists. For groups in hit confirmation,
+        it tends to cut the manual work in the assay setup. Nothing exotic is needed
+        on your side, and our application scientists are around if questions come
+        up. Happy to send a short application note if that would help. Shall I do
+        that?
+
+
+        Best,
+
+        Elmar'
+    - subject: A short idea for Cedarmoor Labs
+      body: 'Hi Ignatius,
+
+
+        Quick note to follow up on our earlier exchange about lead discovery. Our
+        MICRO-TAG® Services setup is built around compound profiling as a contract
+        service, which people in lead discovery ask us about quite often. Nothing
+        exotic is needed on your side, and our application scientists are around if
+        questions come up. Happy to walk you through a worked example. Could you tell
+        me which day suits you?
+
+
+        Best,
+
+        Elmar'
+    - subject: A short idea for Inverlea Labs
+      body: 'Hi Sabine,
+
+
+        Quick note from my side, since your work on membrane transporter assays came
+        up this week. Our MICRO-TAG® Reagents setup is built around ready-to-use detection
+        tags, which people in membrane transporter assays ask us about quite often.
+        The data comes back in plain CSV, so it drops straight into whatever analysis
+        you already use. Happy to set up a 20-minute call this week. Would Thursday
+        work for you?
+
+
+        Best,
+
+        Elmar'
+    n_samples: 30
+  corporate:
+    greeting: Dear {first_name},
+    sign_off: 'Kind regards,
+
+      The CellarisBio Team'
+    signature: The CellarisBio Team
+    length_words:
+      min: 134
+      max: 146
+      median: 140
+      p10: 138
+      p90: 145
+    tone_words:
+    - formal
+    - direct
+    - scientific
+    - regards
+    - team
+    - cellarisbio
+    - know
+    - dear
+    typical_phrases:
+    - kind regards the cellarisbio
+    - regards the cellarisbio team
+    - could let us know
+    - let us know a
+    - us know a convenient
+    few_shot:
+    - subject: Follow-up regarding MICRO-TAG® Reagents
+      body: 'Dear Dr. Hartwell,
+
+
+        We are writing to follow up on your recent enquiry regarding our research
+        tools and services. Our portfolio includes MICRO-TAG® Reagents, designed for
+        ready-to-use detection tags, and many of our customers work in membrane transporter
+        assays. Our scientific team would be glad to review your current approach
+        and explain how the offering fits established laboratory practice, including
+        the supported plate formats and the data deliverables. Each engagement begins
+        with a scoping discussion in which the objectives, the target class and the
+        expected deliverables are agreed in writing, so that all parties share the
+        same understanding of the work. Please let us know whether you would like
+        us to arrange a brief scientific consultation at your convenience. We look
+        forward to hearing from you and remain at your disposal for any further information.
+
+
+        Kind regards,
+
+        The CellarisBio Team'
+    - subject: Introduction to MICRO-TAG® Services for Kinloch Labs
+      body: 'Dear Dr. Garrity,
+
+
+        It was a pleasure to see your organisation, Kinloch Labs, among the participants
+        of our recent activities. CellarisBio offers MICRO-TAG® Services, which supports
+        assay runs handled by our scientists and is used by research groups active
+        in hit confirmation. Our scientific team would be glad to review your current
+        approach and explain how the offering fits established laboratory practice,
+        including the supported plate formats and the data deliverables. Results are
+        provided in standard formats together with a concise scientific summary, and
+        our team remains available after delivery to review the findings with you
+        and answer any technical questions. Please let us know whether you would like
+        us to arrange a brief scientific consultation at your convenience. We look
+        forward to hearing from you and remain at your disposal for any further information.
+
+
+        Kind regards,
+
+        The CellarisBio Team'
+    - subject: Introduction to OTI for Alderbrook Labs
+      body: 'Dear Dr. Garrity,
+
+
+        It was a pleasure to see your organisation, Alderbrook Labs, among the participants
+        of our recent activities. CellarisBio offers OTI, which supports binding kinetics
+        in real time and is used by research groups active in ion channel screening.
+        Our scientific team would be glad to review your current approach and explain
+        how the offering fits established laboratory practice, including the supported
+        plate formats and the data deliverables. Each engagement begins with a scoping
+        discussion in which the objectives, the target class and the expected deliverables
+        are agreed in writing, so that all parties share the same understanding of
+        the work. We would be grateful if you could let us know a convenient time
+        for an introductory discussion. Should you have any questions in the meantime,
+        please do not hesitate to contact us.
+
+
+        Kind regards,
+
+        The CellarisBio Team'
+    n_samples: 20

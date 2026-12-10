@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0029",
+ "contact_email": "magnus.oldfield@oldmoor.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0029-m01",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.oldfield@oldmoor.example",
+   "sent_at": "2024-01-02T22:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Magnus,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Oldmoor Institute of Molecular Science.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0029-m02",
+   "thread_id": "th_0029",
+   "from": "magnus.oldfield@oldmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-01-03T23:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\nBest,\nMagnus Oldfield\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0029-m03",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.oldfield@oldmoor.example",
+   "sent_at": "2024-01-04T23:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Magnus,\n\nAttached is the proposal with timelines and pricing for your review.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0029-m04",
+   "thread_id": "th_0029",
+   "from": "magnus.oldfield@oldmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-01-13T02:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar -\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\n> Attached is the proposal with timelines and pricing for your review.\n\nMagnus Oldfield\nChief Scientific Officer, Oldmoor Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0029-m05",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.oldfield@oldmoor.example",
+   "sent_at": "2024-01-21T08:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Magnus,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0029-m06",
+   "thread_id": "th_0029",
+   "from": "magnus.oldfield@oldmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-01-25T09:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nWe are happy to accept the proposal. Our purchase order PO-28209 is attached.\n\nMagnus Oldfield\nChief Scientific Officer, Oldmoor Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0029-m07",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.oldfield@oldmoor.example",
+   "sent_at": "2024-01-27T13:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Magnus,\n\nWonderful news; I will set up the project team and share a schedule.\n\nKind regards,\nElmar"
+  }
+ ]
+}

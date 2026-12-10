@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0086",
+ "contact_email": "ximena.bellweather@zinnia.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0086-m01",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.bellweather@zinnia.example",
+   "sent_at": "2026-01-23T12:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Ximena,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Zinnia Contract Sciences.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0086-m02",
+   "thread_id": "th_0086",
+   "from": "ximena.bellweather@zinnia.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T16:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is timely. We have a project on allosteric modulator discovery and some budget set aside for new tools.\n\nXimena Bellweather\nProfessor, Zinnia Contract Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0086-m03",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.bellweather@zinnia.example",
+   "sent_at": "2026-01-29T19:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Ximena,\n\nThanks for the context. I'll send a summary of how your MICRO-TAG® service offering handles this and a few references.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0086-m04",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.bellweather@zinnia.example",
+   "sent_at": "2026-01-30T19:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Ximena,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

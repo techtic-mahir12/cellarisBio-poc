@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0070",
+ "contact_email": "nadia.valdespino@yewdale.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0070-m01",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.valdespino@yewdale.example",
+   "sent_at": "2025-10-02T18:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Nadia,\n\nWould it make sense to compare notes on ligand-gated channel biophysics? OTI has been used for similar questions.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0070-m02",
+   "thread_id": "th_0070",
+   "from": "nadia.valdespino@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-06T23:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar -\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWould it make sense to compare notes on ligand-gated channel biophysics? OTI has been used for similar questions.\n\nRegards,\nNadia"
+  },
+  {
+   "id": "th_0070-m03",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.valdespino@yewdale.example",
+   "sent_at": "2025-10-14T03:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Nadia,\n\nUnderstood; let me share a worked example from a similar group.\n\n> Your message landed on a live problem for us.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0070-m04",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.valdespino@yewdale.example",
+   "sent_at": "2025-10-16T04:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Nadia,\n\nI've sent over the paperwork that lets us talk openly about the project.\n\n> Understood; let me share a worked example from a similar group.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0070-m05",
+   "thread_id": "th_0070",
+   "from": "nadia.valdespino@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-22T05:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI've sent over the paperwork that lets us talk openly about the project.\n\nNadia Valdespino\nPrincipal Investigator, Yewdale Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0070-m06",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.valdespino@yewdale.example",
+   "sent_at": "2025-10-24T11:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Nadia,\n\nI have put the full project plan and costs in the attached document.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0070-m07",
+   "thread_id": "th_0070",
+   "from": "nadia.valdespino@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-02T13:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThanks for the proposal; we will review it internally and come back to you.\n\n> I have put the full project plan and costs in the attached document.\n\nRegards,\nNadia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0070-m08",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.valdespino@yewdale.example",
+   "sent_at": "2025-11-03T13:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Nadia,\n\nA brief reminder in case my earlier message got buried.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0070-m09",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.valdespino@yewdale.example",
+   "sent_at": "2025-11-04T13:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Nadia,\n\nSharing one more resource on OTI in case it helps.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

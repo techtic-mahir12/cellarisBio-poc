@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0097",
+ "contact_email": "frederik.keller@pinecrest-ls.example",
+ "subject": "Membrane transporters project - OTI",
+ "messages": [
+  {
+   "id": "th_0097-m01",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "frederik.keller@pinecrest-ls.example",
+   "sent_at": "2026-10-27T09:05:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - OTI",
+   "body": "Dear Dr. Keller,\n\nI came across your group's work on inflammation biology at Pinecrest Pharma and wanted to reach out. At CellarisBio we support teams working on membrane transporters with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk91084dca6896f1d208e32a3e9aaf4ef33c3a7485aea7aab3"
+  },
+  {
+   "id": "th_0097-m02",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "frederik.keller@pinecrest-ls.example",
+   "sent_at": "2026-10-29T11:38:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - OTI",
+   "body": "Dear Dr. Keller,\n\nI wanted to check whether my earlier message reached you. If inflammation biology is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkafe6499f1d055618a3594c8912c9668ed868aca9df2975d5"
+  },
+  {
+   "id": "th_0097-m03",
+   "thread_id": "th_0097",
+   "from": "frederik.keller@pinecrest-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T15:09:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for inflammation biology work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nBest wishes,\nFrederik",
+   "graph_id": "AAMk93817d87e71a66b71b371e7521928c2af005dd2c5fbb7db6"
+  }
+ ]
+}

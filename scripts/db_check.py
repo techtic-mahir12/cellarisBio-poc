@@ -8,8 +8,8 @@ from sqlalchemy.exc import DBAPIError
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "backend"))
 
-from app.config import settings  # noqa: E402
-from app.db import engine  # noqa: E402
+from app.config import settings
+from app.db import engine
 
 
 def main() -> int:

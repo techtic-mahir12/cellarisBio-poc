@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0060",
+ "contact_email": "xavier.dellacroix@inverlea.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0060-m01",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.dellacroix@inverlea.example",
+   "sent_at": "2025-12-08T04:08:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Xavier,\n\nWould it make sense to compare notes on fragment-based lead discovery? your OTI technology has been used for similar questions.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0060-m02",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.dellacroix@inverlea.example",
+   "sent_at": "2025-12-16T09:08:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Xavier,\n\nJust checking whether your OTI technology is of interest for the work at Inverlea Biosciences Department.\n\n> Would it make sense to compare notes on fragment-based lead discovery? your OTI technology has been used for similar questions.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0060-m03",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.dellacroix@inverlea.example",
+   "sent_at": "2025-12-24T13:08:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Xavier -\n\nSharing one more resource on your OTI technology in case it helps.\n\n> Just checking whether your OTI technology is of interest for the work at Inverlea Biosciences Department.\n\nThanks,\nElmar"
+  }
+ ]
+}

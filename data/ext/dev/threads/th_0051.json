@@ -1,0 +1,118 @@
+{
+ "thread_id": "th_0051",
+ "contact_email": "fatiman@fenwick-research.example",
+ "subject": "OTI for tumour microenvironment",
+ "messages": [
+  {
+   "id": "th_0051-m01",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatiman@fenwick-research.example",
+   "sent_at": "2026-09-23T13:07:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for tumour microenvironment",
+   "body": "Dear Dr. Nakamura,\n\nI came across your group's work on tumour microenvironment at Fenwick Discovery Partners and wanted to reach out. At CellarisBio we support teams working on cytokine receptors with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd646e22a7616c08b24eaaaf6e8401a14e223f4838f6c87c0"
+  },
+  {
+   "id": "th_0051-m02",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatiman@fenwick-research.example",
+   "sent_at": "2026-09-30T07:22:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hi Fatima,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb0897561bf806bd3bd708116fa2136ce9332451970eee3c4"
+  },
+  {
+   "id": "th_0051-m03",
+   "thread_id": "th_0051",
+   "from": "fatiman@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-02T09:53:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Monday afternoon works.\n\nRegards,\nFatima Nakamura\nDirector, Translational Research | Fenwick Discovery Partners\n\nOn 2026-09-30, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Fatima,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk4f30c37488d9519d59c1f8923d09ca19e52fc891ed677c8a"
+  },
+  {
+   "id": "th_0051-m04",
+   "thread_id": "th_0051",
+   "from": "fatiman@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-08T11:07:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for tumour microenvironment",
+   "body": "Looping in our lab manager for the practical details.\n\nBest wishes,\nFatima",
+   "graph_id": "AAMk723a9820fa988470b8375777da81060f773c45129053bfc2"
+  },
+  {
+   "id": "th_0051-m05",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatiman@fenwick-research.example",
+   "sent_at": "2026-10-15T15:02:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Dear Dr. Nakamura,\n\nYes, we have worked on cytokine receptors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-08, Fatima Nakamura <fatiman@fenwick-research.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best wishes,",
+   "graph_id": "AAMk1d007661c7328e574289feeb18567748fae566e8ad50ccc8"
+  },
+  {
+   "id": "th_0051-m06",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatiman@fenwick-research.example",
+   "sent_at": "2026-10-23T08:48:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Thanks Fatima. Would Tuesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-15, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Nakamura,\n> \n> Yes, we have worked on cytokine receptors in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk4166ff4956b1608f7605eb63f5edd746435180414d3e2ad7"
+  },
+  {
+   "id": "th_0051-m07",
+   "thread_id": "th_0051",
+   "from": "fatiman@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T14:49:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Friday works. I'll bring my postdoc along as well.\n\nKind regards,\nFatima Nakamura\n\nOn 2026-10-23, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Fatima. Would Tuesday morning work for a 30-minute call?\n> \n> Kind regards,",
+   "graph_id": "AAMk037464d6de0e20e2cc09af8c6a671ad6e8c9dc42e25edfdc"
+  },
+  {
+   "id": "th_0051-m08",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatiman@fenwick-research.example",
+   "sent_at": "2026-11-02T15:40:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hi Fatima,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMk7d31d7c3179e83008dab64deedd24c301a040fe2efab76c0",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0051-m09",
+   "thread_id": "th_0051",
+   "from": "fatiman@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T07:18:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest,\nFatima",
+   "graph_id": "AAMkb12028e621625980c2413ba46462ca779e113b19f3da458a"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0092",
+ "contact_email": "meis@hollins-inst.example",
+ "subject": "CellarisBio x Hollins Cancer Research Centre",
+ "messages": [
+  {
+   "id": "th_0092-m01",
+   "thread_id": "th_0092",
+   "from": "elmar@cellarisbio.example",
+   "to": "meis@hollins-inst.example",
+   "sent_at": "2026-10-26T07:11:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Hollins Cancer Research Centre",
+   "body": "Hi Mei,\n\nI'm Elmar from CellarisBio. Your recent work on tumour microenvironment caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk8b52ffe217b325f5db47ac27abb2582d823d9bb6aa631cbf"
+  },
+  {
+   "id": "th_0092-m02",
+   "thread_id": "th_0092",
+   "from": "elmar@cellarisbio.example",
+   "to": "meis@hollins-inst.example",
+   "sent_at": "2026-10-26T14:50:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hollins Cancer Research Centre",
+   "body": "Dear Dr. Sato,\n\nI wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka2d8c4da0b5f5a7f6e95f341e64df0d51c288b08e4dd72dd"
+  },
+  {
+   "id": "th_0092-m03",
+   "thread_id": "th_0092",
+   "from": "elmar@cellarisbio.example",
+   "to": "meis@hollins-inst.example",
+   "sent_at": "2026-10-27T16:59:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hollins Cancer Research Centre",
+   "body": "Dear Dr. Sato,\n\nI wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Sato,\n> \n> I wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.",
+   "graph_id": "AAMkb51cbb00efd6529d75800b4c77fd4df6ad683b6459322242"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "thread_id": "th_0058",
+ "contact_email": "stefan.rahman@halden-tx.example",
+ "subject": "CellarisBio x Halden Therapeutics",
+ "messages": [
+  {
+   "id": "th_0058-m01",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "stefan.rahman@halden-tx.example",
+   "sent_at": "2026-10-01T15:38:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Halden Therapeutics",
+   "body": "Dear Dr. Rahman,\n\nI hope this finds you well. I'm reaching out because Halden Therapeutics is doing interesting work in targeted protein degradation, and MICRO-TAG® Services may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2ffa6084481bb4b15646f57fc8348542d04989dd9b57b720"
+  },
+  {
+   "id": "th_0058-m02",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "stefan.rahman@halden-tx.example",
+   "sent_at": "2026-10-07T13:16:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Halden Therapeutics",
+   "body": "Hi Stefan,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar",
+   "graph_id": "AAMkbaef186654c60bbd0f66d134fe350be570a91c19506f56c7"
+  },
+  {
+   "id": "th_0058-m03",
+   "thread_id": "th_0058",
+   "from": "stefan.rahman@halden-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T13:11:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Halden Therapeutics",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nThanks,\nStefan\n\nStefan Rahman\nPrincipal Scientist\nHalden Therapeutics",
+   "graph_id": "AAMk1768ef6691f6b006779c3388ebe3fae34e17db57a137eb7e"
+  },
+  {
+   "id": "th_0058-m04",
+   "thread_id": "th_0058",
+   "from": "stefan.rahman@halden-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-22T15:38:42",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Halden Therapeutics",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nThanks,\nStefan\n\nStefan Rahman\nPrincipal Scientist\nHalden Therapeutics",
+   "graph_id": "AAMke4a6707a299a0afafc254f55056ed9267652e68669495279"
+  },
+  {
+   "id": "th_0058-m05",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "stefan.rahman@halden-tx.example",
+   "sent_at": "2026-10-26T09:42:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Halden Therapeutics",
+   "body": "Hi Stefan,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar",
+   "graph_id": "AAMka6791afd810060e168276173060dbcbf4510e28be4a9a295"
+  },
+  {
+   "id": "th_0058-m06",
+   "thread_id": "th_0058",
+   "from": "stefan.rahman@halden-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T10:09:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Halden Therapeutics",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nStefan",
+   "graph_id": "AAMk319da9d30805954810d923ae25c4e694257662f9beedbc9c"
+  },
+  {
+   "id": "th_0058-m07",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "stefan.rahman@halden-tx.example",
+   "sent_at": "2026-10-27T12:57:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Halden Therapeutics",
+   "body": "Hi Stefan,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb8e1de35ef9292d67c58aa7724e6c79d4313baf0217ab9ce"
+  }
+ ]
+}

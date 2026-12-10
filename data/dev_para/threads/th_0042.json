@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0042",
+ "contact_email": "dalia.trevino@ottermere.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0042-m01",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.trevino@ottermere.example",
+   "sent_at": "2025-11-05T21:47:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Dalia,\n\nI recently came across your publication on fragment-based lead discovery and thought MICRO-TAG® Reagents could be beneficial for your team at Ottermere Life Sciences.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m02",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.trevino@ottermere.example",
+   "sent_at": "2025-11-11T03:47:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Dalia -\n\nI wanted to check in regarding my previous email; I'm available to share a brief overview of MICRO-TAG® Reagents if you're interested.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0042-m03",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.trevino@ottermere.example",
+   "sent_at": "2025-11-15T09:47:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Dalia,\n\nJust a quick nudge in case you missed my last email.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

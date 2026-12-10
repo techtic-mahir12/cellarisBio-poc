@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0017",
+ "contact_email": "anselm.valdespino@redwillow.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0017-m01",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.valdespino@redwillow.example",
+   "sent_at": "2026-02-02T16:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Anselm,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Redwillow University Laboratory.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m02",
+   "thread_id": "th_0017",
+   "from": "anselm.valdespino@redwillow.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-06T16:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nRegards,\nAnselm\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m03",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.valdespino@redwillow.example",
+   "sent_at": "2026-02-07T21:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Anselm,\n\nGreat, I will put together a short note on how we would approach your project.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m04",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.valdespino@redwillow.example",
+   "sent_at": "2026-02-08T23:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Anselm -\n\nI've sent over the paperwork that lets us talk openly about the project.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0106",
+ "contact_email": "ximena.jocelyn-marsh@underwood.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0106-m01",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.jocelyn-marsh@underwood.example",
+   "sent_at": "2026-01-25T07:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Ximena -\n\nWould it make sense to compare notes on allosteric modulator discovery? the OTI platform has been used for similar questions.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0106-m02",
+   "thread_id": "th_0106",
+   "from": "ximena.jocelyn-marsh@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T07:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe are evaluating options for the allosteric modulator discovery work and would like to understand the OTI platform.\n\nXimena Jocelyn-Marsh\nGraduate Student, Underwood Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0106-m03",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.jocelyn-marsh@underwood.example",
+   "sent_at": "2026-02-04T12:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Ximena,\n\nGreat, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0106-m04",
+   "thread_id": "th_0106",
+   "from": "ximena.jocelyn-marsh@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T13:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Elmar,\n\nNot the right moment. Could we pick this up again in Q2?\n\n> Great, I will put together a short note on how we would approach your project.\n\nBest,\nXimena Jocelyn-Marsh"
+  }
+ ]
+}

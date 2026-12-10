@@ -1,0 +1,29 @@
+{
+ "thread_id": "th_0079",
+ "contact_email": "anselm.vanterpool@hawksworth.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0079-m01",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.vanterpool@hawksworth.example",
+   "sent_at": "2026-01-08T02:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Anselm,\n\nI lead outreach for CellarisBio and thought MICRO-TAG® Reagents could be relevant to Hawksworth Discovery Labs.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0079-m02",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.vanterpool@hawksworth.example",
+   "sent_at": "2026-01-14T08:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Anselm,\n\nJust checking whether MICRO-TAG® Reagents is of interest for the work at Hawksworth Discovery Labs.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

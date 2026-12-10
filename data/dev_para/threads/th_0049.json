@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0049",
+ "contact_email": "tamsin.ellingham@eskmouth.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0049-m01",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.ellingham@eskmouth.example",
+   "sent_at": "2026-01-13T06:12:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Tamsin,\n\nWe specialize in assisting teams with microbiome metabolite sensing. Would you find it helpful to have a brief conversation about your MICRO-TAG® service offering?\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0049-m02",
+   "thread_id": "th_0049",
+   "from": "tamsin.ellingham@eskmouth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T10:12:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour email couldn't have come at a better time. We are currently engaged in a project involving microbiome metabolite sensing and have allocated a budget for acquiring new tools.\n\nThanks,\nTamsin\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0049-m03",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.ellingham@eskmouth.example",
+   "sent_at": "2026-01-26T12:12:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Tamsin,\n\nI'd be delighted to give you more information: the MICRO-TAG® service offering provides direct activity readout. I can send you a brief presentation.\n\n> This is timely.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0049-m04",
+   "thread_id": "th_0049",
+   "from": "tamsin.ellingham@eskmouth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T12:12:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis sounds intriguing, but let's touch base again in Q2 when our priorities are clearer.\n\n> Happy to explain: your MICRO-TAG® service offering lets you read out activity directly.\n\nTamsin Ellingham\nChief Scientific Officer, Eskmouth Discovery Labs\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

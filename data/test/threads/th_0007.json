@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0007",
+ "contact_email": "ulrich.stanhope@teaselmere.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0007-m01",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "ulrich.stanhope@teaselmere.example",
+   "sent_at": "2025-11-29T05:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Ulrich,\n\nWe help screening groups working on allosteric modulator discovery. Would a short call about your contract service be useful?\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0007-m02",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "ulrich.stanhope@teaselmere.example",
+   "sent_at": "2025-12-02T07:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Ulrich,\n\nA brief reminder in case my earlier message got buried.\n\n> We help screening groups working on allosteric modulator discovery.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0007-m03",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "ulrich.stanhope@teaselmere.example",
+   "sent_at": "2025-12-04T12:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Ulrich,\n\nSharing one more resource on your contract service in case it helps.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

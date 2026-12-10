@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0019",
+ "contact_email": "rbecker@kingsfoldbio.example",
+ "subject": "MICRO-TAG® Reagents for T-cell immunology",
+ "messages": [
+  {
+   "id": "th_0019-m01",
+   "thread_id": "th_0019",
+   "from": "elmar@cellarisbio.example",
+   "to": "rbecker@kingsfoldbio.example",
+   "sent_at": "2026-06-18T10:43:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Dear Dr. Becker,\n\nI hope this finds you well. I'm reaching out because Kingsfold Bio is doing interesting work in T-cell immunology, and MICRO-TAG® Reagents may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk47b841d998d2083916813f6070ee6f4b1b4378721e53405e"
+  },
+  {
+   "id": "th_0019-m02",
+   "thread_id": "th_0019",
+   "from": "rbecker@kingsfoldbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-23T09:22:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nRegards,\nRahul Becker\nPrincipal Investigator | Kingsfold Bio",
+   "graph_id": "AAMk401c29c99b2710828be85616d8c79b3783fdcbbe8d7b5554"
+  },
+  {
+   "id": "th_0019-m03",
+   "thread_id": "th_0019",
+   "from": "rbecker@kingsfoldbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-29T08:20:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Adding my colleague who runs the T-cell immunology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the membrane transporters project.\n\nThanks,\nRahul\n\nRahul Becker\nPrincipal Investigator\nKingsfold Bio\n\nOn 2026-06-23, Rahul Becker <rbecker@kingsfoldbio.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMk66d23a6fcc58cb75d33dcc2c452e265c844aa843b7518546"
+  },
+  {
+   "id": "th_0019-m04",
+   "thread_id": "th_0019",
+   "from": "elmar@cellarisbio.example",
+   "to": "rbecker@kingsfoldbio.example",
+   "sent_at": "2026-06-30T11:12:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Dear Dr. Becker,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2026-06-29, Rahul Becker <rbecker@kingsfoldbio.example> wrote:\n> Adding my colleague who runs the T-cell immunology projects day to day.\n> \n> ---------- Forwarded message ---------",
+   "graph_id": "AAMk0e19a6a5fd61d7b80b371f91fcccb189e60695f89b9e924a"
+  },
+  {
+   "id": "th_0019-m05",
+   "thread_id": "th_0019",
+   "from": "elmar@cellarisbio.example",
+   "to": "rbecker@kingsfoldbio.example",
+   "sent_at": "2026-07-06T12:00:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Hi Rahul,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMka4079523e5d5696aee2b852a6a8ca6c6dbb3a0c89e954fa1",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0019-m06",
+   "thread_id": "th_0019",
+   "from": "rbecker@kingsfoldbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-08T10:51:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest,\nRahul\n\nOn 2026-07-06, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rahul,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMke7d1e577c347b0dee4f50c9f01c92c5417505da480a20964",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0019-m07",
+   "thread_id": "th_0019",
+   "from": "elmar@cellarisbio.example",
+   "to": "rbecker@kingsfoldbio.example",
+   "sent_at": "2026-07-13T10:01:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Dear Dr. Becker,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb7759a913b91f2ff75a8a5f2fa53c171e5171b1b4779d1a4",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0019-m08",
+   "thread_id": "th_0019",
+   "from": "rbecker@kingsfoldbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-16T16:25:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nRahul",
+   "graph_id": "AAMk3772b478f904aeda346b5eebd3ed810bc36b5130f07e58c3"
+  },
+  {
+   "id": "th_0019-m09",
+   "thread_id": "th_0019",
+   "from": "elmar@cellarisbio.example",
+   "to": "rbecker@kingsfoldbio.example",
+   "sent_at": "2026-08-06T08:07:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Dear Dr. Becker,\n\nI wanted to check whether my earlier message reached you. If T-cell immunology is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-07-16, Rahul Becker <rbecker@kingsfoldbio.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Best wishes,",
+   "graph_id": "AAMk13a76ee4a1d373a4cf18273952116b2de72091827eb998f8"
+  },
+  {
+   "id": "th_0019-m10",
+   "thread_id": "th_0019",
+   "from": "elmar@cellarisbio.example",
+   "to": "rbecker@kingsfoldbio.example",
+   "sent_at": "2026-08-21T15:39:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for T-cell immunology",
+   "body": "Hi Rahul,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk2bac205124cea73741a7c3da183641c8d5480bb2e5c88ae6"
+  }
+ ]
+}

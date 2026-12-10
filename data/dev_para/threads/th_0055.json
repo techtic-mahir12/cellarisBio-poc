@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0055",
+ "contact_email": "katherine.embers@yellowstone.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0055-m01",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.embers@yellowstone.example",
+   "sent_at": "2025-12-14T08:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Katherine,\n\nI was impressed by your recent paper on protease substrate mapping. Our MICRO-TAG® reagent kits might be a great fit for your work at Yellowstone Discovery Labs.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0055-m02",
+   "thread_id": "th_0055",
+   "from": "katherine.embers@yellowstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-16T09:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar,\n\nIndeed, we are interested. We analyze approximately 40 compounds monthly but find our current readout lacking.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI noticed your recent paper on protease substrate mapping and thought the MICRO-TAG® reagent kits might benefit your team at Yellowstone Discovery Labs.\n\nBest,\nKatherine\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0055-m03",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.embers@yellowstone.example",
+   "sent_at": "2025-12-21T09:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Katherine,\n\nI've forwarded the CDA to your legal team for e-signature. Please inform me if there are any issues with its delivery.\n\n> Yes, we have a need here.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0055-m04",
+   "thread_id": "th_0055",
+   "from": "katherine.embers@yellowstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-30T10:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Elmar,\n\nThe CDA has been approved by our legal team and is currently pending signature.\n\nBest,\nKatherine Embers\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0055-m05",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.embers@yellowstone.example",
+   "sent_at": "2026-01-02T11:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Katherine,\n\nAttached is the quote for the MICRO-TAG® reagent kits based on the compounds you mentioned.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0055-m06",
+   "thread_id": "th_0055",
+   "from": "katherine.embers@yellowstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-09T13:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe proposed timeline isn't workable for us; would starting in the second quarter be possible instead?\n\nThanks,\nKatherine"
+  },
+  {
+   "id": "th_0055-m07",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.embers@yellowstone.example",
+   "sent_at": "2026-01-12T15:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Katherine,\n\nI'll explore what flexibility we might have regarding the terms and will get back to you by tomorrow.\n\n> The timing does not work for us as written; could you start in the second quarter instead?.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0055-m08",
+   "thread_id": "th_0055",
+   "from": "katherine.embers@yellowstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T15:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Elmar,\n\nThis year, we're only able to commit to half of the compounds. Could the offer be adjusted accordingly?\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nThanks,\nKatherine\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

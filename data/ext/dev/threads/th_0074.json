@@ -1,0 +1,124 @@
+{
+ "thread_id": "th_0074",
+ "contact_email": "ravi.engel@prestwick-inst.example",
+ "subject": "MICRO-TAG® Reagents for inflammation biology",
+ "messages": [
+  {
+   "id": "th_0074-m01",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.engel@prestwick-inst.example",
+   "sent_at": "2026-10-12T15:08:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for inflammation biology",
+   "body": "Dear Dr. Engel,\n\nI hope this finds you well. I'm reaching out because Prestwick Institute for Molecular Medicine is doing interesting work in inflammation biology, and MICRO-TAG® Reagents may fit some of the transcription factors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk731c16a464c24e8fb715b84a2f4776b7a3a484eb8c1e8da1"
+  },
+  {
+   "id": "th_0074-m02",
+   "thread_id": "th_0074",
+   "from": "ravi.engel@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T12:11:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nKind regards,\nRavi Engel",
+   "graph_id": "AAMkb97116863bf3066bc36753e770b0b152f6918e0754db5fea"
+  },
+  {
+   "id": "th_0074-m03",
+   "thread_id": "th_0074",
+   "from": "ravi.engel@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T14:38:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest wishes,\nRavi",
+   "graph_id": "AAMk3c1b36edd61c47b1ba961ae690f1d1b9d9d81c616331a69d"
+  },
+  {
+   "id": "th_0074-m04",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.engel@prestwick-inst.example",
+   "sent_at": "2026-10-26T07:29:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Dear Dr. Engel,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk1a320bb14d538d406dd9ad583411e2895f750983150b20b4"
+  },
+  {
+   "id": "th_0074-m05",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.engel@prestwick-inst.example",
+   "sent_at": "2026-10-29T15:25:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ravi,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk5dce0d2205ac9570e06741296293af210d05439c459c549a",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0074-m06",
+   "thread_id": "th_0074",
+   "from": "ravi.engel@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T13:42:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nRavi",
+   "graph_id": "AAMkcf89e900b85cddff177e713eddb81bdacc0f14a90c2dc26a",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0074-m07",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.engel@prestwick-inst.example",
+   "sent_at": "2026-11-06T08:25:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ravi,\n\nThank you for the detailed discussion. Attached is our proposal for the transcription factors project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar\n\nOn 2026-11-02, Ravi Engel <ravi.engel@prestwick-inst.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best wishes,",
+   "graph_id": "AAMk119a282305811a5608ddcd65f5267067e5f7e25bae62e311",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0074-m08",
+   "thread_id": "th_0074",
+   "from": "ravi.engel@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T15:30:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Elmar,\n\nThank you for your time. After internal discussion we have decided to go with another provider for this project.\n\nRegards,\nRavi Engel\nSenior Scientist | Prestwick Institute for Molecular Medicine",
+   "graph_id": "AAMkb394ab7532a624b537fe5f32f3bddab1bae1554359b77b0a"
+  },
+  {
+   "id": "th_0074-m09",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.engel@prestwick-inst.example",
+   "sent_at": "2026-11-16T10:01:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ravi,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nBest,\nElmar",
+   "graph_id": "AAMk422bbfeb2ed1c691a7c0cfd9e6c82407faa29450618f38a9"
+  }
+ ]
+}

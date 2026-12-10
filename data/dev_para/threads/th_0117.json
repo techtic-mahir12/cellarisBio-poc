@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0117",
+ "contact_email": "tamsin.winterbourne@jadeport.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0117-m01",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.winterbourne@jadeport.example",
+   "sent_at": "2026-01-23T01:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Tamsin,\n\nI wanted to get in touch since your research on antibody-drug target validation seems well-suited for OTI.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0117-m02",
+   "thread_id": "th_0117",
+   "from": "tamsin.winterbourne@jadeport.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-25T02:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nPerfect timing. Our group is funded to make a platform decision by the summer; please send over the details.\n\n> I'm reaching out because your work on antibody-drug target validation looks like a good fit for OTI.\n\nBest,\nTamsin Winterbourne\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m03",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.winterbourne@jadeport.example",
+   "sent_at": "2026-02-03T08:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Tamsin -\n\nI appreciate the information. I'll provide you with an overview of how OTI addresses this, along with some references.\n\n> Good timing.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0117-m04",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.winterbourne@jadeport.example",
+   "sent_at": "2026-02-06T11:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Tamsin,\n\nAttached is our proposal for the antibody-drug target validation project. It outlines the scope as well as a quote.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m05",
+   "thread_id": "th_0117",
+   "from": "tamsin.winterbourne@jadeport.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-15T11:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nRegrettably, our budget has been redirected, and we must decline.\n\nBest,\nTamsin Winterbourne\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m06",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.winterbourne@jadeport.example",
+   "sent_at": "2026-02-16T16:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Tamsin,\n\nGot it, and I appreciate the heads-up. We hope you'll consider us for any future endeavors.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

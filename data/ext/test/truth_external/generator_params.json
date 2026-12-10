@@ -1,0 +1,98 @@
+{
+ "seed": 2,
+ "as_of": "2026-12-01T09:00:00Z",
+ "window_start": "2026-06-02T09:00:00Z",
+ "n_orgs": 108,
+ "n_base_people": 257,
+ "non_icp_weight": 0.083,
+ "p_ses_list": 0.87,
+ "p_apollo_primary": 0.574,
+ "p_t1_active_enrolment": 0.717,
+ "p_prior_sequence": 0.731,
+ "p_open_t1": 0.361,
+ "p_open_t2": 0.691,
+ "p_ses_open": 0.326,
+ "threads_per_stage_min": 8,
+ "n_threads": 120,
+ "silent_days_rule": 60,
+ "old_client_months_rule": 12,
+ "engagement_threshold_assumed": ">=3 genuine (non-automated) clicks across >=2 emails, or any substantive reply / webinar attendance / conference meeting / chatbot lead",
+ "bot_click_seconds_rule": 10,
+ "scanner_user_agents": [
+  "Mozilla/5.0 (compatible; Barracuda Sentinel URL Scanner)",
+  "Mimecast-URL-Protect/2.1",
+  "Proofpoint-URLDefense/1.0",
+  "Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1; Trident/5.0) SafeLinks"
+ ],
+ "scanner_ip_prefixes": [
+  "198.51.100.",
+  "203.0.113."
+ ],
+ "routing_assumptions": {
+  "tier1_sender": "Alexa if the contact's outbound platform is Apollo, Amanda if Instantly",
+  "tier2_sender": "Alexa (Apollo research-specific sequence)",
+  "tier3_sender": "Elmar (Outlook drafts only)",
+  "lose_and_silent_tier": 2,
+  "chatbot_lead_tier": 2,
+  "bucket_naming": "{deal_type}-T{tier}-{intro|research|supervised}",
+  "note": "Assumptions for client confirmation; S6 mostly proves the rules match the spec."
+ },
+ "counts": {
+  "organisations": 108,
+  "true_people": 299,
+  "raw_records": 845,
+  "events_by_platform": {
+   "apollo": 1624,
+   "instantly": 1071,
+   "ses": 1196,
+   "zoom": 109,
+   "outlook": 1132,
+   "chatbot": 107,
+   "conference": 45
+  },
+  "events_total": 5284,
+  "threads": 120,
+  "threads_by_stage": {
+   "Silent": 14,
+   "Negotiate": 13,
+   "Win": 13,
+   "Sign CDA": 13,
+   "Qualify": 16,
+   "Lose": 14,
+   "Proposal": 14,
+   "Leads": 12,
+   "Old clients": 11
+  },
+  "ambiguous_threads": 12,
+  "bot_events": 402,
+  "bot_events_by_rule": {
+   "B3": 116,
+   "B1": 120,
+   "B2": 120,
+   "B4": 46
+  },
+  "duplicate_groups": {
+   "alias_exact": 40,
+   "fuzzy": 15,
+   "job_change": 5,
+   "same_name_different_person": 5
+  },
+  "suppression_plants": 20,
+  "tier3_targeted": 10,
+  "overlap": 10,
+  "reply_mid_sequence": 10,
+  "webinar": {
+   "registrants": 60,
+   "attendees": 35,
+   "no_shows": 25,
+   "qa_askers": 8
+  },
+  "conference_images": 20,
+  "conference_images_matched": 8,
+  "chat_sessions": 24,
+  "chat_escalations": 6,
+  "kb_passages": 30,
+  "kb_questions": 60,
+  "kb_out_of_scope": 15
+ }
+}

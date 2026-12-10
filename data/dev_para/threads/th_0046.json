@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0046",
+ "contact_email": "anselm.ashby@alderbrook.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0046-m01",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.ashby@alderbrook.example",
+   "sent_at": "2023-11-08T21:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Anselm,\n\nI am contacting you because I believe that your research on discovering allosteric modulators aligns well with our OTI technology.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m02",
+   "thread_id": "th_0046",
+   "from": "anselm.ashby@alderbrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-15T01:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nSounds intriguing. Could you elaborate on how the OTI technology could integrate with a project like ours?\n\nAnselm Ashby\nPostdoctoral Fellow, Alderbrook Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m03",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.ashby@alderbrook.example",
+   "sent_at": "2023-11-16T07:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Anselm,\n\nI've attached the proposal along with the timelines and pricing for you to look over.\n\n> Interesting.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m04",
+   "thread_id": "th_0046",
+   "from": "anselm.ashby@alderbrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-17T08:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar -\n\nThe budget limitations set by our funding agency mean each item can't exceed a certain cost. Is there any flexibility on your end?\n\n> Attached is the proposal with timelines and pricing for your review.\n\nAnselm Ashby\nPostdoctoral Fellow, Alderbrook Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m05",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.ashby@alderbrook.example",
+   "sent_at": "2023-11-26T14:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Anselm,\n\nWe could provide a 10% discount for larger orders and initiate the project starting in April. How does that sound?\n\n> Our funding body caps spend per item well below this.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m06",
+   "thread_id": "th_0046",
+   "from": "anselm.ashby@alderbrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-30T15:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nI have great news: we've received approval and will move forward. The purchase order PO PO-69876 will be sent to you later today.\n\n> I can offer a 10% volume discount and a start date in April.\n\nAnselm Ashby\nPostdoctoral Fellow, Alderbrook Research Centre"
+  },
+  {
+   "id": "th_0046-m07",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.ashby@alderbrook.example",
+   "sent_at": "2023-12-02T17:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Anselm,\n\nAppreciate it. We will soon confirm the project start date and provide onboarding information.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

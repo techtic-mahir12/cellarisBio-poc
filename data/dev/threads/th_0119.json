@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0119",
+ "contact_email": "hana.galloway@ashmoor.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0119-m01",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.galloway@ashmoor.example",
+   "sent_at": "2025-10-29T01:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Hana,\n\nYour recent publication on GPCR signalling in neurons caught my eye; the OTI platform may help your team at Ashmoor Contract Sciences.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m02",
+   "thread_id": "th_0119",
+   "from": "hana.galloway@ashmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-30T07:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nWe are evaluating options for the GPCR signalling in neurons work and would like to understand the OTI platform.\n\nThanks,\nHana\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m03",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.galloway@ashmoor.example",
+   "sent_at": "2025-11-08T08:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hana,\n\nI have put the full project plan and costs in the attached document.\n\n> We are evaluating options for the GPCR signalling in neurons work and would like to understand the OTI platform.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0119-m04",
+   "thread_id": "th_0119",
+   "from": "hana.galloway@ashmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-12T09:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nHana Galloway\nPostdoctoral Fellow, Ashmoor Contract Sciences"
+  },
+  {
+   "id": "th_0119-m05",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.galloway@ashmoor.example",
+   "sent_at": "2025-11-19T10:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Hana,\n\nWe can split the work into two phases to fit your budget.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m06",
+   "thread_id": "th_0119",
+   "from": "hana.galloway@ashmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-25T13:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are happy to accept the proposal. Our purchase order PO-26330 is attached.\n\n> We can split the work into two phases to fit your budget.\n\nThanks,\nHana\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m07",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.galloway@ashmoor.example",
+   "sent_at": "2025-11-26T18:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Hana,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\n> We are happy to accept the proposal.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

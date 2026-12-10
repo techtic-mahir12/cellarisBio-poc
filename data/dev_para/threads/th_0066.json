@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0066",
+ "contact_email": "viktor.garrity@jaspermoor.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0066-m01",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.garrity@jaspermoor.example",
+   "sent_at": "2025-12-18T16:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Viktor,\n\nI wanted to get in touch because your efforts in discovering allosteric modulators seem well-suited for MICRO-TAG® Reagents.\n\nBest,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0066-m02",
+   "thread_id": "th_0066",
+   "from": "viktor.garrity@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-26T21:56:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYour message came at the right time. We are working on an allosteric modulator discovery project and have allocated some budget for new tools.\n\nBest,\nViktor"
+  },
+  {
+   "id": "th_0066-m03",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.garrity@jaspermoor.example",
+   "sent_at": "2026-01-04T22:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Viktor,\n\nThat's excellent to hear. I'll draft a brief proposal outlining how we can assist with your project.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThis is timely. We have a project on allosteric modulator discovery and some budget set aside for new tools.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m04",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.garrity@jaspermoor.example",
+   "sent_at": "2026-01-08T03:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Viktor,\n\nI've dispatched the necessary documents to enable us to discuss the project freely.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m05",
+   "thread_id": "th_0066",
+   "from": "viktor.garrity@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-10T03:56:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe've signed and sent back the agreement. Eager to move forward.\n\nBest,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m06",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.garrity@jaspermoor.example",
+   "sent_at": "2026-01-11T07:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Viktor,\n\nAttached to this email is our detailed proposal for your work on discovering allosteric modulators, which includes both scope and pricing information.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m07",
+   "thread_id": "th_0066",
+   "from": "viktor.garrity@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T12:56:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nWe're not sure yet; our decision depends on the results of a pending grant application.\n\nThank you,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

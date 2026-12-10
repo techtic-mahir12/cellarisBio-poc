@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0047",
+ "contact_email": "warren.quantrill@dovedale.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0047-m01",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.quantrill@dovedale.example",
+   "sent_at": "2025-12-16T06:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Warren,\n\nWe collaborate with screening teams working on kinase selectivity panels. Would it be helpful to have a brief discussion about your OTI technology?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m02",
+   "thread_id": "th_0047",
+   "from": "warren.quantrill@dovedale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-22T07:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nI appreciate you reaching out. We're gearing up for a screen next quarter and are seeking a better readout, so I'd love to learn more about your OTI technology.\n\n> We help screening groups working on kinase selectivity panels.\n\nBest regards,\nWarren\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m03",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.quantrill@dovedale.example",
+   "sent_at": "2025-12-31T07:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Warren,\n\nThank you for the information. I'll provide a summary on how your OTI technology addresses this and include some references.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m04",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.quantrill@dovedale.example",
+   "sent_at": "2026-01-06T09:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Warren,\n\nAttached is our CDA that needs your signature. Once we have it signed from both ends, we can go into more detail about the target.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m05",
+   "thread_id": "th_0047",
+   "from": "warren.quantrill@dovedale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T10:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI've signed the CDA and attached it here; please counter-sign when possible.\n\nSincerely,\nWarren Quantrill\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m06",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.quantrill@dovedale.example",
+   "sent_at": "2026-01-19T10:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hey Warren,\n\nAttached is our proposal regarding the kinase selectivity panels project, which includes the scope and a quote.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m07",
+   "thread_id": "th_0047",
+   "from": "warren.quantrill@dovedale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T14:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI have received the document. We plan to go over it this week.\n\nThanks,\nWarren"
+  }
+ ]
+}

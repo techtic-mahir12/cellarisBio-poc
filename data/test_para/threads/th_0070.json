@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0070",
+ "contact_email": "gideon.jarvinen@vinecroft.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0070-m01",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.jarvinen@vinecroft.example",
+   "sent_at": "2026-01-18T19:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Gideon,\n\nI handle outreach at CellarisBio and I believe OTI might be suitable for Vinecroft Research Centre.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0070-m02",
+   "thread_id": "th_0070",
+   "from": "gideon.jarvinen@vinecroft.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T00:17:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nSounds interesting. Could you clarify how OTI would be applicable to our type of project?\n\nBest,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0070-m03",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.jarvinen@vinecroft.example",
+   "sent_at": "2026-01-30T05:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Gideon,\n\nCertainly, OTI enables direct activity readouts. I can send you a brief presentation.\n\n> Interesting.\n\nRegards,\nElmar"
+  },
+  {
+   "id": "th_0070-m04",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.jarvinen@vinecroft.example",
+   "sent_at": "2026-02-02T11:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Gideon,\n\nAttached is the OTI quote, including the compounds you mentioned.\n\nRegards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0070-m05",
+   "thread_id": "th_0070",
+   "from": "gideon.jarvinen@vinecroft.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T14:17:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe've decided not to proceed; our project has been cancelled.\n\nGideon Jarvinen\nVP Research, Vinecroft Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0070-m06",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.jarvinen@vinecroft.example",
+   "sent_at": "2026-02-10T19:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Gideon,\n\nI understand, and I appreciate the notice. Feel free to consider us for any upcoming projects.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

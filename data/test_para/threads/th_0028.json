@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0028",
+ "contact_email": "katherine.ellingham@velvetleaf.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0028-m01",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.ellingham@velvetleaf.example",
+   "sent_at": "2026-01-04T17:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Katherine,\n\nI came across your recent publication about nuclear receptor pharmacology, and it sparked my interest. I'm convinced that MICRO-TAG® Reagents could be beneficial for your team at Velvetleaf Research Services.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m02",
+   "thread_id": "th_0028",
+   "from": "katherine.ellingham@velvetleaf.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T21:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe're considering a few options for our program's next stage and would like to learn about your approach.\n\nThank you,\nKatherine\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m03",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.ellingham@velvetleaf.example",
+   "sent_at": "2026-01-15T22:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Katherine,\n\nI've sent over the documentation required for us to discuss the project freely.\n\nBest wishes,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m04",
+   "thread_id": "th_0028",
+   "from": "katherine.ellingham@velvetleaf.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-17T03:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe've completed and sent back the signed agreement. We're eager to move forward.\n\nThank you,\nKatherine\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m05",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.ellingham@velvetleaf.example",
+   "sent_at": "2026-01-21T06:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Katherine,\n\nI've included the complete project plan and pricing details in the attached file.\n\nSincerely,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m06",
+   "thread_id": "th_0028",
+   "from": "katherine.ellingham@velvetleaf.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T11:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur funding body places a lower cap on spending per item. Can you adjust?\n\n> I have put the full project plan and costs in the attached document.\n\nThank you,\nKatherine"
+  },
+  {
+   "id": "th_0028-m07",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.ellingham@velvetleaf.example",
+   "sent_at": "2026-02-01T12:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Katherine,\n\nI can provide a 10% discount for volume purchases and initiate the project in April. Would that be acceptable?\n\n> Our funding body caps spend per item well below this.\n\nWarm regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m08",
+   "thread_id": "th_0028",
+   "from": "katherine.ellingham@velvetleaf.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T15:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur funding body places a lower cap on spending per item. Can you adjust?\n\n> I can offer a 10% volume discount and a start date in April.\n\nBest regards,\nKatherine Ellingham\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0069",
+ "contact_email": "nadia.radcliffe@pollenby.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0069-m01",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.radcliffe@pollenby.example",
+   "sent_at": "2026-02-09T03:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Nadia,\n\nI am contacting you as I believe your research on kinase selectivity panels aligns well with our MICRO-TAG® service offering.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0069-m02",
+   "thread_id": "th_0069",
+   "from": "nadia.radcliffe@pollenby.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-11T08:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are currently in the process of reviewing different options for our kinase selectivity panels project and would like more information on your MICRO-TAG® service offering.\n\nBest,\nNadia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0069-m03",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.radcliffe@pollenby.example",
+   "sent_at": "2026-02-13T11:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Nadia,\n\nThank you for sharing this information. I'll provide you with a summary of how our MICRO-TAG® service offering can address your needs, as well as some references.\n\n> We are evaluating options for the kinase selectivity panels work and would like to understand your MICRO-TAG® service offering.\n\nThanks again,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

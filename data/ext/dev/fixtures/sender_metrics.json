@@ -1,0 +1,113 @@
+{
+ "note": "Mock 30-day sending metrics per domain (external dataset)",
+ "domains": [
+  {
+   "domain": "cellarisbio.example",
+   "sender": "elmar",
+   "email": "elmar@cellarisbio.example",
+   "channel": "outlook",
+   "daily_cap": 40,
+   "sent_30d": 1860,
+   "bounce_rate": 0.0059,
+   "complaint_rate": 0.0,
+   "dns": {
+    "spf": "v=spf1 include:_spf.mailprovider.example ~all",
+    "dkim": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhc1fe146b2ab02d99985ee2ccc60ca433",
+    "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@cellarisbio.example",
+    "mx": [
+     "10 mx1.cellarisbio.example"
+    ]
+   }
+  },
+  {
+   "domain": "cellaris-bio.example",
+   "sender": "alexa",
+   "email": "alexa@cellaris-bio.example",
+   "channel": "apollo",
+   "daily_cap": 60,
+   "sent_30d": 1837,
+   "bounce_rate": 0.0087,
+   "complaint_rate": 0.0,
+   "dns": {
+    "spf": "v=spf1 include:_spf.mailprovider.example ~all",
+    "dkim": "v=DKIM1; k=rsa; p=MIIBIjANBgkqh29a554c87288c7515c12c76bbd7f192f",
+    "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@cellaris-bio.example",
+    "mx": [
+     "10 mx1.cellaris-bio.example"
+    ]
+   }
+  },
+  {
+   "domain": "getcellaris.example",
+   "sender": "alexa",
+   "email": "alexa@getcellaris.example",
+   "channel": "apollo",
+   "daily_cap": 60,
+   "sent_30d": 1999,
+   "bounce_rate": 0.011,
+   "complaint_rate": 0.0,
+   "dns": {
+    "spf": "v=spf1 include:_spf.mailprovider.example ~all",
+    "dkim": "v=DKIM1; k=rsa; p=MIIBIjANBgkqha6572dbba0e7047ed6c83c8e7cb1519a",
+    "dmarc": null,
+    "mx": [
+     "10 mx1.getcellaris.example"
+    ]
+   }
+  },
+  {
+   "domain": "cellarisbio-labs.example",
+   "sender": "amanda",
+   "email": "amanda@cellarisbio-labs.example",
+   "channel": "instantly",
+   "daily_cap": 50,
+   "sent_30d": 1013,
+   "bounce_rate": 0.0059,
+   "complaint_rate": 0.0,
+   "dns": {
+    "spf": "v=spf1 include:_spf.mailprovider.example ~all",
+    "dkim": "v=DKIM1; k=rsa; p=MIIBIjANBgkqh52247a5718a6fc3ed3826d69ff391a8d",
+    "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@cellarisbio-labs.example",
+    "mx": [
+     "10 mx1.cellarisbio-labs.example"
+    ]
+   }
+  },
+  {
+   "domain": "trycellaris.example",
+   "sender": "amanda",
+   "email": "amanda@trycellaris.example",
+   "channel": "instantly",
+   "daily_cap": 50,
+   "sent_30d": 1371,
+   "bounce_rate": 0.0656,
+   "complaint_rate": 0.0044,
+   "dns": {
+    "spf": "v=spf1 include:_spf.mailprovider.example ~all",
+    "dkim": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhde54a78223e49b09717bc94f6e1a7bd9",
+    "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@trycellaris.example",
+    "mx": [
+     "10 mx1.trycellaris.example"
+    ]
+   }
+  },
+  {
+   "domain": "news.cellarisbio.example",
+   "sender": "newsletter",
+   "email": "news@news.cellarisbio.example",
+   "channel": "ses",
+   "daily_cap": 5000,
+   "sent_30d": 600,
+   "bounce_rate": 0.015,
+   "complaint_rate": 0.0,
+   "dns": {
+    "spf": "v=spf1 include:_spf.mailprovider.example ~all",
+    "dkim": "v=DKIM1; k=rsa; p=MIIBIjANBgkqh3a968ce00e4a85a36408c1ff5c0c6638",
+    "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@news.cellarisbio.example",
+    "mx": [
+     "10 mx1.news.cellarisbio.example"
+    ]
+   }
+  }
+ ]
+}

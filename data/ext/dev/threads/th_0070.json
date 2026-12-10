@@ -1,0 +1,163 @@
+{
+ "thread_id": "th_0070",
+ "contact_email": "lukasa@whitmore-ri.example",
+ "subject": "Gpcrs project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0070-m01",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukasa@whitmore-ri.example",
+   "sent_at": "2026-10-12T07:04:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - MICRO-TAG® Services",
+   "body": "Hi Lukas,\n\nI'm Elmar from CellarisBio. Your recent work on stem cell differentiation caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMke9d796c560329d5dd65dd9b26ce62a6b1ea21f9a13bdb79d"
+  },
+  {
+   "id": "th_0070-m02",
+   "thread_id": "th_0070",
+   "from": "lukasa@whitmore-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T15:48:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nKind regards,\nLukas Adeyemi",
+   "graph_id": "AAMk79c4a9a589d522301ea8472f48132a8fd31a4eabe0ab8f68"
+  },
+  {
+   "id": "th_0070-m03",
+   "thread_id": "th_0070",
+   "from": "lukasa@whitmore-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T15:18:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nThanks,\nLukas\n\nLukas Adeyemi\nPrincipal Investigator\nWhitmore Institute for Molecular Medicine\n\nOn 2026-10-12, Lukas Adeyemi <lukasa@whitmore-ri.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?",
+   "graph_id": "AAMkf1936ef1268d871f632ed922eb0b7aac379b305f4be5affe"
+  },
+  {
+   "id": "th_0070-m04",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukasa@whitmore-ri.example",
+   "sent_at": "2026-10-19T07:19:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Dear Dr. Adeyemi,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-14, Lukas Adeyemi <lukasa@whitmore-ri.example> wrote:\n> One more question - do you have experience with GPCRs in primary cells?\n> \n> Thanks,",
+   "graph_id": "AAMk95d5dab4a403da0fe86606af7188c04bfd4d069be805a45a"
+  },
+  {
+   "id": "th_0070-m05",
+   "thread_id": "th_0070",
+   "from": "lukasa@whitmore-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T08:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nRegards,\nLukas Adeyemi\nPrincipal Investigator | Whitmore Institute for Molecular Medicine\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Adeyemi,\n> \n> Yes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk8a9c980eb785daac5c888b94fab3286e6cecec070dfde9fa"
+  },
+  {
+   "id": "th_0070-m06",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukasa@whitmore-ri.example",
+   "sent_at": "2026-10-27T08:51:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Dear Dr. Adeyemi,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar",
+   "graph_id": "AAMke6e10071573649bbb7fb6569741b9342d7820062e29d6795",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0070-m07",
+   "thread_id": "th_0070",
+   "from": "lukasa@whitmore-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T16:21:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nThanks,\nLukas\n\nLukas Adeyemi\nPrincipal Investigator\nWhitmore Institute for Molecular Medicine",
+   "graph_id": "AAMkb23e9fbbe49fd53fd386b98f590e8c5ef4842df499bc208a"
+  },
+  {
+   "id": "th_0070-m08",
+   "thread_id": "th_0070",
+   "from": "lukasa@whitmore-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T14:50:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nRegards,\nLukas Adeyemi\nPrincipal Investigator | Whitmore Institute for Molecular Medicine\n\nOn 2026-11-03, Lukas Adeyemi <lukasa@whitmore-ri.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Thanks,",
+   "graph_id": "AAMkc8d5c0ad2aeaf7e65d338f26fcf48bcd08d857c582cb956c",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0070-m09",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukasa@whitmore-ri.example",
+   "sent_at": "2026-11-13T10:43:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Dear Dr. Adeyemi,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar\n\nOn 2026-11-09, Lukas Adeyemi <lukasa@whitmore-ri.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Regards,",
+   "graph_id": "AAMkdd295d30b216082a046067deeac39f03b8ddadf3fcecf36a",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0070-m10",
+   "thread_id": "th_0070",
+   "from": "lukasa@whitmore-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T09:58:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nLukas",
+   "graph_id": "AAMke7e9d532018e4eca722a1e91336dd6da211ee381a3096746"
+  },
+  {
+   "id": "th_0070-m11",
+   "thread_id": "th_0070",
+   "from": "lukasa@whitmore-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-19T16:55:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nBest,\nLukas\n\nOn 2026-11-16, Lukas Adeyemi <lukasa@whitmore-ri.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMk46d99be042cc7c9401d2aadbc66d525b0100b1cdcde5140a"
+  },
+  {
+   "id": "th_0070-m12",
+   "thread_id": "th_0070",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukasa@whitmore-ri.example",
+   "sent_at": "2026-11-24T14:20:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Hi Lukas,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest,\nElmar\n\nOn 2026-11-19, Lukas Adeyemi <lukasa@whitmore-ri.example> wrote:\n> Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n> \n> Best,",
+   "graph_id": "AAMk4f6d765c0144e1a55def086fd7a793850d04d4c5e8a2db67",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "thread_id": "th_0055",
+ "contact_email": "theodore.weber@kingsfold-ri.example",
+ "subject": "CellarisBio x University of Kingsfold",
+ "messages": [
+  {
+   "id": "th_0055-m01",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodore.weber@kingsfold-ri.example",
+   "sent_at": "2026-09-24T10:53:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x University of Kingsfold",
+   "body": "Dear Dr. Weber,\n\nI came across your group's work on cell therapy at University of Kingsfold and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk9c4f43a81b047b483fde17c331fadd37965a5d66204db679"
+  },
+  {
+   "id": "th_0055-m02",
+   "thread_id": "th_0055",
+   "from": "theodore.weber@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-01T12:42:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nThanks,\nTheodore\n\nTheodore Weber\nStaff Scientist\nUniversity of Kingsfold\n\nOn 2026-09-24, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Weber,\n> \n> I came across your group's work on cell therapy at University of Kingsfold and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk8d86d849df47a9c75a296c4531f165a1824a7c353c708a55"
+  },
+  {
+   "id": "th_0055-m03",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodore.weber@kingsfold-ri.example",
+   "sent_at": "2026-10-09T09:59:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Thanks Theodore. Would Monday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-01, Theodore Weber <theodore.weber@kingsfold-ri.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk435028c59150f83a29a248f878a7974984de082837c9d66a"
+  },
+  {
+   "id": "th_0055-m04",
+   "thread_id": "th_0055",
+   "from": "theodore.weber@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T09:48:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nBest wishes,\nTheodore\n\nOn 2026-10-09, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Theodore. Would Monday morning work for a 30-minute call?\n> \n> Kind regards,",
+   "graph_id": "AAMk7993501342b51290a8d393a92f927e4bbb7de6ba120c6dd7"
+  },
+  {
+   "id": "th_0055-m05",
+   "thread_id": "th_0055",
+   "from": "theodore.weber@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T08:59:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nTheodore Weber\nStaff Scientist | University of Kingsfold",
+   "graph_id": "AAMkb7c0b4e2ca93799124f9388f1bbf458f89120396ec6832f4"
+  },
+  {
+   "id": "th_0055-m06",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodore.weber@kingsfold-ri.example",
+   "sent_at": "2026-10-25T16:15:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Hi Theodore,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-20, Theodore Weber <theodore.weber@kingsfold-ri.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Regards,",
+   "graph_id": "AAMk9c10e345311d0476904b7081e721b425e4e2109864e62ac5"
+  },
+  {
+   "id": "th_0055-m07",
+   "thread_id": "th_0055",
+   "from": "theodore.weber@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T08:11:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest wishes,\nTheodore",
+   "graph_id": "AAMkf3fcbf945df66d195f27c8f73b5d6b06b4256485a642306e"
+  },
+  {
+   "id": "th_0055-m08",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodore.weber@kingsfold-ri.example",
+   "sent_at": "2026-10-26T15:08:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Hi Theodore,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk847d37161c1c01dd8200e06be89466a01eea9c7af30ef019",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0055-m09",
+   "thread_id": "th_0055",
+   "from": "theodore.weber@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T15:39:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest wishes,\nTheodore",
+   "graph_id": "AAMk13ef85ea92bb375ce7171a8712bdcfb6fd8cfd8f5c2c7171"
+  },
+  {
+   "id": "th_0055-m10",
+   "thread_id": "th_0055",
+   "from": "theodore.weber@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T07:47:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nTheodore",
+   "graph_id": "AAMk5e342db1bb1cda741b8c335909c9c375b5674d9ba075a366",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0055-m11",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodore.weber@kingsfold-ri.example",
+   "sent_at": "2026-11-04T13:55:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Dear Dr. Weber,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar",
+   "graph_id": "AAMkae63f5b44039c50a7b2296e9610346f778704ccbb7c5cc41",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0055-m12",
+   "thread_id": "th_0055",
+   "from": "theodore.weber@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T07:37:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Kingsfold",
+   "body": "Thanks for the proposal. Honestly I'm not sure the budget will be approved this year - I'll let you know.\n\nRegards,\nTheodore Weber\nStaff Scientist | University of Kingsfold",
+   "graph_id": "AAMk583d070621323bcdeefed3a3e34f4708cf84bdaeb4d0cd8a"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "thread_id": "th_0038",
+ "contact_email": "marek.rossi@westbrook-tx.example",
+ "subject": "CellarisBio x Westbrook Genomics",
+ "messages": [
+  {
+   "id": "th_0038-m01",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.rossi@westbrook-tx.example",
+   "sent_at": "2026-09-07T08:06:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Westbrook Genomics",
+   "body": "Dear Marek Rossi,\n\nI hope this finds you well. I'm reaching out because Westbrook Genomics is doing interesting work in neurodegeneration, and OTI may fit some of the cytokine receptors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka1510da97b42615bd8656c557e49a5a976591440d1be4d65"
+  },
+  {
+   "id": "th_0038-m02",
+   "thread_id": "th_0038",
+   "from": "marek.rossi@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-10T10:15:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nKind regards,\nMarek Rossi",
+   "graph_id": "AAMkb528ba194f1ed2001006b6e11796566b643a5ef0f20eabbd"
+  },
+  {
+   "id": "th_0038-m03",
+   "thread_id": "th_0038",
+   "from": "marek.rossi@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T15:02:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "One more question - do you have experience with cytokine receptors in primary cells?\n\nBest wishes,\nMarek",
+   "graph_id": "AAMk433ea52c0e049891ff140fd173c09007c8b06d6e14813c31"
+  },
+  {
+   "id": "th_0038-m04",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.rossi@westbrook-tx.example",
+   "sent_at": "2026-09-16T08:39:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Hi Marek,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkf43f8513e25ae5fb89f590573c2393875b3e3a2ed23ef8ce"
+  },
+  {
+   "id": "th_0038-m05",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.rossi@westbrook-tx.example",
+   "sent_at": "2026-09-22T14:32:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Hi Marek,\n\nGreat - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkc3ca025fd02ca100e5e9d26dafdc035c486f4a35f09138f5"
+  },
+  {
+   "id": "th_0038-m06",
+   "thread_id": "th_0038",
+   "from": "marek.rossi@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T12:01:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nRegards,\nMarek Rossi\nPostdoctoral Fellow | Westbrook Genomics\n\nOn 2026-09-22, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> Great - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk8b9a8563583614e375dd51a0a54b71d5a67f98f7527e4c50"
+  },
+  {
+   "id": "th_0038-m07",
+   "thread_id": "th_0038",
+   "from": "marek.rossi@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-01T08:08:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest,\nMarek",
+   "graph_id": "AAMk3111fe0f898cf329cd6742963b847bb53369721ac6b2eea9"
+  },
+  {
+   "id": "th_0038-m08",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.rossi@westbrook-tx.example",
+   "sent_at": "2026-10-06T16:01:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Hi Marek,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-10-01, Marek Rossi <marek.rossi@westbrook-tx.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Best,",
+   "graph_id": "AAMk02450076d953c06265a6a78bca1e63e4cc6aa7fec0ebfa1e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0038-m09",
+   "thread_id": "th_0038",
+   "from": "marek.rossi@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T12:34:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nBest,\nMarek\n\nOn 2026-10-06, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMkff91e7295e6859c06f09882c116f6ca9f885ccf77de2c106"
+  },
+  {
+   "id": "th_0038-m10",
+   "thread_id": "th_0038",
+   "from": "marek.rossi@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T13:47:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nMarek Rossi",
+   "graph_id": "AAMk631f615a1866d258140165a45c00a062fe2580d965a39963",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0038-m11",
+   "thread_id": "th_0038",
+   "from": "marek.rossi@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T08:44:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Hi Elmar,\n\nThank you for your time. After internal discussion we have decided to go with another provider for this project.\n\nKind regards,\nMarek Rossi\n\nOn 2026-10-21, Marek Rossi <marek.rossi@westbrook-tx.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Kind regards,",
+   "graph_id": "AAMk6676facf3b2e8f10af0741c3719b3388474f1de00ad9f1ea"
+  },
+  {
+   "id": "th_0038-m12",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.rossi@westbrook-tx.example",
+   "sent_at": "2026-11-02T11:15:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Westbrook Genomics",
+   "body": "Hi Marek,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nBest,\nElmar\n\nOn 2026-10-28, Marek Rossi <marek.rossi@westbrook-tx.example> wrote:\n> Hi Elmar,\n> \n> Thank you for your time. After internal discussion we have decided to go with another provider for this project.",
+   "graph_id": "AAMk058b724ac9abf46d6325002e25b55d2e30fbc4b47ca639e6"
+  }
+ ]
+}

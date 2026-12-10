@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0051",
+ "contact_email": "vera.isaksen@greenholme.example",
+ "subject": "Membrane screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0051-m01",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@greenholme.example",
+   "sent_at": "2025-10-29T02:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Vera,\n\nI'm reaching out because your work on membrane transporter assays looks like a good fit for your contract service.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m02",
+   "thread_id": "th_0051",
+   "from": "vera.isaksen@greenholme.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-04T03:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Elmar -\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\nThanks,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m03",
+   "thread_id": "th_0051",
+   "from": "vera.isaksen@greenholme.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-05T04:21:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Elmar -\n\nAutomatic reply: I am out of the office until next week with limited access to email.\n\nRegards,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m04",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@greenholme.example",
+   "sent_at": "2025-11-10T05:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Vera -\n\nI have attached a quote for your contract service covering the compounds you described.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m05",
+   "thread_id": "th_0051",
+   "from": "vera.isaksen@greenholme.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-19T07:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Dear Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\n> I have attached a quote for your contract service covering the compounds you described.\n\nThanks,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m06",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@greenholme.example",
+   "sent_at": "2025-11-21T13:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Dear Vera,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0051-m07",
+   "thread_id": "th_0051",
+   "from": "vera.isaksen@greenholme.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-22T17:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGood news: approval came through and we are proceeding. PO PO-93169 follows today.\n\nBest,\nVera Isaksen"
+  },
+  {
+   "id": "th_0051-m08",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.isaksen@greenholme.example",
+   "sent_at": "2025-11-24T18:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Vera -\n\nWonderful news; I will set up the project team and share a schedule.\n\nThanks,\nElmar"
+  }
+ ]
+}

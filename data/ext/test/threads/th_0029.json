@@ -1,0 +1,187 @@
+{
+ "thread_id": "th_0029",
+ "contact_email": "ccosta@foxglove-ri.example",
+ "subject": "CellarisBio x Foxglove Institute of Biochemistry",
+ "messages": [
+  {
+   "id": "th_0029-m01",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "ccosta@foxglove-ri.example",
+   "sent_at": "2026-07-30T16:38:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Hi Chloe,\n\nI'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the transcription factors angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk9bf0f29dceeed516beb1f4adddf88f46cb98ca231596c274"
+  },
+  {
+   "id": "th_0029-m02",
+   "thread_id": "th_0029",
+   "from": "ccosta@foxglove-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-02T23:23:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nChloe Costa",
+   "graph_id": "AAMke6cf633daa3858354e99866e9010346c85f2374a3c4f0b86"
+  },
+  {
+   "id": "th_0029-m03",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "ccosta@foxglove-ri.example",
+   "sent_at": "2026-08-03T08:19:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Thanks Chloe. Would Wednesday morning work for a 30-minute call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk8efdecfd788c3979adce497dc53680bb64dda82a749962b6"
+  },
+  {
+   "id": "th_0029-m04",
+   "thread_id": "th_0029",
+   "from": "ccosta@foxglove-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-10T15:36:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nBest,\nChloe",
+   "graph_id": "AAMkba853dc08c4f851fd9e55aa350d967ceccd875db414906f4"
+  },
+  {
+   "id": "th_0029-m05",
+   "thread_id": "th_0029",
+   "from": "ccosta@foxglove-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-17T11:19:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nThanks,\nChloe\n\nChloe Costa\nProfessor\nFoxglove Institute of Biochemistry",
+   "graph_id": "AAMkcc515d00df3951e5187c75d3b7bd10022dd59d764e326606"
+  },
+  {
+   "id": "th_0029-m06",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "ccosta@foxglove-ri.example",
+   "sent_at": "2026-08-19T07:51:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Dear Dr. Costa,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar\n\nOn 2026-08-17, Chloe Costa <ccosta@foxglove-ri.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Thanks,",
+   "graph_id": "AAMk27ea6b62a2431d460e7afd55a1e514436c57b384a6b7cc65"
+  },
+  {
+   "id": "th_0029-m07",
+   "thread_id": "th_0029",
+   "from": "ccosta@foxglove-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-20T15:56:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nRegards,\nChloe Costa\nProfessor | Foxglove Institute of Biochemistry\n\nOn 2026-08-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Costa,\n> \n> Yes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkb82be34298a0512d24d1949a87b6201023fec99a9de01054"
+  },
+  {
+   "id": "th_0029-m08",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "ccosta@foxglove-ri.example",
+   "sent_at": "2026-08-27T07:35:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Dear Dr. Costa,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-08-20, Chloe Costa <ccosta@foxglove-ri.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Regards,",
+   "graph_id": "AAMkceffc49b27a34bc0e200fa369c2de3e6b86356423313179f",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0029-m09",
+   "thread_id": "th_0029",
+   "from": "ccosta@foxglove-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-01T13:14:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nChloe Costa\n\nOn 2026-08-27, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Costa,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk32e29738dee247fb797c3cfcdf205f457c3f59706fa3eefb"
+  },
+  {
+   "id": "th_0029-m10",
+   "thread_id": "th_0029",
+   "from": "ccosta@foxglove-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-03T13:59:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nChloe\n\nOn 2026-09-01, Chloe Costa <ccosta@foxglove-ri.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Kind regards,",
+   "graph_id": "AAMk13e3e21229e76b548948958d16f4247dededb997e4f75f73",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0029-m11",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "ccosta@foxglove-ri.example",
+   "sent_at": "2026-09-11T14:47:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Dear Dr. Costa,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-09-03, Chloe Costa <ccosta@foxglove-ri.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best,",
+   "graph_id": "AAMk7c324aed54c19e338b2390edb9e6e9bff9c599e0b17a5ac0",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0029-m12",
+   "thread_id": "th_0029",
+   "from": "ccosta@foxglove-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-18T11:17:44",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nRegards,\nChloe Costa\nProfessor | Foxglove Institute of Biochemistry",
+   "graph_id": "AAMk07b12c36608dd89c339b111a49d2076da3791727bdc2ee0b"
+  },
+  {
+   "id": "th_0029-m13",
+   "thread_id": "th_0029",
+   "from": "ccosta@foxglove-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-24T13:29:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n\nRegards,\nChloe Costa\nProfessor | Foxglove Institute of Biochemistry",
+   "graph_id": "AAMk225629f217883cdc99bf345ba65c562ad79f42ed8eaff2b7",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0029-m14",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "ccosta@foxglove-ri.example",
+   "sent_at": "2026-09-26T02:20:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Foxglove Institute of Biochemistry",
+   "body": "Dear Dr. Costa,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-09-24, Chloe Costa <ccosta@foxglove-ri.example> wrote:\n> We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n> \n> Regards,",
+   "graph_id": "AAMke2b47aaf2872df93d28c4694d6f068d597f2e12f3d65ecc1"
+  }
+ ]
+}

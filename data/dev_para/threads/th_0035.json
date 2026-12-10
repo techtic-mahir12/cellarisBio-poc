@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0035",
+ "contact_email": "jonathan.embers@zinnia.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0035-m01",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.embers@zinnia.example",
+   "sent_at": "2025-10-31T00:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Jonathan,\n\nJust a brief introduction: CellarisBio specializes in creating tools to support research teams like those at the Zinnia Institute of Molecular Science.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0035-m02",
+   "thread_id": "th_0035",
+   "from": "jonathan.embers@zinnia.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-03T06:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nInteresting. Could you explain how MICRO-TAG® Reagents would fit a project like ours?\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Zinnia Institute of Molecular Science.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nQuick introduction: CellarisBio builds tools for teams like yours at Zinnia Institute of Molecular Science.\n\nThanks,\nJonathan"
+  },
+  {
+   "id": "th_0035-m03",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.embers@zinnia.example",
+   "sent_at": "2025-11-12T09:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Jonathan,\n\nI'd be glad to explain: MICRO-TAG® Reagents allow direct activity readouts. I can send over a brief presentation.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0035-m04",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.embers@zinnia.example",
+   "sent_at": "2025-11-15T09:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nI have attached the proposal, which includes both the timelines and the pricing details for your consideration.\n\n> Happy to explain: MICRO-TAG® Reagents lets you read out activity directly.\n\nSincerely,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0035-m05",
+   "thread_id": "th_0035",
+   "from": "jonathan.embers@zinnia.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-19T14:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nRegrettably, our budget has been reallocated and we must decline.\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0035-m06",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.embers@zinnia.example",
+   "sent_at": "2025-11-21T18:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Jonathan,\n\nI appreciate you informing me; I'll keep in contact if situations alter.\n\n> Unfortunately the budget was reallocated and we have to decline.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

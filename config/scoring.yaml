@@ -1,0 +1,79 @@
+# M3 scoring (owner: B2). Weights and taxonomy are proposals; enrichment is a labelled stand-in lookup.
+icp:
+  weights:            # sum to 100
+    title: 15
+    seniority: 15
+    org_type: 15
+    research_focus: 20
+    target_class: 15
+    relevance: 20     # scientific relevance to OTI / MICRO-TAG
+  title_keywords:     # value 0..1, best match wins
+    - [scientist, 1.0]
+    - [research, 0.9]
+    - [investigator, 0.9]
+    - [professor, 0.8]
+    - [r&d, 0.9]
+    - [biolog, 0.8]
+    - [discovery, 0.8]
+    - [translational, 0.8]
+    - [director, 0.7]
+    - [head of, 0.7]
+    - [engineer, 0.5]
+    - [manager, 0.4]
+    - [procurement, 0.3]
+    - [student, 0.2]
+  seniority:
+    c_level: 0.9
+    vp: 1.0
+    head: 1.0
+    director: 1.0
+    principal: 0.9
+    senior: 0.7
+    manager: 0.6
+    scientist: 0.5
+    researcher: 0.4
+    junior: 0.1
+  default_seniority: 0.3
+  org_type:
+    pharma: 1.0
+    biotech: 0.9
+    cro: 0.8
+    academic: 0.6
+    other: 0.3
+  org_type_rules:      # applied to organisation name + domain when Organization.type is empty
+    - [academic, 'universit|institute|college|\.edu|\.ac\.|hospital|school|clinic']
+    - [cro, 'cro\b|contract research|laboratories services|labs? services']
+    - [pharma, 'pharma|therapeutics|biopharm|medicines']
+    - [biotech, 'bio|genom|cell|gene|labs?\b|sciences?']
+  research_focus:      # keywords in research focus / title -> 0..1
+    - ['organoid', 1.0]
+    - ['3d (cell )?culture', 1.0]
+    - ['spheroid', 0.9]
+    - ['tissue', 0.9]
+    - ['cell (therapy|culture|biology)', 0.8]
+    - ['oncology|cancer|tumou?r', 0.8]
+    - ['immun', 0.7]
+    - ['drug (discovery|screening)', 0.8]
+    - ['toxicolog', 0.7]
+    - ['stem cell', 0.8]
+    - ['neuro', 0.6]
+    - ['genom|proteom', 0.5]
+  target_class:        # keyword -> (class, value); first match in title + focus
+    - ['organoid|3d|spheroid|tissue', cell_models, 1.0]
+    - ['oncology|cancer|tumou?r|immun', oncology_immunology, 0.8]
+    - ['drug|screening|toxicolog|pharmacolog', drug_discovery, 0.8]
+    - ['stem cell|cell therapy', cell_therapy, 0.7]
+    - ['neuro', neuroscience, 0.5]
+  default_target_class: other
+  default_target_value: 0.2
+  relevance:           # relevance to OTI / MICRO-TAG in title + focus
+    - ['organoid|spheroid|3d', 1.0]
+    - ['tissue|microtissue|micro-tissue', 0.9]
+    - ['tag|label|barcod|multiplex', 0.8]
+    - ['screen|assay|reagent', 0.6]
+    - ['cell', 0.4]
+
+engagement:
+  weights: {reply: 10, attend: 8, qa: 6, click: 4, chat: 3, register: 2, open: 1}
+  minutes_divisor: 10     # attend adds minutes_attended / divisor
+  half_life_days: 45

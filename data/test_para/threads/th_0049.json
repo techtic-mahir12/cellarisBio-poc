@@ -1,0 +1,18 @@
+{
+ "thread_id": "th_0049",
+ "contact_email": "konrad.ziegler@bramblewick.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0049-m01",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.ziegler@bramblewick.example",
+   "sent_at": "2025-12-30T17:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Konrad,\n\nHow about we discuss our approaches in allosteric modulator discovery? The MICRO-TAG® reagent kits have been applied to related challenges.\n\nBest regards,\nElmar"
+  }
+ ]
+}

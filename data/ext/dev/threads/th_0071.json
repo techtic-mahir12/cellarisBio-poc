@@ -1,0 +1,187 @@
+{
+ "thread_id": "th_0071",
+ "contact_email": "marek.pohl@lewes-med.example",
+ "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0071-m01",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.pohl@lewes-med.example",
+   "sent_at": "2026-10-12T11:24:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Marek Pohl,\n\nI hope this finds you well. I'm reaching out because University of Lewes is doing interesting work in chemical biology, and MICRO-TAG® Reagents may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk57eceeb528673a0c43b9ddaf365e11f45f16ac0757af8caa"
+  },
+  {
+   "id": "th_0071-m02",
+   "thread_id": "th_0071",
+   "from": "marek.pohl@lewes-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T12:43:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest wishes,\nMarek\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Marek Pohl,\n> \n> I hope this finds you well. I'm reaching out because University of Lewes is doing interesting work in chemical biology, and MICRO-TAG® Reagents may fit some of the epigenetic readers questions your team is working on.",
+   "graph_id": "AAMk84836b0b65c1c828c7faa73b535829945d368e089b8ab343"
+  },
+  {
+   "id": "th_0071-m03",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.pohl@lewes-med.example",
+   "sent_at": "2026-10-15T12:27:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks Marek. Would Tuesday morning work for a 30-minute call?\n\nBest,\nElmar",
+   "graph_id": "AAMkbcbb58684d909d031eb4af0a960ee04902916a0693eb851a"
+  },
+  {
+   "id": "th_0071-m04",
+   "thread_id": "th_0071",
+   "from": "marek.pohl@lewes-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T08:46:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks, accepted. Talk then.\n\nRegards,\nMarek Pohl\nResearch Associate | University of Lewes",
+   "graph_id": "AAMk8f3977cac11e61830c737b8d0e9bbf94a964bc96eee6a4b0"
+  },
+  {
+   "id": "th_0071-m05",
+   "thread_id": "th_0071",
+   "from": "marek.pohl@lewes-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T15:23:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with epigenetic readers in primary cells?\n\nKind regards,\nMarek Pohl\n\nOn 2026-10-19, Marek Pohl <marek.pohl@lewes-med.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Regards,",
+   "graph_id": "AAMkac5d916868d26d3de6ac03d72d84fbdd65b50581b137f601"
+  },
+  {
+   "id": "th_0071-m06",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.pohl@lewes-med.example",
+   "sent_at": "2026-10-22T13:06:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Marek Pohl,\n\nYes, we have worked on epigenetic readers in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-21, Marek Pohl <marek.pohl@lewes-med.example> wrote:\n> One more question - do you have experience with epigenetic readers in primary cells?\n> \n> Kind regards,",
+   "graph_id": "AAMk569dd4ffedfe906bbdc4320d0504ebb7367d5f5093a3d91a"
+  },
+  {
+   "id": "th_0071-m07",
+   "thread_id": "th_0071",
+   "from": "marek.pohl@lewes-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T16:32:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nKind regards,\nMarek Pohl",
+   "graph_id": "AAMkf80565648528b94723b703eadc26fd98e83997419a23b002"
+  },
+  {
+   "id": "th_0071-m08",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.pohl@lewes-med.example",
+   "sent_at": "2026-11-03T13:17:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Marek Pohl,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk49b306b9762b69bf6d4bbf4ca1c9eb8ad6c66c4d3b199b03",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0071-m09",
+   "thread_id": "th_0071",
+   "from": "marek.pohl@lewes-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T10:52:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nMarek Pohl\n\nOn 2026-11-03, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Marek Pohl,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk412e79cbc64ea1f6845e78b301f9ca5de05fd030e7134562"
+  },
+  {
+   "id": "th_0071-m10",
+   "thread_id": "th_0071",
+   "from": "marek.pohl@lewes-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T10:53:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nMarek Pohl\n\nOn 2026-11-09, Marek Pohl <marek.pohl@lewes-med.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Kind regards,",
+   "graph_id": "AAMka4273d1c89439c49ef42a858ee9163ec29c7989b3442eaac",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0071-m11",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.pohl@lewes-med.example",
+   "sent_at": "2026-11-16T16:57:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Marek Pohl,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar\n\nOn 2026-11-13, Marek Pohl <marek.pohl@lewes-med.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Kind regards,",
+   "graph_id": "AAMke75d54c2107e1a3833ff51490e54631f1218228e865f1bac",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0071-m12",
+   "thread_id": "th_0071",
+   "from": "marek.pohl@lewes-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-18T13:13:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nThanks,\nMarek\n\nMarek Pohl\nResearch Associate\nUniversity of Lewes\n\nOn 2026-11-16, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Marek Pohl,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk8f289d2122025946c34cd25b61611f2bf1798d83fbc2703f"
+  },
+  {
+   "id": "th_0071-m13",
+   "thread_id": "th_0071",
+   "from": "marek.pohl@lewes-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-19T08:31:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of June.\n\nKind regards,\nMarek Pohl",
+   "graph_id": "AAMka0a75125b95fcf7d4f95eca75114cb75a6670198dbfa70a1"
+  },
+  {
+   "id": "th_0071-m14",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.pohl@lewes-med.example",
+   "sent_at": "2026-11-23T10:03:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Marek,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest regards,\nElmar\n\nOn 2026-11-19, Marek Pohl <marek.pohl@lewes-med.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of June.\n> \n> Kind regards,",
+   "graph_id": "AAMk7c19c8c467290e7afdc4f13e0710e8a3251f78504d30ec11",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

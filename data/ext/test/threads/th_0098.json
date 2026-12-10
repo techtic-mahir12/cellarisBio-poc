@@ -1,0 +1,82 @@
+{
+ "thread_id": "th_0098",
+ "contact_email": "tomasz.vogt@bramley-ri.example",
+ "subject": "MICRO-TAG® Services for GPCR pharmacology",
+ "messages": [
+  {
+   "id": "th_0098-m01",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "tomasz.vogt@bramley-ri.example",
+   "sent_at": "2026-10-27T13:18:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for GPCR pharmacology",
+   "body": "Dear Tomasz Vogt,\n\nI hope this finds you well. I'm reaching out because University of Bramley is doing interesting work in GPCR pharmacology, and MICRO-TAG® Services may fit some of the transcription factors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkbb4ffb8897ace0d65f04c4f513e92fe229973e346d489ea1"
+  },
+  {
+   "id": "th_0098-m02",
+   "thread_id": "th_0098",
+   "from": "tomasz.vogt@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T11:45:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for GPCR pharmacology",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on transcription factors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nKind regards,\nTomasz Vogt",
+   "graph_id": "AAMk82dfee45f6b68933f50905e8b506736dcfb762f4b54b6c0a"
+  },
+  {
+   "id": "th_0098-m03",
+   "thread_id": "th_0098",
+   "from": "tomasz.vogt@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T07:42:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Services for GPCR pharmacology",
+   "body": "Adding my colleague who runs the GPCR pharmacology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the transcription factors project.\n\nRegards,\nTomasz Vogt\nPostdoctoral Fellow | University of Bramley",
+   "graph_id": "AAMkad0cdea44df0e31af9bdd62179dfb656b0877bbd773daf10"
+  },
+  {
+   "id": "th_0098-m04",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "tomasz.vogt@bramley-ri.example",
+   "sent_at": "2026-11-13T07:36:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for GPCR pharmacology",
+   "body": "Dear Tomasz Vogt,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkbec2d1452ff9d7c62bd2da3f206a8592764461e4195a18f6"
+  },
+  {
+   "id": "th_0098-m05",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "tomasz.vogt@bramley-ri.example",
+   "sent_at": "2026-11-17T15:08:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for GPCR pharmacology",
+   "body": "Hi Tomasz,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMk5af16063d7fb0778b18785ad28d4b427b5f554e5ff0df713",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0098-m06",
+   "thread_id": "th_0098",
+   "from": "tomasz.vogt@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-24T13:10:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for GPCR pharmacology",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nRegards,\nTomasz Vogt\nPostdoctoral Fellow | University of Bramley\n\nOn 2026-11-17, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Tomasz,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk538694818880f9ba4cbacda305ee3e444c560fa3d8d3e65f"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0117",
+ "contact_email": "magnus.galloway@bluecliff.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0117-m01",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.galloway@bluecliff.example",
+   "sent_at": "2025-12-19T19:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Magnus,\n\nI found your latest work on fragment-based lead discovery fascinating. Your team at Bluecliff Preclinical Partners might benefit from our MICRO-TAG® service offering.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m02",
+   "thread_id": "th_0117",
+   "from": "magnus.galloway@bluecliff.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-24T23:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour message is well-timed. We have a fragment-based lead discovery project in progress and some funds reserved for acquiring new tools.\n\nMagnus Galloway\nGraduate Student, Bluecliff Preclinical Partners\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m03",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.galloway@bluecliff.example",
+   "sent_at": "2025-12-31T00:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Magnus,\n\nThank you for the update. I will provide a brief overview of how we handle the MICRO-TAG® service offering along with some references.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m04",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.galloway@bluecliff.example",
+   "sent_at": "2026-01-09T02:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Magnus,\n\nI have attached our standard confidentiality agreement for you to review.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0117-m05",
+   "thread_id": "th_0117",
+   "from": "magnus.galloway@bluecliff.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T05:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur legal team has approved the confidentiality agreement, and it is now awaiting signatures from our side.\n\nThanks,\nMagnus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m06",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.galloway@bluecliff.example",
+   "sent_at": "2026-01-18T08:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Magnus,\n\nI've attached the proposal, including timelines and pricing, for your consideration.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m07",
+   "thread_id": "th_0117",
+   "from": "magnus.galloway@bluecliff.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-27T14:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThank you for sending the document. We plan to review it this week.\n\n> Attached is the proposal with timelines and pricing for your review.\n\nRegards,\nMagnus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0042",
+ "contact_email": "jocelyn.hargreave@brackenridge.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0042-m01",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.hargreave@brackenridge.example",
+   "sent_at": "2025-08-14T20:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Jocelyn,\n\nI wanted to provide a brief introduction: at CellarisBio, we develop tools that are beneficial for teams at Brackenridge Therapeutics like yours.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m02",
+   "thread_id": "th_0042",
+   "from": "jocelyn.hargreave@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-15T22:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe're looking at various options for our microbiome metabolite sensing project and need details about your reagents.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Brackenridge Therapeutics.\n\nJocelyn Hargreave\nResearch Associate, Brackenridge Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m03",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.hargreave@brackenridge.example",
+   "sent_at": "2025-08-18T03:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Jocelyn,\n\nFollowing our conversation, I've sent you the proposal for the project, outlining the scope and associated costs.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m04",
+   "thread_id": "th_0042",
+   "from": "jocelyn.hargreave@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-19T09:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe funding we receive imposes a maximum spend per item that is lower than your quoted price. Can we find a way to adjust?\n\n> As discussed, here is the commercial offer for the project, with scope and fees.\n\nBest,\nJocelyn Hargreave"
+  },
+  {
+   "id": "th_0042-m05",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.hargreave@brackenridge.example",
+   "sent_at": "2025-08-22T15:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Jocelyn,\n\nI can provide a 10% discount for bulk orders and schedule the project to begin in April. Would this work for you?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m06",
+   "thread_id": "th_0042",
+   "from": "jocelyn.hargreave@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-26T16:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Elmar,\n\nWe're pleased to move forward with your offer. You will find our purchase order PO-67327 attached.\n\nThanks,\nJocelyn\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m07",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.hargreave@brackenridge.example",
+   "sent_at": "2025-08-28T19:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Jocelyn,\n\nThank you. We will schedule the start date and send you the onboarding information shortly.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

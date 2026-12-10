@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0059",
+ "contact_email": "viktor.lombardi@halden.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0059-m01",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.lombardi@halden.example",
+   "sent_at": "2026-02-03T05:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Viktor,\n\nI found your latest paper on GPCR signalling in neurons quite impressive. The MICRO-TAG® Reagents might benefit your group at the Halden Institute of Molecular Science.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0059-m02",
+   "thread_id": "th_0059",
+   "from": "viktor.lombardi@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-07T11:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThat's intriguing. Could you elaborate on how MICRO-TAG® Reagents might be applicable to a project like ours?\n\nViktor Lombardi\nStaff Scientist, Halden Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0059-m03",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.lombardi@halden.example",
+   "sent_at": "2026-02-10T15:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Viktor -\n\nGot it; I'll send you an example from another team that resembles your situation.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0059-m04",
+   "thread_id": "th_0059",
+   "from": "viktor.lombardi@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-17T15:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCould you send over your CDA for our legal team to examine before we proceed further?\n\nRegards,\nViktor"
+  }
+ ]
+}

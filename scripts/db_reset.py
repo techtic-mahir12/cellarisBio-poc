@@ -6,9 +6,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "backend"))
 
-from app import models  # noqa: E402, F401
-from app.config import settings  # noqa: E402
-from app.db import Base, engine  # noqa: E402
+from app import models  # noqa: F401
+from app.config import settings
+from app.db import Base, engine
 
 LOCAL_HOSTS = {None, "", "localhost", "127.0.0.1"}  # None: SQLite file
 

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0010",
+ "contact_email": "gideon.galloway@ashmoor.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0010-m01",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.galloway@ashmoor.example",
+   "sent_at": "2026-01-25T05:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Gideon,\n\nI wanted to briefly introduce CellarisBio, as we specialize in creating tools designed for teams like yours at Ashmoor Research Centre.\n\nCheers,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0010-m02",
+   "thread_id": "th_0010",
+   "from": "gideon.galloway@ashmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T09:32:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nIndeed, we have a requirement for this. We process approximately 40 compounds each month, but our current readout methods have limitations.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Ashmoor Research Centre.\n\nRegards,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0010-m03",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.galloway@ashmoor.example",
+   "sent_at": "2026-01-30T14:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Gideon,\n\nI would be delighted to clarify: using your reagents, you can measure activity directly. Let me send you a short presentation.\n\n> Yes, we have a need here.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0010-m04",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.galloway@ashmoor.example",
+   "sent_at": "2026-01-31T16:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Gideon,\n\nI've forwarded the necessary paperwork to allow us to discuss the project openly.\n\n> Happy to explain: your reagents lets you read out activity directly.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

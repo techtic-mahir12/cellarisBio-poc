@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0058",
+ "contact_email": "una.xanthos@tidewell.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0058-m01",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.xanthos@tidewell.example",
+   "sent_at": "2025-12-21T07:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Una,\n\nI handle outreach at CellarisBio and thought your team at Tidewell Therapeutics might be interested in our MICRO-TAG® Reagents.\n\nCheers,\nElmar"
+  },
+  {
+   "id": "th_0058-m02",
+   "thread_id": "th_0058",
+   "from": "una.xanthos@tidewell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-26T12:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar -\n\nIndeed, we do require these. We process around 40 compounds monthly, and our current method has its limitations.\n\nThank you,\nUna\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0058-m03",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.xanthos@tidewell.example",
+   "sent_at": "2025-12-30T18:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Una,\n\nThat's good to hear. I'll draft a brief overview of our proposed approach for your project.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0058-m04",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.xanthos@tidewell.example",
+   "sent_at": "2026-01-03T21:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Una -\n\nAttached is our typical confidentiality agreement for your consideration.\n\nSincerely,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0058-m05",
+   "thread_id": "th_0058",
+   "from": "una.xanthos@tidewell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-11T21:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe have signed and returned the agreement. We're eager to move forward.\n\nBest,\nUna\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0058-m06",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.xanthos@tidewell.example",
+   "sent_at": "2026-01-16T03:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Una,\n\nAttached is the commercial proposal as we talked about, including project details and costs.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0058-m07",
+   "thread_id": "th_0058",
+   "from": "una.xanthos@tidewell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T09:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe've received the offer. Our team will review it during the week.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAttached is the commercial proposal as we talked about, including project details and costs.\n\nCheers,\nUna Xanthos\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

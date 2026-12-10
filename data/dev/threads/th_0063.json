@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0063",
+ "contact_email": "anselm.quantrill@kestrelhill.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0063-m01",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.quantrill@kestrelhill.example",
+   "sent_at": "2026-01-15T17:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Anselm,\n\nWould it make sense to compare notes on GPCR signalling in neurons? your OTI technology has been used for similar questions.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0063-m02",
+   "thread_id": "th_0063",
+   "from": "anselm.quantrill@kestrelhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T21:43:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\n> Would it make sense to compare notes on GPCR signalling in neurons? your OTI technology has been used for similar questions.\n\nThanks,\nAnselm\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0063-m03",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.quantrill@kestrelhill.example",
+   "sent_at": "2026-01-20T03:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Anselm,\n\nGreat, I will put together a short note on how we would approach your project.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0063-m04",
+   "thread_id": "th_0063",
+   "from": "anselm.quantrill@kestrelhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T08:43:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe might need a CDA at some point, but I have not raised it with legal yet.\n\nBest,\nAnselm Quantrill"
+  }
+ ]
+}

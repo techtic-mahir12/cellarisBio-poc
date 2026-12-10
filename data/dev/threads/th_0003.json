@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0003",
+ "contact_email": "jonathan.bannerman@yarrowmere.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0003-m01",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.bannerman@yarrowmere.example",
+   "sent_at": "2025-10-26T23:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Jonathan,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Yarrowmere Bio.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0003-m02",
+   "thread_id": "th_0003",
+   "from": "jonathan.bannerman@yarrowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-30T03:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0003-m03",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.bannerman@yarrowmere.example",
+   "sent_at": "2025-11-06T07:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Jonathan,\n\nGreat, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0003-m04",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.bannerman@yarrowmere.example",
+   "sent_at": "2025-11-15T09:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Jonathan,\n\nI have put the full project plan and costs in the attached document.\n\n> Great, I will put together a short note on how we would approach your project.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0003-m05",
+   "thread_id": "th_0003",
+   "from": "jonathan.bannerman@yarrowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-20T14:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nAfter careful review we have decided to go with another vendor and will not be proceeding.\n\nBest,\nJonathan Bannerman\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0003-m06",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.bannerman@yarrowmere.example",
+   "sent_at": "2025-11-21T18:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Jonathan,\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAfter careful review we have decided to go with another vendor and will not be proceeding.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

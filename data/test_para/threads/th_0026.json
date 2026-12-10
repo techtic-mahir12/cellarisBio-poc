@@ -1,0 +1,29 @@
+{
+ "thread_id": "th_0026",
+ "contact_email": "helena.chadwick@alderbrook.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0026-m01",
+   "thread_id": "th_0026",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.chadwick@alderbrook.example",
+   "sent_at": "2025-12-28T16:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Helena,\n\nI wanted to connect as I believe MICRO-TAG® Services would align well with your work in fragment-based lead discovery.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0026-m02",
+   "thread_id": "th_0026",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.chadwick@alderbrook.example",
+   "sent_at": "2026-01-01T16:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Helena,\n\nJust a quick follow-up to ensure you saw my previous email.\n\nAppreciate it,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0040",
+ "contact_email": "cormac.yeoman@teaselmere.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0040-m01",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.yeoman@teaselmere.example",
+   "sent_at": "2026-02-03T04:44:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Cormac,\n\nI am contacting you because your expertise in fragment-based lead discovery appears to align well with our OTI technology.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0040-m02",
+   "thread_id": "th_0040",
+   "from": "cormac.yeoman@teaselmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-07T07:44:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nAppreciate your email. We're organizing a screen next quarter and require a more effective readout. Could you provide details about OTI technology?\n\n> I'm reaching out because your work on fragment-based lead discovery looks like a good fit for your OTI technology.\n\nKind regards,\nCormac Yeoman"
+  },
+  {
+   "id": "th_0040-m03",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.yeoman@teaselmere.example",
+   "sent_at": "2026-02-14T07:44:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Cormac,\n\nExcellent, I'll prepare a brief overview on how we'd handle your project.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0040-m04",
+   "thread_id": "th_0040",
+   "from": "cormac.yeoman@teaselmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-15T10:44:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCould you please send over the confidentiality agreement? Our legal team requires it before we can discuss the target.\n\nBest regards,\nCormac Yeoman\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

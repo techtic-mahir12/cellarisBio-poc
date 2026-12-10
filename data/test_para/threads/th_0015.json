@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0015",
+ "contact_email": "jonathan.aldous@upperton.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0015-m01",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.aldous@upperton.example",
+   "sent_at": "2025-12-17T13:39:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Jonathan,\n\nI came across your recent publication about ion channel screening, and it seems that your team at Upperton University Laboratory could benefit from our OTI technology.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0015-m02",
+   "thread_id": "th_0015",
+   "from": "jonathan.aldous@upperton.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-25T19:39:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe're considering different solutions for our ion channel screening project and would like to learn more about how your OTI technology could help us.\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0015-m03",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.aldous@upperton.example",
+   "sent_at": "2025-12-31T01:39:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Jonathan -\n\nThat's great to hear. I'll prepare a brief overview detailing our proposed approach for your project.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0015-m04",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.aldous@upperton.example",
+   "sent_at": "2026-01-02T01:39:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Jonathan,\n\nI've attached our standard confidentiality agreement for you to look over.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0015-m05",
+   "thread_id": "th_0015",
+   "from": "jonathan.aldous@upperton.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-11T06:39:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe've signed and returned the agreement. Awaiting the next steps.\n\n> Please find our standard confidentiality agreement attached for your review.\n\nThanks,\nJonathan"
+  },
+  {
+   "id": "th_0015-m06",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.aldous@upperton.example",
+   "sent_at": "2026-01-20T12:39:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Jonathan,\n\nI've included the proposal, complete with timelines and pricing, for you to examine.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0015-m07",
+   "thread_id": "th_0015",
+   "from": "jonathan.aldous@upperton.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T13:39:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are currently waiting for budget approval, and we are uncertain whether we can proceed.\n\n> Attached is the proposal with timelines and pricing for your review.\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

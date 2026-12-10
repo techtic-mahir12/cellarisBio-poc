@@ -1,0 +1,235 @@
+{
+ "thread_id": "th_0008",
+ "contact_email": "aisha.takahashi@windermere-tx.example",
+ "subject": "Epigenetic readers project - OTI",
+ "messages": [
+  {
+   "id": "th_0008-m01",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.takahashi@windermere-tx.example",
+   "sent_at": "2025-04-24T16:36:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Epigenetic readers project - OTI",
+   "body": "Hi Aisha,\n\nI'm Elmar from CellarisBio. Your recent work on cell therapy caught my attention, especially the epigenetic readers angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk666b67ef90493bac708cc50f7208264e6a8c1fd746c89946"
+  },
+  {
+   "id": "th_0008-m02",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-04-30T10:59:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest,\nAisha",
+   "graph_id": "AAMk701357e8e4426e11ef01ac316f26e7a8d1f32aef914a4497"
+  },
+  {
+   "id": "th_0008-m03",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-06T15:15:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "One more question - do you have experience with epigenetic readers in primary cells?\n\nKind regards,\nAisha Takahashi\n\nOn 2025-04-30, Aisha Takahashi <aisha.takahashi@windermere-tx.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk26b036278ca9be401dab8e232b04e7c7910dce6b382048a0"
+  },
+  {
+   "id": "th_0008-m04",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.takahashi@windermere-tx.example",
+   "sent_at": "2025-05-07T13:05:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Dear Dr. Takahashi,\n\nYes, we have worked on epigenetic readers in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk810cc5858f41f5901bb38235af46cca5e0206c7ba7c5c8a4"
+  },
+  {
+   "id": "th_0008-m05",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-11T15:00:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nAisha Takahashi",
+   "graph_id": "AAMk056e479f062b7b6aecdd17a9c06f42a378abb218e0a73d54"
+  },
+  {
+   "id": "th_0008-m06",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.takahashi@windermere-tx.example",
+   "sent_at": "2025-05-12T06:24:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Hi Aisha,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-05-11, Aisha Takahashi <aisha.takahashi@windermere-tx.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Kind regards,",
+   "graph_id": "AAMkae3481996571f7b6e7632c44870538b3dbb3ab51a28cc752"
+  },
+  {
+   "id": "th_0008-m07",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-12T09:45:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Epigenetic readers project - OTI",
+   "body": "Looping in our lab manager for the practical details.\n\nRegards,\nAisha Takahashi\nPrincipal Scientist | Windermere Genomics\n\nOn 2025-05-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Aisha,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMkd4bd0a18ef37601c13a8cae35e8d1623e1451630a7283840"
+  },
+  {
+   "id": "th_0008-m08",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.takahashi@windermere-tx.example",
+   "sent_at": "2025-05-12T14:13:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Hi Aisha,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2025-05-12, Aisha Takahashi <aisha.takahashi@windermere-tx.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Regards,",
+   "graph_id": "AAMk5d4398406c723d3d814a78047845d90ba215cf6bcbd7820a"
+  },
+  {
+   "id": "th_0008-m09",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-19T07:10:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "One more question - do you have experience with epigenetic readers in primary cells?\n\nThanks,\nAisha\n\nAisha Takahashi\nPrincipal Scientist\nWindermere Genomics",
+   "graph_id": "AAMk2c71a1cca93f53ba4059af29b0c2d86ae14b102e26c11ac0"
+  },
+  {
+   "id": "th_0008-m10",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.takahashi@windermere-tx.example",
+   "sent_at": "2025-05-19T13:08:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Hi Aisha,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2025-05-19, Aisha Takahashi <aisha.takahashi@windermere-tx.example> wrote:\n> One more question - do you have experience with epigenetic readers in primary cells?\n> \n> Thanks,",
+   "graph_id": "AAMk01e54378d5b0af32af368df76d184cff62b56548eff92554"
+  },
+  {
+   "id": "th_0008-m11",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-22T07:30:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nThanks,\nAisha\n\nAisha Takahashi\nPrincipal Scientist\nWindermere Genomics",
+   "graph_id": "AAMkdfee864482ae80e42006def1b9ef774b89ec67dbcc6d4f18"
+  },
+  {
+   "id": "th_0008-m12",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.takahashi@windermere-tx.example",
+   "sent_at": "2025-05-26T08:18:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Dear Dr. Takahashi,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk74a56f2a0bd6ecd48ade6053aba57afa9b62e1f63134bbc7",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0008-m13",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-27T13:41:46",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nBest wishes,\nAisha",
+   "graph_id": "AAMkf6d67cff690d494cf8719beba34279ae025711a2d896a7ae"
+  },
+  {
+   "id": "th_0008-m14",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-02T15:15:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nAisha Takahashi",
+   "graph_id": "AAMk4d6d6db4e0d524c578d7830ddcb4ecd12bdaf697455f8327",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0008-m15",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.takahashi@windermere-tx.example",
+   "sent_at": "2025-06-05T12:40:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Dear Dr. Takahashi,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk91960c9fc99372aaae08bc329e252e8e8ef5043af331fc78",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0008-m16",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-09T16:45:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest wishes,\nAisha\n\nOn 2025-06-05, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Takahashi,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk92e1434d358857f12a6d05eebe0b2c06824cdad94000b232"
+  },
+  {
+   "id": "th_0008-m17",
+   "thread_id": "th_0008",
+   "from": "aisha.takahashi@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-13T09:41:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nThanks,\nAisha\n\nAisha Takahashi\nPrincipal Scientist\nWindermere Genomics\n\nOn 2025-06-09, Aisha Takahashi <aisha.takahashi@windermere-tx.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best wishes,",
+   "graph_id": "AAMk40c79dec665d83ce6ff9686dea1e9c29e451edf553586e9b",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0008-m18",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.takahashi@windermere-tx.example",
+   "sent_at": "2025-06-16T14:07:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - OTI",
+   "body": "Dear Dr. Takahashi,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest,\nElmar",
+   "graph_id": "AAMk9f11ad98046142c667fceb9b1a3cb44724315cd203aacf5c"
+  }
+ ]
+}

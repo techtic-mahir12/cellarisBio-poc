@@ -1,0 +1,345 @@
+{
+ "event": {
+  "id": "conf_1",
+  "name": "European Target Discovery Summit 2026",
+  "date": "2026-10-07",
+  "campaign_id": "conf_1",
+  "city": "Basel",
+  "start": "2026-10-07",
+  "end": "2026-10-09"
+ },
+ "csv_rows": [
+  {
+   "row_id": "0f99357274",
+   "name": "Laura Rahman",
+   "email": "laurar@ilford-ls.example",
+   "affiliation": "Ilford Life Sciences",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Associate Professor",
+   "scanned_at": "2026-10-09T12:32:00"
+  },
+  {
+   "row_id": "3f1b3b478e",
+   "name": "Maya Sommer",
+   "email": "maya.sommer@ashby-tx.example",
+   "affiliation": "Ashby Therapeutics",
+   "research_topic": "Asked about epigenetic regulation",
+   "kind": "badge_scan",
+   "title": "Principal Investigator",
+   "scanned_at": "2026-10-09T17:53:00"
+  },
+  {
+   "row_id": "88f9d40f6e",
+   "name": "Ravi Ramos",
+   "email": "ravi_ramos@ravensworth-inst.example",
+   "affiliation": "Ravensworth Cancer Research Centre",
+   "research_topic": "Interested in MICRO-TAG® Reagents",
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-07T12:04:00"
+  },
+  {
+   "row_id": "c39c42441d",
+   "name": "Viktor Rautenberg",
+   "email": "viktor.rautenberg@ilford-ls.example",
+   "affiliation": "Ilford Life Sciences",
+   "research_topic": "Interested in OTI",
+   "kind": "badge_scan",
+   "title": "Postdoctoral Fellow",
+   "scanned_at": "2026-10-08T11:13:00"
+  },
+  {
+   "row_id": "0681778656",
+   "name": "Jakob Keller",
+   "email": "jakob.keller@ironwood-cro.example",
+   "affiliation": "Ironwood Research Services",
+   "research_topic": "Interested in OTI",
+   "kind": "badge_scan",
+   "title": "Principal Scientist",
+   "scanned_at": "2026-10-08T12:53:00"
+  },
+  {
+   "row_id": "9b3d61c125",
+   "name": "Gustavo Ferreira",
+   "email": "gustavo.ferreira@elmstead-ls.example",
+   "affiliation": "Elmstead Pharma",
+   "research_topic": "Asked about kinase signalling",
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-08T10:14:00"
+  },
+  {
+   "row_id": "bb334e872c",
+   "name": "Selin Marchetti",
+   "email": "selin.marchetti@buxton-ls.example",
+   "affiliation": "Buxton Pharma",
+   "research_topic": "Asked about kinase signalling",
+   "kind": "badge_scan",
+   "title": "Professor",
+   "scanned_at": "2026-10-07T15:31:00"
+  },
+  {
+   "row_id": "eb661d5ef6",
+   "name": "Rafael Brandt",
+   "email": "rafael.brandt@ripley-tx.example",
+   "affiliation": "Ripley Genomics",
+   "research_topic": "Follow up after summit",
+   "kind": "badge_scan",
+   "title": "Professor",
+   "scanned_at": "2026-10-07T16:50:00"
+  },
+  {
+   "row_id": "4579f0c2b7",
+   "name": "Veronika Fontaine",
+   "email": "veronikaf@starling-ls.example",
+   "affiliation": "Starling Pharma",
+   "research_topic": "Follow up after summit",
+   "kind": "badge_scan",
+   "title": "Senior Scientist",
+   "scanned_at": "2026-10-07T11:44:00"
+  },
+  {
+   "row_id": "86b7fe3187",
+   "name": "Grace Vanderberg",
+   "email": "grace.vanderberg@cedarline-biosci.example",
+   "affiliation": "Cedarline Biologics",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Principal Investigator",
+   "scanned_at": "2026-10-08T10:27:00"
+  },
+  {
+   "row_id": "d38cbb05b6",
+   "name": "Anika Neumann",
+   "email": "aneumann@brookhavenbio.example",
+   "affiliation": "Brookhaven Genomics",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Group Leader",
+   "scanned_at": "2026-10-09T10:38:00"
+  },
+  {
+   "row_id": "9e85e3ce0c",
+   "name": "Leila Nakamura",
+   "email": "leilan@verwood-biosci.example",
+   "affiliation": "Verwood Bio",
+   "research_topic": "Interested in MICRO-TAG® Services",
+   "kind": "badge_scan",
+   "title": "Staff Scientist",
+   "scanned_at": "2026-10-09T16:46:00"
+  },
+  {
+   "row_id": "821ce967ab",
+   "name": "Karthik Abebe",
+   "email": "karthik.abebe@greystonebio.example",
+   "affiliation": "Greystone Biosciences",
+   "research_topic": "Follow up after summit",
+   "kind": "badge_scan",
+   "title": "Research Associate",
+   "scanned_at": "2026-10-08T15:45:00"
+  },
+  {
+   "row_id": "d4fcff6517",
+   "name": "Mira Rautenberg",
+   "email": "rautenberg@kenwood-ri.example",
+   "affiliation": "Kenwood University Medical Center",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Associate Professor",
+   "scanned_at": "2026-10-07T15:47:00"
+  },
+  {
+   "row_id": "56cdbe5a01",
+   "name": "Frederik Koch",
+   "email": "fkoch@sheffieldvale-inst.example",
+   "affiliation": "Sheffield Vale Institute of Biochemistry",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Postdoctoral Fellow",
+   "scanned_at": "2026-10-08T15:33:00"
+  },
+  {
+   "row_id": "8def16053f",
+   "name": "Wei Neumann",
+   "email": "wei.neumann@fromebio.example",
+   "affiliation": "Frome Therapeutics",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-08T15:13:00"
+  },
+  {
+   "row_id": "13d20a8041",
+   "name": "Lina Vogt",
+   "email": "lvogt@yarrow-cro.example",
+   "affiliation": "Yarrow Research Services",
+   "research_topic": "Interested in MICRO-TAG® Reagents",
+   "kind": "badge_scan",
+   "title": "Professor",
+   "scanned_at": "2026-10-07T14:23:00"
+  },
+  {
+   "row_id": "ba3bd693f7",
+   "name": "Kenji Kovacs",
+   "email": "kenji.kovacs@fenwick-research.example",
+   "affiliation": "Fenwick Discovery Partners",
+   "research_topic": "Interested in MICRO-TAG® Services",
+   "kind": "badge_scan",
+   "title": "Group Leader",
+   "scanned_at": "2026-10-08T12:08:00"
+  },
+  {
+   "row_id": "1f43a9e7de",
+   "name": "Rahul Lehmann",
+   "email": "rahul.lehmann@cedarline-biosci.example",
+   "affiliation": "Cedarline Biologics",
+   "research_topic": "Follow up after summit",
+   "kind": "badge_scan",
+   "title": "Staff Scientist",
+   "scanned_at": "2026-10-07T08:18:00"
+  },
+  {
+   "row_id": "ab3c51967d",
+   "name": "Rosa Ivanova",
+   "email": "rosa.ivanova@thornfield-med.example",
+   "affiliation": "Thornfield Cancer Research Centre",
+   "research_topic": "Asked about structural biology",
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-07T09:12:00"
+  },
+  {
+   "row_id": "96231c3f8f",
+   "name": "Philipp Novak",
+   "email": "philipp_novak@ashby-tx.example",
+   "affiliation": "Ashby Therapeutics",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-07T11:29:00"
+  },
+  {
+   "row_id": "97d5a1d762",
+   "name": "Lars Roth",
+   "email": "lroth@otterburn-research.example",
+   "affiliation": "Otterburn Preclinical CRO",
+   "research_topic": "Interested in MICRO-TAG® Services",
+   "kind": "badge_scan",
+   "title": "Postdoctoral Fellow",
+   "scanned_at": "2026-10-07T10:58:00"
+  },
+  {
+   "row_id": "1485f6db12",
+   "name": "Lars Schneider",
+   "email": "lschneider@orchardvale-univ.example",
+   "affiliation": "Orchard Vale Cancer Research Centre",
+   "research_topic": "Interested in OTI",
+   "kind": "badge_scan",
+   "title": "Senior Scientist",
+   "scanned_at": "2026-10-07T09:15:00"
+  },
+  {
+   "row_id": "95d61cf984",
+   "name": "Arjun Ivanova",
+   "email": "arjun.ivanova@carrick-research.example",
+   "affiliation": "Carrick Preclinical CRO",
+   "research_topic": "Asked about tumour microenvironment",
+   "kind": "badge_scan",
+   "title": "Staff Scientist",
+   "scanned_at": "2026-10-09T17:50:00"
+  },
+  {
+   "row_id": "e8573a223e",
+   "name": "Freya Ramos",
+   "email": "freya.ramos@brookhavenbio.example",
+   "affiliation": "Brookhaven Genomics",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Postdoctoral Fellow",
+   "scanned_at": "2026-10-08T16:06:00"
+  }
+ ],
+ "images": [
+  {
+   "file": "images/092dec1bd3d4b141.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/1d4b830077c8b2cc.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/323f3429af195db2.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/4e3b3318144080cd.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/6acb307746d5b5b8.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/7a585ecf82cc70f2.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/7e09e9a9780aa4d0.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/802ae28970b44dff.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/90f73b3822c69bf1.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/93593b69ed7a49c4.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/a0e88802f06eb4c3.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/ac9ad0d4f81868f8.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/b0fff5a22b5dcf3e.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/b37637e35cd42582.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/be5997bf8ae0ce2b.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/e300e116e731d007.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/e88141aa59b45306.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/ee8ff4abacee751b.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/fbbe87138bbc9b40.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/fc8edbe3c774e27f.jpg",
+   "kind": null
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0046",
+ "contact_email": "sebastian.quantrill@wheatley.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0046-m01",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.quantrill@wheatley.example",
+   "sent_at": "2026-01-26T06:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Sebastian,\n\nI found your latest paper on allosteric modulator discovery very interesting. I believe MICRO-TAG® Services could be beneficial for your team at Wheatley Research Services.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m02",
+   "thread_id": "th_0046",
+   "from": "sebastian.quantrill@wheatley.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-29T12:56:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nIndeed, we are in need of such services. We handle approximately 40 compounds monthly, but our current methods are not providing sufficient information.\n\n> Your recent publication on allosteric modulator discovery caught my eye; MICRO-TAG® Services may help your team at Wheatley Research Services.\n\nBest regards,\nSebastian\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m03",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.quantrill@wheatley.example",
+   "sent_at": "2026-01-31T15:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Sebastian,\n\nI appreciate the details. I'll email you a summary explaining how MICRO-TAG® Services can address this, along with some references.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m04",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.quantrill@wheatley.example",
+   "sent_at": "2026-02-01T16:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Sebastian,\n\nI've attached our usual confidentiality agreement for you to review.\n\nThanks,\nElmar"
+  }
+ ]
+}

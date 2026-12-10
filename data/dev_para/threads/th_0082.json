@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0082",
+ "contact_email": "brigid.lindqvist@lindenfold.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0082-m01",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.lindqvist@lindenfold.example",
+   "sent_at": "2025-12-28T16:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Brigid,\n\nAs the head of outreach at CellarisBio, I believe our MICRO-TAG® service might be of interest to Lindenfold Discovery Labs.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0082-m02",
+   "thread_id": "th_0082",
+   "from": "brigid.lindqvist@lindenfold.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-31T17:51:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar -\n\nWe are currently exploring different options for fragment-based lead discovery and would like more information on your MICRO-TAG® services.\n\nBrigid Lindqvist\nHead of Discovery, Lindenfold Discovery Labs\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0082-m03",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.lindqvist@lindenfold.example",
+   "sent_at": "2026-01-01T19:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Brigid,\n\nAppreciate the background. I'll forward a summary highlighting how our MICRO-TAG® services address this, along with several references.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0082-m04",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.lindqvist@lindenfold.example",
+   "sent_at": "2026-01-11T00:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Brigid,\n\nI have included our CDA for you to sign. We can go over the target thoroughly after it is countersigned.\n\n> Thanks for the context.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0082-m05",
+   "thread_id": "th_0082",
+   "from": "brigid.lindqvist@lindenfold.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T06:51:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur legal team has given the green light for the CDA, and it is currently being signed on our end.\n\n> Attached is our CDA for signature.\n\nBest,\nBrigid\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0082-m06",
+   "thread_id": "th_0082",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.lindqvist@lindenfold.example",
+   "sent_at": "2026-01-17T06:51:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Brigid,\n\nI have included our proposal, which outlines timelines and pricing, for you to review.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0082-m07",
+   "thread_id": "th_0082",
+   "from": "brigid.lindqvist@lindenfold.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T12:51:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe received your proposal. We'll review it and respond shortly.\n\nBest,\nBrigid Lindqvist"
+  }
+ ]
+}

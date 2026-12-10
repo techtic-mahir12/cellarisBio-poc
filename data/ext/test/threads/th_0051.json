@@ -1,0 +1,133 @@
+{
+ "thread_id": "th_0051",
+ "contact_email": "leila_szabo@hexhambio.example",
+ "subject": "Kinases project - OTI",
+ "messages": [
+  {
+   "id": "th_0051-m01",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila_szabo@hexhambio.example",
+   "sent_at": "2026-09-21T07:27:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinases project - OTI",
+   "body": "Hi Leila,\n\nI'm Elmar from CellarisBio. Your recent work on neurodegeneration caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk67a7ef343b11de5fde00552209bbb2e42ed1197c5af8590b"
+  },
+  {
+   "id": "th_0051-m02",
+   "thread_id": "th_0051",
+   "from": "leila_szabo@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T11:01:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest,\nLeila\n\nOn 2026-09-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Leila,\n> \n> I'm Elmar from CellarisBio. Your recent work on neurodegeneration caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMk3f93ba09c77e1173e2a33a270292f2ccb3480b2cd22c0897"
+  },
+  {
+   "id": "th_0051-m03",
+   "thread_id": "th_0051",
+   "from": "leila_szabo@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T09:17:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nLeila Szabo\nResearch Associate | Hexham Genomics",
+   "graph_id": "AAMk5ebd86c86cf7c685715f555edc6b9f706f3847f309a1ef2d"
+  },
+  {
+   "id": "th_0051-m04",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila_szabo@hexhambio.example",
+   "sent_at": "2026-10-08T10:06:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Leila,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar\n\nOn 2026-10-05, Leila Szabo <leila_szabo@hexhambio.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Regards,",
+   "graph_id": "AAMkcdd324504b9f0975e0f302fe09b33256c09acec54ce7e2fa"
+  },
+  {
+   "id": "th_0051-m05",
+   "thread_id": "th_0051",
+   "from": "leila_szabo@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T09:22:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nThanks,\nLeila\n\nLeila Szabo\nResearch Associate\nHexham Genomics",
+   "graph_id": "AAMk73e79b733ae821b187c59d396422009c7429611f0f3ba25e"
+  },
+  {
+   "id": "th_0051-m06",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila_szabo@hexhambio.example",
+   "sent_at": "2026-10-16T12:36:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Dear Leila Szabo,\n\nYes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar\n\nOn 2026-10-13, Leila Szabo <leila_szabo@hexhambio.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Thanks,",
+   "graph_id": "AAMk48089d707ef69414ecd1892bd8071a097bf74796c03b8af3"
+  },
+  {
+   "id": "th_0051-m07",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila_szabo@hexhambio.example",
+   "sent_at": "2026-10-23T13:01:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Leila,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar\n\nOn 2026-10-16, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Leila Szabo,\n> \n> Yes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMked320947e0683104c379d927969dc019d996a19d29723d7b",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0051-m08",
+   "thread_id": "th_0051",
+   "from": "leila_szabo@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T12:59:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nLeila\n\nLeila Szabo\nResearch Associate\nHexham Genomics",
+   "graph_id": "AAMk5624f89903897db0d4c1e50987a74b775db97762f74a7e57",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0051-m09",
+   "thread_id": "th_0051",
+   "from": "leila_szabo@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T09:39:42",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nThanks,\nLeila\n\nLeila Szabo\nResearch Associate\nHexham Genomics\n\nOn 2026-10-30, Leila Szabo <leila_szabo@hexhambio.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Thanks,",
+   "graph_id": "AAMk4e8c95b766f105fddffd6d6e03abed7063c714d5450d215c"
+  },
+  {
+   "id": "th_0051-m10",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila_szabo@hexhambio.example",
+   "sent_at": "2026-11-03T16:30:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Leila,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nBest,\nElmar\n\nOn 2026-11-02, Leila Szabo <leila_szabo@hexhambio.example> wrote:\n> Dear Elmar,\n> \n> We've decided not to pursue this project. Thanks for the proposal and the helpful discussions.",
+   "graph_id": "AAMk3065468380db094104adbf5d237703ebd7956eb8414fca91"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "thread_id": "th_0046",
+ "contact_email": "graceh@marlow-ri.example",
+ "subject": "CellarisBio x Marlow Institute of Biochemistry",
+ "messages": [
+  {
+   "id": "th_0046-m01",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "graceh@marlow-ri.example",
+   "sent_at": "2026-09-14T10:30:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Dear Dr. Hollingsworth,\n\nI hope this finds you well. I'm reaching out because Marlow Institute of Biochemistry is doing interesting work in cell therapy, and MICRO-TAG® Reagents may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb87f8b0274a341adf1c8c940b5a1d9e6eac37ebf9b08a8bc"
+  },
+  {
+   "id": "th_0046-m02",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "graceh@marlow-ri.example",
+   "sent_at": "2026-09-15T08:36:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Hi Grace,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar\n\nOn 2026-09-14, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Hollingsworth,\n> \n> I hope this finds you well. I'm reaching out because Marlow Institute of Biochemistry is doing interesting work in cell therapy, and MICRO-TAG® Reagents may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMkffd33e609575704ef89698bd35898945801c705249e8e952"
+  },
+  {
+   "id": "th_0046-m03",
+   "thread_id": "th_0046",
+   "from": "graceh@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T14:42:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nRegards,\nGrace Hollingsworth\nPrincipal Investigator | Marlow Institute of Biochemistry\n\nOn 2026-09-15, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Grace,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMk5f13e28deed002fd2bf8d5c1a4683a9161833ceb2353539e"
+  },
+  {
+   "id": "th_0046-m04",
+   "thread_id": "th_0046",
+   "from": "graceh@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-24T16:17:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nGrace Hollingsworth\n\nOn 2026-09-21, Grace Hollingsworth <graceh@marlow-ri.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk02f1e3814538f98091d411eaf120419a50f7b0c9690f3cd2"
+  },
+  {
+   "id": "th_0046-m05",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "graceh@marlow-ri.example",
+   "sent_at": "2026-10-01T10:11:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Hi Grace,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2026-09-24, Grace Hollingsworth <graceh@marlow-ri.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Kind regards,",
+   "graph_id": "AAMk3e59d0b33bfc95764cbce03052614e4cef51345a3295f90e"
+  },
+  {
+   "id": "th_0046-m06",
+   "thread_id": "th_0046",
+   "from": "graceh@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T15:24:16",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nBest,\nGrace\n\nOn 2026-10-01, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Grace,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMke577482b5bbe782785d29b67515303b0a994022909f897d4"
+  },
+  {
+   "id": "th_0046-m07",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "graceh@marlow-ri.example",
+   "sent_at": "2026-10-06T09:04:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Dear Dr. Hollingsworth,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar\n\nOn 2026-10-05, Grace Hollingsworth <graceh@marlow-ri.example> wrote:\n> Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n> \n> Best,",
+   "graph_id": "AAMkf5b7ee2e8871fe5855bfe5c5a9777066265be0684785af8e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0046-m08",
+   "thread_id": "th_0046",
+   "from": "graceh@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T11:14:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nThanks,\nGrace\n\nGrace Hollingsworth\nPrincipal Investigator\nMarlow Institute of Biochemistry",
+   "graph_id": "AAMk65e9baac4790ab80b312d1aa669a1093a230de0f82166e70"
+  },
+  {
+   "id": "th_0046-m09",
+   "thread_id": "th_0046",
+   "from": "graceh@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T13:17:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nGrace Hollingsworth",
+   "graph_id": "AAMk243905c35776812c4435c2b0de26b5a6099327f933b8e4f2",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0046-m10",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "graceh@marlow-ri.example",
+   "sent_at": "2026-10-19T16:32:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Dear Dr. Hollingsworth,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkcfb6f8589daf3d804d429e8022d85174411479d1a05967fa",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0046-m11",
+   "thread_id": "th_0046",
+   "from": "graceh@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T12:33:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nRegards,\nGrace Hollingsworth\nPrincipal Investigator | Marlow Institute of Biochemistry\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Hollingsworth,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMkf13055d3bda0fa749834873eb04683d5e02589f746238c21"
+  },
+  {
+   "id": "th_0046-m12",
+   "thread_id": "th_0046",
+   "from": "graceh@marlow-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T07:05:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of March.\n\nKind regards,\nGrace Hollingsworth",
+   "graph_id": "AAMkb827eca68fa0a10fa6a028f352129b90970aaf54e9d1d719"
+  },
+  {
+   "id": "th_0046-m13",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "graceh@marlow-ri.example",
+   "sent_at": "2026-10-28T11:18:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Marlow Institute of Biochemistry",
+   "body": "Dear Dr. Hollingsworth,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest,\nElmar",
+   "graph_id": "AAMk652997213fcc830f65861059366722d812ca8bff9b9c4f7f",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

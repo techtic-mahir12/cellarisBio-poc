@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0042",
+ "contact_email": "jocelyn.hargreave@brackenridge.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0042-m01",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.hargreave@brackenridge.example",
+   "sent_at": "2025-08-14T20:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Jocelyn,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Brackenridge Therapeutics.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m02",
+   "thread_id": "th_0042",
+   "from": "jocelyn.hargreave@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-15T22:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are evaluating options for the microbiome metabolite sensing work and would like to understand your reagents.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Brackenridge Therapeutics.\n\nJocelyn Hargreave\nResearch Associate, Brackenridge Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m03",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.hargreave@brackenridge.example",
+   "sent_at": "2025-08-18T03:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Jocelyn,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m04",
+   "thread_id": "th_0042",
+   "from": "jocelyn.hargreave@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-19T09:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\n> As discussed, here is the commercial offer for the project, with scope and fees.\n\nBest,\nJocelyn Hargreave"
+  },
+  {
+   "id": "th_0042-m05",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.hargreave@brackenridge.example",
+   "sent_at": "2025-08-22T15:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Jocelyn,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m06",
+   "thread_id": "th_0042",
+   "from": "jocelyn.hargreave@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-26T16:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Elmar,\n\nWe are happy to accept the proposal. Our purchase order PO-67327 is attached.\n\nThanks,\nJocelyn\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0042-m07",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.hargreave@brackenridge.example",
+   "sent_at": "2025-08-28T19:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Jocelyn -\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0086",
+ "contact_email": "ximena.bellweather@zinnia.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0086-m01",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.bellweather@zinnia.example",
+   "sent_at": "2026-01-23T12:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Ximena,\n\nI wanted to briefly introduce CellarisBio and our tools that could assist your team at Zinnia Contract Sciences.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0086-m02",
+   "thread_id": "th_0086",
+   "from": "ximena.bellweather@zinnia.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T16:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour message is well-timed. We are embarking on an allosteric modulator discovery project and have allocated funds for acquiring new tools.\n\nXimena Bellweather\nProfessor, Zinnia Contract Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0086-m03",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.bellweather@zinnia.example",
+   "sent_at": "2026-01-29T19:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Ximena,\n\nAppreciate the details. I'll provide an overview of how your MICRO-TAG® service offering can address this, along with some reference materials.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0086-m04",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.bellweather@zinnia.example",
+   "sent_at": "2026-01-30T19:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Ximena,\n\nI've attached our CDA for you to sign. Once we have the countersigned agreement, we can go into detail about the target.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

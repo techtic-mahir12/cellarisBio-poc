@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0029",
+ "contact_email": "ivor.rosecrans@teaselmere.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0029-m01",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivor.rosecrans@teaselmere.example",
+   "sent_at": "2026-01-28T01:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Ivor,\n\nI was wondering if it would be beneficial for us to exchange insights on protease substrate mapping. Your reagents have been utilized for similar purposes.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0029-m02",
+   "thread_id": "th_0029",
+   "from": "ivor.rosecrans@teaselmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T03:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThat sounds intriguing. Could you provide details on how your reagents could be applied to our project?\n\nRegards,\nIvor Rosecrans\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0029-m03",
+   "thread_id": "th_0029",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivor.rosecrans@teaselmere.example",
+   "sent_at": "2026-02-07T07:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Ivor,\n\nThank you for the background. I'll forward a brief overview of how your reagents operate in this context, along with some references.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0029-m04",
+   "thread_id": "th_0029",
+   "from": "ivor.rosecrans@teaselmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-14T09:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is quite compelling, but I suggest we revisit this discussion in Q2 once we finalize our priorities.\n\nRegards,\nIvor Rosecrans\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

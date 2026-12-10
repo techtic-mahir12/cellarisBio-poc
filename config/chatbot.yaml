@@ -1,0 +1,91 @@
+# M7 website chatbot. Rules, thresholds and wording live here (SYNTHETIC POC values, tuned on data/dev only).
+retrieval:
+  k: 3
+  min_score: 0.03        # cosine below this on the best chunk -> out of scope, polite refusal
+  min_coverage: 0.20     # share of the question's content terms found in the best passage (after synonyms)
+  product_penalty: 0.7   # factor per product mismatch between question and passage
+  secondary_ratio: 0.6   # a second passage scoring >= this x the best is cited and appended too
+  max_sentences: 4       # offline extractive answer length
+  llm_support_sentences: 2   # verbatim passage sentences appended to an LLM answer (0 = off)
+
+# Any of these phrases in the visitor's message -> out of scope (refuse and offer the team).
+refusal_topics:
+  pricing: [price, prices, pricing, how much, cost, costs, discount, discounts, fee, fees, rate card, quotation, expensive, cheap, cheaper]
+  timeline: [timeline, lead time, how long will, how many weeks, how many days, how many months, delivery date, deadline, guarantee, guaranteed, finished by, ready by, end of next month, when will my project, when can you deliver]
+  competitor: [competitor, competitors, competing, better than, superior, inferior, worse than, compared to, versus, alternative to, rival, rivals, other vendors, other companies, other labelling kits, on the market]
+  legal: [regulation, regulations, regulatory, compliant, compliance, export control, ethics, licence, license, legal, lawful, law, liability, patent, patents]
+
+# Generic domain synonym groups (first word is the canonical term). Folded into both passages and questions.
+synonyms:
+  - [assay, screen, readout, measurement, experiment, campaign]
+  - [compound, drug, ligand, molecule, inhibitor, candidate]
+  - [store, storage, freezer, frozen, freeze, thaw, refreeze, preserve]
+  - [tag, label, labelling, detection, detect, tracer, track]
+  - [guide, guidance, protocol, instruction, sheet, documentation, manual, written]
+  - [include, included, supplied, provided, come, comes, contain, contents, ships]
+  - [help, assist, onboarding, assistance]
+  - [send, submit, ship, submission, post]
+  - [report, deliverable, summary, outcome, findings, final]
+  - [result, output, file, format]
+  - [kinetics, speed, fast, rate, dissociation, association]
+  - [equipment, reader, instrument, hardware, optics, machine]
+  - [confidential, confidentiality, secret, nda, cda, private, trace, traced, tracked]
+  - [pilot, trial, rehearsal]
+  - [diagnosis, diagnostic, clinical, patient, medical]
+  - [educational, training, learn, tutorial, notes, webinar, material, learning]
+  - [consistent, consistency, batch, lot, quality, qc, reproducible]
+  - [target, protease, enzyme, receptor, gpcr, kinase, channel, transporter, class, family, families]
+  - [configure, support, setup, compatible, suitable]
+  - [engineer, modify, transfect, construct]
+  - [curve, fit, fitted, potency, ic50]
+  - [duration, turnaround, schedule, plan, planning]
+  - [quantity, size, amount, pack, volume]
+  - [behalf, outsource, contract, scientist]
+  - [choose, offering, product, best, decide, pick, recommend, option]
+  - [low, weak, poor, faint]
+  - [check, troubleshoot, review]
+  - [develop, build, create, design]
+  - [new, novel, before, unfamiliar]
+  - [begin, start, starts, initial, first]
+  - [workflow, walk, process, steps, step, procedure, goes]
+  - [use, usual, typical, application, applications, usage, uses]
+  - [overview, introduction]
+
+# A question matching `pattern` also searches for the `add` terms (generic intent expansion).
+query_expansion:
+  - {pattern: '^\s*(what|who)\s+(is|are|does)\b[^?]{0,45}\?', add: [overview]}
+  - {pattern: '\b(walk me through|how does .* (go|work|begin|start))', add: [workflow]}
+  - {pattern: '\b(what kinds? of work|what is covered|scope)\b', add: [scope]}
+
+# Product names the visitor may mention; passages about other products are demoted.
+product_terms:
+  oti: [oti]
+  reagents: [reagent, reagents, kit, kits]
+  services: [service, services]
+
+# A request for any of these escalates to Elmar (reason -> Action payload).
+escalation:
+  quote: [quote, quotation, a proposal]
+  custom_project: [custom project, custom study, bespoke, tailor-made, tailored project, custom assay]
+  cda: [cda, confidentiality agreement, non-disclosure, nda]
+
+# Lead qualification (M3): all of these present => qualified.
+qualification:
+  required: [name, email, organisation, research_area, interest]
+
+# Interest keyword -> deal type value.
+interest_keywords:
+  OTI: [oti]
+  MT_REAGENTS: [reagent, reagents]
+  MT_SERVICES: [service, services]
+
+messages:
+  refusal: >-
+    I can only answer questions about our technology and offerings from our approved knowledge, and I
+    cannot help with that one. I would be happy to connect you with the team, who can follow up directly.
+    Could you share your name and email?
+  escalation: >-
+    Thank you. That is best handled by Elmar and the team directly. I have passed your request on with
+    this conversation, and they will get back to you by email.
+  ack: >-
+    Thank you, I have noted your details. What would you like to know about our technology or offerings?

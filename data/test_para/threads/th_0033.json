@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0033",
+ "contact_email": "marcus.aldous@clearwater.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0033-m01",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.aldous@clearwater.example",
+   "sent_at": "2026-01-10T05:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Marcus,\n\nI was wondering if it would be worthwhile to exchange insights on allosteric modulator discovery? OTI has been employed in related scenarios.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0033-m02",
+   "thread_id": "th_0033",
+   "from": "marcus.aldous@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T08:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nPerfect timing. Our group is planning to make a decision on a platform by the summer, so feel free to send over the details.\n\n> Would it make sense to compare notes on allosteric modulator discovery? OTI has been used for similar questions.\n\nCheers,\nMarcus"
+  },
+  {
+   "id": "th_0033-m03",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.aldous@clearwater.example",
+   "sent_at": "2026-01-20T11:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Marcus,\n\nSounds good, I’ll prepare a brief on our approach for your project.\n\n> Good timing.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0033-m04",
+   "thread_id": "th_0033",
+   "from": "marcus.aldous@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T12:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nAt some point, we might require a CDA, although I haven't yet discussed it with our legal team.\n\nMarcus Aldous\nPrincipal Investigator, Clearwater Biologics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

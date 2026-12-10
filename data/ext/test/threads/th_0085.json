@@ -1,0 +1,115 @@
+{
+ "thread_id": "th_0085",
+ "contact_email": "hugo.nakamura@newhall-ri.example",
+ "subject": "E3 ligases project - OTI",
+ "messages": [
+  {
+   "id": "th_0085-m01",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "hugo.nakamura@newhall-ri.example",
+   "sent_at": "2026-10-19T05:00:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - OTI",
+   "body": "Dear Dr. Nakamura,\n\nI hope this finds you well. I'm reaching out because Newhall University Medical Center is doing interesting work in targeted protein degradation, and OTI may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk1d37d9143dfad7303a40e430ce2b362a825faa3c32a1c30d"
+  },
+  {
+   "id": "th_0085-m02",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "hugo.nakamura@newhall-ri.example",
+   "sent_at": "2026-10-19T08:16:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Hugo,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Nakamura,\n> \n> I hope this finds you well. I'm reaching out because Newhall University Medical Center is doing interesting work in targeted protein degradation, and OTI may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMka11662f65f19ee507990dc6559f9318d959596433eac70c2"
+  },
+  {
+   "id": "th_0085-m03",
+   "thread_id": "th_0085",
+   "from": "hugo.nakamura@newhall-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T09:52:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for targeted protein degradation work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nThanks,\nHugo\n\nHugo Nakamura\nStaff Scientist\nNewhall University Medical Center\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Hugo,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk6dfef74e6d3d7c2ba782ece28d464299358860813c68590e"
+  },
+  {
+   "id": "th_0085-m04",
+   "thread_id": "th_0085",
+   "from": "hugo.nakamura@newhall-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T11:34:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: E3 ligases project - OTI",
+   "body": "Looping in our lab manager for the practical details.\n\nThanks,\nHugo\n\nHugo Nakamura\nStaff Scientist\nNewhall University Medical Center\n\nOn 2026-10-21, Hugo Nakamura <hugo.nakamura@newhall-ri.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for targeted protein degradation work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.",
+   "graph_id": "AAMkb672abbc87f52cb9e7a7964fc849e78ea0bd9054fe2d7844"
+  },
+  {
+   "id": "th_0085-m05",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "hugo.nakamura@newhall-ri.example",
+   "sent_at": "2026-11-04T12:03:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Dear Dr. Nakamura,\n\nYes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk86cbda4ac2254d2d6566671c70169a79f606ac5d9c1f447b"
+  },
+  {
+   "id": "th_0085-m06",
+   "thread_id": "th_0085",
+   "from": "hugo.nakamura@newhall-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T11:15:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nHugo Nakamura\nStaff Scientist | Newhall University Medical Center\n\nOn 2026-11-04, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Nakamura,\n> \n> Yes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkb57ddd6770a8dc0d6f55f58ecd0e53db5772d8024e5abb06"
+  },
+  {
+   "id": "th_0085-m07",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "hugo.nakamura@newhall-ri.example",
+   "sent_at": "2026-11-10T10:54:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Dear Dr. Nakamura,\n\nYes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk091d924ba3fc034bfe662547d68945c2e45023cccae545e9"
+  },
+  {
+   "id": "th_0085-m08",
+   "thread_id": "th_0085",
+   "from": "hugo.nakamura@newhall-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T16:19:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "If we go further I assume a CDA will be needed at some point. For now, could you share general information?\n\nBest,\nHugo",
+   "graph_id": "AAMk1f6c6f0dc999f51a015e1fe697aa6875e1b67286bc7a71dd"
+  },
+  {
+   "id": "th_0085-m09",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "hugo.nakamura@newhall-ri.example",
+   "sent_at": "2026-11-17T07:21:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Hugo,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2026-11-16, Hugo Nakamura <hugo.nakamura@newhall-ri.example> wrote:\n> If we go further I assume a CDA will be needed at some point. For now, could you share general information?\n> \n> Best,",
+   "graph_id": "AAMkfa84de811089a1e2d6f20d44eb0098cba7ac29c392a47474"
+  }
+ ]
+}

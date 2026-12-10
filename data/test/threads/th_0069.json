@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0069",
+ "contact_email": "nadia.radcliffe@pollenby.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0069-m01",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.radcliffe@pollenby.example",
+   "sent_at": "2026-02-09T03:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Nadia,\n\nI'm reaching out because your work on kinase selectivity panels looks like a good fit for your MICRO-TAG® service offering.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0069-m02",
+   "thread_id": "th_0069",
+   "from": "nadia.radcliffe@pollenby.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-11T08:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are evaluating options for the kinase selectivity panels work and would like to understand your MICRO-TAG® service offering.\n\nRegards,\nNadia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0069-m03",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "nadia.radcliffe@pollenby.example",
+   "sent_at": "2026-02-13T11:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Nadia -\n\nThanks for the context. I'll send a summary of how your MICRO-TAG® service offering handles this and a few references.\n\n> We are evaluating options for the kinase selectivity panels work and would like to understand your MICRO-TAG® service offering.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

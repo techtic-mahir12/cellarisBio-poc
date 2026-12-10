@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0067",
+ "contact_email": "gareth.kestrel@wheatley.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0067-m01",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.kestrel@wheatley.example",
+   "sent_at": "2025-09-18T21:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Gareth,\n\nI was impressed by your recent paper on GPCR signalling in neurons. Perhaps our contract services could benefit your team at Wheatley University Laboratory.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0067-m02",
+   "thread_id": "th_0067",
+   "from": "gareth.kestrel@wheatley.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-24T01:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is quite timely. My team has funding to decide on a platform by the summer. Please forward the details.\n\nGareth Kestrel\nChief Scientific Officer, Wheatley University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0067-m03",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.kestrel@wheatley.example",
+   "sent_at": "2025-09-27T01:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Gareth,\n\nPerfect, I'll prepare a brief note about how we could tackle your project.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0067-m04",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.kestrel@wheatley.example",
+   "sent_at": "2025-10-05T04:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Gareth,\n\nAttached you'll find our proposal for the GPCR signalling in neurons project, which includes the scope and a quotation.\n\n> Great, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0067-m05",
+   "thread_id": "th_0067",
+   "from": "gareth.kestrel@wheatley.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-06T09:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe've opted for an in-house solution, so there's no need for further action on this project.\n\n> Please find attached our proposal for the GPCR signalling in neurons work, including scope and a quote.\n\nThanks,\nGareth\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0067-m06",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.kestrel@wheatley.example",
+   "sent_at": "2025-10-07T11:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Gareth,\n\nGot it, and thank you for letting us know. We hope you consider us for any future projects.\n\nThanks,\nElmar"
+  }
+ ]
+}

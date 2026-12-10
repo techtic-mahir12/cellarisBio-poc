@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0045",
+ "contact_email": "otis.embers@brackenridge.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0045-m01",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "otis.embers@brackenridge.example",
+   "sent_at": "2025-10-22T01:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Otis -\n\nWould it make sense to compare notes on ion channel screening? your reagents has been used for similar questions.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m02",
+   "thread_id": "th_0045",
+   "from": "otis.embers@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-26T03:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar -\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\nOtis Embers\nProcurement Manager, Brackenridge Bio\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m03",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "otis.embers@brackenridge.example",
+   "sent_at": "2025-11-03T08:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Otis,\n\nUnderstood; let me share a worked example from a similar group.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0045-m04",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "otis.embers@brackenridge.example",
+   "sent_at": "2025-11-11T11:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Otis -\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\n> Understood; let me share a worked example from a similar group.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m05",
+   "thread_id": "th_0045",
+   "from": "otis.embers@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-15T16:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Elmar,\n\nAfter careful review we have decided to go with another vendor and will not be proceeding.\n\nBest,\nOtis Embers\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m06",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "otis.embers@brackenridge.example",
+   "sent_at": "2025-11-16T20:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Otis -\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "thread_id": "th_0047",
+ "contact_email": "ravi.okafor@birchfield-med.example",
+ "subject": "MICRO-TAG® Services for single-cell proteomics",
+ "messages": [
+  {
+   "id": "th_0047-m01",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.okafor@birchfield-med.example",
+   "sent_at": "2026-09-16T15:41:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for single-cell proteomics",
+   "body": "Dear Dr. Okafor,\n\nI came across your group's work on single-cell proteomics at Birchfield University Medical Center and wanted to reach out. At CellarisBio we support teams working on kinases with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk64aafe8aec60d94eb03ee6b3429466a945928b2ed5d96a0b"
+  },
+  {
+   "id": "th_0047-m02",
+   "thread_id": "th_0047",
+   "from": "ravi.okafor@birchfield-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T07:07:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on kinases this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nThanks,\nRavi\n\nRavi Okafor\nProfessor\nBirchfield University Medical Center",
+   "graph_id": "AAMk36e33ff0aa380d452f571d346a890cabc54e2cb3ce931b30"
+  },
+  {
+   "id": "th_0047-m03",
+   "thread_id": "th_0047",
+   "from": "ravi.okafor@birchfield-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-27T14:08:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Looping in our lab manager for the practical details.\n\nBest wishes,\nRavi",
+   "graph_id": "AAMk5fb2e5351dbaf84b8c313c3dba1204f15d0e222db8ef449b"
+  },
+  {
+   "id": "th_0047-m04",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.okafor@birchfield-med.example",
+   "sent_at": "2026-09-28T08:34:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Hi Ravi,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-09-27, Ravi Okafor <ravi.okafor@birchfield-med.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best wishes,",
+   "graph_id": "AAMkcff3b23aa13b40497c6fc9137421a37fe0afae87f503d059"
+  },
+  {
+   "id": "th_0047-m05",
+   "thread_id": "th_0047",
+   "from": "ravi.okafor@birchfield-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-02T10:57:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "One more question - do you have experience with kinases in primary cells?\n\nBest,\nRavi",
+   "graph_id": "AAMk314ee9a229d64504f7425eb7a69f6f75746eaf5158a344be"
+  },
+  {
+   "id": "th_0047-m06",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.okafor@birchfield-med.example",
+   "sent_at": "2026-10-06T08:40:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Hi Ravi,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2a346de399dc557fd892f53ad5bac7cbe5341ce09be72d6b"
+  },
+  {
+   "id": "th_0047-m07",
+   "thread_id": "th_0047",
+   "from": "ravi.okafor@birchfield-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T11:02:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest,\nRavi",
+   "graph_id": "AAMk96c09572c3018866dc567b26b458dae5d08df1ec0f1ddb7f"
+  },
+  {
+   "id": "th_0047-m08",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.okafor@birchfield-med.example",
+   "sent_at": "2026-10-19T14:10:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Dear Dr. Okafor,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-13, Ravi Okafor <ravi.okafor@birchfield-med.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Best,",
+   "graph_id": "AAMk87c5631e6fbc337773e3a429f88bed88e6da2add46c3e763",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0047-m09",
+   "thread_id": "th_0047",
+   "from": "ravi.okafor@birchfield-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T09:40:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest wishes,\nRavi",
+   "graph_id": "AAMkd2c22843909852aa06c1d68136caf0bc9eff834f60f173ff"
+  },
+  {
+   "id": "th_0047-m10",
+   "thread_id": "th_0047",
+   "from": "ravi.okafor@birchfield-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T10:00:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nRavi\n\nRavi Okafor\nProfessor\nBirchfield University Medical Center",
+   "graph_id": "AAMkc484cd2f3af41fda55dda64c828b8c4ec84e4332afb9f113",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0047-m11",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.okafor@birchfield-med.example",
+   "sent_at": "2026-11-03T13:02:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Dear Dr. Okafor,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf4630919ea4ac88b81e268775a67aa1f33103715e2a5c5bf",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0047-m12",
+   "thread_id": "th_0047",
+   "from": "ravi.okafor@birchfield-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T14:22:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nThanks,\nRavi\n\nRavi Okafor\nProfessor\nBirchfield University Medical Center",
+   "graph_id": "AAMk9502901f734c175469efc257ea350302257cb1ca90848b70"
+  }
+ ]
+}

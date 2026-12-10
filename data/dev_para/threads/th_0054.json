@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0054",
+ "contact_email": "marcus.isaksen@clearwater.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0054-m01",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.isaksen@clearwater.example",
+   "sent_at": "2024-06-01T18:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Marcus,\n\nWould you be interested in exchanging insights on ligand-gated channel biophysics? MICRO-TAG® Reagents have addressed similar inquiries in the past.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0054-m02",
+   "thread_id": "th_0054",
+   "from": "marcus.isaksen@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-03T21:32:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are considering various options for our research on ligand-gated channel biophysics and are keen to learn more about MICRO-TAG® Reagents.\n\n> Would it make sense to compare notes on ligand-gated channel biophysics? MICRO-TAG® Reagents has been used for similar questions.\n\nBest,\nMarcus Isaksen\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0054-m03",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.isaksen@clearwater.example",
+   "sent_at": "2024-06-06T02:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Marcus,\n\nAttached is our proposal that outlines the scope and includes a quote for the ligand-gated channel biophysics project.\n\n> We are evaluating options for the ligand-gated channel biophysics work and would like to understand MICRO-TAG® Reagents.\n\nThank you,\nElmar"
+  },
+  {
+   "id": "th_0054-m04",
+   "thread_id": "th_0054",
+   "from": "marcus.isaksen@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-13T08:32:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe schedule mentioned doesn't align with our needs; would starting in the second quarter be possible?\n\nBest regards,\nMarcus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0054-m05",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.isaksen@clearwater.example",
+   "sent_at": "2024-06-15T13:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Marcus,\n\nWe could divide the project into two stages to accommodate your financial plan.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0054-m06",
+   "thread_id": "th_0054",
+   "from": "marcus.isaksen@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-16T14:32:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are pleased to confirm our acceptance of the proposal. Attached is our purchase order PO-86757.\n\n> We can split the work into two phases to fit your budget.\n\nThank you,\nMarcus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0054-m07",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.isaksen@clearwater.example",
+   "sent_at": "2024-06-17T14:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Marcus,\n\nThat's excellent news; I will assemble the project team and provide you with a timeline shortly.\n\n> We are happy to accept the proposal.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

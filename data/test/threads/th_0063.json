@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0063",
+ "contact_email": "neve.fenwick@ironvale.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0063-m01",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "neve.fenwick@ironvale.example",
+   "sent_at": "2026-01-25T19:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Neve,\n\nI lead outreach for CellarisBio and thought OTI could be relevant to Ironvale Pharmaceuticals.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0063-m02",
+   "thread_id": "th_0063",
+   "from": "neve.fenwick@ironvale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T21:19:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are evaluating options for the kinase selectivity panels work and would like to understand OTI.\n\n> I lead outreach for CellarisBio and thought OTI could be relevant to Ironvale Pharmaceuticals.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI lead outreach for CellarisBio and thought OTI could be relevant to Ironvale Pharmaceuticals.\n\nThanks,\nNeve\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0063-m03",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "neve.fenwick@ironvale.example",
+   "sent_at": "2026-02-04T03:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Neve -\n\nGreat, I will put together a short note on how we would approach your project.\n\n> We are evaluating options for the kinase selectivity panels work and would like to understand OTI.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0063-m04",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "neve.fenwick@ironvale.example",
+   "sent_at": "2026-02-11T06:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Neve,\n\nI have attached a quote for OTI covering the compounds you described.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0063-m05",
+   "thread_id": "th_0063",
+   "from": "neve.fenwick@ironvale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-18T11:19:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nUnfortunately the budget was reallocated and we have to decline.\n\nThanks,\nNeve\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0063-m06",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "neve.fenwick@ironvale.example",
+   "sent_at": "2026-02-20T13:19:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Neve,\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\n> Unfortunately the budget was reallocated and we have to decline.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nUnfortunately the budget was reallocated and we have to decline.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

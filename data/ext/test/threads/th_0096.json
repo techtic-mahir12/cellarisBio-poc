@@ -1,0 +1,94 @@
+{
+ "thread_id": "th_0096",
+ "contact_email": "charlottel@ventnor-tx.example",
+ "subject": "Cytokine receptors project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0096-m01",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlottel@ventnor-tx.example",
+   "sent_at": "2026-10-26T16:18:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Charlotte,\n\nI'm Elmar from CellarisBio. Your recent work on structural biology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkbde62aaf028bc88c39abe81084529c1d8af4efc68c4df7a7"
+  },
+  {
+   "id": "th_0096-m02",
+   "thread_id": "th_0096",
+   "from": "charlottel@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T13:56:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on cytokine receptors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nBest,\nCharlotte\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Charlotte,\n> \n> I'm Elmar from CellarisBio. Your recent work on structural biology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMk6707fc6b3149b987b8257f341d141ed0ed76a9fa5e09fa19"
+  },
+  {
+   "id": "th_0096-m03",
+   "thread_id": "th_0096",
+   "from": "charlottel@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T09:47:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nCharlotte Lange\n\nOn 2026-10-27, Charlotte Lange <charlottel@ventnor-tx.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on cytokine receptors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?",
+   "graph_id": "AAMk9d6ff962d4c9499ec2820506b41da4d4e84e4c4ff7db9748"
+  },
+  {
+   "id": "th_0096-m04",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlottel@ventnor-tx.example",
+   "sent_at": "2026-11-03T11:46:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Charlotte,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-29, Charlotte Lange <charlottel@ventnor-tx.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Kind regards,",
+   "graph_id": "AAMk39fa7e2c67bd6bf7272e0fb43b0286038f44cb0ec22c9682"
+  },
+  {
+   "id": "th_0096-m05",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlottel@ventnor-tx.example",
+   "sent_at": "2026-11-10T12:57:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Charlotte,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk4fd8f18b512a43cdc863eb3fc5782889831040601c032d55"
+  },
+  {
+   "id": "th_0096-m06",
+   "thread_id": "th_0096",
+   "from": "charlottel@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T11:58:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Thursday works. I'll bring my postdoc along as well.\n\nBest wishes,\nCharlotte",
+   "graph_id": "AAMk9002a1e4aa51beaece3ec94ebd1edb4a10c5459335e659b0"
+  },
+  {
+   "id": "th_0096-m07",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlottel@ventnor-tx.example",
+   "sent_at": "2026-11-18T07:56:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Charlotte,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkfed4991a07e0f28f70b7568ebd79aa205252cae40984b17e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

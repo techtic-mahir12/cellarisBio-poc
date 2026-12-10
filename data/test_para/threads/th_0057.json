@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0057",
+ "contact_email": "aiden.inglis@briarwood.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0057-m01",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.inglis@briarwood.example",
+   "sent_at": "2024-10-08T19:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Aiden,\n\nI'd like to briefly introduce CellarisBio. We specialize in developing tools for labs like Briarwood University Laboratory.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m02",
+   "thread_id": "th_0057",
+   "from": "aiden.inglis@briarwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-09T22:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nIndeed, we have a requirement. We process around 40 compounds monthly, but find our current readout capabilities lacking.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Briarwood University Laboratory.\n\nRegards,\nAiden Inglis\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m03",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.inglis@briarwood.example",
+   "sent_at": "2024-10-16T03:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Aiden,\n\nAttached, you will find a quote for the MICRO-TAG® Reagents pertinent to the compounds you outlined.\n\n> Yes, we have a need here.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nIndeed, we do require this. We handle approximately 40 compounds monthly, and our current readout capabilities are limited.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m04",
+   "thread_id": "th_0057",
+   "from": "aiden.inglis@briarwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-22T06:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nWe can only move forward with half the compounds this year. Could the proposal be modified?\n\nBest regards,\nAiden\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m05",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.inglis@briarwood.example",
+   "sent_at": "2024-10-25T07:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Aiden,\n\nWe can divide the project into two phases to better align with your financial plan.\n\nRegards,\nElmar"
+  },
+  {
+   "id": "th_0057-m06",
+   "thread_id": "th_0057",
+   "from": "aiden.inglis@briarwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-28T09:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe agree to the terms of the proposal. Attached is our purchase order PO-94511.\n\n> We can split the work into two phases to fit your budget.\n\nRegards,\nAiden Inglis\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m07",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.inglis@briarwood.example",
+   "sent_at": "2024-10-30T11:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Aiden,\n\nThat's excellent to hear; I'll coordinate with the project team and send over a timeline soon.\n\n> We are happy to accept the proposal.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

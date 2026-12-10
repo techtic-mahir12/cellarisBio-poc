@@ -1,0 +1,223 @@
+{
+ "thread_id": "th_0028",
+ "contact_email": "yilmaz@cedarline-cro.example",
+ "subject": "CellarisBio x Cedarline Discovery Partners",
+ "messages": [
+  {
+   "id": "th_0028-m01",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "yilmaz@cedarline-cro.example",
+   "sent_at": "2026-07-20T11:51:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Cedarline Discovery Partners",
+   "body": "Dear Dr. Yilmaz,\n\nI came across your group's work on stem cell differentiation at Cedarline Discovery Partners and wanted to reach out. At CellarisBio we support teams working on cytokine receptors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk25514b4c688e7c7a89dfb021e9c196171e098c887a4758c7"
+  },
+  {
+   "id": "th_0028-m02",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "yilmaz@cedarline-cro.example",
+   "sent_at": "2026-07-23T12:58:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Dear Dr. Yilmaz,\n\nI wanted to check whether my earlier message reached you. If stem cell differentiation is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk3584c7571279103cc195549a5132d6f5bb44a75d6aeac383"
+  },
+  {
+   "id": "th_0028-m03",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-27T09:55:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for stem cell differentiation work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nBest,\nNiklas\n\nOn 2026-07-23, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Yilmaz,\n> \n> I wanted to check whether my earlier message reached you. If stem cell differentiation is not a priority right now, no problem at all.",
+   "graph_id": "AAMk9c27e76cedbb046bb936fc188e657183baadff9d1a8aca33"
+  },
+  {
+   "id": "th_0028-m04",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "yilmaz@cedarline-cro.example",
+   "sent_at": "2026-08-03T07:18:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Thanks Niklas. Would Wednesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-07-27, Niklas Yilmaz <yilmaz@cedarline-cro.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for stem cell differentiation work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.",
+   "graph_id": "AAMk846f793f322049d25ca6b9b67f735f9f7612a624160d9b0f"
+  },
+  {
+   "id": "th_0028-m05",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-10T13:55:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Friday works. I'll bring my postdoc along as well.\n\nBest,\nNiklas",
+   "graph_id": "AAMk0c2e30f88afbab3fa8971effab116e43b702483b7f2e74b7"
+  },
+  {
+   "id": "th_0028-m06",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-14T07:50:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nThanks,\nNiklas\n\nNiklas Yilmaz\nGroup Leader\nCedarline Discovery Partners",
+   "graph_id": "AAMk22a52bf4df3bbd29bab42a3d50bd92f283eca67f3705513a"
+  },
+  {
+   "id": "th_0028-m07",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "yilmaz@cedarline-cro.example",
+   "sent_at": "2026-08-17T14:34:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Dear Dr. Yilmaz,\n\nYes, we have worked on cytokine receptors in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar\n\nOn 2026-08-14, Niklas Yilmaz <yilmaz@cedarline-cro.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Thanks,",
+   "graph_id": "AAMkf15852ee945b81740d9d4ce37ac58f6ef077148733b1d51a"
+  },
+  {
+   "id": "th_0028-m08",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "yilmaz@cedarline-cro.example",
+   "sent_at": "2026-08-21T08:53:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Thanks Niklas. Would Monday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka733fb128af11c2662434bc93527afaec986fd94db4d4165"
+  },
+  {
+   "id": "th_0028-m09",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-24T12:51:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Tuesday works. I'll bring my postdoc along as well.\n\nThanks,\nNiklas\n\nNiklas Yilmaz\nGroup Leader\nCedarline Discovery Partners\n\nOn 2026-08-21, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Niklas. Would Monday morning work for a 30-minute call?\n> \n> Kind regards,",
+   "graph_id": "AAMk4f837b902ae94e6c7c52cd8d3813879b795009fb66d67fef"
+  },
+  {
+   "id": "th_0028-m10",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-27T07:21:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest wishes,\nNiklas",
+   "graph_id": "AAMk7fb73e8b2e4e8cde6d0d0d8f48c758066a9e3ea1fffc3bed"
+  },
+  {
+   "id": "th_0028-m11",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "yilmaz@cedarline-cro.example",
+   "sent_at": "2026-08-31T07:57:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Dear Dr. Yilmaz,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar",
+   "graph_id": "AAMke6e226f8ec77c17da8f13f3cca4b7116eda101f3a58ddc94",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0028-m12",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-07T09:38:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nRegards,\nNiklas Yilmaz\nGroup Leader | Cedarline Discovery Partners",
+   "graph_id": "AAMk4bc2597735efdbe20fe734f26699435fbb4a817ccbf592d1"
+  },
+  {
+   "id": "th_0028-m13",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-11T14:31:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nNiklas Yilmaz\n\nOn 2026-09-07, Niklas Yilmaz <yilmaz@cedarline-cro.example> wrote:\n> We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n> \n> Regards,",
+   "graph_id": "AAMk1b9c3227e1ef80adc615edf4e50856ca1c6bc1debc628b42",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0028-m14",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "yilmaz@cedarline-cro.example",
+   "sent_at": "2026-09-15T08:24:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Hi Niklas,\n\nThank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf1db1d3514edf3d5f5067f0a8e11bfe08cceee94be7ceaba",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0028-m15",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-17T09:19:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nNiklas\n\nOn 2026-09-15, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Niklas,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for MICRO-TAG® Services.",
+   "graph_id": "AAMk501f4b72781dfc3a46cb2b706b0bf4627fc1086c514cf939"
+  },
+  {
+   "id": "th_0028-m16",
+   "thread_id": "th_0028",
+   "from": "yilmaz@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T11:41:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n\nThanks,\nNiklas\n\nNiklas Yilmaz\nGroup Leader\nCedarline Discovery Partners\n\nOn 2026-09-17, Niklas Yilmaz <yilmaz@cedarline-cro.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Best,",
+   "graph_id": "AAMk1d7a2eb2d19deac81c8fc9b5f58cf6a861d7b99ef9cd681e",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0028-m17",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "yilmaz@cedarline-cro.example",
+   "sent_at": "2026-09-23T08:29:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Dear Dr. Yilmaz,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest regards,\nElmar",
+   "graph_id": "AAMke35c89140e2cb2a39d251969810771b860ae7bcc5ac11a81"
+  }
+ ]
+}

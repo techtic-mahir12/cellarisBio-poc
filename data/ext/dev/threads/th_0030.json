@@ -1,0 +1,163 @@
+{
+ "thread_id": "th_0030",
+ "contact_email": "ltanaka@bramleybio.example",
+ "subject": "OTI for tumour microenvironment",
+ "messages": [
+  {
+   "id": "th_0030-m01",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "ltanaka@bramleybio.example",
+   "sent_at": "2026-08-07T11:32:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for tumour microenvironment",
+   "body": "Hi Lucia,\n\nI'm Elmar from CellarisBio. Your recent work on tumour microenvironment caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk50f05f12a606034b5f1e7a57625c9e3f38e330926186c526"
+  },
+  {
+   "id": "th_0030-m02",
+   "thread_id": "th_0030",
+   "from": "ltanaka@bramleybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-09T12:19:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest,\nLucia",
+   "graph_id": "AAMk2836c413d8a2938e86822c23a5a712199e95e9b0adb8f85f"
+  },
+  {
+   "id": "th_0030-m03",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "ltanaka@bramleybio.example",
+   "sent_at": "2026-08-10T08:04:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Thanks Lucia. Would Tuesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-08-09, Lucia Tanaka <ltanaka@bramleybio.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on kinases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMkd3c9070ae383a00ca95107e8c8f2aa446151d5f2ab95a82e"
+  },
+  {
+   "id": "th_0030-m04",
+   "thread_id": "th_0030",
+   "from": "ltanaka@bramleybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-12T07:23:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Wednesday works. I'll bring my postdoc along as well.\n\nRegards,\nLucia Tanaka\nPostdoctoral Fellow | Bramley Bio",
+   "graph_id": "AAMk75eaddf4aac793bbfc396119671a26ef7251bfd2fe37f838"
+  },
+  {
+   "id": "th_0030-m05",
+   "thread_id": "th_0030",
+   "from": "ltanaka@bramleybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-18T14:35:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for tumour microenvironment",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nLucia\n\nOn 2026-08-12, Lucia Tanaka <ltanaka@bramleybio.example> wrote:\n> Wednesday works. I'll bring my postdoc along as well.\n> \n> Regards,",
+   "graph_id": "AAMk563e423c83dec391b9a40199b169d2213368de0105cd6ac0"
+  },
+  {
+   "id": "th_0030-m06",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "ltanaka@bramleybio.example",
+   "sent_at": "2026-08-21T13:58:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hi Lucia,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-08-18, Lucia Tanaka <ltanaka@bramleybio.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best,",
+   "graph_id": "AAMk23d6ffd8e2393ede59f9ac6724105a69587b2a833a5dd69a"
+  },
+  {
+   "id": "th_0030-m07",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "ltanaka@bramleybio.example",
+   "sent_at": "2026-08-26T08:24:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Dear Lucia Tanaka,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar\n\nOn 2026-08-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Lucia,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk286e4fe69f76dcb11845a20938177f500a649bd708c4f168",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0030-m08",
+   "thread_id": "th_0030",
+   "from": "ltanaka@bramleybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-31T01:54:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest,\nLucia",
+   "graph_id": "AAMke7a64cec522adb72126a156d35e53759cacfaa6cc9d86301",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0030-m09",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "ltanaka@bramleybio.example",
+   "sent_at": "2026-08-31T08:22:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hi Lucia,\n\nThank you for the detailed discussion. Attached is our proposal for the kinases project, including scope, timeline and the quote for OTI.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkbbbc678a1d1af497d4bd4088183a335cd352c754da7bc2f6",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0030-m10",
+   "thread_id": "th_0030",
+   "from": "ltanaka@bramleybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-02T13:33:42",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest wishes,\nLucia\n\nOn 2026-08-31, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Lucia,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the kinases project, including scope, timeline and the quote for OTI.",
+   "graph_id": "AAMk649bbb709214993d09c79f13912a0dc6641a64e4e2325c07"
+  },
+  {
+   "id": "th_0030-m11",
+   "thread_id": "th_0030",
+   "from": "ltanaka@bramleybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-09T09:00:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest wishes,\nLucia\n\nOn 2026-09-02, Lucia Tanaka <ltanaka@bramleybio.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best wishes,",
+   "graph_id": "AAMk4719211dcd12778727f87f5d66dc4ad71608b7b24ab6c7af",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0030-m12",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "ltanaka@bramleybio.example",
+   "sent_at": "2026-09-14T06:09:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Dear Lucia Tanaka,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest,\nElmar\n\nOn 2026-09-09, Lucia Tanaka <ltanaka@bramleybio.example> wrote:\n> Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n> \n> Best wishes,",
+   "graph_id": "AAMk22787da3c47be3461c14ebf55e83dfdf7911c98163c36a8b"
+  }
+ ]
+}

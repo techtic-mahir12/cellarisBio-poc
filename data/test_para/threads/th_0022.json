@@ -1,0 +1,117 @@
+{
+ "thread_id": "th_0022",
+ "contact_email": "hana.jocelyn-marsh@zenithale.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0022-m01",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.jocelyn-marsh@zenithale.example",
+   "sent_at": "2025-08-25T08:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Hana,\n\nWe specialize in supporting teams involved in GPCR signalling in neural cells. Would you be open to a brief call to discuss the MICRO-TAG® reagent kits?\n\nKind regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0022-m02",
+   "thread_id": "th_0022",
+   "from": "hana.jocelyn-marsh@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-26T14:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThat's intriguing. Could you share how the MICRO-TAG® reagent kits might suit a project like the one we're working on?\n\n> We help screening groups working on GPCR signalling in neurons.\n\nThanks,\nHana"
+  },
+  {
+   "id": "th_0022-m03",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.jocelyn-marsh@zenithale.example",
+   "sent_at": "2025-09-02T18:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Hana,\n\nI've attached a copy of our usual confidentiality agreement for you to look over.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m04",
+   "thread_id": "th_0022",
+   "from": "hana.jocelyn-marsh@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-12T00:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nAttached is the signed CDA. Please add your signature when you get a chance.\n\nBest,\nHana\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m05",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.jocelyn-marsh@zenithale.example",
+   "sent_at": "2025-09-14T04:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Hana,\n\nI have attached our proposal including the scope and quotation for your GPCR signalling project in neurons.\n\n> The CDA is signed and attached; please countersign when you can.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0022-m06",
+   "thread_id": "th_0022",
+   "from": "hana.jocelyn-marsh@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-19T07:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nUnfortunately, the time frame doesn't suit us. Could we push the start to the second quarter instead?\n\nHana Jocelyn-Marsh\nSenior Scientist, Zenithale Biologics"
+  },
+  {
+   "id": "th_0022-m07",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.jocelyn-marsh@zenithale.example",
+   "sent_at": "2025-09-26T12:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Hana,\n\nWe could break down the project into two phases to better accommodate your budget.\n\nKind regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0022-m08",
+   "thread_id": "th_0022",
+   "from": "hana.jocelyn-marsh@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-05T15:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe scope looks good to us, but we require a discount based on volume and a shifted start date.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe have the option to break the project into two phases, aligning with your budget constraints.\n\nBest,\nHana\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m09",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.jocelyn-marsh@zenithale.example",
+   "sent_at": "2025-10-07T20:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Hana,\n\nI'm including an additional resource on the MICRO-TAG® reagent kits which might be of use.\n\nSincerely,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m10",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "hana.jocelyn-marsh@zenithale.example",
+   "sent_at": "2025-10-08T23:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Hana,\n\nI'm checking back on my previous email; I can also provide a brief summary of the MICRO-TAG® reagent kits if that would be helpful.\n\n> Sharing one more resource on the MICRO-TAG® reagent kits in case it helps.\n\nBest,\nElmar"
+  }
+ ]
+}

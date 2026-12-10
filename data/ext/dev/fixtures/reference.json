@@ -1,0 +1,28 @@
+{
+ "domain_aliases": {
+  "amberley-mail.example": "amberley-biosci.example",
+  "marlow-mail.example": "marlowpharma.example",
+  "selby-mail.example": "selby-cro.example",
+  "ellsworth-mail.example": "ellsworth-inst.example",
+  "eastgate-mail.example": "eastgate-ri.example",
+  "pemberton-mail.example": "pemberton-med.example",
+  "orchardvale-mail.example": "orchardvale-univ.example",
+  "marlowe-mail.example": "marlowe-inst.example",
+  "keswick-mail.example": "keswick-biosci.example",
+  "lowell-mail.example": "lowell-ri.example",
+  "carrick-mail.example": "carrick-research.example",
+  "linfield-mail.example": "linfieldpharma.example",
+  "hawthorne-mail.example": "hawthorne-univ.example",
+  "driftwood-mail.example": "driftwood-ri.example",
+  "meridian-mail.example": "meridian-ri.example",
+  "northcliff-mail.example": "northcliff-research.example",
+  "glenrock-mail.example": "glenrock-tx.example",
+  "malvern-mail.example": "malvernbio.example",
+  "bellmont-mail.example": "bellmont-ri.example",
+  "wexford-mail.example": "wexford-inst.example",
+  "yarrow-mail.example": "yarrow-cro.example",
+  "oldcastle-mail.example": "oldcastle-tx.example",
+  "uxbridge-mail.example": "uxbridge-research.example",
+  "kendal-mail.example": "kendal-med.example"
+ }
+}

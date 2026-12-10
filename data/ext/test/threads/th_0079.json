@@ -1,0 +1,199 @@
+{
+ "thread_id": "th_0079",
+ "contact_email": "elif.vogel@blackwood-tx.example",
+ "subject": "Gpcrs project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0079-m01",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vogel@blackwood-tx.example",
+   "sent_at": "2026-10-14T08:43:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Elif,\n\nI'm Elmar from CellarisBio. Your recent work on tumour microenvironment caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk30e459fd6777bba01720ec08de22d230afb72f7383f44e31"
+  },
+  {
+   "id": "th_0079-m02",
+   "thread_id": "th_0079",
+   "from": "elif.vogel@blackwood-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T09:26:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nKind regards,\nElif Vogel",
+   "graph_id": "AAMk094ef1905b12999111a97fd8e821c3f2ac4dcdcf7e44afd3"
+  },
+  {
+   "id": "th_0079-m03",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vogel@blackwood-tx.example",
+   "sent_at": "2026-10-19T14:09:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Elif,\n\nGreat - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar\n\nOn 2026-10-16, Elif Vogel <elif.vogel@blackwood-tx.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMkee6496d7e1eb901cfab707c591f1a9e29004a48678baa09d"
+  },
+  {
+   "id": "th_0079-m04",
+   "thread_id": "th_0079",
+   "from": "elif.vogel@blackwood-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T16:06:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks, accepted. Talk then.\n\nKind regards,\nElif Vogel\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Elif,\n> \n> Great - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMkc3de612a98405962c55dc6c1851d2f1bb6cb7700f109f00d"
+  },
+  {
+   "id": "th_0079-m05",
+   "thread_id": "th_0079",
+   "from": "elif.vogel@blackwood-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T13:02:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nElif Vogel",
+   "graph_id": "AAMk32094d0aa8aa495bcff4aaa13c6d1e09b6f1a4864c64891e"
+  },
+  {
+   "id": "th_0079-m06",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vogel@blackwood-tx.example",
+   "sent_at": "2026-11-04T11:03:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Elif,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb7fdf82d6ad2daad14639b19515acd68d958c4ea005c952e"
+  },
+  {
+   "id": "th_0079-m07",
+   "thread_id": "th_0079",
+   "from": "elif.vogel@blackwood-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-05T14:34:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Adding my colleague who runs the tumour microenvironment projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nThanks,\nElif\n\nElif Vogel\nScientist\nBlackwood Biosciences",
+   "graph_id": "AAMk3fd798aed0dc36e68549a03246c0b4fba4f30d0b01e773a0"
+  },
+  {
+   "id": "th_0079-m08",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vogel@blackwood-tx.example",
+   "sent_at": "2026-11-09T16:30:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Elif,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk1fe30f27ca0f0cb29093f9789da597c495df2275a6c44c7a"
+  },
+  {
+   "id": "th_0079-m09",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vogel@blackwood-tx.example",
+   "sent_at": "2026-11-10T16:22:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Elif,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Elif,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk7b78ca7c40f6a65d9f32d67d650f0a3baf6f3cae837214e1",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0079-m10",
+   "thread_id": "th_0079",
+   "from": "elif.vogel@blackwood-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-11T07:07:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nElif",
+   "graph_id": "AAMk68a8586e7c2a10638eb91ae88f8c6513d7aaccc9786379f5",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0079-m11",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vogel@blackwood-tx.example",
+   "sent_at": "2026-11-12T12:40:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Elif,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-11, Elif Vogel <elif.vogel@blackwood-tx.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best,",
+   "graph_id": "AAMkb3d74ff3dcc342c851da2661670737a847ad2a127a8bc80e",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0079-m12",
+   "thread_id": "th_0079",
+   "from": "elif.vogel@blackwood-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T08:11:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nElif",
+   "graph_id": "AAMkaf5c8fd667aa760f73486d8248932c434cb5b453f6266fd5"
+  },
+  {
+   "id": "th_0079-m13",
+   "thread_id": "th_0079",
+   "from": "elif.vogel@blackwood-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T08:13:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nThanks,\nElif\n\nElif Vogel\nScientist\nBlackwood Biosciences\n\nOn 2026-11-16, Elif Vogel <elif.vogel@blackwood-tx.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMka81e20175db7d3d4eac2acae7fbf9509460d4d678ae390a0"
+  },
+  {
+   "id": "th_0079-m14",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vogel@blackwood-tx.example",
+   "sent_at": "2026-11-22T15:28:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Elif Vogel,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka2e81c5746f20c3733d229388605279ba72238f525f5127f",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0079-m15",
+   "thread_id": "th_0079",
+   "from": "elif.vogel@blackwood-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T07:51:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Let's put the pricing discussion on hold for a few weeks; our department head is reviewing all external spend.\n\nKind regards,\nElif Vogel\n\nOn 2026-11-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Elif Vogel,\n> \n> We can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.",
+   "graph_id": "AAMk2c08724fe773cfbd35cb4b1ead6609ce25d0274e92497dbf"
+  }
+ ]
+}

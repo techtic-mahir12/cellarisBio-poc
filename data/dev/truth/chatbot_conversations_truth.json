@@ -1,0 +1,158 @@
+{
+ "conv_001": {
+  "true_person_id": "P0015",
+  "lead": {
+   "name": "Yusuf Whitlock",
+   "email": "yusuf.whitlock@yellowstone.example",
+   "organisation": "Yellowstone Discovery Labs",
+   "research_area": "GPCR signalling in neurons",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "quote"
+ },
+ "conv_002": {
+  "true_person_id": "P0022",
+  "lead": {
+   "name": "Theodora Rasmussen",
+   "email": "theodora.rasmussen@nettlebed.example",
+   "organisation": "Nettlebed Contract Sciences",
+   "research_area": "protease substrate mapping",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_003": {
+  "true_person_id": "P0031",
+  "lead": {
+   "name": "Philippa Abernathy",
+   "email": "philippa.abernathy@velvetleaf.example",
+   "organisation": "Velvetleaf Bio",
+   "research_area": "ion channel screening",
+   "interest": "Reagents"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_004": {
+  "true_person_id": "P0046",
+  "lead": {
+   "name": "Neve Ingram",
+   "email": "neve.ingram@birchcombe.example",
+   "organisation": "Birchcombe Biologics",
+   "research_area": "kinase inhibitor profiling",
+   "interest": "Reagents"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_005": {
+  "true_person_id": "P0075",
+  "lead": {
+   "name": "Gabrielle Vanterpool",
+   "email": "gabrielle.vanterpool@yellowstone.example",
+   "organisation": "Yellowstone Discovery Labs",
+   "research_area": "fragment-based lead discovery",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "quote"
+ },
+ "conv_006": {
+  "true_person_id": "P0078",
+  "lead": {
+   "name": "Philippa Ashgrove",
+   "email": "philippa.ashgrove@yewdale.example",
+   "organisation": "Yewdale Research Centre",
+   "research_area": "antibody-drug target validation",
+   "interest": "Reagents"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "cda"
+ },
+ "conv_007": {
+  "true_person_id": "P0129",
+  "lead": {
+   "name": "Anselm Castellan",
+   "email": "anselm.castellan@tidewell.example",
+   "organisation": "Tidewell Bio",
+   "research_area": "kinase inhibitor profiling",
+   "interest": "Reagents"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "cda"
+ },
+ "conv_008": {
+  "true_person_id": "P0184",
+  "lead": {
+   "name": "Zelda Inglis",
+   "email": "zelda.inglis@redwillow.example",
+   "organisation": "Redwillow University Laboratory",
+   "research_area": "kinase selectivity panels",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "custom_project"
+ },
+ "conv_009": {
+  "true_person_id": "P0218",
+  "lead": {
+   "name": "Nadia Drummond",
+   "email": "nadia.drummond@kestrelhill.example",
+   "organisation": "Kestrelhill Therapeutics",
+   "research_area": "phenotypic screening of cardiac cells",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "custom_project"
+ },
+ "conv_010": {
+  "true_person_id": "P0260",
+  "lead": {
+   "name": "Leona Isaksen",
+   "email": "leona.isaksen@rosehaven.example",
+   "organisation": "Rosehaven Institute of Molecular Science",
+   "research_area": "allosteric modulator discovery",
+   "interest": "Reagents"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_011": {
+  "true_person_id": "P0293",
+  "lead": {
+   "name": "Viktor Ashby",
+   "email": "viktor.ashby@ottermere.example",
+   "organisation": "Ottermere Life Sciences",
+   "research_area": "ion channel screening",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_012": {
+  "true_person_id": "P0297",
+  "lead": {
+   "name": "Evander Yarrowby",
+   "email": "evander.yarrowby@greywell.example",
+   "organisation": "Greywell Research Services",
+   "research_area": "GPCR signalling in neurons",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0114",
+ "contact_email": "dalia.ostrander@rosehaven.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0114-m01",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.ostrander@rosehaven.example",
+   "sent_at": "2025-08-23T15:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Dalia -\n\nYour recent publication on kinase selectivity panels caught my eye; MICRO-TAG® Services may help your team at Rosehaven University Laboratory.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m02",
+   "thread_id": "th_0114",
+   "from": "dalia.ostrander@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-25T21:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Elmar,\n\nInteresting. Could you explain how MICRO-TAG® Services would fit a project like ours?\n\nThanks,\nDalia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m03",
+   "thread_id": "th_0114",
+   "from": "dalia.ostrander@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-28T00:34:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOut of office: I will respond when I return on the 14th.\n\nThanks,\nDalia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m04",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.ostrander@rosehaven.example",
+   "sent_at": "2025-08-30T01:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dalia,\n\nAttached is the proposal with timelines and pricing for your review.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m05",
+   "thread_id": "th_0114",
+   "from": "dalia.ostrander@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-01T04:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\nThanks,\nDalia"
+  },
+  {
+   "id": "th_0114-m06",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.ostrander@rosehaven.example",
+   "sent_at": "2025-09-03T09:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dalia,\n\nWe can split the work into two phases to fit your budget.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m07",
+   "thread_id": "th_0114",
+   "from": "dalia.ostrander@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-06T09:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe team has the green light. Send over the paperwork and we will start.\n\nRegards,\nDalia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m08",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.ostrander@rosehaven.example",
+   "sent_at": "2025-09-08T09:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Dalia,\n\nWonderful news; I will set up the project team and share a schedule.\n\n> The team has the green light.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

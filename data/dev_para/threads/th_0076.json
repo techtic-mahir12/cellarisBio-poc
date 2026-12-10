@@ -1,0 +1,29 @@
+{
+ "thread_id": "th_0076",
+ "contact_email": "wilhelmina.yeoman@greenholme.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0076-m01",
+   "thread_id": "th_0076",
+   "from": "elmar@cellarisbio.example",
+   "to": "wilhelmina.yeoman@greenholme.example",
+   "sent_at": "2025-11-25T11:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Wilhelmina,\n\nWould you be open to discussing orphan receptor deorphanisation? OTI has proven useful in addressing similar challenges.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0076-m02",
+   "thread_id": "th_0076",
+   "from": "elmar@cellarisbio.example",
+   "to": "wilhelmina.yeoman@greenholme.example",
+   "sent_at": "2025-12-01T11:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Wilhelmina,\n\nJust wanted to nudge you in case my previous email went unnoticed.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

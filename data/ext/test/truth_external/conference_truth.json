@@ -1,0 +1,589 @@
+[
+ {
+  "image": "e966e0c9bcc74232.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+0.9",
+   "blur",
+   "glare",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Chloe Winkler",
+    "affiliation": "Marbury Pharmaceuticals",
+    "email": "cwinkler@marburypharma.example",
+    "title": "Professor",
+    "research_topic": "single-cell proteomics",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "fb1ab215d3b9c7ef.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-11.2",
+   "glare",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Erik Fontaine",
+    "affiliation": "Malvern Therapeutics",
+    "email": null,
+    "research_topic": "A workflow for validating membrane transporters hits in epigenetic regulation",
+    "is_contact": false
+   },
+   {
+    "name": "Nathaniel Adeyemi",
+    "affiliation": "Malvern Therapeutics",
+    "email": "nathaniela@malvern-biosci.example",
+    "research_topic": "A workflow for validating membrane transporters hits in epigenetic regulation",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "374c57e6-31a4-443f-b990-c768e3e051b4",
+  "matched_email": "nathaniela@malvern-biosci.example",
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "4ee87a581961e51a.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+2.1"
+  ],
+  "persons": [
+   {
+    "name": "Maya Szabo",
+    "affiliation": "Windermere Bio",
+    "email": "mayas@windermerebio.example",
+    "title": "Staff Scientist",
+    "research_topic": "neurodegeneration",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "a3eb6a5a6efe33ff.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+1.6",
+   "blur",
+   "glare",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Isabel Keller",
+    "affiliation": "Dalton University Medical Center",
+    "email": "isabel.keller@dalton-inst.example",
+    "title": "Research Associate",
+    "research_topic": "GPCR pharmacology",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "d0306503-f256-4d0a-8478-838bf70c55df",
+  "matched_email": "isabel.keller@dalton-inst.example",
+  "matched_thread_file": "0fcba1b90cbdd019.json",
+  "matched_stage": "Old clients"
+ },
+ {
+  "image": "b8c4627688c59552.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-2.5",
+   "blur",
+   "glare",
+   "crop_b"
+  ],
+  "persons": [
+   {
+    "name": "Daniel Seidel",
+    "affiliation": "Evergreen Genomics",
+    "email": null,
+    "research_topic": "Selective profiling of ion channels in primary immune cells",
+    "is_contact": false
+   },
+   {
+    "name": "Daniel Kristiansen",
+    "affiliation": "University of Rookwood",
+    "email": null,
+    "research_topic": "Selective profiling of ion channels in primary immune cells",
+    "is_contact": false
+   },
+   {
+    "name": "Moritz Sato",
+    "affiliation": "Evergreen Genomics",
+    "email": "moritz_sato@evergreenbio.example",
+    "research_topic": "Selective profiling of ion channels in primary immune cells",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "53637eefa5fe64c4.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate+11.6",
+   "glare",
+   "crop_b"
+  ],
+  "persons": [
+   {
+    "name": "Johanna Eriksson",
+    "affiliation": "Blackwood Biosciences",
+    "email": null,
+    "research_topic": "Mapping kinases engagement in cell therapy using a tagging approach",
+    "is_contact": false
+   },
+   {
+    "name": "Teresa Silva",
+    "affiliation": "Cedarline Discovery Partners",
+    "email": "teresa_silva@cedarline-cro.example",
+    "research_topic": "Mapping kinases engagement in cell therapy using a tagging approach",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "2416f31ef0610e46.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-5.0",
+   "blur",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Lucia Santos",
+    "affiliation": "Evergreen Genomics",
+    "email": null,
+    "research_topic": "Quantitative readouts for structural biology: lessons from three screens",
+    "is_contact": false
+   },
+   {
+    "name": "Simone Bianchi",
+    "affiliation": "Ulverston Pharmaceuticals",
+    "email": null,
+    "research_topic": "Quantitative readouts for structural biology: lessons from three screens",
+    "is_contact": false
+   },
+   {
+    "name": "Chloe Schulz",
+    "affiliation": "Evergreen Genomics",
+    "email": "chloe.schulz@evergreenbio.example",
+    "research_topic": "Quantitative readouts for structural biology: lessons from three screens",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "41d0586a9d23fdc5.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+11.8",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Hannah Hahn",
+    "affiliation": "Starling Therapeutics",
+    "email": "hhahn@starling-biosci.example",
+    "title": "Chief Scientific Officer",
+    "research_topic": "targeted protein degradation",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "86d697bad0fefe65.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate+2.6",
+   "glare",
+   "crop_t"
+  ],
+  "persons": [
+   {
+    "name": "Julia Graf",
+    "affiliation": "Silverbirch Institute for Molecular Medicine",
+    "email": null,
+    "research_topic": "Mapping E3 ligases engagement in membrane protein biology using a tagging approach",
+    "is_contact": false
+   },
+   {
+    "name": "Rahul Duval",
+    "affiliation": "Ulverston Pharmaceuticals",
+    "email": null,
+    "research_topic": "Mapping E3 ligases engagement in membrane protein biology using a tagging approach",
+    "is_contact": false
+   },
+   {
+    "name": "Dmitri Kristiansen",
+    "affiliation": "Fenwick Discovery Partners",
+    "email": "dmitrik@fenwick-research.example",
+    "research_topic": "Mapping E3 ligases engagement in membrane protein biology using a tagging approach",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "88d00722-e4e9-43cf-8fbb-523599724286",
+  "matched_email": "dmitrik@fenwick-research.example",
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "7f588578b313e4dd.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+4.0",
+   "blur",
+   "glare",
+   "crop_r"
+  ],
+  "persons": [
+   {
+    "name": "Mateo Costa",
+    "affiliation": "Frome Life Sciences",
+    "email": "mateo.costa@frome-ls.example",
+    "title": "Scientist",
+    "research_topic": "epigenetic regulation",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "031edeebe7a9990c.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-4.7",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Daniel Svensson",
+    "affiliation": "Blackwood Biosciences",
+    "email": "dsvensson@blackwood-tx.example",
+    "research_topic": "Mapping ion channels engagement in RNA therapeutics using a tagging approach",
+    "is_contact": true
+   },
+   {
+    "name": "Clara Ferreira",
+    "affiliation": "Hollins University Medical Center",
+    "email": null,
+    "research_topic": "Mapping ion channels engagement in RNA therapeutics using a tagging approach",
+    "is_contact": false
+   },
+   {
+    "name": "Paolo Kaur",
+    "affiliation": "Stonebridge Institute of Biochemistry",
+    "email": null,
+    "research_topic": "Mapping ion channels engagement in RNA therapeutics using a tagging approach",
+    "is_contact": false
+   },
+   {
+    "name": "Rosa Becker",
+    "affiliation": "University of Bramley",
+    "email": null,
+    "research_topic": "Mapping ion channels engagement in RNA therapeutics using a tagging approach",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "c8d39d8636e2c9d1.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-2.0",
+   "glare",
+   "crop_r"
+  ],
+  "persons": [
+   {
+    "name": "Katherine Hoffmann",
+    "affiliation": "Zephyr Life Sciences",
+    "email": "katherineh@zephyrpharma.example",
+    "title": "Staff Scientist",
+    "research_topic": "GPCR pharmacology",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "6605787b-ba14-43fd-a954-de9cff4b15a0",
+  "matched_email": "katherineh@zephyrpharma.example",
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "fca899cba8bbeef8.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-2.6",
+   "blur",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Frederik Haas",
+    "affiliation": "University of Kingsfold",
+    "email": "frederik.haas@kingsfold-ri.example",
+    "research_topic": "Selective profiling of cytokine receptors in primary immune cells",
+    "is_contact": true
+   },
+   {
+    "name": "Ethan Lindqvist",
+    "affiliation": "University of Kingsfold",
+    "email": null,
+    "research_topic": "Selective profiling of cytokine receptors in primary immune cells",
+    "is_contact": false
+   },
+   {
+    "name": "Yuki Hansen",
+    "affiliation": "Fairhaven Genomics",
+    "email": null,
+    "research_topic": "Selective profiling of cytokine receptors in primary immune cells",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "d965ba3430a54673.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-8.8",
+   "blur",
+   "glare",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Veronika Ferreira",
+    "affiliation": "Yeovil Biologics",
+    "email": null,
+    "research_topic": "Quantitative readouts for cell therapy: lessons from three screens",
+    "is_contact": false
+   },
+   {
+    "name": "Mohammed Lehmann",
+    "affiliation": "Yeovil Biologics",
+    "email": "mohammedl@yeovil-biosci.example",
+    "research_topic": "Quantitative readouts for cell therapy: lessons from three screens",
+    "is_contact": true
+   },
+   {
+    "name": "Ethan Zimmermann",
+    "affiliation": "Newhall University Medical Center",
+    "email": null,
+    "research_topic": "Quantitative readouts for cell therapy: lessons from three screens",
+    "is_contact": false
+   },
+   {
+    "name": "Omar Kristiansen",
+    "affiliation": "Yeovil Biologics",
+    "email": null,
+    "research_topic": "Quantitative readouts for cell therapy: lessons from three screens",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "476fac38e61efbf1.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+3.1",
+   "blur",
+   "glare",
+   "crop_t"
+  ],
+  "persons": [
+   {
+    "name": "Mateo Mendes",
+    "affiliation": "Amberley Cancer Research Centre",
+    "email": "mmendes@amberley-med.example",
+    "title": "Principal Scientist",
+    "research_topic": "inflammation biology",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "764c7e2d-61ae-4e16-8c1d-54c8837a5254",
+  "matched_email": "mmendes@amberley-med.example",
+  "matched_thread_file": "5417881a26565f06.json",
+  "matched_stage": "Silent"
+ },
+ {
+  "image": "f85df56be001e745.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-1.5",
+   "blur",
+   "glare",
+   "crop_t"
+  ],
+  "persons": [
+   {
+    "name": "Hannah Busch",
+    "affiliation": "Ravensworth Life Sciences",
+    "email": "busch@ravensworthpharma.example",
+    "title": "Research Associate",
+    "research_topic": "RNA therapeutics",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "f81c80b7-df5b-46d8-9ade-0f484c9f4bdc",
+  "matched_email": "busch@ravensworthpharma.example",
+  "matched_thread_file": "19d48f0e75a5de0f.json",
+  "matched_stage": "Lose"
+ },
+ {
+  "image": "53c9518029df61a5.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-5.5",
+   "blur"
+  ],
+  "persons": [
+   {
+    "name": "Ravi Szabo",
+    "affiliation": "Hawthorne University Medical Center",
+    "email": "ravi.szabo@hawthorne-ri.example",
+    "title": "Postdoctoral Fellow",
+    "research_topic": null,
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "e4327463-235e-4636-a626-1126a814c1a2",
+  "matched_email": "ravi.szabo@hawthorne-ri.example",
+  "matched_thread_file": "907c09e1519659b5.json",
+  "matched_stage": "Old clients"
+ },
+ {
+  "image": "2d7d0e3e7cbef050.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-6.5",
+   "blur",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Amelia Seidel",
+    "affiliation": "Aldermoor University Medical Center",
+    "email": "amelia_seidel@aldermoor-univ.example",
+    "title": "Principal Investigator",
+    "research_topic": "T-cell immunology",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "15560177518b7275.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+2.4",
+   "blur",
+   "glare",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Kenji Weber",
+    "affiliation": "University of Marlowe",
+    "email": "kweber@marlowe-univ.example",
+    "title": "Scientist",
+    "research_topic": null,
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "1626d474c4449a50.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+5.9",
+   "blur",
+   "crop_b"
+  ],
+  "persons": [
+   {
+    "name": "Lina Hansen",
+    "affiliation": "University of Marlowe",
+    "email": "lina_hansen@marlowe-univ.example",
+    "title": "Director, Translational Research",
+    "research_topic": "antibody engineering",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "1eea7592-a90c-4cde-92c7-46d22ea2ee53",
+  "matched_email": "lina_hansen@marlowe-univ.example",
+  "matched_thread_file": null,
+  "matched_stage": null
+ }
+]

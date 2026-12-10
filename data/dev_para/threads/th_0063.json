@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0063",
+ "contact_email": "anselm.quantrill@kestrelhill.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0063-m01",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.quantrill@kestrelhill.example",
+   "sent_at": "2026-01-15T17:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Anselm,\n\nWould it be beneficial for us to discuss GPCR signalling in neurons? I've noticed your OTI technology has been utilized for similar inquiries.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0063-m02",
+   "thread_id": "th_0063",
+   "from": "anselm.quantrill@kestrelhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T21:43:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nIndeed, we do have a requirement here. We're testing around 40 compounds per month, but our current readout capabilities are somewhat limited.\n\n> Would it make sense to compare notes on GPCR signalling in neurons? your OTI technology has been used for similar questions.\n\nThanks,\nAnselm\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0063-m03",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.quantrill@kestrelhill.example",
+   "sent_at": "2026-01-20T03:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Anselm,\n\nThat sounds promising. I'll prepare a brief outline of our proposed approach for your project.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0063-m04",
+   "thread_id": "th_0063",
+   "from": "anselm.quantrill@kestrelhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T08:43:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nA CDA might be required at some stage, but I haven't yet discussed it with our legal team.\n\nBest regards,\nAnselm Quantrill"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "thread_id": "th_0015",
+ "contact_email": "mbrennan@uxbridge-research.example",
+ "subject": "CellarisBio x Uxbridge Preclinical CRO",
+ "messages": [
+  {
+   "id": "th_0015-m01",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "mbrennan@uxbridge-research.example",
+   "sent_at": "2026-04-02T12:34:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Hi Marcus,\n\nI'm Elmar from CellarisBio. Your recent work on antibody engineering caught my attention, especially the GPCRs angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk87aed87f7dc8ac2092a62f3d5adfbabc5b551006a788dbde"
+  },
+  {
+   "id": "th_0015-m02",
+   "thread_id": "th_0015",
+   "from": "mbrennan@uxbridge-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-08T10:29:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nMarcus Brennan",
+   "graph_id": "AAMk347951735b763cae8e384a21be10edacb6c19ae19a86b939"
+  },
+  {
+   "id": "th_0015-m03",
+   "thread_id": "th_0015",
+   "from": "mbrennan@uxbridge-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-15T11:37:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nBest wishes,\nMarcus",
+   "graph_id": "AAMk6249eeb55b412988fa9ed2fa8f82aea57eb2ef02c4ccdcb0"
+  },
+  {
+   "id": "th_0015-m04",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "mbrennan@uxbridge-research.example",
+   "sent_at": "2026-04-16T10:13:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Dear Dr. Brennan,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2026-04-15, Marcus Brennan <mbrennan@uxbridge-research.example> wrote:\n> One more question - do you have experience with GPCRs in primary cells?\n> \n> Best wishes,",
+   "graph_id": "AAMk4b4d401c6edc91698d650f14cb16d975073006b99c612700"
+  },
+  {
+   "id": "th_0015-m05",
+   "thread_id": "th_0015",
+   "from": "mbrennan@uxbridge-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-20T10:26:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nMarcus",
+   "graph_id": "AAMk3a8a16706f0a60178d3b44bf2b0e9f33905b09536e869cce"
+  },
+  {
+   "id": "th_0015-m06",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "mbrennan@uxbridge-research.example",
+   "sent_at": "2026-04-22T12:18:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Hi Marcus,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk08ca9b3cfb024ca74c060a0c66219c5ebc5d7ed2254cc247"
+  },
+  {
+   "id": "th_0015-m07",
+   "thread_id": "th_0015",
+   "from": "mbrennan@uxbridge-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-28T10:07:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nMarcus Brennan\nSenior Scientist | Uxbridge Preclinical CRO",
+   "graph_id": "AAMk402fba1922665fee057814158f740bfa8250ecd834680d95"
+  },
+  {
+   "id": "th_0015-m08",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "mbrennan@uxbridge-research.example",
+   "sent_at": "2026-04-29T13:51:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Hi Marcus,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk3174e8c52b4bbe2e43b22313c7e31d613a847ed90ba7af22"
+  },
+  {
+   "id": "th_0015-m09",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "mbrennan@uxbridge-research.example",
+   "sent_at": "2026-05-05T13:46:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Hi Marcus,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar\n\nOn 2026-04-29, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marcus,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMkc00ac12571c7eee2a3702a41386e7aa884c8a78f4f5c260b",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0015-m10",
+   "thread_id": "th_0015",
+   "from": "mbrennan@uxbridge-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-05-11T12:33:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nMarcus\n\nMarcus Brennan\nSenior Scientist\nUxbridge Preclinical CRO\n\nOn 2026-05-05, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marcus,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk71a864f2aaf287e1989dab77b44c356930ff85fd9e389b68",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0015-m11",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "mbrennan@uxbridge-research.example",
+   "sent_at": "2026-05-18T08:54:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Dear Dr. Brennan,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar\n\nOn 2026-05-11, Marcus Brennan <mbrennan@uxbridge-research.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Thanks,",
+   "graph_id": "AAMk522648427528b4e44c323768a172ec5a1c4c9d148176376a",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0015-m12",
+   "thread_id": "th_0015",
+   "from": "mbrennan@uxbridge-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-05-25T16:32:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nMarcus",
+   "graph_id": "AAMkdb80b4972bd7474428a68ac66415f1db45c34e9019b85bf1"
+  },
+  {
+   "id": "th_0015-m13",
+   "thread_id": "th_0015",
+   "from": "mbrennan@uxbridge-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-01T10:18:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest,\nMarcus\n\nOn 2026-05-25, Marcus Brennan <mbrennan@uxbridge-research.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMk7fb7ad399f547118e49ba823cf8e7568fd96ddb71caf9781",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0015-m14",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "mbrennan@uxbridge-research.example",
+   "sent_at": "2026-06-02T12:05:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Uxbridge Preclinical CRO",
+   "body": "Dear Dr. Brennan,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk1c9252aa2b48a8401d04882a4bbc8383f2fcaabe91e15542"
+  }
+ ]
+}

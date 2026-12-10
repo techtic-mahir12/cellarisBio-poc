@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0004",
+ "contact_email": "rafael.calloway@zephyrhill.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0004-m01",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.calloway@zephyrhill.example",
+   "sent_at": "2026-01-15T06:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Rafael,\n\nI found your recent work on protease substrate mapping very interesting. The OTI platform might be beneficial for your team at Zephyrhill Biologics.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m02",
+   "thread_id": "th_0004",
+   "from": "rafael.calloway@zephyrhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T12:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Elmar,\n\nGreat timing. Our group needs to choose a platform by summer, and we have the funds. Please forward the details.\n\nBest,\nRafael\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m03",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.calloway@zephyrhill.example",
+   "sent_at": "2026-01-24T16:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Rafael,\n\nI’m eager to provide more information: the OTI platform enables direct activity readouts. I can send over a brief presentation.\n\n> Good timing.\n\nRegards,\nElmar"
+  }
+ ]
+}

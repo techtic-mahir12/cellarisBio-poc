@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0078",
+ "contact_email": "jocelyn.yeoman@sagebrook.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0078-m01",
+   "thread_id": "th_0078",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.yeoman@sagebrook.example",
+   "sent_at": "2026-01-20T12:28:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Jocelyn,\n\nI manage outreach at CellarisBio and believe your reagents might benefit Sagebrook Discovery Labs.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0078-m02",
+   "thread_id": "th_0078",
+   "from": "jocelyn.yeoman@sagebrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T16:28:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nPerfect timing. The group has funds to decide on a platform by the summer; please provide details.\n\nThanks,\nJocelyn\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0078-m03",
+   "thread_id": "th_0078",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.yeoman@sagebrook.example",
+   "sent_at": "2026-01-24T17:28:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Jocelyn,\n\nI appreciate the background information. I'll provide an overview of how your reagents address this issue, along with several references.\n\n> Good timing.\n\nBest regards,\nElmar"
+  }
+ ]
+}

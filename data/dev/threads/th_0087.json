@@ -1,0 +1,29 @@
+{
+ "thread_id": "th_0087",
+ "contact_email": "rosalind.falconer@orchardlea.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0087-m01",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.falconer@orchardlea.example",
+   "sent_at": "2025-11-29T10:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Rosalind,\n\nWould it make sense to compare notes on nuclear receptor pharmacology? MICRO-TAG® Reagents has been used for similar questions.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0087-m02",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.falconer@orchardlea.example",
+   "sent_at": "2025-11-30T11:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Rosalind,\n\nSharing one more resource on MICRO-TAG® Reagents in case it helps.\n\nKind regards,\nElmar"
+  }
+ ]
+}

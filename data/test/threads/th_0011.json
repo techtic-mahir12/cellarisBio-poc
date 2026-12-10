@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0011",
+ "contact_email": "gabrielle.chadwick@violetbank.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0011-m01",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.chadwick@violetbank.example",
+   "sent_at": "2026-01-21T16:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nI'm reaching out because your work on phenotypic screening of cardiac cells looks like a good fit for your MICRO-TAG® service offering.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0011-m02",
+   "thread_id": "th_0011",
+   "from": "gabrielle.chadwick@violetbank.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T21:13:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\nBest,\nGabrielle Chadwick\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0011-m03",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.chadwick@violetbank.example",
+   "sent_at": "2026-01-30T00:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Gabrielle,\n\nThanks for the context. I'll send a summary of how your MICRO-TAG® service offering handles this and a few references.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0011-m04",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.chadwick@violetbank.example",
+   "sent_at": "2026-02-02T03:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nPlease find our standard confidentiality agreement attached for your review.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0011-m05",
+   "thread_id": "th_0011",
+   "from": "gabrielle.chadwick@violetbank.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T06:13:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar -\n\nLegal has approved the CDA and it is now under signature on our side.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nPlease find our standard confidentiality agreement attached for your review.\n\nThanks,\nGabrielle\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0011-m06",
+   "thread_id": "th_0011",
+   "from": "gabrielle.chadwick@violetbank.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-07T09:13:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Elmar,\n\nOut of office: I will respond when I return on the 14th.\n\nRegards,\nGabrielle\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0011-m07",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.chadwick@violetbank.example",
+   "sent_at": "2026-02-11T09:13:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Gabrielle,\n\nAttached is the proposal with timelines and pricing for your review.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0011-m08",
+   "thread_id": "th_0011",
+   "from": "gabrielle.chadwick@violetbank.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-14T13:13:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar -\n\nReceived the quote, thank you. Passing it to our procurement team.\n\n> Attached is the proposal with timelines and pricing for your review.\n\nBest,\nGabrielle Chadwick"
+  }
+ ]
+}

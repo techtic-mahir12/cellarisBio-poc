@@ -1,0 +1,54 @@
+# Thread paraphrasing for the "inflation guard" (spec: Success criteria, Synthetic data spec).
+# The generator wrote every thread message from templates. A different LLM prompt (below) rewrites each
+# message in other words, so the engine (rules or LLM) is not scored on template wording it may share.
+# These prompts are used ONLY by scripts/paraphrase_threads.py. They are deliberately different from the
+# engine's stage prompt in config/stages.yaml and from the drafting prompts in config/drafting.yaml.
+model: ""                 # empty = LLM_MODEL from .env
+temperature: 0.9          # variety is the point here (the engine itself runs at temperature 0)
+max_tokens: 4096
+parallel_calls: 6
+seed_base: 20260310       # sent as the API `seed` (best effort); outputs are cached, so reruns do not re-bill
+
+# USD per million tokens (placeholder for gpt-4o; confirm against the current OpenAI price list).
+prices:
+  input_per_mtok: 2.5
+  output_per_mtok: 10.0
+
+# Automatic checks on every rewritten message (scripts/gen/paraphrase.py). A message that fails after one
+# retry, or that the judge says changed the meaning, keeps its ORIGINAL text so the stage truth stays valid.
+checks:
+  max_similarity: 85      # rapidfuzz ratio (0-100) between original and rewritten new text; above = too close
+  min_len_ratio: 0.5      # rewritten new text length / original new text length
+  max_len_ratio: 2.0
+  min_chars_for_similarity: 40   # shorter new text (e.g. "Thanks.") is exempt from the similarity check
+  keep_lines_starting_with: ">"  # quoted lines are kept verbatim
+  disclaimer_marker: "-- "       # signature separator; everything from here on is kept verbatim
+
+paraphrase:
+  system: >-
+    You are helping build a test set of realistic business emails between a life-science tools company
+    (CellarisBio) and its prospects. You will receive one email thread as JSON. Rewrite the body of EVERY
+    message in different words and a different sentence structure, as another person would naturally write
+    it. The business meaning must stay exactly the same: the same facts, the same requests, the same level of
+    commitment or hesitation, the same stance (interest, a need, a CDA, a proposal or quote, price or terms or
+    timing talk, acceptance, a decline, a request to revisit later). Do not add information, prices, dates,
+    names or promises. Do not make a vague message clearer or a clear message vaguer. Vary greetings, sentence
+    openers, politeness, and length slightly. Keep these EXACTLY as given: every email address, person name,
+    organisation name, product name (OTI, MICRO-TAG® Reagents, MICRO-TAG® Services), number and date; the
+    signature block; the confidentiality disclaimer after the "-- " line; and every line that starts with ">".
+    Write only the body text. Reply with strict JSON only.
+  schema_hint: >-
+    {"messages": [{"id": "message id exactly as given", "body": "the rewritten body, same line structure
+    for the signature and disclaimer"}]}
+
+judge:
+  system: >-
+    You compare original emails with rewritten versions of them. For each pair decide whether the rewrite
+    keeps the same business meaning for someone tracking a sales deal. It does if it keeps the same: interest
+    or need, request, mention or non-mention of a CDA, proposal or quote, price or scope or terms or timing
+    discussion, acceptance or purchase order, decline or competitor choice, and the same hesitation or
+    certainty (for example "let's revisit in Q2" must stay a soft maybe, and "we will sign" must not become
+    "we may sign"). Differences in wording, tone or greeting do not matter. Reply with strict JSON only.
+  schema_hint: >-
+    {"verdicts": [{"id": "message id", "preserved": true, "changed": "what changed in meaning, empty if
+    nothing"}]}

@@ -1,0 +1,226 @@
+{
+ "thread_id": "th_0071",
+ "contact_email": "ines.brennan@woodhall-med.example",
+ "subject": "MICRO-TAG® Reagents for inflammation biology",
+ "messages": [
+  {
+   "id": "th_0071-m01",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.brennan@woodhall-med.example",
+   "sent_at": "2026-10-07T11:13:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ines,\n\nI'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk909ff297f29e050b8dc90c8ec25905bdf019914ee392b414"
+  },
+  {
+   "id": "th_0071-m02",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-11T13:00:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nKind regards,\nInes Brennan",
+   "graph_id": "AAMk86f31b1a36b9420d50ba1c66fb12f1e62630295dd77fa6f3"
+  },
+  {
+   "id": "th_0071-m03",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.brennan@woodhall-med.example",
+   "sent_at": "2026-10-12T07:28:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ines,\n\nGreat - I've sent an invite for Tuesday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk99856961bd8602a73de06cbf5889e28c7d864e6c318be066"
+  },
+  {
+   "id": "th_0071-m04",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T14:54:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Tuesday works. I'll bring my postdoc along as well.\n\nKind regards,\nInes Brennan\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ines,\n> \n> Great - I've sent an invite for Tuesday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk3bca15d68e937003a73c178fb177e5eb0231c6b2f83178ee"
+  },
+  {
+   "id": "th_0071-m05",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T09:04:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "One more question - do you have experience with cytokine receptors in primary cells?\n\nThanks,\nInes\n\nInes Brennan\nSenior Scientist\nWoodhall Institute for Molecular Medicine\n\nOn 2026-10-15, Ines Brennan <ines.brennan@woodhall-med.example> wrote:\n> Tuesday works. I'll bring my postdoc along as well.\n> \n> Kind regards,",
+   "graph_id": "AAMkd5ae02aefb0d41490042572e1999132520a4e86f8e268063"
+  },
+  {
+   "id": "th_0071-m06",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.brennan@woodhall-med.example",
+   "sent_at": "2026-10-20T16:49:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ines,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk6a81b04fe9d63cbf9428fe09f1fb6f8ff22f0632d8a9b0b3"
+  },
+  {
+   "id": "th_0071-m07",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T07:15:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nRegards,\nInes Brennan\nSenior Scientist | Woodhall Institute for Molecular Medicine\n\nOn 2026-10-20, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ines,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk7d12a070d863556942b928b931842c52cee303956aefc494"
+  },
+  {
+   "id": "th_0071-m08",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.brennan@woodhall-med.example",
+   "sent_at": "2026-10-29T11:05:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Dear Dr. Brennan,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMk56758c013327ed2aad661a78e103d664eacd2ce9972c06bc",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0071-m09",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T16:30:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nThanks,\nInes\n\nInes Brennan\nSenior Scientist\nWoodhall Institute for Molecular Medicine\n\nOn 2026-10-29, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Brennan,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMke541ce518e5285c9fdfacc79138f844e282c9ccc42d21ddb"
+  },
+  {
+   "id": "th_0071-m10",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T08:21:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nRegards,\nInes Brennan\nSenior Scientist | Woodhall Institute for Molecular Medicine",
+   "graph_id": "AAMke11e8878e89fe385b89427504ebc5a7efde15cd5cfb69165",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0071-m11",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.brennan@woodhall-med.example",
+   "sent_at": "2026-11-08T15:41:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ines,\n\nThank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar\n\nOn 2026-11-04, Ines Brennan <ines.brennan@woodhall-med.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Regards,",
+   "graph_id": "AAMk75fafcc10a14bfac1fbb32ddaa234b973b96e777fbff163c",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0071-m12",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T08:59:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nKind regards,\nInes Brennan\n\nOn 2026-11-08, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ines,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for MICRO-TAG® Reagents.",
+   "graph_id": "AAMk7f2504e540569f8ffe027dd6bdf78073ae5779cfaced089e"
+  },
+  {
+   "id": "th_0071-m13",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T11:41:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nRegards,\nInes Brennan\nSenior Scientist | Woodhall Institute for Molecular Medicine",
+   "graph_id": "AAMk27afa3a6096a1f7764d57cd449a0edf18d2379b01a762d90"
+  },
+  {
+   "id": "th_0071-m14",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.brennan@woodhall-med.example",
+   "sent_at": "2026-11-17T16:54:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ines,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk87b67dc38c6c3ee45a30a29b08f9f3a0ecb31c8c594f4605",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0071-m15",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-22T18:23:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of April.\n\nRegards,\nInes Brennan\nSenior Scientist | Woodhall Institute for Molecular Medicine",
+   "graph_id": "AAMk4225746c55b0959e1c5a70404916e3b825292b8c1e450106"
+  },
+  {
+   "id": "th_0071-m16",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.brennan@woodhall-med.example",
+   "sent_at": "2026-11-23T09:10:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ines,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk12a782ab3b4265f54bc04a04bdc0aa4f830894d62ae9468b",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0071-m17",
+   "thread_id": "th_0071",
+   "from": "ines.brennan@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-26T11:33:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Let's put the pricing discussion on hold for a few weeks; our department head is reviewing all external spend.\n\nThanks,\nInes\n\nInes Brennan\nSenior Scientist\nWoodhall Institute for Molecular Medicine",
+   "graph_id": "AAMk48d26cfc409d1d7ad12ae0bc14434321b4f04ea3d6288be0"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0037",
+ "contact_email": "vincent.lopes@quarryhill-inst.example",
+ "subject": "Transcription factors project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0037-m01",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "vincent.lopes@quarryhill-inst.example",
+   "sent_at": "2026-09-04T11:56:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Transcription factors project - MICRO-TAG® Services",
+   "body": "Hi Vincent,\n\nI'm Elmar from CellarisBio. Your recent work on chemical biology caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka778541eb4791def15cfa985bb2d7b3b72b91b0c3005e36b"
+  },
+  {
+   "id": "th_0037-m02",
+   "thread_id": "th_0037",
+   "from": "vincent.lopes@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-10T12:58:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on transcription factors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest wishes,\nVincent\n\nOn 2026-09-04, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Vincent,\n> \n> I'm Elmar from CellarisBio. Your recent work on chemical biology caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMk4c5e38f5b4342c5579316060e6c94abc36a0de6508e72264"
+  },
+  {
+   "id": "th_0037-m03",
+   "thread_id": "th_0037",
+   "from": "vincent.lopes@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-16T14:24:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Thanks Elmar. We're not ready yet - maybe we can pick this up again in spring when the new postdocs start.\n\nBest wishes,\nVincent",
+   "graph_id": "AAMk7b06e135d4f771b55d78b69731a954da9070af16c3ecf6e3"
+  },
+  {
+   "id": "th_0037-m04",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "vincent.lopes@quarryhill-inst.example",
+   "sent_at": "2026-10-05T10:28:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hi Vincent,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk658802c06a86f4e1ccc119b76eff163a9d7588b3bddef735"
+  }
+ ]
+}

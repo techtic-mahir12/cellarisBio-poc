@@ -16,6 +16,13 @@ data/test/*.json
 data/ground_truth.json
 eval/results.json
 
+# Request cache of the paraphrase script (the paraphrased threads themselves are kept)
+data/*_para/_cache/
+
+# Mock outbox and uploads written while the app runs (the dated evidence copy lives in poc/eval_results_*.json)
+runtime/
+backend/runtime/
+
 # Client scope documents and real samples (often under NDA). Remove these lines only with approval.
 poc/source/*
 !poc/source/.gitkeep

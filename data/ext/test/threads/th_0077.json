@@ -1,0 +1,172 @@
+{
+ "thread_id": "th_0077",
+ "contact_email": "hwagner@prestwick-univ.example",
+ "subject": "MICRO-TAG® Reagents for tumour microenvironment",
+ "messages": [
+  {
+   "id": "th_0077-m01",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "hwagner@prestwick-univ.example",
+   "sent_at": "2026-10-12T10:01:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Dear Dr. Wagner,\n\nI hope this finds you well. I'm reaching out because University of Prestwick is doing interesting work in tumour microenvironment, and MICRO-TAG® Reagents may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkdeebb237e2fcee5e36675cd80e0491fac239a5de4d4222d8"
+  },
+  {
+   "id": "th_0077-m02",
+   "thread_id": "th_0077",
+   "from": "hwagner@prestwick-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T12:29:46",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nBest wishes,\nHenrik",
+   "graph_id": "AAMkaa2130eec8d1ac4a452f310fc05c2b1f1d0d65cd3567f2ec"
+  },
+  {
+   "id": "th_0077-m03",
+   "thread_id": "th_0077",
+   "from": "hwagner@prestwick-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T10:46:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Adding my colleague who runs the tumour microenvironment projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the epigenetic readers project.\n\nThanks,\nHenrik\n\nHenrik Wagner\nGroup Leader\nUniversity of Prestwick\n\nOn 2026-10-13, Henrik Wagner <hwagner@prestwick-univ.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.",
+   "graph_id": "AAMkcd93e363e64b8b6207fc3d9592b218eab15c2e17cc49ba8a"
+  },
+  {
+   "id": "th_0077-m04",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "hwagner@prestwick-univ.example",
+   "sent_at": "2026-10-23T09:57:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Dear Dr. Wagner,\n\nYes, we have worked on epigenetic readers in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk3ad94dc78b3df7ba3909f35543e40c730cb8f1e36b973bf1"
+  },
+  {
+   "id": "th_0077-m05",
+   "thread_id": "th_0077",
+   "from": "hwagner@prestwick-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T16:29:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nKind regards,\nHenrik Wagner\n\nOn 2026-10-23, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Wagner,\n> \n> Yes, we have worked on epigenetic readers in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkfc54ed54cdc12ddbdbc1cc5c5c61d659a97822baa74fdc7b"
+  },
+  {
+   "id": "th_0077-m06",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "hwagner@prestwick-univ.example",
+   "sent_at": "2026-11-02T16:21:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Hi Henrik,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-10-30, Henrik Wagner <hwagner@prestwick-univ.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Kind regards,",
+   "graph_id": "AAMkc59c7bef05f4a7bcf74e81516895bd7abdf1ac9adcdbc123"
+  },
+  {
+   "id": "th_0077-m07",
+   "thread_id": "th_0077",
+   "from": "hwagner@prestwick-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T09:42:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nThanks,\nHenrik\n\nHenrik Wagner\nGroup Leader\nUniversity of Prestwick",
+   "graph_id": "AAMkd5ce99112ee0d4a1b3de1d43909ae5f71b7609c353a04bbf"
+  },
+  {
+   "id": "th_0077-m08",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "hwagner@prestwick-univ.example",
+   "sent_at": "2026-11-09T13:47:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Hi Henrik,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-03, Henrik Wagner <hwagner@prestwick-univ.example> wrote:\n> Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n> \n> Thanks,",
+   "graph_id": "AAMk139eb1fb030282786c6a08150b8f9d8f91903a3708ad00fd",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0077-m09",
+   "thread_id": "th_0077",
+   "from": "hwagner@prestwick-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T13:24:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest wishes,\nHenrik\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Henrik,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk02b29da8a0781546ce72de6e237a26a31d7d06809e874318"
+  },
+  {
+   "id": "th_0077-m10",
+   "thread_id": "th_0077",
+   "from": "hwagner@prestwick-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-19T08:13:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nHenrik\n\nHenrik Wagner\nGroup Leader\nUniversity of Prestwick",
+   "graph_id": "AAMk745cb7996322873cfc7d910331812e10c2afaf3f20a11fcf",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0077-m11",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "hwagner@prestwick-univ.example",
+   "sent_at": "2026-11-27T10:01:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Dear Dr. Wagner,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk8173e1a038921d3ebd564cc2eeb653ddb61037e3744d60dc",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0077-m12",
+   "thread_id": "th_0077",
+   "from": "hwagner@prestwick-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-30T05:35:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nKind regards,\nHenrik Wagner\n\nOn 2026-11-27, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Wagner,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMke85a72042fc48690e6eb2faa691c8aaef6ea8bf0536e581e"
+  },
+  {
+   "id": "th_0077-m13",
+   "thread_id": "th_0077",
+   "from": "elmar@cellarisbio.example",
+   "to": "hwagner@prestwick-univ.example",
+   "sent_at": "2026-11-30T12:36:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Hi Henrik,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk7c56598dd61b0f8c3484682c0e4c4995b764c233edf8cb21"
+  }
+ ]
+}

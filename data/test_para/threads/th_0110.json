@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0110",
+ "contact_email": "yusuf.vasquez@lavender.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0110-m01",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.vasquez@lavender.example",
+   "sent_at": "2025-12-27T22:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Yusuf,\n\nWould you be interested in discussing ligand-gated channel biophysics with us? Your service has been utilized for similar inquiries.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m02",
+   "thread_id": "th_0110",
+   "from": "yusuf.vasquez@lavender.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-04T00:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar -\n\nIndeed, this is something we require. We screen approximately 40 compounds monthly, but our current methods for readout are not sufficient.\n\n> Would it make sense to compare notes on ligand-gated channel biophysics? your contract service has been used for similar questions.\n\nThanks,\nYusuf\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m03",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.vasquez@lavender.example",
+   "sent_at": "2026-01-08T02:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Yusuf -\n\nI'm glad to discuss further: with your contract service, direct activity readouts are possible. I'll send over a brief presentation.\n\n> Yes, we have a need here.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0110-m04",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.vasquez@lavender.example",
+   "sent_at": "2026-01-12T07:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Yusuf,\n\nI have forwarded the necessary documents to enable us to speak candidly about the project.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m05",
+   "thread_id": "th_0110",
+   "from": "yusuf.vasquez@lavender.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-14T09:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI've attached the signed CDA; please add your signature at your earliest convenience.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\nThanks,\nYusuf\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m06",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.vasquez@lavender.example",
+   "sent_at": "2026-01-19T10:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Yusuf -\n\nPlease find attached a proposal for your contract service that includes the compounds you mentioned.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m07",
+   "thread_id": "th_0110",
+   "from": "yusuf.vasquez@lavender.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-27T11:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar -\n\nThank you for the proposal. I have forwarded it to our procurement department.\n\nThanks,\nYusuf"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "thread_id": "th_0102",
+ "contact_email": "simones@ashby-tx.example",
+ "subject": "CellarisBio x Ashby Therapeutics",
+ "messages": [
+  {
+   "id": "th_0102-m01",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "simones@ashby-tx.example",
+   "sent_at": "2026-10-27T10:53:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Ashby Therapeutics",
+   "body": "Dear Dr. Santos,\n\nI hope this finds you well. I'm reaching out because Ashby Therapeutics is doing interesting work in RNA therapeutics, and MICRO-TAG® Reagents may fit some of the transcription factors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkba99e468aaa827121dc919fdafff3f72b84c82cd88f86bab"
+  },
+  {
+   "id": "th_0102-m02",
+   "thread_id": "th_0102",
+   "from": "simones@ashby-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T09:48:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nKind regards,\nSimone Santos\n\nOn 2026-10-27, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Santos,\n> \n> I hope this finds you well. I'm reaching out because Ashby Therapeutics is doing interesting work in RNA therapeutics, and MICRO-TAG® Reagents may fit some of the transcription factors questions your team is working on.",
+   "graph_id": "AAMk5fa0aa9c26aefc30666a216955904817092297e4ec332009"
+  },
+  {
+   "id": "th_0102-m03",
+   "thread_id": "th_0102",
+   "from": "simones@ashby-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T13:45:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Ashby Therapeutics",
+   "body": "Adding my colleague who runs the RNA therapeutics projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the transcription factors project.\n\nKind regards,\nSimone Santos\n\nOn 2026-11-03, Simone Santos <simones@ashby-tx.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMke3a8fa3217ff6cfb0b8685690873cd47b6e94ece0d32db0c"
+  },
+  {
+   "id": "th_0102-m04",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "simones@ashby-tx.example",
+   "sent_at": "2026-11-12T16:26:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "Dear Dr. Santos,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk472920cbcf24a2a48557048d70bb4a725ecf6dd9dd3b731f"
+  },
+  {
+   "id": "th_0102-m05",
+   "thread_id": "th_0102",
+   "from": "simones@ashby-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T15:09:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nKind regards,\nSimone Santos\n\nOn 2026-11-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Santos,\n> \n> Yes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkd67565ff52c93de08b7c04f1adbb52b211495664ccad2cb4"
+  },
+  {
+   "id": "th_0102-m06",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "simones@ashby-tx.example",
+   "sent_at": "2026-11-19T13:26:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ashby Therapeutics",
+   "body": "Dear Dr. Santos,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar\n\nOn 2026-11-16, Simone Santos <simones@ashby-tx.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Kind regards,",
+   "graph_id": "AAMk37aecb74558977f45b48e94189973a42998faade0191cd49",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0060",
+ "contact_email": "yara.sandoval@fernhaven.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0060-m01",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "yara.sandoval@fernhaven.example",
+   "sent_at": "2025-12-14T15:02:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Yara,\n\nI wanted to get in touch because your research on orphan receptor deorphanisation seems to align well with our MICRO-TAG® Services.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0060-m02",
+   "thread_id": "th_0060",
+   "from": "yara.sandoval@fernhaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-21T21:02:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nWe are considering several strategies for the next stage of our programme. Interested to learn about your approach.\n\nBest,\nYara Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0060-m03",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "yara.sandoval@fernhaven.example",
+   "sent_at": "2025-12-30T02:02:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Yara,\n\nAppreciate the background. I will provide an overview of how MICRO-TAG® Services can address this along with some references.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0060-m04",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "yara.sandoval@fernhaven.example",
+   "sent_at": "2026-01-05T07:02:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Yara,\n\nI've forwarded the documents necessary to discuss the project fully.\n\n> Thanks for the context.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0060-m05",
+   "thread_id": "th_0060",
+   "from": "yara.sandoval@fernhaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-11T11:02:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nOur legal team has approved the CDA, and it's currently pending signature from our side.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nYara Sandoval"
+  },
+  {
+   "id": "th_0060-m06",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "yara.sandoval@fernhaven.example",
+   "sent_at": "2026-01-12T11:02:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Yara,\n\nPlease find attached the proposal with timelines and pricing for your consideration.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0060-m07",
+   "thread_id": "th_0060",
+   "from": "yara.sandoval@fernhaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T13:02:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nWe haven’t made a final decision; moving forward depends on whether we receive the grant.\n\n> Attached is the proposal with timelines and pricing for your review.\n\nThanks,\nYara"
+  }
+ ]
+}

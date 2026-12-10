@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0095",
+ "contact_email": "anselm.haverford@harrowgate.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0095-m01",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.haverford@harrowgate.example",
+   "sent_at": "2025-08-15T23:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Anselm,\n\nI recently read your paper on ion channel screening, and I'm thinking that MICRO-TAG® Services could provide valuable support to your Harrowgate Biosciences team.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0095-m02",
+   "thread_id": "th_0095",
+   "from": "anselm.haverford@harrowgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-23T01:18:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar,\n\nYour email is timely. Our group has funding available, with a decision expected by summer. Please send the information.\n\nThank you,\nAnselm"
+  },
+  {
+   "id": "th_0095-m03",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.haverford@harrowgate.example",
+   "sent_at": "2025-08-27T06:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Anselm,\n\nHere are the project details we talked about, including scope and costs.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0095-m04",
+   "thread_id": "th_0095",
+   "from": "anselm.haverford@harrowgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-04T08:18:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWould it be possible to modify the payment terms? Our finance department is requesting net 60.\n\n> As discussed, here is the commercial offer for the project, with scope and fees.\n\nRegards,\nAnselm Haverford"
+  },
+  {
+   "id": "th_0095-m05",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.haverford@harrowgate.example",
+   "sent_at": "2025-09-08T08:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Anselm,\n\nTo accommodate your budget, we propose dividing the project into two phases.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0095-m06",
+   "thread_id": "th_0095",
+   "from": "anselm.haverford@harrowgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-11T08:18:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe have received approval to move forward, and the purchase order PO-37168 will be sent today.\n\nThank you,\nAnselm\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0095-m07",
+   "thread_id": "th_0095",
+   "from": "anselm.haverford@harrowgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-13T08:18:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is an automated response: I am currently out of the office until next week and will have limited email access.\n\nThanks,\nAnselm\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0095-m08",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.haverford@harrowgate.example",
+   "sent_at": "2025-09-14T12:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Anselm,\n\nThat's excellent news; I'll organize the project team and provide a timeline soon.\n\nBest,\nElmar Hartmann"
+  }
+ ]
+}

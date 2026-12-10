@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0060",
+ "contact_email": "sanjay.bergmann@lindenhof-tx.example",
+ "subject": "CellarisBio x Lindenhof Genomics",
+ "messages": [
+  {
+   "id": "th_0060-m01",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.bergmann@lindenhof-tx.example",
+   "sent_at": "2026-10-05T07:51:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Lindenhof Genomics",
+   "body": "Hi Sanjay,\n\nI'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the E3 ligases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk39829431b13168a283ffacb5bce0da48ca22d5a9283f2db1"
+  },
+  {
+   "id": "th_0060-m02",
+   "thread_id": "th_0060",
+   "from": "sanjay.bergmann@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-08T11:26:44",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Lindenhof Genomics",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nKind regards,\nSanjay Bergmann\n\nOn 2026-10-05, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Sanjay,\n> \n> I'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the E3 ligases angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMke89ca6d4465bc9a07ad5be0d33f553cd19f5a83019e3cccd"
+  },
+  {
+   "id": "th_0060-m03",
+   "thread_id": "th_0060",
+   "from": "sanjay.bergmann@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T14:32:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Lindenhof Genomics",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nSanjay Bergmann\nDirector of Biology | Lindenhof Genomics\n\nOn 2026-10-08, Sanjay Bergmann <sanjay.bergmann@lindenhof-tx.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk2bf8733ba026c74273244d0d1edb81298cb367d06e67a63b"
+  },
+  {
+   "id": "th_0060-m04",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.bergmann@lindenhof-tx.example",
+   "sent_at": "2026-10-16T15:01:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Lindenhof Genomics",
+   "body": "Dear Dr. Bergmann,\n\nYes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar\n\nOn 2026-10-12, Sanjay Bergmann <sanjay.bergmann@lindenhof-tx.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Regards,",
+   "graph_id": "AAMkad6c5b64905c720e27e03b9f77d1752f29b9a88a926f9be4"
+  },
+  {
+   "id": "th_0060-m05",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.bergmann@lindenhof-tx.example",
+   "sent_at": "2026-10-19T16:23:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Lindenhof Genomics",
+   "body": "Thanks Sanjay. Would Tuesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb4eed43f0c15f82b2414f5a6e4d6c9eb27f320534d4acced"
+  },
+  {
+   "id": "th_0060-m06",
+   "thread_id": "th_0060",
+   "from": "sanjay.bergmann@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T12:06:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Lindenhof Genomics",
+   "body": "Tuesday works. I'll bring my postdoc along as well.\n\nKind regards,\nSanjay Bergmann\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Sanjay. Would Tuesday morning work for a 30-minute call?\n> \n> Kind regards,",
+   "graph_id": "AAMk40a1dd727ac9640f3c1a2073b8335ff396e0cbfdab604fa7"
+  },
+  {
+   "id": "th_0060-m07",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.bergmann@lindenhof-tx.example",
+   "sent_at": "2026-10-26T08:03:27",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Lindenhof Genomics",
+   "body": "Hi Sanjay,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-10-23, Sanjay Bergmann <sanjay.bergmann@lindenhof-tx.example> wrote:\n> Tuesday works. I'll bring my postdoc along as well.\n> \n> Kind regards,",
+   "graph_id": "AAMkae51c6348e7a4aef7643a71ee4dddaf0b6c922a3b0da4bf6",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0060-m08",
+   "thread_id": "th_0060",
+   "from": "sanjay.bergmann@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T14:24:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Lindenhof Genomics",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nRegards,\nSanjay Bergmann\nDirector of Biology | Lindenhof Genomics",
+   "graph_id": "AAMkc6a0d0e814a8e5e3159a9df7644b565db738c438b538a43a"
+  }
+ ]
+}

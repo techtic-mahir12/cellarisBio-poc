@@ -1,0 +1,124 @@
+{
+ "thread_id": "th_0073",
+ "contact_email": "elif.vanderberg@thirsk-med.example",
+ "subject": "CellarisBio x Thirsk Institute for Molecular Medicine",
+ "messages": [
+  {
+   "id": "th_0073-m01",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vanderberg@thirsk-med.example",
+   "sent_at": "2026-10-12T13:56:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "Dear Dr. Vanderberg,\n\nI hope this finds you well. I'm reaching out because Thirsk Institute for Molecular Medicine is doing interesting work in targeted protein degradation, and OTI may fit some of the cytokine receptors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk9eae0ff40dc59c6c07fabe921a541bf7110feed7c5379970"
+  },
+  {
+   "id": "th_0073-m02",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vanderberg@thirsk-med.example",
+   "sent_at": "2026-10-14T08:56:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "Hi Elif,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Vanderberg,\n> \n> I hope this finds you well. I'm reaching out because Thirsk Institute for Molecular Medicine is doing interesting work in targeted protein degradation, and OTI may fit some of the cytokine receptors questions your team is working on.",
+   "graph_id": "AAMkd9f893e48a9a1968e70ae32db8149bac51ea57f5dc392e5d"
+  },
+  {
+   "id": "th_0073-m03",
+   "thread_id": "th_0073",
+   "from": "elif.vanderberg@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T12:17:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nThanks,\nElif\n\nElif Vanderberg\nAssociate Professor\nThirsk Institute for Molecular Medicine",
+   "graph_id": "AAMk420f4719de8bab15d7fb8728919ff5261a92754da6e50610"
+  },
+  {
+   "id": "th_0073-m04",
+   "thread_id": "th_0073",
+   "from": "elif.vanderberg@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T12:29:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "Adding my colleague who runs the targeted protein degradation projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the cytokine receptors project.\n\nKind regards,\nElif Vanderberg\n\nOn 2026-10-15, Elif Vanderberg <elif.vanderberg@thirsk-med.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMkbd650d171c3bb4c3af0e7c2dc0b97cfcb11dd54a64fda0bb"
+  },
+  {
+   "id": "th_0073-m05",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vanderberg@thirsk-med.example",
+   "sent_at": "2026-10-27T08:58:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "Hi Elif,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2c414198a12447a65e6db495e05314d9612d8fee2a397173"
+  },
+  {
+   "id": "th_0073-m06",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vanderberg@thirsk-med.example",
+   "sent_at": "2026-10-28T14:16:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "Hi Elif,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-27, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Elif,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk5cc476f43ceb0ff1795f2a28941a24450012bf12ee08be2b",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0073-m07",
+   "thread_id": "th_0073",
+   "from": "elif.vanderberg@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T14:33:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nElif\n\nElif Vanderberg\nAssociate Professor\nThirsk Institute for Molecular Medicine\n\nOn 2026-10-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Elif,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk50c674f3bf3593923ae9e9ee498291c4fa839d77c2c48187",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0073-m08",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.vanderberg@thirsk-med.example",
+   "sent_at": "2026-11-03T16:33:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "Hi Elif,\n\nThank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for OTI.\n\nBest regards,\nElmar\n\nOn 2026-10-30, Elif Vanderberg <elif.vanderberg@thirsk-med.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Thanks,",
+   "graph_id": "AAMk8c347faed2e1d6c844c101e0bea56e66cae885922f73f3e5",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0073-m09",
+   "thread_id": "th_0073",
+   "from": "elif.vanderberg@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T08:37:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Thirsk Institute for Molecular Medicine",
+   "body": "We like the proposal but funding is uncertain until the grant decision. Can we hold this for now?\n\nRegards,\nElif Vanderberg\nAssociate Professor | Thirsk Institute for Molecular Medicine\n\nOn 2026-11-03, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Elif,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for OTI.",
+   "graph_id": "AAMkac73e732f890ac7d4e2f8d23c38c12b2cff5c18ccce0742f"
+  }
+ ]
+}

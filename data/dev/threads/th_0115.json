@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0115",
+ "contact_email": "magnus.winterbourne@zenithale.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0115-m01",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.winterbourne@zenithale.example",
+   "sent_at": "2025-11-15T16:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Magnus,\n\nWould it make sense to compare notes on ion channel screening? MICRO-TAG® Services has been used for similar questions.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0115-m02",
+   "thread_id": "th_0115",
+   "from": "magnus.winterbourne@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-20T21:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about MICRO-TAG® Services.\n\nMagnus Winterbourne\nPostdoctoral Fellow, Zenithale Research Services\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0115-m03",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.winterbourne@zenithale.example",
+   "sent_at": "2025-11-21T22:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Magnus,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\n> Thanks for getting in touch.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about MICRO-TAG® Services.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0115-m04",
+   "thread_id": "th_0115",
+   "from": "magnus.winterbourne@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-23T03:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\n> Attached is our CDA for signature.\n\nBest,\nMagnus Winterbourne\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0115-m05",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.winterbourne@zenithale.example",
+   "sent_at": "2025-11-27T06:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Magnus -\n\nI have put the full project plan and costs in the attached document.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0115-m06",
+   "thread_id": "th_0115",
+   "from": "magnus.winterbourne@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-05T10:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\n> I have put the full project plan and costs in the attached document.\n\nThanks,\nMagnus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0115-m07",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.winterbourne@zenithale.example",
+   "sent_at": "2025-12-09T10:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Magnus,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0115-m08",
+   "thread_id": "th_0115",
+   "from": "magnus.winterbourne@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-11T10:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nThanks,\nMagnus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0115-m09",
+   "thread_id": "th_0115",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.winterbourne@zenithale.example",
+   "sent_at": "2025-12-13T14:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Magnus,\n\nA brief reminder in case my earlier message got buried.\n\nBest,\nElmar"
+  }
+ ]
+}

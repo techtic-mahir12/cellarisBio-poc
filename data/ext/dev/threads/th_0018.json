@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0018",
+ "contact_email": "phaddad@falkirk-med.example",
+ "subject": "CellarisBio x Falkirk Cancer Research Centre",
+ "messages": [
+  {
+   "id": "th_0018-m01",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "phaddad@falkirk-med.example",
+   "sent_at": "2026-06-12T12:58:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Dear Dr. Haddad,\n\nI came across your group's work on targeted protein degradation at Falkirk Cancer Research Centre and wanted to reach out. At CellarisBio we support teams working on cytokine receptors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMkb1f3ccac857dba4ff8546916a211fa125f8056c717eb0fe3"
+  },
+  {
+   "id": "th_0018-m02",
+   "thread_id": "th_0018",
+   "from": "phaddad@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-18T09:50:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for targeted protein degradation work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nBest,\nPhilipp\n\nOn 2026-06-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Haddad,\n> \n> I came across your group's work on targeted protein degradation at Falkirk Cancer Research Centre and wanted to reach out. At CellarisBio we support teams working on cytokine receptors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk1a0067e6dd29d9dfd38f1a03af88ed10074689227731e245"
+  },
+  {
+   "id": "th_0018-m03",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "phaddad@falkirk-med.example",
+   "sent_at": "2026-06-22T16:06:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Thanks Philipp. Would Friday morning work for a 30-minute call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMked06f04579c98cb415e635da6f70d00c4415ee2806465cff"
+  },
+  {
+   "id": "th_0018-m04",
+   "thread_id": "th_0018",
+   "from": "phaddad@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-25T14:24:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nKind regards,\nPhilipp Haddad",
+   "graph_id": "AAMk0f1a76e7a9bfc99042f4613cf72bccbd5a84faf976a12d46"
+  },
+  {
+   "id": "th_0018-m05",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "phaddad@falkirk-med.example",
+   "sent_at": "2026-07-20T09:08:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Hi Philipp,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-06-25, Philipp Haddad <phaddad@falkirk-med.example> wrote:\n> Could we move it by an hour? Something came up on our side.\n> \n> Kind regards,",
+   "graph_id": "AAMkf4d18dacb38aeae2f62884140cf25d1ff49f609dfa042a2e"
+  },
+  {
+   "id": "th_0018-m06",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "phaddad@falkirk-med.example",
+   "sent_at": "2026-07-30T08:15:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Hi Philipp,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-07-20, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Philipp,\n> \n> A quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk46b996f12899b6e5e563ad3031ddba978477be8f02604dd8"
+  }
+ ]
+}

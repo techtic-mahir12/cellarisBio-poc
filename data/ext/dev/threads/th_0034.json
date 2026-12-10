@@ -1,0 +1,166 @@
+{
+ "thread_id": "th_0034",
+ "contact_email": "elif.brandt@harrowgate-tx.example",
+ "subject": "MICRO-TAG® Reagents for epigenetic regulation",
+ "messages": [
+  {
+   "id": "th_0034-m01",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.brandt@harrowgate-tx.example",
+   "sent_at": "2026-08-26T12:20:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Dear Dr. Brandt,\n\nI came across your group's work on epigenetic regulation at Harrowgate Biosciences and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMkb84d6556a89f25094ee809dd7a0249ed970a0fea09d784ba"
+  },
+  {
+   "id": "th_0034-m02",
+   "thread_id": "th_0034",
+   "from": "elif.brandt@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-31T11:46:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nRegards,\nElif Brandt\nDirector, Translational Research | Harrowgate Biosciences",
+   "graph_id": "AAMkc01a4ff629b7631d7c95a4c35136e6b0ec28dc2f99fcb976"
+  },
+  {
+   "id": "th_0034-m03",
+   "thread_id": "th_0034",
+   "from": "elif.brandt@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-07T16:53:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nElif\n\nOn 2026-08-31, Elif Brandt <elif.brandt@harrowgate-tx.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMkad0b3bcd1edfb48f79dcd9ad351035bddcad53c745be9ea6"
+  },
+  {
+   "id": "th_0034-m04",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.brandt@harrowgate-tx.example",
+   "sent_at": "2026-09-15T14:40:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Hi Elif,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-09-07, Elif Brandt <elif.brandt@harrowgate-tx.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Best,",
+   "graph_id": "AAMkf2fbe35268decc3a4fe1e815ddb63ec53f05785ec5f21626"
+  },
+  {
+   "id": "th_0034-m05",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.brandt@harrowgate-tx.example",
+   "sent_at": "2026-09-22T14:07:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Hi Elif,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk10dc98a96a56d6f238d6eca521cc2eb7ecc524487ba5b3a3",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m06",
+   "thread_id": "th_0034",
+   "from": "elif.brandt@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-29T08:16:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nElif\n\nElif Brandt\nDirector, Translational Research\nHarrowgate Biosciences",
+   "graph_id": "AAMkfe9a4fd4bfdadbd0a0d547ff8d3ca7d37824785625ab6f2f",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m07",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.brandt@harrowgate-tx.example",
+   "sent_at": "2026-10-06T14:16:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Hi Elif,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk39254ab71a9504bfd82b86ebd8f12298cc6565a6e3910cf7",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m08",
+   "thread_id": "th_0034",
+   "from": "elif.brandt@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T15:37:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nElif",
+   "graph_id": "AAMk8fdb7f8474c645e98e33f94d95b17b3b61c5931c7a21d63e"
+  },
+  {
+   "id": "th_0034-m09",
+   "thread_id": "th_0034",
+   "from": "elif.brandt@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T15:39:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nThanks,\nElif\n\nElif Brandt\nDirector, Translational Research\nHarrowgate Biosciences",
+   "graph_id": "AAMk6048fd268431df6d00dacf66f06f37867f57ad0f6f9eee66"
+  },
+  {
+   "id": "th_0034-m10",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.brandt@harrowgate-tx.example",
+   "sent_at": "2026-10-22T10:01:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Hi Elif,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest,\nElmar\n\nOn 2026-10-20, Elif Brandt <elif.brandt@harrowgate-tx.example> wrote:\n> Our procurement team asks whether the payment terms could be split across two invoices.\n> \n> Thanks,",
+   "graph_id": "AAMkdce719febdfc126fd04c9e832f48e5cc834afce4470f813e",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m11",
+   "thread_id": "th_0034",
+   "from": "elif.brandt@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T12:10:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nBest,\nElif",
+   "graph_id": "AAMk7431899276a96aa6686c7cd76268586deecc244d8ba976ca"
+  },
+  {
+   "id": "th_0034-m12",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.brandt@harrowgate-tx.example",
+   "sent_at": "2026-10-29T09:01:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Hi Elif,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest,\nElmar",
+   "graph_id": "AAMk50b310b4bd7045c9ebd58dc491cc633a9df0fede923b9fa0",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

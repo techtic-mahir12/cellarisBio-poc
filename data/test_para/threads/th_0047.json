@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0047",
+ "contact_email": "brigid.northcott@quincefield.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0047-m01",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.northcott@quincefield.example",
+   "sent_at": "2024-08-13T15:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Brigid,\n\nI recently read your paper on the biophysics of ligand-gated channels and thought the MICRO-TAG® reagent kits could be advantageous for your team at Quincefield Pharmaceuticals.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m02",
+   "thread_id": "th_0047",
+   "from": "brigid.northcott@quincefield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-18T20:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Elmar,\n\nYour timing is perfect as we are currently addressing this issue. Could you explain how a pilot program would be structured?\n\nThanks,\nBrigid\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m03",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.northcott@quincefield.example",
+   "sent_at": "2024-08-22T00:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Brigid,\n\nI've included the complete project proposal and pricing in the attached document.\n\n> Your message landed on a live problem for us.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0047-m04",
+   "thread_id": "th_0047",
+   "from": "brigid.northcott@quincefield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-27T02:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe cost exceeds our financial plans. Is there any flexibility on the pricing if we order a larger batch?\n\n> I have put the full project plan and costs in the attached document.\n\nThanks,\nBrigid\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m05",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.northcott@quincefield.example",
+   "sent_at": "2024-08-31T08:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Brigid -\n\nWe can arrange a 10% discount for a larger order, and commencement can be scheduled for April. Would that be acceptable?\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0047-m06",
+   "thread_id": "th_0047",
+   "from": "brigid.northcott@quincefield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-06T12:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe've received approval from the team. Please forward the documents so we can proceed.\n\n> I can offer a 10% volume discount and a start date in April.\n\nBrigid Northcott\nPostdoctoral Fellow, Quincefield Pharmaceuticals"
+  },
+  {
+   "id": "th_0047-m07",
+   "thread_id": "th_0047",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.northcott@quincefield.example",
+   "sent_at": "2024-09-08T12:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Brigid,\n\nThank you for the confirmation. We'll set the start date and share the onboarding information shortly.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0064",
+ "contact_email": "kmensah@fairhaven-med.example",
+ "subject": "CellarisBio x Fairhaven Institute of Biochemistry",
+ "messages": [
+  {
+   "id": "th_0064-m01",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "kmensah@fairhaven-med.example",
+   "sent_at": "2026-10-06T14:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Hi Katherine,\n\nI'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the epigenetic readers angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk2ec84e0ea5d18b07b981952cba1c0a8eededc643ce28398e"
+  },
+  {
+   "id": "th_0064-m02",
+   "thread_id": "th_0064",
+   "from": "kmensah@fairhaven-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T08:14:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nRegards,\nKatherine Mensah\nSenior Scientist | Fairhaven Institute of Biochemistry",
+   "graph_id": "AAMkb358951ea253d6c3d4fc634cb6d631e4d6f47b4d6ac931a2"
+  },
+  {
+   "id": "th_0064-m03",
+   "thread_id": "th_0064",
+   "from": "kmensah@fairhaven-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T11:14:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nKatherine\n\nOn 2026-10-12, Katherine Mensah <kmensah@fairhaven-med.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMk909aa7fa8c5b41cbbb14a2e63fb1eaf0cd690cc4492ff10f"
+  },
+  {
+   "id": "th_0064-m04",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "kmensah@fairhaven-med.example",
+   "sent_at": "2026-10-16T14:15:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Hi Katherine,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-10-15, Katherine Mensah <kmensah@fairhaven-med.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best,",
+   "graph_id": "AAMkc6a2c477799a92820074ad343102376ece6a378b6ac1a739"
+  },
+  {
+   "id": "th_0064-m05",
+   "thread_id": "th_0064",
+   "from": "kmensah@fairhaven-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T13:08:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest,\nKatherine\n\nOn 2026-10-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Katherine,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk4ca5416cfea41162baee60f3a6de288ea48d70d171b8055a"
+  },
+  {
+   "id": "th_0064-m06",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "kmensah@fairhaven-med.example",
+   "sent_at": "2026-10-21T12:32:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Hi Katherine,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk078842c66d5a701aab0bb73d44c55b704d7132622bf3cc9b"
+  },
+  {
+   "id": "th_0064-m07",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "kmensah@fairhaven-med.example",
+   "sent_at": "2026-10-25T23:14:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Dear Dr. Mensah,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk7ddf7ad58b245a78318e633b62b7ff30dd8c399489de167a",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0064-m08",
+   "thread_id": "th_0064",
+   "from": "kmensah@fairhaven-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T11:30:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nKatherine Mensah\n\nOn 2026-10-25, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Mensah,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk68f5ca6561ac2520e66628a66cd1870e27f384174ec48509",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0064-m09",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "kmensah@fairhaven-med.example",
+   "sent_at": "2026-11-02T09:23:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Hi Katherine,\n\nThank you for the detailed discussion. Attached is our proposal for the epigenetic readers project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar",
+   "graph_id": "AAMk14c5c4563f6d5d0cba6e10906f6f612a6d10dc7f6f188c0b",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0064-m10",
+   "thread_id": "th_0064",
+   "from": "kmensah@fairhaven-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-05T09:30:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Institute of Biochemistry",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nKatherine",
+   "graph_id": "AAMk6f8a98b61da2470008bc5209914e1731dba9f515e5bda8f3"
+  }
+ ]
+}

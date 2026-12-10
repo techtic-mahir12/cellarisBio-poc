@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0094",
+ "contact_email": "tamsin.tennyson@ullswater.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0094-m01",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.tennyson@ullswater.example",
+   "sent_at": "2026-01-27T16:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Tamsin,\n\nI lead outreach for CellarisBio and thought your OTI technology could be relevant to Ullswater Biosciences Department.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0094-m02",
+   "thread_id": "th_0094",
+   "from": "tamsin.tennyson@ullswater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-04T16:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar -\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\nBest,\nTamsin Tennyson\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0094-m03",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.tennyson@ullswater.example",
+   "sent_at": "2026-02-05T16:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Tamsin,\n\nHappy to explain: your OTI technology lets you read out activity directly. I can share a short deck.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0094-m04",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.tennyson@ullswater.example",
+   "sent_at": "2026-02-07T17:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Tamsin,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

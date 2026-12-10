@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0065",
+ "contact_email": "liesel.lindqvist@holloway-inst.example",
+ "subject": "OTI for membrane protein biology",
+ "messages": [
+  {
+   "id": "th_0065-m01",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.lindqvist@holloway-inst.example",
+   "sent_at": "2026-10-05T07:15:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for membrane protein biology",
+   "body": "Dear Liesel Lindqvist,\n\nI came across your group's work on membrane protein biology at University of Holloway and wanted to reach out. At CellarisBio we support teams working on transcription factors with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk28a3983fb56bf3be98db143c809911ba21fe2ef95dc6495d"
+  },
+  {
+   "id": "th_0065-m02",
+   "thread_id": "th_0065",
+   "from": "liesel.lindqvist@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-06T09:08:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for membrane protein biology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nKind regards,\nLiesel Lindqvist\n\nOn 2026-10-05, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Liesel Lindqvist,\n> \n> I came across your group's work on membrane protein biology at University of Holloway and wanted to reach out. At CellarisBio we support teams working on transcription factors with OTI, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk153ff3f6bf7aff8a32566e86f6f6d41fefa85f1a2f2fdfc4"
+  },
+  {
+   "id": "th_0065-m03",
+   "thread_id": "th_0065",
+   "from": "liesel.lindqvist@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T15:07:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "One more question - do you have experience with transcription factors in primary cells?\n\nBest wishes,\nLiesel\n\nOn 2026-10-06, Liesel Lindqvist <liesel.lindqvist@holloway-inst.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for membrane protein biology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMkb29688e7ea6f97086f294c170bca222db3de13715b937d5f"
+  },
+  {
+   "id": "th_0065-m04",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.lindqvist@holloway-inst.example",
+   "sent_at": "2026-10-14T15:09:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Hi Liesel,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk14c122b8bfdaf3f6f17f529a32d193543ef451694b6d1476"
+  },
+  {
+   "id": "th_0065-m05",
+   "thread_id": "th_0065",
+   "from": "liesel.lindqvist@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T07:08:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nKind regards,\nLiesel Lindqvist\n\nOn 2026-10-14, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Liesel,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMkb4ae1898fee31e771464f4020afdcf25782675b8981c6d7b"
+  },
+  {
+   "id": "th_0065-m06",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.lindqvist@holloway-inst.example",
+   "sent_at": "2026-10-26T14:08:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Liesel Lindqvist,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb1c5c7a83e2b57d08d8f15910e4a98041286cd2213be4e8e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0065-m07",
+   "thread_id": "th_0065",
+   "from": "liesel.lindqvist@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T09:00:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nLiesel Lindqvist",
+   "graph_id": "AAMk3866dc2ebc076d1d8916d1e8decbb13dada396c149d57ad6"
+  },
+  {
+   "id": "th_0065-m08",
+   "thread_id": "th_0065",
+   "from": "liesel.lindqvist@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T12:27:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nLiesel",
+   "graph_id": "AAMk782687a15d926604e582dd9733175088b0bb94de29fce0d3",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0065-m09",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.lindqvist@holloway-inst.example",
+   "sent_at": "2026-11-03T10:05:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Liesel Lindqvist,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar",
+   "graph_id": "AAMkd873ce1896d4687f68a7deeee984e9e60fc31bcc927935ff",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0065-m10",
+   "thread_id": "th_0065",
+   "from": "liesel.lindqvist@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T12:14:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Thanks for the proposal. Honestly I'm not sure the budget will be approved this year - I'll let you know.\n\nKind regards,\nLiesel Lindqvist",
+   "graph_id": "AAMk3ce3cdb8c02c232df585e593801cc98fcb694e8619456616"
+  }
+ ]
+}

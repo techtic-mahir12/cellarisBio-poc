@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0001",
+ "contact_email": "theodora.vasquez@emberlyn.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0001-m01",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.vasquez@emberlyn.example",
+   "sent_at": "2023-12-27T23:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Theodora,\n\nWe specialize in supporting teams engaged in fragment-based lead discovery. Would it be helpful to have a brief discussion about the OTI platform?\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0001-m02",
+   "thread_id": "th_0001",
+   "from": "theodora.vasquez@emberlyn.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-01-02T01:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Elmar,\n\nIndeed, we require assistance. We screen approximately 40 compounds each month, and our current method of readout restricts us.\n\n> We help screening groups working on fragment-based lead discovery.\n\nTheodora Vasquez\nVP Research, Emberlyn University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0001-m03",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.vasquez@emberlyn.example",
+   "sent_at": "2024-01-05T04:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Theodora,\n\nAs we talked about, I've attached the commercial proposal, including the project scope and associated fees.\n\nBest,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0001-m04",
+   "thread_id": "th_0001",
+   "from": "theodora.vasquez@emberlyn.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-01-09T04:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are satisfied with the scope, but we would need a discount for higher volumes and a later starting date.\n\n> As discussed, here is the commercial offer for the project, with scope and fees.\n\nTheodora Vasquez\nVP Research, Emberlyn University Laboratory"
+  },
+  {
+   "id": "th_0001-m05",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.vasquez@emberlyn.example",
+   "sent_at": "2024-01-18T06:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Theodora,\n\nI can provide a 10% discount for volume and begin in April. Does this meet your needs?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0001-m06",
+   "thread_id": "th_0001",
+   "from": "theodora.vasquez@emberlyn.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-01-26T12:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar -\n\nConsider this email as our formal acceptance; the signed contract is attached.\n\nBest regards,\nTheodora Vasquez\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0001-m07",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.vasquez@emberlyn.example",
+   "sent_at": "2024-01-28T14:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Theodora,\n\nThat's great to hear; I'll arrange the project team and provide a timeline.\n\n> Please treat this as our acceptance; the signed agreement is attached.\n\nThank you,\nElmar"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0079",
+ "contact_email": "kieran.winterbourne@gorsemere.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0079-m01",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.winterbourne@gorsemere.example",
+   "sent_at": "2026-01-15T10:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Kieran,\n\nI wanted to connect as I think your orphan receptor deorphanisation research aligns well with the MICRO-TAG® reagent kits.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0079-m02",
+   "thread_id": "th_0079",
+   "from": "kieran.winterbourne@gorsemere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-17T11:20:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYour message comes at a good time. We are currently working on an orphan receptor deorphanisation project and have allocated some funds for new tools.\n\nBest,\nKieran Winterbourne"
+  },
+  {
+   "id": "th_0079-m03",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.winterbourne@gorsemere.example",
+   "sent_at": "2026-01-24T11:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hey Kieran -\n\nI'd be delighted to provide more details: the MICRO-TAG® reagent kits enable direct activity measurement. I could send over a brief presentation.\n\n> This is timely.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0079-m04",
+   "thread_id": "th_0079",
+   "from": "kieran.winterbourne@gorsemere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T16:20:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nEventually, we might need a CDA, but not right now.\n\nRegards,\nKieran\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

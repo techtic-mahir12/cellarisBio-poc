@@ -1,0 +1,120 @@
+# M2 stage inference (owner: B2). Definitions follow the spec table; the client confirms them.
+stages: [Leads, Qualify, Sign CDA, Proposal, Negotiate, Win, Lose, Silent, Old clients]
+progress_order: [Leads, Qualify, Sign CDA, Proposal, Negotiate]   # forward-jump counting
+terminal_stages: [Win, Lose]
+rule_only_stages: [Silent, Old clients]
+max_forward_jump: 2
+silent_days: 60
+old_client_months: 12
+confidence_threshold: 0.7
+no_signal_confidence: 0.75       # inbound reply exists but no stage signal: stays Leads
+base_confidence: {inbound_signal: 0.88, outbound_signal: 0.78, weak_qualify: 0.74, terminal: 0.9}
+ambiguous_confidence_cap: 0.6
+
+definitions:
+  Leads: ICP match, no two-way exchange yet
+  Qualify: Substantive reply showing need, project or budget interest (engagement alone is not enough)
+  Sign CDA: CDA sent, requested or under signature
+  Proposal: Proposal or quote sent
+  Negotiate: Discussion of price, scope, terms or timing after a proposal
+  Win: Explicit acceptance, PO or signed agreement
+  Lose: Explicit decline or chosen competitor
+  Silent: Rule - no inbound reply for N days after a two-way exchange
+  Old clients: Rule - a past Win older than N months with no open deal
+
+llm:
+  system: >-
+    You classify the sales stage of one B2B email thread. Use ONLY the thread given. Stages: Leads, Qualify,
+    Sign CDA, Proposal, Negotiate, Win, Lose. Never answer Silent or Old clients (they are set by rules).
+    Definitions: Leads = no two-way exchange yet; Qualify = substantive reply showing need, project or budget
+    interest; Sign CDA = CDA sent, requested or under signature; Proposal = proposal or quote sent; Negotiate =
+    discussion of price, scope, terms or timing after a proposal; Win = explicit acceptance, PO or signed
+    agreement; Lose = explicit decline or chosen competitor. Quote evidence VERBATIM from the cited message,
+    never from quoted ">" lines, forwarded blocks or signatures. Set ambiguous=true when the thread is hedged
+    or contradictory. Reply with strict JSON only.
+  schema_hint: >-
+    {"stage": "Leads|Qualify|Sign CDA|Proposal|Negotiate|Win|Lose", "evidence": [{"message_id": "string",
+    "quote": "verbatim string"}], "confidence": 0.0, "ambiguous": false, "reason": "short string"}
+
+# Offline rules reader (generic domain synonyms; regexes matched case-insensitively per sentence).
+lexicon:
+  # inbound, non-automated messages
+  qualify:
+    - '\b(we|i)\s*(are|am|''re|''m)?\s*(currently\s+)?(interested|looking|evaluating|exploring|planning|considering|weighing|comparing)\b'
+    - '\b(interested in|keen to|would like to (learn|know|discuss|explore|test|trial|evaluate|understand))\b'
+    - '\b(our|the|my)\s+(\w+\s+)?(project|study|programme|program|pipeline|workflow|experiments?|budget|grant)\b'
+    - '\b(budget|funding|requirements?|use case|tell me more|more information|schedule a call|set up a call|book a call|quick call|short call|demo)\b'
+    - '\b(have|has|had)\s+(a|an|some)\s+(need|requirement|problem|project)\b'
+    - '\b(fit|suit|help|work for)\b.{0,50}\b(project|programme|program|work|study|screen)\b'
+    - '\b(live problem|current (readout|method|approach|assay)|pilot|proof of concept|how would (it|this|that) work)\b'
+  sign_cda:
+    - '\b(CDA|NDA|confidentiality (agreement|paperwork|document|form|terms)|confidential disclosure|non-disclosure|nondisclosure)\b'
+    - '\b(paperwork|document|agreement|form)\b.{0,40}\b(talk|speak|discuss|share)\b.{0,15}\b(openly|freely)\b'
+  proposal_sent:            # outbound
+    - '\b(attached|enclosed|please find|find attached|sending|sent|here is|here''s)\b.{0,80}\b(proposal|quote|quotation|statement of work|SOW|price list|commercial offer|fee schedule)\b'
+    - '\b(proposal|quote|quotation|statement of work|SOW|commercial offer|project plan|costs)\b.{0,60}\b(attached|enclosed|below|follows|is ready)\b'
+    - '\b(project plan|scope)\b.{0,30}\b(and|with)\b.{0,15}\b(costs?|fees?|pricing)\b'
+  proposal_ref:             # inbound reference to a proposal/quote already received
+    - '\b(received|reviewed|read|looked at|thanks for|thank you for|going through)\b.{0,40}\b(proposal|quote|quotation|statement of work|SOW)\b'
+  negotiate:
+    - '\b(discount|pricing|price|cost|costs|fees?|terms|payment terms|scope|timeline|delivery (date|time)|lead time|revis\w+|counter\w*|too (high|expensive)|negotiat\w*|volume|reduce|adjust|reshap\w*|start date|caps? spend)\b'
+    - '\b(only commit|can only|room on|per item)\b'
+  win:
+    - '\b(we|i)\s*(would|''d|are|am|''re)?\s*(like|happy|pleased|glad|wish|ready)?\s*(to )?(accept\w*|proceed\w*|move forward|moving forward|go ahead|going ahead)\b'
+    - '\b(purchase order|PO)\b.{0,30}\b(number|no\.|#|attached|issued|raised|enclosed|approved|sent|follows?|to follow|coming|today)\b'
+    - '\b(accept(ed)?|approved?)\b.{0,20}\b(your|the)\b.{0,15}\b(proposal|quote|offer)\b'
+    - '\bplease (go ahead|proceed)\b'
+    - '\b(green light|go-ahead)\b'
+    - '\b(decided|chosen|agreed)\s+to\s+(go ahead|proceed|move forward)\b'
+    - '\b(treat this as|consider this)\b.{0,20}\b(acceptance|accepted|confirmed)\b'
+  win_signed:               # a signed agreement is a CDA coming back, unless a proposal was sent before
+    - '\b(signed|executed|countersigned|returned the signed)\b.{0,30}\b(agreement|contract|proposal|quote|order)\b'
+  win_outbound:
+    - '\bthank you for (accepting|your purchase order|the purchase order|the signed|signing)\b'
+  lose:
+    - '\b(decided|chosen|selected|opted)\b.{0,30}\b(not to|to go with (another|a different|an alternative|a competitor|someone|other)|another|a different|an alternative|a competitor|elsewhere)\b'
+    - '\b(settled on|picked|opted for|chosen)\b.{0,15}\b(a|an)\s+(different|in-house|alternative)\b'
+    - '\b(we will|we.ll) pass\b|\bno need to follow up\b'
+    - '\b(going with|went with)\b.{0,30}\b(another|a different|an alternative|a competitor|other|instead|elsewhere)\b'
+    - '\b(not|no longer)\s+(moving|going|proceeding|pursuing|interested)\b'
+    - '\bwill not (be )?(proceed\w*|moving forward|going ahead)\b'
+    - '\b(decline|pass on)\b'
+    - '\b(cancel\w*)\b.{0,30}\b(project|order|request|programme|program)\b'
+    - '\b(project|budget|programme|program)\b.{0,20}\b(was |has been |is )?(cancel\w*|cut|terminated|shelved)\b'
+
+hedges:
+  - revisit
+  - may or may not
+  - at some point
+  - not sure
+  - depends on
+  - we'll see
+  - not certain
+  - haven't decided
+  - on the fence
+  - still deciding
+  - too early to say
+  - no promises
+  - hard to say
+  - pick this up again
+  - come back to this
+  - down the line
+  - not yet
+  - undecided
+  - might need
+  - could be needed
+  - something we will want eventually
+  - if the grant
+
+win_prob:
+  base_rates: {Leads: 0.05, Qualify: 0.15, Sign CDA: 0.30, Proposal: 0.45, Negotiate: 0.65, Win: 1.0, Lose: 0.0, Silent: 0.05, Old clients: 0.30}
+  min_messages: 3
+  days_since_inbound:        # [max_days, multiplier]; proxy for days in stage
+    - [14, 1.1]
+    - [30, 1.0]
+    - [60, 0.8]
+    - [99999, 0.5]
+  engagement_trend: {up: 1.1, flat: 1.0, down: 0.9}
+  trend_window_days: 30
+  deal_type: {OTI: 1.0, MT_REAGENTS: 1.1, MT_SERVICES: 0.9}
+  cap: 0.95                  # open deals never reach 1.0

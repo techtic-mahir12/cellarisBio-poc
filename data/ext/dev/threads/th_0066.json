@@ -1,0 +1,118 @@
+{
+ "thread_id": "th_0066",
+ "contact_email": "fitzgerald@carrick-research.example",
+ "subject": "MICRO-TAG® Services for kinase signalling",
+ "messages": [
+  {
+   "id": "th_0066-m01",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "fitzgerald@carrick-research.example",
+   "sent_at": "2026-10-09T08:42:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for kinase signalling",
+   "body": "Hi Olivia,\n\nI'm Elmar from CellarisBio. Your recent work on kinase signalling caught my attention, especially the membrane transporters angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk5c3cb8d0fc49c067d90f6a52d0f0ecf454a7dd31db739b90"
+  },
+  {
+   "id": "th_0066-m02",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "fitzgerald@carrick-research.example",
+   "sent_at": "2026-10-12T12:33:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for kinase signalling",
+   "body": "Dear Dr. Fitzgerald,\n\nI wanted to check whether my earlier message reached you. If kinase signalling is not a priority right now, no problem at all.\n\nBest,\nElmar",
+   "graph_id": "AAMk1cdc6136aa1e2aba8abc5607888597877e1fe4b34dff77b9"
+  },
+  {
+   "id": "th_0066-m03",
+   "thread_id": "th_0066",
+   "from": "fitzgerald@carrick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T10:18:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for kinase signalling",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nBest wishes,\nOlivia",
+   "graph_id": "AAMk73decda90a723202bfb0e33d2dbfe18cb1b3a9fa10814a30"
+  },
+  {
+   "id": "th_0066-m04",
+   "thread_id": "th_0066",
+   "from": "fitzgerald@carrick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T16:52:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for kinase signalling",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nThanks,\nOlivia\n\nOlivia Fitzgerald\nVP Research\nCarrick Preclinical CRO",
+   "graph_id": "AAMke5dfd136c3c5674450a02ac1ab2f664acd6d354e46015af5"
+  },
+  {
+   "id": "th_0066-m05",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "fitzgerald@carrick-research.example",
+   "sent_at": "2026-11-02T16:29:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for kinase signalling",
+   "body": "Dear Dr. Fitzgerald,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2026-10-26, Olivia Fitzgerald <fitzgerald@carrick-research.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Thanks,",
+   "graph_id": "AAMke9ab472c3a669ce447baa4797a591ab802ccd4ad89eba60d"
+  },
+  {
+   "id": "th_0066-m06",
+   "thread_id": "th_0066",
+   "from": "fitzgerald@carrick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T08:06:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for kinase signalling",
+   "body": "One more question - do you have experience with membrane transporters in primary cells?\n\nBest,\nOlivia",
+   "graph_id": "AAMk83c795889a2e258c3bd3a8f1de1fb165c5539958c1a7b011"
+  },
+  {
+   "id": "th_0066-m07",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "fitzgerald@carrick-research.example",
+   "sent_at": "2026-11-09T16:34:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for kinase signalling",
+   "body": "Dear Dr. Fitzgerald,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk24a39ccc2955143a75745094df83bfb319ca4df4bd4609d8"
+  },
+  {
+   "id": "th_0066-m08",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "fitzgerald@carrick-research.example",
+   "sent_at": "2026-11-12T09:58:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for kinase signalling",
+   "body": "Dear Dr. Fitzgerald,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk5a949f454c489a39518746a2af0a7a309f30fcba5c68b96a",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0066-m09",
+   "thread_id": "th_0066",
+   "from": "fitzgerald@carrick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-17T10:51:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for kinase signalling",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nKind regards,\nOlivia Fitzgerald\n\nOn 2026-11-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Fitzgerald,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMkc88562f97c4760309274808f5bd3186192ba5da9032832de"
+  }
+ ]
+}

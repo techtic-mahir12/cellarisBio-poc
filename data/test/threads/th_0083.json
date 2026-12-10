@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0083",
+ "contact_email": "beatrix.montrose@underwood.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0083-m01",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.montrose@underwood.example",
+   "sent_at": "2024-07-11T00:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Beatrix,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Underwood Therapeutics.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0083-m02",
+   "thread_id": "th_0083",
+   "from": "beatrix.montrose@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-13T02:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Underwood Therapeutics.\n\nThanks,\nBeatrix\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m03",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.montrose@underwood.example",
+   "sent_at": "2024-07-21T08:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Beatrix,\n\nI have attached a quote for your MICRO-TAG® service offering covering the compounds you described.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m04",
+   "thread_id": "th_0083",
+   "from": "beatrix.montrose@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-30T12:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\nBeatrix Montrose\nChief Scientific Officer, Underwood Therapeutics"
+  },
+  {
+   "id": "th_0083-m05",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.montrose@underwood.example",
+   "sent_at": "2024-08-06T12:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Beatrix,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\n> Could you adjust the terms on payment? Our finance team wants net 60.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m06",
+   "thread_id": "th_0083",
+   "from": "beatrix.montrose@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-11T16:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nGood news: approval came through and we are proceeding. PO PO-75623 follows today.\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nThanks,\nBeatrix\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m07",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.montrose@underwood.example",
+   "sent_at": "2024-08-13T20:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Beatrix,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

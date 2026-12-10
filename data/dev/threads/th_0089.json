@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0089",
+ "contact_email": "fiona.yoshimura@ironvale.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0089-m01",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.yoshimura@ironvale.example",
+   "sent_at": "2024-03-05T23:12:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Fiona -\n\nI lead outreach for CellarisBio and thought your MICRO-TAG® service offering could be relevant to Ironvale Institute of Molecular Science.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0089-m02",
+   "thread_id": "th_0089",
+   "from": "fiona.yoshimura@ironvale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-03-08T01:12:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nWe are evaluating options for the GPCR signalling in neurons work and would like to understand your MICRO-TAG® service offering.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI lead outreach for CellarisBio and thought your MICRO-TAG® service offering could be relevant to Ironvale Institute of Molecular Science.\n\nFiona Yoshimura\nHead of Discovery, Ironvale Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0089-m03",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.yoshimura@ironvale.example",
+   "sent_at": "2024-03-09T06:12:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Fiona -\n\nI have put the full project plan and costs in the attached document.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0089-m04",
+   "thread_id": "th_0089",
+   "from": "fiona.yoshimura@ironvale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-03-10T10:12:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nFiona Yoshimura\nHead of Discovery, Ironvale Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0089-m05",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.yoshimura@ironvale.example",
+   "sent_at": "2024-03-19T13:12:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Fiona,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\n> We can only commit to half the compounds this year.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0089-m06",
+   "thread_id": "th_0089",
+   "from": "fiona.yoshimura@ironvale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-03-25T14:12:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe have decided to go ahead with you for the full programme.\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nFiona Yoshimura\nHead of Discovery, Ironvale Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0089-m07",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.yoshimura@ironvale.example",
+   "sent_at": "2024-03-26T16:12:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Fiona -\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

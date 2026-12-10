@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0106",
+ "contact_email": "ximena.jocelyn-marsh@underwood.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0106-m01",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.jocelyn-marsh@underwood.example",
+   "sent_at": "2026-01-25T07:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Ximena,\n\nDo you think it would be beneficial for us to exchange insights on discovering allosteric modulators? The OTI platform has been utilized for related inquiries.\n\nWarm regards,\nElmar"
+  },
+  {
+   "id": "th_0106-m02",
+   "thread_id": "th_0106",
+   "from": "ximena.jocelyn-marsh@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T07:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are currently exploring methods for allosteric modulator discovery and are interested in learning more about the OTI platform.\n\nXimena Jocelyn-Marsh\nGraduate Student, Underwood Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0106-m03",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.jocelyn-marsh@underwood.example",
+   "sent_at": "2026-02-04T12:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Ximena,\n\nThat sounds great. I'll draft a brief overview of how we might tackle your project.\n\nBest,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0106-m04",
+   "thread_id": "th_0106",
+   "from": "ximena.jocelyn-marsh@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T13:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis isn't the ideal time. Can we revisit this discussion in Q2?\n\n> Great, I will put together a short note on how we would approach your project.\n\nBest,\nXimena Jocelyn-Marsh"
+  }
+ ]
+}

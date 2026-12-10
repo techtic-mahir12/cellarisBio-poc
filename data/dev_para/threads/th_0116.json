@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0116",
+ "contact_email": "quentin.montrose@northgate.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0116-m01",
+   "thread_id": "th_0116",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.montrose@northgate.example",
+   "sent_at": "2024-09-14T19:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Quentin,\n\nWe specialize in assisting screening teams studying GPCR signaling in neurons. Would arranging a brief discussion about MICRO-TAG® Services be beneficial for you?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0116-m02",
+   "thread_id": "th_0116",
+   "from": "quentin.montrose@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-23T23:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> We help screening groups working on GPCR signalling in neurons.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe help screening groups working on GPCR signalling in neurons. Would a short call about MICRO-TAG® Services be useful?\n\nBest,\nQuentin Montrose\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0116-m03",
+   "thread_id": "th_0116",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.montrose@northgate.example",
+   "sent_at": "2024-09-25T05:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Quentin -\n\nAttached is our proposal which details the scope and provides a quote for the GPCR signalling in neurons project.\n\n> Good timing.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0116-m04",
+   "thread_id": "th_0116",
+   "from": "quentin.montrose@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-01T11:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe spending limit set by our funding body falls well below this amount. Are there adjustments you can make?\n\nThanks,\nQuentin\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0116-m05",
+   "thread_id": "th_0116",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.montrose@northgate.example",
+   "sent_at": "2024-10-06T14:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Quentin -\n\nI will look into our options for modifying the terms and get back to you by tomorrow.\n\n> Our funding body caps spend per item well below this.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0116-m06",
+   "thread_id": "th_0116",
+   "from": "quentin.montrose@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-14T17:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nConsider this email as our formal acceptance; the signed agreement is enclosed.\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nRegards,\nQuentin\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0116-m07",
+   "thread_id": "th_0116",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.montrose@northgate.example",
+   "sent_at": "2024-10-15T19:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Quentin,\n\nThank you. We will confirm the starting date and provide onboarding information shortly.\n\n> Please treat this as our acceptance; the signed agreement is attached.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

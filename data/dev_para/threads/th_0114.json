@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0114",
+ "contact_email": "helena.nightingale@dunhollow.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0114-m01",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.nightingale@dunhollow.example",
+   "sent_at": "2026-01-20T09:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Helena,\n\nI wanted to connect because I believe your work on fragment-based lead discovery aligns well with our MICRO-TAG® reagent kits.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0114-m02",
+   "thread_id": "th_0114",
+   "from": "helena.nightingale@dunhollow.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T10:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is intriguing. Could you provide some insights on how the MICRO-TAG® reagent kits might be applicable to our project?\n\nBest,\nHelena Nightingale\nPrincipal Investigator, Dunhollow Pharmaceuticals"
+  },
+  {
+   "id": "th_0114-m03",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.nightingale@dunhollow.example",
+   "sent_at": "2026-02-04T12:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Helena,\n\nI appreciate the background. I'll forward an overview of how the MICRO-TAG® reagent kits address this, along with some references.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0114-m04",
+   "thread_id": "th_0114",
+   "from": "helena.nightingale@dunhollow.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T17:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe might revisit this topic further in the year; it’s uncertain at the moment.\n\nThanks,\nHelena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

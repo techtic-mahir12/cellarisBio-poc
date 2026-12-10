@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0094",
+ "contact_email": "rafael.zeller@underwood.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0094-m01",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.zeller@underwood.example",
+   "sent_at": "2025-12-27T19:39:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Rafael,\n\nI'm reaching out because your work on kinase inhibitor profiling looks like a good fit for the MICRO-TAG® reagent kits.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0094-m02",
+   "thread_id": "th_0094",
+   "from": "rafael.zeller@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-28T20:39:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\nRafael Zeller\nGraduate Student, Underwood Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0094-m03",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.zeller@underwood.example",
+   "sent_at": "2026-01-03T01:39:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Rafael -\n\nGreat, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0094-m04",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.zeller@underwood.example",
+   "sent_at": "2026-01-10T07:39:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Rafael,\n\nPlease find our standard confidentiality agreement attached for your review.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0094-m05",
+   "thread_id": "th_0094",
+   "from": "rafael.zeller@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-13T07:39:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\n> Please find our standard confidentiality agreement attached for your review.\n\nThanks,\nRafael"
+  },
+  {
+   "id": "th_0094-m06",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.zeller@underwood.example",
+   "sent_at": "2026-01-16T08:39:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Rafael,\n\nI have put the full project plan and costs in the attached document.\n\n> The CDA is signed and attached; please countersign when you can.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0094-m07",
+   "thread_id": "th_0094",
+   "from": "rafael.zeller@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T14:39:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nThanks for the proposal; we will review it internally and come back to you.\n\n> I have put the full project plan and costs in the attached document.\n\nRafael Zeller\nGraduate Student, Underwood Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

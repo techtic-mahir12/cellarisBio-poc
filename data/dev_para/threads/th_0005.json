@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0005",
+ "contact_email": "tamsin.trevino@peatmoss.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0005-m01",
+   "thread_id": "th_0005",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.trevino@peatmoss.example",
+   "sent_at": "2026-01-01T22:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Tamsin,\n\nAs the outreach lead at CellarisBio, I believe that Peatmoss Life Sciences could benefit from our OTI technology.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0005-m02",
+   "thread_id": "th_0005",
+   "from": "tamsin.trevino@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-10T00:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar -\n\nI'm intrigued. Can you describe how your OTI technology might be applied to a project like ours?\n\nTamsin Trevino\nHead of Discovery, Peatmoss Life Sciences"
+  },
+  {
+   "id": "th_0005-m03",
+   "thread_id": "th_0005",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.trevino@peatmoss.example",
+   "sent_at": "2026-01-19T00:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Tamsin,\n\nI will draft a brief summary outlining our approach to your project.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nFascinating. Can you detail how your OTI technology aligns with a project like ours?\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0005-m04",
+   "thread_id": "th_0005",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.trevino@peatmoss.example",
+   "sent_at": "2026-01-22T02:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Tamsin,\n\nAttached is our standard confidentiality agreement for your consideration.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0005-m05",
+   "thread_id": "th_0005",
+   "from": "tamsin.trevino@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-27T07:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar -\n\nOur legal team has given the CDA the green light, and it's currently in the signing process.\n\nTamsin Trevino\nHead of Discovery, Peatmoss Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0005-m06",
+   "thread_id": "th_0005",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.trevino@peatmoss.example",
+   "sent_at": "2026-02-04T08:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Tamsin,\n\nPlease find attached our proposal for the protease substrate mapping work, including scope and a quote.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0005-m07",
+   "thread_id": "th_0005",
+   "from": "tamsin.trevino@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-13T10:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe proposal is satisfactory, but we will proceed based on the outcome of a pending funding decision.\n\n> Please find attached our proposal for the protease substrate mapping work, including scope and a quote.\n\nBest,\nTamsin Trevino\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

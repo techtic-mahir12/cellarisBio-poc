@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0068",
+ "contact_email": "fiona.maddox@halden.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0068-m01",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.maddox@halden.example",
+   "sent_at": "2026-02-06T08:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Fiona,\n\nAllow me to introduce CellarisBio; we create tools designed specifically for research teams like yours at Halden Institute of Molecular Science.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m02",
+   "thread_id": "th_0068",
+   "from": "fiona.maddox@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-10T13:20:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nWe are considering various methods for discovering allosteric modulators and seek to learn more about MICRO-TAG® Reagents.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Halden Institute of Molecular Science.\n\nRegards,\nFiona\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m03",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.maddox@halden.example",
+   "sent_at": "2026-02-12T15:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Fiona,\n\nFantastic, I'll prepare a brief overview of our approach to your project.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m04",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.maddox@halden.example",
+   "sent_at": "2026-02-14T17:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Fiona,\n\nPlease find our CDA attached for your signature. After you return it, we can go into the specifics of the target.\n\n> Great, I will put together a short note on how we would approach your project.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "thread_id": "th_0057",
+ "contact_email": "marek.svensson@falkirk-med.example",
+ "subject": "CellarisBio x Falkirk Cancer Research Centre",
+ "messages": [
+  {
+   "id": "th_0057-m01",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.svensson@falkirk-med.example",
+   "sent_at": "2026-10-01T13:12:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Dear Dr. Svensson,\n\nI hope this finds you well. I'm reaching out because Falkirk Cancer Research Centre is doing interesting work in tumour microenvironment, and MICRO-TAG® Services may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb62e202598cc423d1a7229a5b84d64783f564d73646b7297"
+  },
+  {
+   "id": "th_0057-m02",
+   "thread_id": "th_0057",
+   "from": "marek.svensson@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-07T12:43:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nBest,\nMarek",
+   "graph_id": "AAMk4778285917783924c52e85215846b2df9d8df9946b8fcc0c"
+  },
+  {
+   "id": "th_0057-m03",
+   "thread_id": "th_0057",
+   "from": "marek.svensson@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T12:05:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nMarek Svensson",
+   "graph_id": "AAMkf6ea0e0d0bd9accf649cd151037ccf8548da89a9723adc09"
+  },
+  {
+   "id": "th_0057-m04",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.svensson@falkirk-med.example",
+   "sent_at": "2026-10-18T18:29:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Hi Marek,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk9282b4d2c4d4f7d025f60d7d6e930cb052f54f2cf11aeea4"
+  },
+  {
+   "id": "th_0057-m05",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.svensson@falkirk-med.example",
+   "sent_at": "2026-10-19T14:04:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Hi Marek,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar\n\nOn 2026-10-18, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk17b45b0d713ad1a571853634ea37efd20a547c4538a61c84",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0057-m06",
+   "thread_id": "th_0057",
+   "from": "marek.svensson@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T16:14:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nRegards,\nMarek Svensson\nStaff Scientist | Falkirk Cancer Research Centre\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk3d5a202281c52ca1b510146b803d943a6039f7d5fa9d3706",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0057-m07",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.svensson@falkirk-med.example",
+   "sent_at": "2026-10-23T12:49:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Hi Marek,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb8763c696a94cd36509459e208572fa31a6c06e407fbadcb",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0057-m08",
+   "thread_id": "th_0057",
+   "from": "marek.svensson@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T07:15:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nMarek",
+   "graph_id": "AAMk5f4174a60dcab03167b719591b8cb1678986486108f75ab9"
+  },
+  {
+   "id": "th_0057-m09",
+   "thread_id": "th_0057",
+   "from": "marek.svensson@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T15:27:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nBest,\nMarek",
+   "graph_id": "AAMkd9f9db59ebe09c92be7f9ac4c0e42abab8888fccb5154b21"
+  },
+  {
+   "id": "th_0057-m10",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.svensson@falkirk-med.example",
+   "sent_at": "2026-11-04T16:59:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Dear Dr. Svensson,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk844b63f274b881db0a575e20a01c89ce9bfd885ecb80a76a",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0057-m11",
+   "thread_id": "th_0057",
+   "from": "marek.svensson@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T13:56:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of April.\n\nKind regards,\nMarek Svensson",
+   "graph_id": "AAMkb745b819f7f5c4ea3350e6b1f9c84c70588e9d4068605109"
+  },
+  {
+   "id": "th_0057-m12",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.svensson@falkirk-med.example",
+   "sent_at": "2026-11-18T09:22:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Hi Marek,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest,\nElmar",
+   "graph_id": "AAMk6529459bdab618d74ec50426f00fbdbd193ca523847322e0",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0057-m13",
+   "thread_id": "th_0057",
+   "from": "marek.svensson@falkirk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-25T15:24:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Falkirk Cancer Research Centre",
+   "body": "Let's put the pricing discussion on hold for a few weeks; our department head is reviewing all external spend.\n\nThanks,\nMarek\n\nMarek Svensson\nStaff Scientist\nFalkirk Cancer Research Centre\n\nOn 2026-11-18, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> Splitting the invoice is fine on our side. I've updated the terms.",
+   "graph_id": "AAMka9d3b4b681035b30492d028f7ab71882db73cc88b102a665"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0033",
+ "contact_email": "quentin.yarrowby@heatherlea.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0033-m01",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.yarrowby@heatherlea.example",
+   "sent_at": "2026-01-20T18:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Quentin -\n\nI'm reaching out because your work on orphan receptor deorphanisation looks like a good fit for your OTI technology.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0033-m02",
+   "thread_id": "th_0033",
+   "from": "quentin.yarrowby@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T18:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are evaluating options for the orphan receptor deorphanisation work and would like to understand your OTI technology.\n\n> I'm reaching out because your work on orphan receptor deorphanisation looks like a good fit for your OTI technology.\n\nThanks,\nQuentin"
+  },
+  {
+   "id": "th_0033-m03",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.yarrowby@heatherlea.example",
+   "sent_at": "2026-01-27T22:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Quentin,\n\nGreat, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0033-m04",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.yarrowby@heatherlea.example",
+   "sent_at": "2026-02-06T02:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Quentin -\n\nPlease find our standard confidentiality agreement attached for your review.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0033-m05",
+   "thread_id": "th_0033",
+   "from": "quentin.yarrowby@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-08T04:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nBest,\nQuentin Yarrowby"
+  },
+  {
+   "id": "th_0033-m06",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.yarrowby@heatherlea.example",
+   "sent_at": "2026-02-09T06:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Quentin,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0033-m07",
+   "thread_id": "th_0033",
+   "from": "quentin.yarrowby@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-10T10:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nGot the document. We will read it through this week.\n\n> As discussed, here is the commercial offer for the project, with scope and fees.\n\nRegards,\nQuentin\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

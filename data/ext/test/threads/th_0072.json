@@ -1,0 +1,91 @@
+{
+ "thread_id": "th_0072",
+ "contact_email": "aduval@northcliff-biosci.example",
+ "subject": "MICRO-TAG® Reagents for stem cell differentiation",
+ "messages": [
+  {
+   "id": "th_0072-m01",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "aduval@northcliff-biosci.example",
+   "sent_at": "2026-10-08T07:43:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Dear Dr. Duval,\n\nI came across your group's work on stem cell differentiation at Northcliff Biologics and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk4da9bffb6a44880794297e21a8559d88ccc7567dd696446d"
+  },
+  {
+   "id": "th_0072-m02",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "aduval@northcliff-biosci.example",
+   "sent_at": "2026-10-12T14:28:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Hi Andreas,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-08, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Duval,\n> \n> I came across your group's work on stem cell differentiation at Northcliff Biologics and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk4975ba188dbc1afec1a1bbf62547591dba34feb9e0166af9"
+  },
+  {
+   "id": "th_0072-m03",
+   "thread_id": "th_0072",
+   "from": "aduval@northcliff-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T10:22:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest,\nAndreas",
+   "graph_id": "AAMkb18a39e5820aefe1cc9855e9ef98306c0072128cb447c466"
+  },
+  {
+   "id": "th_0072-m04",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "aduval@northcliff-biosci.example",
+   "sent_at": "2026-10-19T15:12:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Thanks Andreas. Would Friday morning work for a 30-minute call?\n\nBest regards,\nElmar\n\nOn 2026-10-16, Andreas Duval <aduval@northcliff-biosci.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk581f5c3f9b37ed1ab02950767611f5a9272ec1bed61ddc95"
+  },
+  {
+   "id": "th_0072-m05",
+   "thread_id": "th_0072",
+   "from": "aduval@northcliff-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T16:05:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Friday works. I'll bring my postdoc along as well.\n\nRegards,\nAndreas Duval\nHead of Protein Sciences | Northcliff Biologics",
+   "graph_id": "AAMke585d487955a191e54d086b9ddc18b5033758efed4179205"
+  },
+  {
+   "id": "th_0072-m06",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "aduval@northcliff-biosci.example",
+   "sent_at": "2026-10-25T19:19:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Hi Andreas,\n\nGreat - I've sent an invite for Thursday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar",
+   "graph_id": "AAMk830677affc17cfba60eaf92da7a6ea1ac8dc9c3c948e3174"
+  },
+  {
+   "id": "th_0072-m07",
+   "thread_id": "th_0072",
+   "from": "aduval@northcliff-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T10:13:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nKind regards,\nAndreas Duval",
+   "graph_id": "AAMk5aea45bb3bcc9387ba51d874e8cd04d4cc1687ace0691806"
+  }
+ ]
+}

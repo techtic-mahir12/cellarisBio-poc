@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0071",
+ "contact_email": "jocelyn.fenwick@jovian.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0071-m01",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.fenwick@jovian.example",
+   "sent_at": "2026-01-02T16:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Jocelyn,\n\nWould you be open to discussing ligand-gated channel biophysics? It seems your reagents have been applied to similar issues.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0071-m02",
+   "thread_id": "th_0071",
+   "from": "jocelyn.fenwick@jovian.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-09T18:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThat's intriguing. Could you detail how your reagents could be incorporated into a project like ours?\n\nRegards,\nJocelyn\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0071-m03",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.fenwick@jovian.example",
+   "sent_at": "2026-01-12T22:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Jocelyn,\n\nI have emailed the CDA to your legal department for an e-signature. Please inform me if you haven’t received it.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0071-m04",
+   "thread_id": "th_0071",
+   "from": "jocelyn.fenwick@jovian.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-20T00:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe've sent back the signed document. Excited to move to the next stage.\n\nBest,\nJocelyn Fenwick\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0071-m05",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.fenwick@jovian.example",
+   "sent_at": "2026-01-26T06:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Jocelyn,\n\nI'm attaching the proposal, which includes pricing and timelines for your consideration.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0071-m06",
+   "thread_id": "th_0071",
+   "from": "jocelyn.fenwick@jovian.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-04T06:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe can only proceed with half of the compounds this year. Is there a way to adjust the offer?\n\n> Attached is the proposal with timelines and pricing for your review.\n\nRegards,\nJocelyn"
+  },
+  {
+   "id": "th_0071-m07",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.fenwick@jovian.example",
+   "sent_at": "2026-02-13T07:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Jocelyn,\n\nI will look into possible adjustments to the terms and will get back to you tomorrow.\n\n> We can only commit to half the compounds this year.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0071-m08",
+   "thread_id": "th_0071",
+   "from": "jocelyn.fenwick@jovian.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-17T09:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe proposed schedule is inconvenient for us. Would it be possible to commence in the second quarter?\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nRegards,\nJocelyn\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

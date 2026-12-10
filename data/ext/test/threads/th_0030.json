@@ -1,0 +1,148 @@
+{
+ "thread_id": "th_0030",
+ "contact_email": "tmontgomery@selby-med.example",
+ "subject": "CellarisBio x University of Selby",
+ "messages": [
+  {
+   "id": "th_0030-m01",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "tmontgomery@selby-med.example",
+   "sent_at": "2026-08-02T14:49:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x University of Selby",
+   "body": "Dear Dr. Montgomery,\n\nI hope this finds you well. I'm reaching out because University of Selby is doing interesting work in neurodegeneration, and MICRO-TAG® Services may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk190f8e653628460fcc19a3fbbec256b4c03051cb261ff4de"
+  },
+  {
+   "id": "th_0030-m02",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "tmontgomery@selby-med.example",
+   "sent_at": "2026-08-03T10:06:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Hi Tomasz,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar\n\nOn 2026-08-02, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Montgomery,\n> \n> I hope this finds you well. I'm reaching out because University of Selby is doing interesting work in neurodegeneration, and MICRO-TAG® Services may fit some of the GPCRs questions your team is working on.",
+   "graph_id": "AAMk8f7b64a701f65973ed3aaa40e9d2bde02b119ffd6e3b5025"
+  },
+  {
+   "id": "th_0030-m03",
+   "thread_id": "th_0030",
+   "from": "tmontgomery@selby-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-05T16:46:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nKind regards,\nTomasz Montgomery",
+   "graph_id": "AAMkfe35946391161f279287d80ed702232fb4fdc7cdbe940318"
+  },
+  {
+   "id": "th_0030-m04",
+   "thread_id": "th_0030",
+   "from": "tmontgomery@selby-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-07T13:50:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nThanks,\nTomasz\n\nTomasz Montgomery\nProfessor\nUniversity of Selby",
+   "graph_id": "AAMke21cf7fd627fa1ce4d6d1116b0fe797994b7adfe5d7f5799"
+  },
+  {
+   "id": "th_0030-m05",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "tmontgomery@selby-med.example",
+   "sent_at": "2026-08-11T16:03:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Hi Tomasz,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk15e9f6525b1de2394eca9502c5f4d0ca2199fc6b73741e36"
+  },
+  {
+   "id": "th_0030-m06",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "tmontgomery@selby-med.example",
+   "sent_at": "2026-08-17T13:21:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Hi Tomasz,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkafd98879a869e844ac985b472e0c090839fe28e36e0e3dea",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0030-m07",
+   "thread_id": "th_0030",
+   "from": "tmontgomery@selby-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-18T11:59:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nTomasz Montgomery",
+   "graph_id": "AAMk305e664dd932e6b47714203ab7bc056e0b8a1c586912d9e5",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0030-m08",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "tmontgomery@selby-med.example",
+   "sent_at": "2026-08-24T11:22:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Dear Dr. Montgomery,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar\n\nOn 2026-08-18, Tomasz Montgomery <tmontgomery@selby-med.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Kind regards,",
+   "graph_id": "AAMk0f2b975cd348e80f4d8fc1206c9d2c1e204f2a065c79ad38",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0030-m09",
+   "thread_id": "th_0030",
+   "from": "tmontgomery@selby-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-28T10:36:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nKind regards,\nTomasz Montgomery\n\nOn 2026-08-24, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Montgomery,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk529610c6ec0f34bd2cdbc819a88cab82172353ac38a4dc56"
+  },
+  {
+   "id": "th_0030-m10",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "tmontgomery@selby-med.example",
+   "sent_at": "2026-09-21T09:00:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Hi Tomasz,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka113f96c574db1d3abbd24fc24cc4afdaab0fdb55539504f"
+  },
+  {
+   "id": "th_0030-m11",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "tmontgomery@selby-med.example",
+   "sent_at": "2026-10-09T08:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Selby",
+   "body": "Dear Dr. Montgomery,\n\nI wanted to check whether my earlier message reached you. If neurodegeneration is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk457af6633c1eee2287a62d26600cb0697c4b94b279826136"
+  }
+ ]
+}

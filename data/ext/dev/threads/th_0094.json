@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0094",
+ "contact_email": "sebastian.haas@prestwick-inst.example",
+ "subject": "Kinases project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0094-m01",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.haas@prestwick-inst.example",
+   "sent_at": "2026-10-26T09:15:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinases project - MICRO-TAG® Reagents",
+   "body": "Hi Sebastian,\n\nI'm Elmar from CellarisBio. Your recent work on membrane protein biology caught my attention, especially the kinases angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka4fa517719650593866907f2c523db9b719a65a0cbdec840"
+  },
+  {
+   "id": "th_0094-m02",
+   "thread_id": "th_0094",
+   "from": "sebastian.haas@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T14:24:14",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: Kinases project - MICRO-TAG® Reagents",
+   "body": "Thank you for your message. I am out of the office until Friday with limited access to email. For urgent matters please contact the lab office.\n\nBest regards",
+   "graph_id": "AAMk839e7a619033061162d4c1a10f5a03d93d8d95a21149d84a"
+  },
+  {
+   "id": "th_0094-m03",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.haas@prestwick-inst.example",
+   "sent_at": "2026-10-28T13:26:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Hi Sebastian,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk37d9cd11dd9b308d1a61c477b058f3cd1c2d7bd9e0762baf"
+  },
+  {
+   "id": "th_0094-m04",
+   "thread_id": "th_0094",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.haas@prestwick-inst.example",
+   "sent_at": "2026-11-02T09:10:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haas,\n\nI wanted to check whether my earlier message reached you. If membrane protein biology is not a priority right now, no problem at all.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk12c7520eaf2434f6f79a71be0fa343e2f492b0f84bc213aa"
+  }
+ ]
+}

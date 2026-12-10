@@ -1,0 +1,103 @@
+{
+ "thread_id": "th_0064",
+ "contact_email": "mateo.ivanova@tamworth-med.example",
+ "subject": "Transcription factors project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0064-m01",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "mateo.ivanova@tamworth-med.example",
+   "sent_at": "2026-10-02T11:22:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Ivanova,\n\nI hope this finds you well. I'm reaching out because Tamworth Cancer Research Centre is doing interesting work in epigenetic regulation, and MICRO-TAG® Reagents may fit some of the transcription factors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk29c9acae9de35115068063db241239349d5f1c4832055a09"
+  },
+  {
+   "id": "th_0064-m02",
+   "thread_id": "th_0064",
+   "from": "mateo.ivanova@tamworth-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-08T07:54:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nBest wishes,\nMateo",
+   "graph_id": "AAMk37fc88c94b71f61e85e102d8a488e67251c9bff2b9ff181b"
+  },
+  {
+   "id": "th_0064-m03",
+   "thread_id": "th_0064",
+   "from": "mateo.ivanova@tamworth-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T08:11:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with transcription factors in primary cells?\n\nThanks,\nMateo\n\nMateo Ivanova\nDirector of Biology\nTamworth Cancer Research Centre",
+   "graph_id": "AAMkccf201d85dd5a3df1100a8f45b2182ef081f66042b4a199a"
+  },
+  {
+   "id": "th_0064-m04",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "mateo.ivanova@tamworth-med.example",
+   "sent_at": "2026-10-19T07:10:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Ivanova,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-16, Mateo Ivanova <mateo.ivanova@tamworth-med.example> wrote:\n> One more question - do you have experience with transcription factors in primary cells?\n> \n> Thanks,",
+   "graph_id": "AAMkb12b9d9180f245abd404c7324975263327412c68adceda8b"
+  },
+  {
+   "id": "th_0064-m05",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "mateo.ivanova@tamworth-med.example",
+   "sent_at": "2026-10-26T14:13:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Hi Mateo,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Ivanova,\n> \n> Yes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk4d4c5f509a8a9a888378ae48677c74ce854a78ffb0cef1cb"
+  },
+  {
+   "id": "th_0064-m06",
+   "thread_id": "th_0064",
+   "from": "mateo.ivanova@tamworth-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T14:10:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Wednesday works. I'll bring my postdoc along as well.\n\nThanks,\nMateo\n\nMateo Ivanova\nDirector of Biology\nTamworth Cancer Research Centre",
+   "graph_id": "AAMk4ab7bae6df7f44e95a6b1b851c286db966055d9164f67605"
+  },
+  {
+   "id": "th_0064-m07",
+   "thread_id": "th_0064",
+   "from": "mateo.ivanova@tamworth-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T08:03:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "If we go further I assume a CDA will be needed at some point. For now, could you share general information?\n\nBest,\nMateo\n\nOn 2026-10-29, Mateo Ivanova <mateo.ivanova@tamworth-med.example> wrote:\n> Wednesday works. I'll bring my postdoc along as well.\n> \n> Thanks,",
+   "graph_id": "AAMk245bcf6fb8827b2d3f6049cb206a94aaf339e4eda4a41009"
+  },
+  {
+   "id": "th_0064-m08",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "mateo.ivanova@tamworth-med.example",
+   "sent_at": "2026-11-03T11:28:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Hi Mateo,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk8bdbfb454f29a4a9e16c387f44f8d0ce14729fb83d1e5509"
+  }
+ ]
+}

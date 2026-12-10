@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0085",
+ "contact_email": "jonathan.jessop@parkgate.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0085-m01",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.jessop@parkgate.example",
+   "sent_at": "2025-12-26T06:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Jonathan,\n\nWe help screening groups working on kinase selectivity panels. Would a short call about your OTI technology be useful?\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0085-m02",
+   "thread_id": "th_0085",
+   "from": "jonathan.jessop@parkgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-01T10:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThis is timely. We have a project on kinase selectivity panels and some budget set aside for new tools.\n\nBest,\nJonathan Jessop\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0085-m03",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.jessop@parkgate.example",
+   "sent_at": "2026-01-04T15:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Jonathan,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\n> This is timely.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThis is timely. We have a project on kinase selectivity panels and some budget set aside for new tools.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0085-m04",
+   "thread_id": "th_0085",
+   "from": "jonathan.jessop@parkgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-11T16:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\n> I have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nJonathan Jessop\nPostdoctoral Fellow, Parkgate Bio"
+  },
+  {
+   "id": "th_0085-m05",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.jessop@parkgate.example",
+   "sent_at": "2026-01-20T21:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0085-m06",
+   "thread_id": "th_0085",
+   "from": "jonathan.jessop@parkgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T03:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe like the scope but would need a volume discount and a later start date.\n\nBest,\nJonathan Jessop\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0085-m07",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.jessop@parkgate.example",
+   "sent_at": "2026-02-04T06:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Jonathan -\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe like the scope but would need a volume discount and a later start date.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0085-m08",
+   "thread_id": "th_0085",
+   "from": "jonathan.jessop@parkgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-08T10:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThe price is above what we budgeted. Is there any room on the fee for a larger batch?\n\nRegards,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

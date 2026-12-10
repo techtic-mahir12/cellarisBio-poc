@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0120",
+ "contact_email": "svanderberg@larchmontpharma.example",
+ "subject": "MICRO-TAG® Services for membrane protein biology",
+ "messages": [
+  {
+   "id": "th_0120-m01",
+   "thread_id": "th_0120",
+   "from": "elmar@cellarisbio.example",
+   "to": "svanderberg@larchmontpharma.example",
+   "sent_at": "2026-11-23T15:16:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for membrane protein biology",
+   "body": "Hi Samuel,\n\nI'm Elmar from CellarisBio. Your recent work on membrane protein biology caught my attention, especially the kinases angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk88b163b2e37938efb502651a0ef75ecc73d5599f120ed657"
+  },
+  {
+   "id": "th_0120-m02",
+   "thread_id": "th_0120",
+   "from": "elmar@cellarisbio.example",
+   "to": "svanderberg@larchmontpharma.example",
+   "sent_at": "2026-11-25T10:01:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for membrane protein biology",
+   "body": "Dear Dr. Vanderberg,\n\nI wanted to check whether my earlier message reached you. If membrane protein biology is not a priority right now, no problem at all.\n\nBest regards,\nElmar\n\nOn 2026-11-23, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Samuel,\n> \n> I'm Elmar from CellarisBio. Your recent work on membrane protein biology caught my attention, especially the kinases angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMk926732f19d2e3bccec1b34015bcb95b3c41377f1ff0a867d"
+  }
+ ]
+}

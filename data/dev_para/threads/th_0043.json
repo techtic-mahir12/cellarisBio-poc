@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0043",
+ "contact_email": "beatrix.dunmore@copperfield.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0043-m01",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.dunmore@copperfield.example",
+   "sent_at": "2026-01-08T20:08:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Beatrix,\n\nI've been reading your recent work on nuclear receptor pharmacology, and it intrigued me. I think your team at Copperfield University Laboratory might benefit from using the OTI technology.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0043-m02",
+   "thread_id": "th_0043",
+   "from": "beatrix.dunmore@copperfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-17T02:08:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYou've reached us at a critical moment. Could you explain how we might implement a pilot project?\n\n> Your recent publication on nuclear receptor pharmacology caught my eye; your OTI technology may help your team at Copperfield University Laboratory.\n\nRegards,\nBeatrix\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0043-m03",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.dunmore@copperfield.example",
+   "sent_at": "2026-01-19T06:08:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Beatrix,\n\nThank you for the update. I'll provide a brief overview of how your OTI technology addresses this issue and include some references.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0043-m04",
+   "thread_id": "th_0043",
+   "from": "beatrix.dunmore@copperfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T12:08:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe might revisit this topic in a few months; it's uncertain at this point.\n\nBeatrix Dunmore\nLab Manager, Copperfield University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

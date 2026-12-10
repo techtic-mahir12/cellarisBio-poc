@@ -1,0 +1,100 @@
+{
+ "thread_id": "th_0035",
+ "contact_email": "lukas.petrov@westbrook-tx.example",
+ "subject": "MICRO-TAG® Reagents for epigenetic regulation",
+ "messages": [
+  {
+   "id": "th_0035-m01",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukas.petrov@westbrook-tx.example",
+   "sent_at": "2026-08-27T08:28:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Dear Dr. Petrov,\n\nI hope this finds you well. I'm reaching out because Westbrook Genomics is doing interesting work in epigenetic regulation, and MICRO-TAG® Reagents may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMke24bdf06da6cbcaee1a2bce9004993a505467a653d0ab133"
+  },
+  {
+   "id": "th_0035-m02",
+   "thread_id": "th_0035",
+   "from": "lukas.petrov@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-31T14:56:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest wishes,\nLukas\n\nOn 2026-08-27, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Petrov,\n> \n> I hope this finds you well. I'm reaching out because Westbrook Genomics is doing interesting work in epigenetic regulation, and MICRO-TAG® Reagents may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMk0e173367c296959249e41b489bbebceec82752e0c8328424"
+  },
+  {
+   "id": "th_0035-m03",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukas.petrov@westbrook-tx.example",
+   "sent_at": "2026-09-06T22:43:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Hi Lukas,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMk914a59808b22c9e10aed3174e6c7b0fbd35643545dc825a2",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0035-m04",
+   "thread_id": "th_0035",
+   "from": "lukas.petrov@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-07T09:20:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest,\nLukas",
+   "graph_id": "AAMk6d7c60e26fe21be3de0857c542caebe2aff3137ede7a0641",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0035-m05",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukas.petrov@westbrook-tx.example",
+   "sent_at": "2026-09-08T07:16:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Dear Dr. Petrov,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk7bd3e74e7b4a2338d4a885f78148ba0813af45daf5522232",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0035-m06",
+   "thread_id": "th_0035",
+   "from": "lukas.petrov@westbrook-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T07:58:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nKind regards,\nLukas Petrov",
+   "graph_id": "AAMk96689e7c6f50e3f732113612ab88f0589b4f708296e4b654"
+  },
+  {
+   "id": "th_0035-m07",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "lukas.petrov@westbrook-tx.example",
+   "sent_at": "2026-09-28T11:14:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for epigenetic regulation",
+   "body": "Dear Dr. Petrov,\n\nI wanted to check whether my earlier message reached you. If epigenetic regulation is not a priority right now, no problem at all.\n\nBest,\nElmar",
+   "graph_id": "AAMka77d6a7b146addc4df83dd1c1d47c418f74847875719812a"
+  }
+ ]
+}

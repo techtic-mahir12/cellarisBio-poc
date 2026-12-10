@@ -1,0 +1,12 @@
+{
+ "domain_aliases": {
+  "halden-group.example": "halden.example",
+  "elmstead-group.example": "elmstead.example",
+  "knollcrest-group.example": "knollcrest.example",
+  "oakhurst-group.example": "oakhurst.example",
+  "cedarmoor-group.example": "cedarmoor.example",
+  "ironvale-group.example": "ironvale.example",
+  "zinnia-group.example": "zinnia.example",
+  "whinmoor-group.example": "whinmoor.example"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0002",
+ "contact_email": "gareth.oyelaran@flintlock.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0002-m01",
+   "thread_id": "th_0002",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.oyelaran@flintlock.example",
+   "sent_at": "2026-01-10T02:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Gareth -\n\nI'm contacting you because your research on microbiome metabolite sensing seems to align well with our MICRO-TAG® reagent kits.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0002-m02",
+   "thread_id": "th_0002",
+   "from": "gareth.oyelaran@flintlock.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T05:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Elmar -\n\nThis comes at a good time. We are working on a project related to microbiome metabolite sensing and have allocated some budget for acquiring new tools.\n\nGareth Oyelaran\nGroup Leader, Flintlock Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0002-m03",
+   "thread_id": "th_0002",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.oyelaran@flintlock.example",
+   "sent_at": "2026-01-20T05:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Gareth,\n\nI'd be glad to provide details: the MICRO-TAG® reagent kits allow for direct activity readout. I can send a brief presentation.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0002-m04",
+   "thread_id": "th_0002",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.oyelaran@flintlock.example",
+   "sent_at": "2026-01-24T10:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Gareth -\n\nI have forwarded the documents that will enable us to discuss the project freely.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0002-m05",
+   "thread_id": "th_0002",
+   "from": "gareth.oyelaran@flintlock.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T11:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur legal team has cleared the CDA, and it is currently being signed.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nGareth Oyelaran"
+  },
+  {
+   "id": "th_0002-m06",
+   "thread_id": "th_0002",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.oyelaran@flintlock.example",
+   "sent_at": "2026-01-31T12:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Gareth,\n\nI've included our proposal detailing timelines and pricing for your consideration.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0002-m07",
+   "thread_id": "th_0002",
+   "from": "gareth.oyelaran@flintlock.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T13:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Elmar,\n\nThank you for sending the proposal; we will assess it internally and respond.\n\nGareth Oyelaran\nGroup Leader, Flintlock Life Sciences"
+  }
+ ]
+}

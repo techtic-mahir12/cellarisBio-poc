@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0097",
+ "contact_email": "konrad.blackwood@larkspur.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0097-m01",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.blackwood@larkspur.example",
+   "sent_at": "2026-01-21T12:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Konrad,\n\nYour recent publication on ligand-gated channel biophysics caught my eye; MICRO-TAG® Reagents may help your team at Larkspur Institute of Molecular Science.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0097-m02",
+   "thread_id": "th_0097",
+   "from": "konrad.blackwood@larkspur.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T16:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nYour recent publication on ligand-gated channel biophysics caught my eye; MICRO-TAG® Reagents may help your team at Larkspur Institute of Molecular Science.\n\nKonrad Blackwood\nGroup Leader, Larkspur Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0097-m03",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.blackwood@larkspur.example",
+   "sent_at": "2026-01-24T19:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Dear Konrad,\n\nGreat, I will put together a short note on how we would approach your project.\n\nBest regards,\nElmar Hartmann"
+  }
+ ]
+}

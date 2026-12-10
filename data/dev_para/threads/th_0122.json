@@ -1,0 +1,117 @@
+{
+ "thread_id": "th_0122",
+ "contact_email": "brigid.drummond@nettlebed.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0122-m01",
+   "thread_id": "th_0122",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.drummond@nettlebed.example",
+   "sent_at": "2025-10-25T13:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Brigid,\n\nI read your recent paper on kinase inhibitor profiling and thought that MICRO-TAG® Services could be beneficial to your team at Nettlebed Contract Sciences.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0122-m02",
+   "thread_id": "th_0122",
+   "from": "brigid.drummond@nettlebed.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-02T16:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nYour timing is perfect. We have funding to select a platform by summer, so please send me the details.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI read your recent paper on kinase inhibitor profiling and thought that MICRO-TAG® Services could be beneficial to your team at Nettlebed Contract Sciences.\n\nBest,\nBrigid Drummond"
+  },
+  {
+   "id": "th_0122-m03",
+   "thread_id": "th_0122",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.drummond@nettlebed.example",
+   "sent_at": "2025-11-08T16:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Brigid,\n\nI have sent a CDA via e-signature to your legal contact. Let me know if there are any issues receiving it.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0122-m04",
+   "thread_id": "th_0122",
+   "from": "brigid.drummond@nettlebed.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-17T22:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nI've signed the CDA and attached it; please add your signature at your convenience.\n\nBest,\nBrigid Drummond\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0122-m05",
+   "thread_id": "th_0122",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.drummond@nettlebed.example",
+   "sent_at": "2025-11-20T22:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Brigid,\n\nAttached is the commercial proposal we discussed, including project scope and costs.\n\n> The CDA is signed and attached; please countersign when you can.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0122-m06",
+   "thread_id": "th_0122",
+   "from": "brigid.drummond@nettlebed.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-22T01:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nThe proposed start time doesn't fit our schedule; can you begin in the second quarter instead?\n\nBest,\nBrigid Drummond\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0122-m07",
+   "thread_id": "th_0122",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.drummond@nettlebed.example",
+   "sent_at": "2025-11-24T03:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Brigid,\n\nI can provide a 10% discount if we can start in April. Will that be suitable?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0122-m08",
+   "thread_id": "th_0122",
+   "from": "brigid.drummond@nettlebed.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-25T08:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nWe agree with the scope of the project, but we require a volume discount and a later start.\n\nThanks,\nBrigid\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0122-m09",
+   "thread_id": "th_0122",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.drummond@nettlebed.example",
+   "sent_at": "2025-11-26T12:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Brigid,\n\nJust checking back on my earlier email; I'm ready to provide a brief summary of MICRO-TAG® Services if you’d like.\n\n> We like the scope but would need a volume discount and a later start date.\n\nKind regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0122-m10",
+   "thread_id": "th_0122",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.drummond@nettlebed.example",
+   "sent_at": "2025-11-28T12:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Brigid,\n\nI wanted to check if MICRO-TAG® Services might be of interest for your projects at Nettlebed Contract Sciences.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

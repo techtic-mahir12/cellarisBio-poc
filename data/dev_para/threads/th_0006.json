@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0006",
+ "contact_email": "magnus.nakamura-reyes@oatley.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0006-m01",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.nakamura-reyes@oatley.example",
+   "sent_at": "2026-01-29T21:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Magnus,\n\nWe provide support to screening teams focused on the biophysics of ligand-gated channels. Could we schedule a brief call to discuss your contract service?\n\nWarm regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0006-m02",
+   "thread_id": "th_0006",
+   "from": "magnus.nakamura-reyes@oatley.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-06T01:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are currently assessing our options for the ligand-gated channel biophysics project and are interested in learning more about your contract service.\n\nMagnus Nakamura-Reyes\nDirector of Screening, Oatley Bio\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0006-m03",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.nakamura-reyes@oatley.example",
+   "sent_at": "2026-02-08T06:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Magnus,\n\nI'm glad to provide details: your contract service allows for direct activity read-out. I can send over a brief presentation.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0006-m04",
+   "thread_id": "th_0006",
+   "from": "magnus.nakamura-reyes@oatley.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-11T10:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe might require a CDA at some later point, but it's not necessary yet.\n\nBest,\nMagnus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

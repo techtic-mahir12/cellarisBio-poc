@@ -1,0 +1,190 @@
+{
+ "thread_id": "th_0058",
+ "contact_email": "hartmann@bramley-ri.example",
+ "subject": "MICRO-TAG® Services for targeted protein degradation",
+ "messages": [
+  {
+   "id": "th_0058-m01",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "hartmann@bramley-ri.example",
+   "sent_at": "2026-09-27T12:21:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for targeted protein degradation",
+   "body": "Hi Ethan,\n\nI'm Elmar from CellarisBio. Your recent work on targeted protein degradation caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkce399dad4d2ddd63b2ff571fa2d08071a579ec0a78af1d4e"
+  },
+  {
+   "id": "th_0058-m02",
+   "thread_id": "th_0058",
+   "from": "hartmann@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T07:23:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on transcription factors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest,\nEthan\n\nOn 2026-09-27, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ethan,\n> \n> I'm Elmar from CellarisBio. Your recent work on targeted protein degradation caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMkc34d2241dcc7de0e98d9881707ecf780052fec28175c6a2b"
+  },
+  {
+   "id": "th_0058-m03",
+   "thread_id": "th_0058",
+   "from": "hartmann@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T09:18:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest wishes,\nEthan\n\nOn 2026-09-28, Ethan Hartmann <hartmann@bramley-ri.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on transcription factors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk3ebbdbe7e8880082a2d4a28d51ecb0719edb79d184a7cb74"
+  },
+  {
+   "id": "th_0058-m04",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "hartmann@bramley-ri.example",
+   "sent_at": "2026-10-09T08:21:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Hi Ethan,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk3b68aa0c0b8d7c12b65f186e58dd7900d66a64347978c669"
+  },
+  {
+   "id": "th_0058-m05",
+   "thread_id": "th_0058",
+   "from": "hartmann@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T14:46:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nBest,\nEthan",
+   "graph_id": "AAMk351dcd520b37c89d746c2716165de17b4a8fc4c7c763dba2"
+  },
+  {
+   "id": "th_0058-m06",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "hartmann@bramley-ri.example",
+   "sent_at": "2026-10-19T14:45:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Dear Dr. Hartmann,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMkdda385abd3614727a46cb28b36ff4fccbbc745b2a33c5d3f",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0058-m07",
+   "thread_id": "th_0058",
+   "from": "hartmann@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T12:29:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest wishes,\nEthan\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Hartmann,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMkcad197d3e32b7a7d05c3d6ff73109e1bfd4781b8014d0258"
+  },
+  {
+   "id": "th_0058-m08",
+   "thread_id": "th_0058",
+   "from": "hartmann@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T07:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nRegards,\nEthan Hartmann\nDirector, Translational Research | University of Bramley",
+   "graph_id": "AAMkfae0c506871ecb7d91430c85be87305b3bb5f0f4b8f8e523",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0058-m09",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "hartmann@bramley-ri.example",
+   "sent_at": "2026-11-06T15:35:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Hi Ethan,\n\nThank you for the detailed discussion. Attached is our proposal for the transcription factors project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nBest,\nElmar\n\nOn 2026-11-02, Ethan Hartmann <hartmann@bramley-ri.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Regards,",
+   "graph_id": "AAMka091b1d3fc5fb10160389c2972feed86ce5b4dd634da743f",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0058-m10",
+   "thread_id": "th_0058",
+   "from": "hartmann@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T10:34:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nKind regards,\nEthan Hartmann",
+   "graph_id": "AAMk1e6dcb8787548e2f3d799d817caf6243be801a4bd4d96523"
+  },
+  {
+   "id": "th_0058-m11",
+   "thread_id": "th_0058",
+   "from": "hartmann@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T11:17:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nThanks,\nEthan\n\nEthan Hartmann\nDirector, Translational Research\nUniversity of Bramley\n\nOn 2026-11-10, Ethan Hartmann <hartmann@bramley-ri.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Kind regards,",
+   "graph_id": "AAMka6e6e4e63e144f598cb915cb059cfbd5ede609d17108e984"
+  },
+  {
+   "id": "th_0058-m12",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "hartmann@bramley-ri.example",
+   "sent_at": "2026-11-22T18:08:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Hi Ethan,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest,\nElmar",
+   "graph_id": "AAMkeb825acaca10f0f0b11a66f22b15a37349452adbf6a5c86f",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0058-m13",
+   "thread_id": "th_0058",
+   "from": "hartmann@bramley-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T07:37:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nKind regards,\nEthan Hartmann\n\nOn 2026-11-22, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ethan,\n> \n> Thanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.",
+   "graph_id": "AAMk46c7f7ee033f360db43baf330ec5a90f17d3067e297366cb"
+  },
+  {
+   "id": "th_0058-m14",
+   "thread_id": "th_0058",
+   "from": "elmar@cellarisbio.example",
+   "to": "hartmann@bramley-ri.example",
+   "sent_at": "2026-11-23T16:53:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for targeted protein degradation",
+   "body": "Dear Dr. Hartmann,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk329ecefb038520236b6404bf1739d8ea15282f7cea6adef6",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

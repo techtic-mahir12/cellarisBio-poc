@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0111",
+ "contact_email": "hhaddad@lindenhof-tx.example",
+ "subject": "OTI for tumour microenvironment",
+ "messages": [
+  {
+   "id": "th_0111-m01",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "hhaddad@lindenhof-tx.example",
+   "sent_at": "2026-11-02T16:23:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for tumour microenvironment",
+   "body": "Dear Helena Haddad,\n\nI came across your group's work on tumour microenvironment at Lindenhof Genomics and wanted to reach out. At CellarisBio we support teams working on GPCRs with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkd25e5398b2304f6036ecbdc9b319887afc305a5c545cd0ca"
+  },
+  {
+   "id": "th_0111-m02",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "hhaddad@lindenhof-tx.example",
+   "sent_at": "2026-11-06T10:29:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Dear Helena Haddad,\n\nI wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.\n\nBest regards,\nElmar\n\nOn 2026-11-02, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Helena Haddad,\n> \n> I came across your group's work on tumour microenvironment at Lindenhof Genomics and wanted to reach out. At CellarisBio we support teams working on GPCRs with OTI, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk3bd69d052d5fccd80cffb4d434a34f270c7e22aacc150f3c"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0113",
+ "contact_email": "gareth.elphick@quillon.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0113-m01",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.elphick@quillon.example",
+   "sent_at": "2025-12-23T15:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Gareth,\n\nI wanted to connect because your research on ligand-gated channels seems like it could benefit from our reagents.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m02",
+   "thread_id": "th_0113",
+   "from": "gareth.elphick@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-31T15:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nInteresting point. Can you elaborate on how your reagents might support a project like ours?\n\n> I'm reaching out because your work on ligand-gated channel biophysics looks like a good fit for your reagents.\n\nBest wishes,\nGareth Elphick\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m03",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.elphick@quillon.example",
+   "sent_at": "2026-01-02T21:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Gareth,\n\nI sent the CDA to your legal team through e-signature. Please inform me if you do not receive it.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m04",
+   "thread_id": "th_0113",
+   "from": "gareth.elphick@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-03T23:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur legal department has approved the CDA, and it is currently in the process of being signed.\n\n> I have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nThank you,\nGareth\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m05",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.elphick@quillon.example",
+   "sent_at": "2026-01-08T05:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Gareth,\n\nPlease find attached the proposal, which includes timelines and pricing details for your consideration.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m06",
+   "thread_id": "th_0113",
+   "from": "gareth.elphick@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-13T10:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Elmar,\n\nWe need to adjust the timing; could we begin in the second quarter instead?\n\nThank you,\nGareth\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m07",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.elphick@quillon.example",
+   "sent_at": "2026-01-19T16:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Gareth,\n\nI can provide a 10% discount for volume and propose an April start date. Would that be acceptable?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0113-m08",
+   "thread_id": "th_0113",
+   "from": "gareth.elphick@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-25T17:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Elmar,\n\nCan you modify the payment terms? Our finance department is requesting net 60.\n\nBest,\nGareth\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "thread_id": "th_0028",
+ "contact_email": "philipp.wagner@verwood-biosci.example",
+ "subject": "CellarisBio x Verwood Bio",
+ "messages": [
+  {
+   "id": "th_0028-m01",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "philipp.wagner@verwood-biosci.example",
+   "sent_at": "2026-08-03T14:34:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Verwood Bio",
+   "body": "Dear Philipp Wagner,\n\nI came across your group's work on RNA therapeutics at Verwood Bio and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk6ce5715de061c2c047ca63ca126bb1d9d955400d67e30d59"
+  },
+  {
+   "id": "th_0028-m02",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "philipp.wagner@verwood-biosci.example",
+   "sent_at": "2026-08-04T15:14:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Dear Philipp Wagner,\n\nI wanted to check whether my earlier message reached you. If RNA therapeutics is not a priority right now, no problem at all.\n\nBest,\nElmar",
+   "graph_id": "AAMke5c69a333f1cb13e81ae49e149332dd2db5ffd9ee7664180"
+  },
+  {
+   "id": "th_0028-m03",
+   "thread_id": "th_0028",
+   "from": "philipp.wagner@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-10T09:09:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nThanks,\nPhilipp\n\nPhilipp Wagner\nScientist\nVerwood Bio",
+   "graph_id": "AAMke5699425255d56d8a47da07591370d0150ed4bc7f8390919"
+  },
+  {
+   "id": "th_0028-m04",
+   "thread_id": "th_0028",
+   "from": "philipp.wagner@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-14T13:43:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nKind regards,\nPhilipp Wagner\n\nOn 2026-08-10, Philipp Wagner <philipp.wagner@verwood-biosci.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMkbb3e8118ab78f827dcf5ded7e2cc66414ebb387a908de8a2"
+  },
+  {
+   "id": "th_0028-m05",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "philipp.wagner@verwood-biosci.example",
+   "sent_at": "2026-08-20T09:00:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Hi Philipp,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMk08d47bc0757363671da40e611316b2c6ac95998b773c4b9b",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0028-m06",
+   "thread_id": "th_0028",
+   "from": "philipp.wagner@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-26T15:08:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nPhilipp Wagner",
+   "graph_id": "AAMkb112dab799ca543479dd8b9ee1ed0395237beb94834fa7b1"
+  },
+  {
+   "id": "th_0028-m07",
+   "thread_id": "th_0028",
+   "from": "philipp.wagner@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-02T09:34:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest wishes,\nPhilipp\n\nOn 2026-08-26, Philipp Wagner <philipp.wagner@verwood-biosci.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Kind regards,",
+   "graph_id": "AAMk35fe2c14290e7764c445b1b0fe21e4c811157939513f4832",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0028-m08",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "philipp.wagner@verwood-biosci.example",
+   "sent_at": "2026-09-07T11:25:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Dear Philipp Wagner,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk477aeb02850b950f5bbdffbd3237a611b7dc11d8b23a5bce",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0028-m09",
+   "thread_id": "th_0028",
+   "from": "philipp.wagner@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-09T08:55:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest wishes,\nPhilipp\n\nOn 2026-09-07, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Philipp Wagner,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk5df605652026e81c8d7e3266605dfea56d2cbb2e068bb067"
+  },
+  {
+   "id": "th_0028-m10",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "philipp.wagner@verwood-biosci.example",
+   "sent_at": "2026-10-05T07:41:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Hi Philipp,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-09-09, Philipp Wagner <philipp.wagner@verwood-biosci.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best wishes,",
+   "graph_id": "AAMkbee316a2d8719394db292ef570066a2cdcace9b6493fbc51"
+  },
+  {
+   "id": "th_0028-m11",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "philipp.wagner@verwood-biosci.example",
+   "sent_at": "2026-10-15T15:49:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Verwood Bio",
+   "body": "Dear Philipp Wagner,\n\nI wanted to check whether my earlier message reached you. If RNA therapeutics is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-10-05, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Philipp,\n> \n> A quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk1c4452c6cbd5d87b099846e183212f4fec71d519e1466564"
+  }
+ ]
+}

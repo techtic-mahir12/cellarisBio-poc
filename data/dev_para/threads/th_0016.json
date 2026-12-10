@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0016",
+ "contact_email": "silas.fenwick@quillon.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0016-m01",
+   "thread_id": "th_0016",
+   "from": "elmar@cellarisbio.example",
+   "to": "silas.fenwick@quillon.example",
+   "sent_at": "2025-11-12T02:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Silas -\n\nI wanted to contact you as your research in ligand-gated channel biophysics appears to align well with our OTI technology.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0016-m02",
+   "thread_id": "th_0016",
+   "from": "silas.fenwick@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-18T08:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nI'm intrigued. Could you clarify how the OTI technology would be applicable to a project such as ours?\n\nThank you,\nSilas\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0016-m03",
+   "thread_id": "th_0016",
+   "from": "elmar@cellarisbio.example",
+   "to": "silas.fenwick@quillon.example",
+   "sent_at": "2025-11-24T14:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Silas,\n\nGreat to hear. I'll prepare a brief summary detailing our approach to your project.\n\nSincerely,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0016-m04",
+   "thread_id": "th_0016",
+   "from": "elmar@cellarisbio.example",
+   "to": "silas.fenwick@quillon.example",
+   "sent_at": "2025-11-29T17:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Silas -\n\nAttached is a detailed project plan and the associated costs.\n\n> Great, I will put together a short note on how we would approach your project.\n\nWarm regards,\nElmar"
+  },
+  {
+   "id": "th_0016-m05",
+   "thread_id": "th_0016",
+   "from": "silas.fenwick@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-04T17:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nAfter a thorough evaluation, we've opted for a different provider and won't be moving forward with your proposal.\n\nRegards,\nSilas Fenwick\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0016-m06",
+   "thread_id": "th_0016",
+   "from": "elmar@cellarisbio.example",
+   "to": "silas.fenwick@quillon.example",
+   "sent_at": "2025-12-05T18:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Silas,\n\nGot it, thank you for letting me know. We hope you'll consider us for any upcoming opportunities.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

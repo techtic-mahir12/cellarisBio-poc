@@ -1,0 +1,44 @@
+# M4 routing (owner: B2).
+t2_engagement_threshold: 8.0   # adjusted (bot-free, decayed) engagement score
+tier2_review: true             # Tier 2 enrol actions wait for approval
+tier1_review: true             # Tier 1 enrol actions wait for approval (approval queue)
+
+t2_stages: [Silent, Lose]   # nurture / reactivation contacts are Tier 2 (spec data assumptions)
+t3_stages: [Qualify, Sign CDA, Proposal, Negotiate, Win, Old clients]
+c2_stages: [Qualify, Sign CDA, Proposal, Negotiate]   # substantive reply / active discussion -> pause all
+stage_priority: [Negotiate, Proposal, Sign CDA, Qualify, Win, Old clients, Silent, Lose, Leads]
+
+# Sender / platform (contract section 3)
+t2: {sender: alexa, platform: apollo}     # spec data assumption: Tier 2 goes to Alexa (Apollo)
+t3: {sender: elmar, platform: outlook}
+platform_sender: {apollo: alexa, instantly: amanda}
+default_platform: apollo
+# A contact on both Apollo and Instantly goes out through the first platform listed. The supplied dataset's
+# truth is not derivable from its fixtures here (it assigns Instantly to people with no Instantly record), so this
+# is a client decision: see poc/poc_brief.md open questions.
+platform_preference: [apollo, instantly]
+
+# K1 deal type
+default_deal_type: OTI
+default_deal_type_confidence: 0.4
+# Product words in thread text (first column of patterns are regexes; case flag per entry)
+thread_product_words:
+  - {type: OTI, pattern: '\bOTI\b', ignore_case: false}
+  - {type: MT_REAGENTS, pattern: '\breagents?\b', ignore_case: true}
+  - {type: MT_SERVICES, pattern: '\bservices?\b', ignore_case: true}
+# Campaign / webinar / conference / chatbot topic text -> deal type
+topic_map:
+  - {type: MT_REAGENTS, pattern: 'reagent|MT_REAGENTS'}
+  - {type: MT_SERVICES, pattern: 'service|MT_SERVICES'}
+  - {type: OTI, pattern: '\bOTI\b|organoid|tissue interface'}
+# Offline fallback: contact title/focus words
+fallback_words:
+  - {type: MT_REAGENTS, pattern: 'reagent|assay|kit'}
+  - {type: MT_SERVICES, pattern: 'service|cro\b|outsourc|contract research'}
+  - {type: OTI, pattern: 'organoid|tissue|3d culture|\bOTI\b'}
+
+# Tags: first match in this order (T3 supervised first) -- implemented in routing.py, listed for reference
+tags: [supervised, conference, webinar_attended, chatbot_lead, reply_followup, engaged, reactivation, nurture, webinar_noshow, intro]
+
+# PLACEHOLDER deal values in EUR per product, used only until real quotes exist (forecast input, labelled in the UI).
+est_value_by_deal_type: {OTI: 60000, MT_REAGENTS: 15000, MT_SERVICES: 40000}

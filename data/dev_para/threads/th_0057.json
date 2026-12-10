@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0057",
+ "contact_email": "aiden.xanthos@rushmere.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0057-m01",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.xanthos@rushmere.example",
+   "sent_at": "2026-01-11T17:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Aiden,\n\nI'm in charge of outreach at CellarisBio and believe OTI might be suitable for Rushmere Pharmaceuticals.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0057-m02",
+   "thread_id": "th_0057",
+   "from": "aiden.xanthos@rushmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-20T17:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nPerfect timing. We are currently working on a GPCR signalling project in neurons and have allocated funds for acquiring new tools.\n\n> I lead outreach for CellarisBio and thought OTI could be relevant to Rushmere Pharmaceuticals.\n\nAiden Xanthos\nProcurement Manager, Rushmere Pharmaceuticals\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m03",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.xanthos@rushmere.example",
+   "sent_at": "2026-01-21T22:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Aiden -\n\nFantastic to hear. I'll prepare a brief outline on how we can assist with your project.\n\nWarm regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

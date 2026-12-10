@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0059",
+ "contact_email": "rafael.calloway@nettlebed.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0059-m01",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.calloway@nettlebed.example",
+   "sent_at": "2026-01-13T14:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Dear Rafael,\n\nWould it make sense to compare notes on orphan receptor deorphanisation? your reagents has been used for similar questions.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0059-m02",
+   "thread_id": "th_0059",
+   "from": "rafael.calloway@nettlebed.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T15:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are evaluating options for the orphan receptor deorphanisation work and would like to understand your reagents.\n\nRegards,\nRafael\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0059-m03",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.calloway@nettlebed.example",
+   "sent_at": "2026-01-23T20:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Dear Rafael,\n\nGreat, I will put together a short note on how we would approach your project.\n\n> We are evaluating options for the orphan receptor deorphanisation work and would like to understand your reagents.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

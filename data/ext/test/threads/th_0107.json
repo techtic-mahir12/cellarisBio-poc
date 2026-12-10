@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0107",
+ "contact_email": "niklas_rahman@pinecrest-ls.example",
+ "subject": "CellarisBio x Pinecrest Pharma",
+ "messages": [
+  {
+   "id": "th_0107-m01",
+   "thread_id": "th_0107",
+   "from": "elmar@cellarisbio.example",
+   "to": "niklas_rahman@pinecrest-ls.example",
+   "sent_at": "2026-11-02T15:56:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Pinecrest Pharma",
+   "body": "Hi Niklas,\n\nI'm Elmar from CellarisBio. Your recent work on GPCR pharmacology caught my attention, especially the kinases angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk25881601212b750b4c442343bea58aaad5c9a1701189f9cd"
+  },
+  {
+   "id": "th_0107-m02",
+   "thread_id": "th_0107",
+   "from": "elmar@cellarisbio.example",
+   "to": "niklas_rahman@pinecrest-ls.example",
+   "sent_at": "2026-11-03T09:28:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Pinecrest Pharma",
+   "body": "Dear Niklas Rahman,\n\nI wanted to check whether my earlier message reached you. If GPCR pharmacology is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk8804de5631f6f5505130c2dc18c88e9fc07ff1e260041df9"
+  }
+ ]
+}

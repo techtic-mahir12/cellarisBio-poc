@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0023",
+ "contact_email": "vera.ostrander@northgate.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0023-m01",
+   "thread_id": "th_0023",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.ostrander@northgate.example",
+   "sent_at": "2023-10-20T17:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Vera,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Northgate Institute of Molecular Science.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0023-m02",
+   "thread_id": "th_0023",
+   "from": "vera.ostrander@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-10-24T21:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are evaluating options for the protease substrate mapping work and would like to understand OTI.\n\nVera Ostrander\nSenior Scientist, Northgate Institute of Molecular Science"
+  },
+  {
+   "id": "th_0023-m03",
+   "thread_id": "th_0023",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.ostrander@northgate.example",
+   "sent_at": "2023-11-01T02:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Vera,\n\nI have attached a quote for OTI covering the compounds you described.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0023-m04",
+   "thread_id": "th_0023",
+   "from": "vera.ostrander@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-06T06:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nRegards,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0023-m05",
+   "thread_id": "th_0023",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.ostrander@northgate.example",
+   "sent_at": "2023-11-14T07:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Dear Vera,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\n> We can only commit to half the compounds this year.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0023-m06",
+   "thread_id": "th_0023",
+   "from": "vera.ostrander@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-22T09:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGood news: approval came through and we are proceeding. PO PO-63200 follows today.\n\n> I can offer a 10% volume discount and a start date in April.\n\nVera Ostrander\nSenior Scientist, Northgate Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0023-m07",
+   "thread_id": "th_0023",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.ostrander@northgate.example",
+   "sent_at": "2023-11-23T14:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Vera -\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

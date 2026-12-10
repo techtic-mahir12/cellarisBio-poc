@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0057",
+ "contact_email": "felix.mendes@kingsfold-ri.example",
+ "subject": "Membrane transporters project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0057-m01",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.mendes@kingsfold-ri.example",
+   "sent_at": "2026-09-25T13:40:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Mendes,\n\nI came across your group's work on chemical biology at University of Kingsfold and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk40fb88c05fc54fa038d124b269a0b57332497b1b897b5d91"
+  },
+  {
+   "id": "th_0057-m02",
+   "thread_id": "th_0057",
+   "from": "felix.mendes@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T11:54:42",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nRegards,\nFelix Mendes\nSenior Scientist | University of Kingsfold",
+   "graph_id": "AAMk4f60581a113037cc7cbefa31121061bb22576d0c0c2f6998"
+  },
+  {
+   "id": "th_0057-m03",
+   "thread_id": "th_0057",
+   "from": "felix.mendes@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-02T07:16:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Adding my colleague who runs the chemical biology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the membrane transporters project.\n\nThanks,\nFelix\n\nFelix Mendes\nSenior Scientist\nUniversity of Kingsfold\n\nOn 2026-09-28, Felix Mendes <felix.mendes@kingsfold-ri.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?",
+   "graph_id": "AAMka6b081dd91f634746c21be969d9c0cec58197d4a5e5a7b4f"
+  },
+  {
+   "id": "th_0057-m04",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.mendes@kingsfold-ri.example",
+   "sent_at": "2026-10-07T12:48:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Mendes,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd563298c7673dd71b41d98188858476d4d4e8cf894ef5421"
+  },
+  {
+   "id": "th_0057-m05",
+   "thread_id": "th_0057",
+   "from": "felix.mendes@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T09:51:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nFelix Mendes\nSenior Scientist | University of Kingsfold\n\nOn 2026-10-07, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Mendes,\n> \n> Yes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk591052cafb728f7ed2f994fead6ff465b96ea242ddba7086"
+  },
+  {
+   "id": "th_0057-m06",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.mendes@kingsfold-ri.example",
+   "sent_at": "2026-10-20T10:22:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Mendes,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk40dea97f7d73c7a57366322878cb28da9ac57450bfc431a0"
+  },
+  {
+   "id": "th_0057-m07",
+   "thread_id": "th_0057",
+   "from": "felix.mendes@kingsfold-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T13:23:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nThanks,\nFelix\n\nFelix Mendes\nSenior Scientist\nUniversity of Kingsfold",
+   "graph_id": "AAMka2bf7b1cc7ee46e754def874f0c81f63c20ee776a90295be"
+  },
+  {
+   "id": "th_0057-m08",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.mendes@kingsfold-ri.example",
+   "sent_at": "2026-10-29T07:45:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Felix,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-10-23, Felix Mendes <felix.mendes@kingsfold-ri.example> wrote:\n> Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n> \n> Thanks,",
+   "graph_id": "AAMkc1d885946b2719caec26e06813d79bff31186decd29a4209",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

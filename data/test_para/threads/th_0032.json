@@ -1,0 +1,18 @@
+{
+ "thread_id": "th_0032",
+ "contact_email": "sabine.bannerman@jovian.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0032-m01",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "sabine.bannerman@jovian.example",
+   "sent_at": "2026-01-08T15:40:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Sabine,\n\nI was impressed by your recent paper on phenotypic screening of cardiac cells. The OTI platform could be a valuable asset to your team at Jovian Research Centre.\n\nBest regards,\nElmar"
+  }
+ ]
+}

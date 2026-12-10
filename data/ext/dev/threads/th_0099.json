@@ -1,0 +1,103 @@
+{
+ "thread_id": "th_0099",
+ "contact_email": "etakahashi@lindenhof-tx.example",
+ "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0099-m01",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "etakahashi@lindenhof-tx.example",
+   "sent_at": "2026-10-26T12:31:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Emma,\n\nI'm Elmar from CellarisBio. Your recent work on tumour microenvironment caught my attention, especially the epigenetic readers angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkf718f11decfc3df97c68fa1337688fab2ec8af9f9e7aa6bf"
+  },
+  {
+   "id": "th_0099-m02",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "etakahashi@lindenhof-tx.example",
+   "sent_at": "2026-10-27T07:53:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Takahashi,\n\nI wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk651b97869e814d38f796b88213da4032af79e6f041b6277e"
+  },
+  {
+   "id": "th_0099-m03",
+   "thread_id": "th_0099",
+   "from": "etakahashi@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T08:38:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nBest wishes,\nEmma",
+   "graph_id": "AAMk2201f429e0790eef00669d1aa6a00305f38e95fabc84995f"
+  },
+  {
+   "id": "th_0099-m04",
+   "thread_id": "th_0099",
+   "from": "etakahashi@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T12:27:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with epigenetic readers in primary cells?\n\nRegards,\nEmma Takahashi\nPrincipal Investigator | Lindenhof Genomics\n\nOn 2026-11-02, Emma Takahashi <etakahashi@lindenhof-tx.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMkd362389be61aa22b33c1e3127291e3f31687f1bdba782e29"
+  },
+  {
+   "id": "th_0099-m05",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "etakahashi@lindenhof-tx.example",
+   "sent_at": "2026-11-11T07:30:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Emma,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-11-09, Emma Takahashi <etakahashi@lindenhof-tx.example> wrote:\n> One more question - do you have experience with epigenetic readers in primary cells?\n> \n> Regards,",
+   "graph_id": "AAMka6784d5e1ba5e58ef7785ae105b829173b8ae99bf24bb525"
+  },
+  {
+   "id": "th_0099-m06",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "etakahashi@lindenhof-tx.example",
+   "sent_at": "2026-11-13T10:38:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks Emma. Would Friday morning work for a 30-minute call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb650dafc7aef06f35ae43cd580230707ca99305459ef71d9"
+  },
+  {
+   "id": "th_0099-m07",
+   "thread_id": "th_0099",
+   "from": "etakahashi@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T07:32:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nKind regards,\nEmma Takahashi\n\nOn 2026-11-13, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Emma. Would Friday morning work for a 30-minute call?\n> \n> Best regards,",
+   "graph_id": "AAMk084f9a3b6af5fbb27a89ad25527d9ae716a9ba30efebc4ad"
+  },
+  {
+   "id": "th_0099-m08",
+   "thread_id": "th_0099",
+   "from": "etakahashi@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-17T07:31:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. We're not ready yet - maybe we can pick this up again in Q2 when the new postdocs start.\n\nBest,\nEmma",
+   "graph_id": "AAMk1b356ca5458427c1c83e9f977113f6e0ba020feade696d5c"
+  }
+ ]
+}

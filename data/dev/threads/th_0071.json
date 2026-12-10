@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0071",
+ "contact_email": "beatrix.uzoma@ashmoor.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0071-m01",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.uzoma@ashmoor.example",
+   "sent_at": "2026-01-25T08:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Beatrix,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Ashmoor Contract Sciences.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0071-m02",
+   "thread_id": "th_0071",
+   "from": "beatrix.uzoma@ashmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T14:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Ashmoor Contract Sciences.\n\nThanks,\nBeatrix\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0071-m03",
+   "thread_id": "th_0071",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.uzoma@ashmoor.example",
+   "sent_at": "2026-02-04T16:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Beatrix,\n\nUnderstood; let me share a worked example from a similar group.\n\n> We are weighing a couple of approaches for the next phase of our programme.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

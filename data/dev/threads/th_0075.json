@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0075",
+ "contact_email": "konrad.whitlock@zeal.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0075-m01",
+   "thread_id": "th_0075",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.whitlock@zeal.example",
+   "sent_at": "2025-11-25T13:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Konrad,\n\nWould it make sense to compare notes on GPCR signalling in neurons? the OTI platform has been used for similar questions.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0075-m02",
+   "thread_id": "th_0075",
+   "from": "konrad.whitlock@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-02T14:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\nThanks,\nKonrad"
+  },
+  {
+   "id": "th_0075-m03",
+   "thread_id": "th_0075",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.whitlock@zeal.example",
+   "sent_at": "2025-12-10T19:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Konrad,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\n> Your message landed on a live problem for us.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m04",
+   "thread_id": "th_0075",
+   "from": "konrad.whitlock@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-16T21:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\nBest,\nKonrad Whitlock\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m05",
+   "thread_id": "th_0075",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.whitlock@zeal.example",
+   "sent_at": "2025-12-25T00:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Konrad,\n\nI have attached a quote for the OTI platform covering the compounds you described.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m06",
+   "thread_id": "th_0075",
+   "from": "konrad.whitlock@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-01T04:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nBest,\nKonrad Whitlock\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m07",
+   "thread_id": "th_0075",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.whitlock@zeal.example",
+   "sent_at": "2026-01-07T05:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Konrad,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m08",
+   "thread_id": "th_0075",
+   "from": "konrad.whitlock@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T11:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\nRegards,\nKonrad\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

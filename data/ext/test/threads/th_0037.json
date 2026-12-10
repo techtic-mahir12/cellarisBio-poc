@@ -1,0 +1,103 @@
+{
+ "thread_id": "th_0037",
+ "contact_email": "ravi.fontaine@wexford-ls.example",
+ "subject": "CellarisBio x Wexford Pharma",
+ "messages": [
+  {
+   "id": "th_0037-m01",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fontaine@wexford-ls.example",
+   "sent_at": "2026-08-31T12:56:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Wexford Pharma",
+   "body": "Dear Dr. Fontaine,\n\nI hope this finds you well. I'm reaching out because Wexford Pharma is doing interesting work in T-cell immunology, and MICRO-TAG® Services may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkbc4e493225ada83b6f0e740899efddca7db063036b1394c0"
+  },
+  {
+   "id": "th_0037-m02",
+   "thread_id": "th_0037",
+   "from": "ravi.fontaine@wexford-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-01T09:23:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford Pharma",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest wishes,\nRavi",
+   "graph_id": "AAMk577d18453914c3916b31104b9c5e998d88825622a37a3bdb"
+  },
+  {
+   "id": "th_0037-m03",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fontaine@wexford-ls.example",
+   "sent_at": "2026-09-08T08:25:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford Pharma",
+   "body": "Hi Ravi,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar",
+   "graph_id": "AAMkc248fb1b2e41e3e359a90a9ae24e0f3281e52be1839d1098"
+  },
+  {
+   "id": "th_0037-m04",
+   "thread_id": "th_0037",
+   "from": "ravi.fontaine@wexford-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-13T19:11:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford Pharma",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nBest wishes,\nRavi",
+   "graph_id": "AAMk37a995262e7b0a382b1a7790afb0bfda68a130f71681bc85"
+  },
+  {
+   "id": "th_0037-m05",
+   "thread_id": "th_0037",
+   "from": "ravi.fontaine@wexford-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T10:51:44",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Wexford Pharma",
+   "body": "Adding my colleague who runs the T-cell immunology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the E3 ligases project.\n\nKind regards,\nRavi Fontaine",
+   "graph_id": "AAMk170388fdc6ba3e64948aeca695900fd865b8a5e1114b32ad"
+  },
+  {
+   "id": "th_0037-m06",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fontaine@wexford-ls.example",
+   "sent_at": "2026-09-15T17:09:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford Pharma",
+   "body": "Hi Ravi,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar\n\nOn 2026-09-14, Ravi Fontaine <ravi.fontaine@wexford-ls.example> wrote:\n> Adding my colleague who runs the T-cell immunology projects day to day.\n> \n> ---------- Forwarded message ---------",
+   "graph_id": "AAMk1bd0f56ec3d594a329e71016e79dde06d731f54a7c5b919e"
+  },
+  {
+   "id": "th_0037-m07",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fontaine@wexford-ls.example",
+   "sent_at": "2026-09-29T08:51:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford Pharma",
+   "body": "Dear Dr. Fontaine,\n\nI wanted to check whether my earlier message reached you. If T-cell immunology is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-09-15, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ravi,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk5100d54b635d3721af870ce324d2f54d626e1b2a1dd106a5"
+  },
+  {
+   "id": "th_0037-m08",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.fontaine@wexford-ls.example",
+   "sent_at": "2026-10-16T07:28:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Wexford Pharma",
+   "body": "Hi Ravi,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb03198dda00b6b0a9c3f7e8da5cc1bf33a03706774e8d9a2"
+  }
+ ]
+}

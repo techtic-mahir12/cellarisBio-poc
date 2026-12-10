@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0096",
+ "contact_email": "sanjay.zimmermann@dalton-tx.example",
+ "subject": "Cytokine receptors project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0096-m01",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.zimmermann@dalton-tx.example",
+   "sent_at": "2026-10-26T09:51:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Dear Dr. Zimmermann,\n\nI hope this finds you well. I'm reaching out because Dalton Therapeutics is doing interesting work in membrane protein biology, and MICRO-TAG® Services may fit some of the cytokine receptors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk90b5bf738ada077d82a0495e52298b7422c7a8acdb4ff3a9"
+  },
+  {
+   "id": "th_0096-m02",
+   "thread_id": "th_0096",
+   "from": "sanjay.zimmermann@dalton-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T11:30:17",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Thank you for your message. I am out of the office until Tuesday with limited access to email. For urgent matters please contact the lab office.\n\nBest regards",
+   "graph_id": "AAMka5e9456eff1745ce1128218fa5ab1ccbd6f0831a027002a9"
+  },
+  {
+   "id": "th_0096-m03",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "sanjay.zimmermann@dalton-tx.example",
+   "sent_at": "2026-10-27T09:50:35",
+   "direction": "outbound",
+   "automated": true,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Services",
+   "body": "Hi Sanjay,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar\n\nOn 2026-10-26, Sanjay Zimmermann <sanjay.zimmermann@dalton-tx.example> wrote:\n> Thank you for your message. I am out of the office until Tuesday with limited access to email. For urgent matters please contact the lab office.\n> \n> Best regards",
+   "graph_id": "AAMkc102d8af415ec0edbaf03239f6f765e3719ce51409aeb6b8"
+  }
+ ]
+}

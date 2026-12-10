@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0007",
+ "contact_email": "konrad.quillfeather@silverfen.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0007-m01",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.quillfeather@silverfen.example",
+   "sent_at": "2025-11-10T11:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Konrad,\n\nWould it make sense to compare notes on microbiome metabolite sensing? OTI has been used for similar questions.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0007-m02",
+   "thread_id": "th_0007",
+   "from": "konrad.quillfeather@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-12T12:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about OTI.\n\nThanks,\nKonrad"
+  },
+  {
+   "id": "th_0007-m03",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.quillfeather@silverfen.example",
+   "sent_at": "2025-11-14T16:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Konrad,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0007-m04",
+   "thread_id": "th_0007",
+   "from": "konrad.quillfeather@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-17T18:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\nBest,\nKonrad Quillfeather\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0007-m05",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.quillfeather@silverfen.example",
+   "sent_at": "2025-11-22T22:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Konrad -\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\n> The CDA is signed and attached; please countersign when you can.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0007-m06",
+   "thread_id": "th_0007",
+   "from": "konrad.quillfeather@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-02T02:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Elmar,\n\nThe price is above what we budgeted. Is there any room on the fee for a larger batch?\n\nRegards,\nKonrad"
+  },
+  {
+   "id": "th_0007-m07",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.quillfeather@silverfen.example",
+   "sent_at": "2025-12-08T07:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Konrad,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\n> The price is above what we budgeted.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0007-m08",
+   "thread_id": "th_0007",
+   "from": "konrad.quillfeather@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-12T13:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\nKonrad Quillfeather\nGroup Leader, Silverfen Preclinical Partners\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0007-m09",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.quillfeather@silverfen.example",
+   "sent_at": "2025-12-13T18:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Konrad -\n\nSharing one more resource on OTI in case it helps.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

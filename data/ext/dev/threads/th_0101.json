@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0101",
+ "contact_email": "aisha.brandt@otterburn-research.example",
+ "subject": "CellarisBio x Otterburn Preclinical CRO",
+ "messages": [
+  {
+   "id": "th_0101-m01",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.brandt@otterburn-research.example",
+   "sent_at": "2026-10-27T09:03:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Otterburn Preclinical CRO",
+   "body": "Dear Dr. Brandt,\n\nI came across your group's work on kinase signalling at Otterburn Preclinical CRO and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk904a73b70078d776574d3672e68b6633dbe85cef3c72c579"
+  },
+  {
+   "id": "th_0101-m02",
+   "thread_id": "th_0101",
+   "from": "aisha.brandt@otterburn-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T08:37:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Otterburn Preclinical CRO",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Monday afternoon works.\n\nRegards,\nAisha Brandt\nAssociate Professor | Otterburn Preclinical CRO",
+   "graph_id": "AAMk3abaecea22f54afe931e12aa78ec4e367006b6517adffd63"
+  },
+  {
+   "id": "th_0101-m03",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.brandt@otterburn-research.example",
+   "sent_at": "2026-11-06T14:34:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Otterburn Preclinical CRO",
+   "body": "Hi Aisha,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar",
+   "graph_id": "AAMkb87c53adfa8a6b505a95029071e22c262ea240c83b1d2651"
+  },
+  {
+   "id": "th_0101-m04",
+   "thread_id": "th_0101",
+   "from": "aisha.brandt@otterburn-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T16:13:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Otterburn Preclinical CRO",
+   "body": "Thanks, accepted. Talk then.\n\nKind regards,\nAisha Brandt\n\nOn 2026-11-06, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Aisha,\n> \n> Great - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk127646c211de8bfbaf7a7b096516b5657da2be31734ffb09"
+  },
+  {
+   "id": "th_0101-m05",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "aisha.brandt@otterburn-research.example",
+   "sent_at": "2026-11-16T07:11:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Otterburn Preclinical CRO",
+   "body": "Hi Aisha,\n\nGreat - I've sent an invite for Thursday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar\n\nOn 2026-11-13, Aisha Brandt <aisha.brandt@otterburn-research.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Kind regards,",
+   "graph_id": "AAMkb6a35253a0eda3aa2fb5c144a13bdd0edef2d38d91bfed3c"
+  },
+  {
+   "id": "th_0101-m06",
+   "thread_id": "th_0101",
+   "from": "aisha.brandt@otterburn-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T09:53:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Otterburn Preclinical CRO",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nThanks,\nAisha\n\nAisha Brandt\nAssociate Professor\nOtterburn Preclinical CRO",
+   "graph_id": "AAMk794a521fd5dc73fe1ff2526f238508929af0ad151e845c34"
+  }
+ ]
+}

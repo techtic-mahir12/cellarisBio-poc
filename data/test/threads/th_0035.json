@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0035",
+ "contact_email": "konrad.garrity@bluecliff.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0035-m01",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.garrity@bluecliff.example",
+   "sent_at": "2026-01-18T09:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Konrad,\n\nWould it make sense to compare notes on antibody-drug target validation? your reagents has been used for similar questions.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0035-m02",
+   "thread_id": "th_0035",
+   "from": "konrad.garrity@bluecliff.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T14:18:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about your reagents.\n\n> Would it make sense to compare notes on antibody-drug target validation? your reagents has been used for similar questions.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWould it make sense to compare notes on antibody-drug target validation? your reagents has been used for similar questions.\n\nRegards,\nKonrad"
+  },
+  {
+   "id": "th_0035-m03",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.garrity@bluecliff.example",
+   "sent_at": "2026-01-27T16:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Konrad,\n\nHappy to explain: your reagents lets you read out activity directly. I can share a short deck.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0035-m04",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.garrity@bluecliff.example",
+   "sent_at": "2026-01-29T19:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Konrad,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\n> Happy to explain: your reagents lets you read out activity directly.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nHappy to explain: your reagents lets you read out activity directly. I can share a short deck.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

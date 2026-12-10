@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0046",
+ "contact_email": "anselm.ashby@alderbrook.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0046-m01",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.ashby@alderbrook.example",
+   "sent_at": "2023-11-08T21:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Anselm,\n\nI'm reaching out because your work on allosteric modulator discovery looks like a good fit for your OTI technology.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m02",
+   "thread_id": "th_0046",
+   "from": "anselm.ashby@alderbrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-15T01:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nInteresting. Could you explain how your OTI technology would fit a project like ours?\n\nAnselm Ashby\nPostdoctoral Fellow, Alderbrook Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m03",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.ashby@alderbrook.example",
+   "sent_at": "2023-11-16T07:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Anselm,\n\nAttached is the proposal with timelines and pricing for your review.\n\n> Interesting.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m04",
+   "thread_id": "th_0046",
+   "from": "anselm.ashby@alderbrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-17T08:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar -\n\nOur funding body caps spend per item well below this. What can you do?\n\n> Attached is the proposal with timelines and pricing for your review.\n\nAnselm Ashby\nPostdoctoral Fellow, Alderbrook Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m05",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.ashby@alderbrook.example",
+   "sent_at": "2023-11-26T14:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Anselm,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\n> Our funding body caps spend per item well below this.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0046-m06",
+   "thread_id": "th_0046",
+   "from": "anselm.ashby@alderbrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-30T15:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nGood news: approval came through and we are proceeding. PO PO-69876 follows today.\n\n> I can offer a 10% volume discount and a start date in April.\n\nAnselm Ashby\nPostdoctoral Fellow, Alderbrook Research Centre"
+  },
+  {
+   "id": "th_0046-m07",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.ashby@alderbrook.example",
+   "sent_at": "2023-12-02T17:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Anselm,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

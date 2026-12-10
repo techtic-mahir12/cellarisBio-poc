@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0041",
+ "contact_email": "margaret.forsythe@edgewater.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0041-m01",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.forsythe@edgewater.example",
+   "sent_at": "2026-01-25T11:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Margaret,\n\nI am responsible for outreach at CellarisBio and believe that OTI might be pertinent to the Edgewater Institute of Molecular Science.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0041-m02",
+   "thread_id": "th_0041",
+   "from": "margaret.forsythe@edgewater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T15:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are currently evaluating multiple strategies for the next stage of our program. I am interested in knowing what yours entails.\n\nRegards,\nMargaret"
+  },
+  {
+   "id": "th_0041-m03",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.forsythe@edgewater.example",
+   "sent_at": "2026-02-05T16:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Margaret,\n\nAppreciate the context. I will provide an overview of how OTI approaches this and include several references.\n\n> We are weighing a couple of approaches for the next phase of our programme.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0041-m04",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.forsythe@edgewater.example",
+   "sent_at": "2026-02-07T16:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Margaret,\n\nAttached is our standard confidentiality agreement for your consideration.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAppreciate the context. I will provide an overview of how OTI approaches this and include several references.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

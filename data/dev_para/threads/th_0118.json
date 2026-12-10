@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0118",
+ "contact_email": "zelda.maddox@glenmora.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0118-m01",
+   "thread_id": "th_0118",
+   "from": "elmar@cellarisbio.example",
+   "to": "zelda.maddox@glenmora.example",
+   "sent_at": "2026-02-06T13:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Zelda,\n\nA brief introduction: CellarisBio creates tools tailored for teams similar to yours at Glenmora Pharmaceuticals.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0118-m02",
+   "thread_id": "th_0118",
+   "from": "zelda.maddox@glenmora.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-14T16:18:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYour timing is perfect. Our team has budgeted to make a platform decision by summer; please send the details.\n\nZelda Maddox\nGraduate Student, Glenmora Pharmaceuticals\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0118-m03",
+   "thread_id": "th_0118",
+   "from": "elmar@cellarisbio.example",
+   "to": "zelda.maddox@glenmora.example",
+   "sent_at": "2026-02-16T20:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Zelda,\n\nThat's great news. I'll put together a brief overview of how we would manage your project.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

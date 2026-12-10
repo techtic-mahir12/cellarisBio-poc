@@ -1,0 +1,124 @@
+{
+ "thread_id": "th_0063",
+ "contact_email": "aabebe@sunhaven-inst.example",
+ "subject": "OTI for chemical biology",
+ "messages": [
+  {
+   "id": "th_0063-m01",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "aabebe@sunhaven-inst.example",
+   "sent_at": "2026-09-30T10:35:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for chemical biology",
+   "body": "Dear Dr. Abebe,\n\nI hope this finds you well. I'm reaching out because University of Sunhaven is doing interesting work in chemical biology, and OTI may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk547a47f9b1e1be052a5e9c795bcc039cf43f7c837c1f515d"
+  },
+  {
+   "id": "th_0063-m02",
+   "thread_id": "th_0063",
+   "from": "aabebe@sunhaven-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T15:49:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for chemical biology work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nKind regards,\nAdrian Abebe",
+   "graph_id": "AAMkb474b5c2eb12db9eceb0437e355bfbb340c3a846c25dc7b9"
+  },
+  {
+   "id": "th_0063-m03",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "aabebe@sunhaven-inst.example",
+   "sent_at": "2026-10-12T08:34:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Adrian,\n\nGreat - I've sent an invite for Tuesday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkc718b48be6548a63b657083ef58966695e2c5184ad204024"
+  },
+  {
+   "id": "th_0063-m04",
+   "thread_id": "th_0063",
+   "from": "aabebe@sunhaven-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T14:00:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Tuesday works. I'll bring my postdoc along as well.\n\nBest wishes,\nAdrian",
+   "graph_id": "AAMkc04c5926e91432d93b361edeabcd709e8236f14ade35ebab"
+  },
+  {
+   "id": "th_0063-m05",
+   "thread_id": "th_0063",
+   "from": "aabebe@sunhaven-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T10:31:42",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nKind regards,\nAdrian Abebe\n\nOn 2026-10-16, Adrian Abebe <aabebe@sunhaven-inst.example> wrote:\n> Tuesday works. I'll bring my postdoc along as well.\n> \n> Best wishes,",
+   "graph_id": "AAMk7dac88eea6a8e3d1b314cfe803807bf4b6c53e08bed8d4a3"
+  },
+  {
+   "id": "th_0063-m06",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "aabebe@sunhaven-inst.example",
+   "sent_at": "2026-10-23T12:40:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Adrian,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-19, Adrian Abebe <aabebe@sunhaven-inst.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Kind regards,",
+   "graph_id": "AAMk131bf1ccf9d7201c885bf09fd44b25e8a28022835e1a6344",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0063-m07",
+   "thread_id": "th_0063",
+   "from": "aabebe@sunhaven-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T09:22:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nThanks,\nAdrian\n\nAdrian Abebe\nPrincipal Scientist\nUniversity of Sunhaven",
+   "graph_id": "AAMka0fba03ce6e2eafa566be8e507c553a55f39a8ae15d68b35"
+  },
+  {
+   "id": "th_0063-m08",
+   "thread_id": "th_0063",
+   "from": "aabebe@sunhaven-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T16:26:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nAdrian\n\nAdrian Abebe\nPrincipal Scientist\nUniversity of Sunhaven",
+   "graph_id": "AAMk655e87abd33d0a730b29a3ebb464b22f930178bc0c0dd87f",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0063-m09",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "aabebe@sunhaven-inst.example",
+   "sent_at": "2026-11-09T10:31:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Adrian,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for OTI.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-02, Adrian Abebe <aabebe@sunhaven-inst.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Thanks,",
+   "graph_id": "AAMk1e559e46c908a8989e4b679fd37c6858c52d0fccc3531957",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

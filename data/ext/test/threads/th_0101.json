@@ -1,0 +1,91 @@
+{
+ "thread_id": "th_0101",
+ "contact_email": "viktor.iyer@netherbybio.example",
+ "subject": "CellarisBio x Netherby Bio",
+ "messages": [
+  {
+   "id": "th_0101-m01",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.iyer@netherbybio.example",
+   "sent_at": "2026-10-29T11:22:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Netherby Bio",
+   "body": "Dear Dr. Iyer,\n\nI came across your group's work on structural biology at Netherby Bio and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk7eea8778d1904a1375fb63610466a17d27928d658147fea9"
+  },
+  {
+   "id": "th_0101-m02",
+   "thread_id": "th_0101",
+   "from": "viktor.iyer@netherbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T12:03:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Netherby Bio",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for structural biology work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.\n\nThanks,\nViktor\n\nViktor Iyer\nGroup Leader\nNetherby Bio",
+   "graph_id": "AAMkb502f778991db4a40f4bfbb71e569b9a47a852841348b93b"
+  },
+  {
+   "id": "th_0101-m03",
+   "thread_id": "th_0101",
+   "from": "viktor.iyer@netherbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-08T17:06:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Netherby Bio",
+   "body": "Adding my colleague who runs the structural biology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nBest,\nViktor",
+   "graph_id": "AAMk33a120a0827261f339b10cd7e151e4842e5a153228a38e04"
+  },
+  {
+   "id": "th_0101-m04",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.iyer@netherbybio.example",
+   "sent_at": "2026-11-09T07:07:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Netherby Bio",
+   "body": "Dear Dr. Iyer,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkf4180c96fde03c7ab2aaf3b4de0d6b9c256e98db56e7fd0c"
+  },
+  {
+   "id": "th_0101-m05",
+   "thread_id": "th_0101",
+   "from": "viktor.iyer@netherbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T12:16:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Netherby Bio",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nViktor Iyer",
+   "graph_id": "AAMk6f08224c990436eb13ca2bd874c82ce7179d414463f23ef6"
+  },
+  {
+   "id": "th_0101-m06",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.iyer@netherbybio.example",
+   "sent_at": "2026-11-20T09:03:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Netherby Bio",
+   "body": "Hi Viktor,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk5e83ed6560de1285e0fd4e6015cf5fd0ee1f5fe14dc8a8c8"
+  },
+  {
+   "id": "th_0101-m07",
+   "thread_id": "th_0101",
+   "from": "viktor.iyer@netherbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-26T08:41:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Netherby Bio",
+   "body": "Thanks Elmar. We're not ready yet - maybe we can pick this up again in the new year when the new postdocs start.\n\nBest,\nViktor",
+   "graph_id": "AAMk43f87fefb3aed06557e8a611d5d68d40bb36face995b43d9"
+  }
+ ]
+}

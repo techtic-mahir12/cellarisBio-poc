@@ -1,0 +1,91 @@
+{
+ "thread_id": "th_0091",
+ "contact_email": "mira_kuhn@rookwood-med.example",
+ "subject": "E3 ligases project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0091-m01",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "mira_kuhn@rookwood-med.example",
+   "sent_at": "2026-10-21T16:52:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Mira,\n\nI'm Elmar from CellarisBio. Your recent work on cell therapy caught my attention, especially the E3 ligases angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk238c55de2c082e7a82f1b705011818cbaf2d9fb7d7ad2835"
+  },
+  {
+   "id": "th_0091-m02",
+   "thread_id": "th_0091",
+   "from": "mira_kuhn@rookwood-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T15:16:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest,\nMira",
+   "graph_id": "AAMke38d7da0c889b3f8f43df903d8ae509be284c40930a3ba0b"
+  },
+  {
+   "id": "th_0091-m03",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "mira_kuhn@rookwood-med.example",
+   "sent_at": "2026-10-28T13:26:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Mira,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk240fc75a008fc70c244d10b5a85cca119fcb2bac66a66f9f"
+  },
+  {
+   "id": "th_0091-m04",
+   "thread_id": "th_0091",
+   "from": "mira_kuhn@rookwood-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T13:16:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Thanks, accepted. Talk then.\n\nKind regards,\nMira Kuhn",
+   "graph_id": "AAMkbf476ea1db07a3dc361a257bb23109cc853da87aaa8c0a1d"
+  },
+  {
+   "id": "th_0091-m05",
+   "thread_id": "th_0091",
+   "from": "mira_kuhn@rookwood-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-06T08:43:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nKind regards,\nMira Kuhn",
+   "graph_id": "AAMk26b957a83cfceb8e83c7e9ff5df4c07902bc5e4a649dfa64"
+  },
+  {
+   "id": "th_0091-m06",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "mira_kuhn@rookwood-med.example",
+   "sent_at": "2026-11-10T13:03:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Mira,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-11-06, Mira Kuhn <mira_kuhn@rookwood-med.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Kind regards,",
+   "graph_id": "AAMk2d9d47acf3e6d2e4edd33aa11c410b1a6154dcff9995e19b"
+  },
+  {
+   "id": "th_0091-m07",
+   "thread_id": "th_0091",
+   "from": "mira_kuhn@rookwood-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T14:21:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. We're not ready yet - maybe we can pick this up again in spring when the new postdocs start.\n\nBest wishes,\nMira",
+   "graph_id": "AAMkfda636fe5d33227fb65527281d8cfc2fdb99fdf1b0aefd9b"
+  }
+ ]
+}

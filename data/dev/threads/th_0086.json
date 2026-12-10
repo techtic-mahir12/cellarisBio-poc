@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0086",
+ "contact_email": "konrad.grimaldi@jadeport.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0086-m01",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.grimaldi@jadeport.example",
+   "sent_at": "2026-01-06T14:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Dear Konrad,\n\nYour recent publication on ligand-gated channel biophysics caught my eye; MICRO-TAG® Services may help your team at Jadeport Pharma Group.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0086-m02",
+   "thread_id": "th_0086",
+   "from": "konrad.grimaldi@jadeport.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-13T14:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Elmar,\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about MICRO-TAG® Services.\n\n> Your recent publication on ligand-gated channel biophysics caught my eye; MICRO-TAG® Services may help your team at Jadeport Pharma Group.\n\nKonrad Grimaldi\nHead of Discovery, Jadeport Pharma Group"
+  },
+  {
+   "id": "th_0086-m03",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.grimaldi@jadeport.example",
+   "sent_at": "2026-01-19T18:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Konrad,\n\nHappy to explain: MICRO-TAG® Services lets you read out activity directly. I can share a short deck.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0086-m04",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.grimaldi@jadeport.example",
+   "sent_at": "2026-01-20T23:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Konrad,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0086-m05",
+   "thread_id": "th_0086",
+   "from": "konrad.grimaldi@jadeport.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T02:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nThanks,\nKonrad\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0086-m06",
+   "thread_id": "th_0086",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.grimaldi@jadeport.example",
+   "sent_at": "2026-02-02T03:06:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Konrad,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\n> We have returned the signed agreement.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0086-m07",
+   "thread_id": "th_0086",
+   "from": "konrad.grimaldi@jadeport.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T08:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar -\n\nReceived the quote, thank you. Passing it to our procurement team.\n\nKonrad Grimaldi\nHead of Discovery, Jadeport Pharma Group"
+  }
+ ]
+}

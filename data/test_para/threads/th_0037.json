@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0037",
+ "contact_email": "delia.ingram@rushmere.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0037-m01",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.ingram@rushmere.example",
+   "sent_at": "2025-08-12T18:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Delia,\n\nWould you be interested in exchanging insights on allosteric modulator discovery? MICRO-TAG® reagent kits have been applied in similar research areas.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0037-m02",
+   "thread_id": "th_0037",
+   "from": "delia.ingram@rushmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-18T21:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are contemplating different strategies for the upcoming stage of our programme. I’d like to get your perspective.\n\nThanks,\nDelia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m03",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.ingram@rushmere.example",
+   "sent_at": "2025-08-21T23:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Delia,\n\nAs we discussed, here’s the commercial proposal for the project, including the scope and fees.\n\nThank you,\nElmar"
+  },
+  {
+   "id": "th_0037-m04",
+   "thread_id": "th_0037",
+   "from": "delia.ingram@rushmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-24T04:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nCould the payment terms be altered? Our finance department prefers net 60.\n\nBest regards,\nDelia"
+  },
+  {
+   "id": "th_0037-m05",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.ingram@rushmere.example",
+   "sent_at": "2025-08-26T07:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Delia -\n\nTo accommodate your budget, we can divide the work into two phases.\n\nSincerely,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m06",
+   "thread_id": "th_0037",
+   "from": "delia.ingram@rushmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-28T13:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis is to confirm our acceptance. The signed agreement is included as an attachment.\n\nBest regards,\nDelia Ingram\nHead of Discovery, Rushmere Biologics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m07",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.ingram@rushmere.example",
+   "sent_at": "2025-08-29T14:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Delia,\n\nThat's excellent news; I'll organize the project team and provide a schedule shortly.\n\nThanks,\nElmar"
+  }
+ ]
+}

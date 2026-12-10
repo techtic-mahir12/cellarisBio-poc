@@ -1,0 +1,112 @@
+{
+ "thread_id": "th_0021",
+ "contact_email": "zara.peters@ludlowbio.example",
+ "subject": "CellarisBio x Ludlow Genomics",
+ "messages": [
+  {
+   "id": "th_0021-m01",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.peters@ludlowbio.example",
+   "sent_at": "2026-06-04T12:41:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Ludlow Genomics",
+   "body": "Hi Zara,\n\nI'm Elmar from CellarisBio. Your recent work on kinase signalling caught my attention, especially the membrane transporters angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk1f28fc9dd45df40f87413c11474cfd4c2f818c193f964669"
+  },
+  {
+   "id": "th_0021-m02",
+   "thread_id": "th_0021",
+   "from": "zara.peters@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-12T11:58:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ludlow Genomics",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nThanks,\nZara\n\nZara Peters\nPostdoctoral Fellow\nLudlow Genomics\n\nOn 2026-06-04, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Zara,\n> \n> I'm Elmar from CellarisBio. Your recent work on kinase signalling caught my attention, especially the membrane transporters angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMkba2bde4ddff9a8f7384d6ae9c5f1a1fc084a3004d321a440"
+  },
+  {
+   "id": "th_0021-m03",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.peters@ludlowbio.example",
+   "sent_at": "2026-06-15T08:24:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ludlow Genomics",
+   "body": "Dear Zara Peters,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar\n\nOn 2026-06-12, Zara Peters <zara.peters@ludlowbio.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMkad29bc2c9888851aadccd7c6d819c9b4e298f1f1e6910bdd",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0021-m04",
+   "thread_id": "th_0021",
+   "from": "zara.peters@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-23T16:52:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ludlow Genomics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nZara\n\nOn 2026-06-15, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Zara Peters,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk72c849dde01273113d3a14c004d69581430e360687981a44",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0021-m05",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.peters@ludlowbio.example",
+   "sent_at": "2026-06-29T16:36:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ludlow Genomics",
+   "body": "Dear Zara Peters,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkc45a62121aafb7819b644fe02a42cd0c0bc424ca70c278ae",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0021-m06",
+   "thread_id": "th_0021",
+   "from": "zara.peters@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-30T08:12:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ludlow Genomics",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nKind regards,\nZara Peters\n\nOn 2026-06-29, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Zara Peters,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMkf274aaad154a1820e84017e3eb437d8cfeb05b35786f8dbf"
+  },
+  {
+   "id": "th_0021-m07",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.peters@ludlowbio.example",
+   "sent_at": "2026-07-20T14:57:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ludlow Genomics",
+   "body": "Hi Zara,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar\n\nOn 2026-06-30, Zara Peters <zara.peters@ludlowbio.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Kind regards,",
+   "graph_id": "AAMk6dc949d5bada83d43640c7c3027b31e9ea06f3474a81d657"
+  },
+  {
+   "id": "th_0021-m08",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.peters@ludlowbio.example",
+   "sent_at": "2026-08-10T14:47:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Ludlow Genomics",
+   "body": "Dear Zara Peters,\n\nI wanted to check whether my earlier message reached you. If kinase signalling is not a priority right now, no problem at all.\n\nBest regards,\nElmar\n\nOn 2026-07-20, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Zara,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMkc390ebad10ec0f2ee9dd7c98b2f70eee402b5c7e17509f55"
+  }
+ ]
+}

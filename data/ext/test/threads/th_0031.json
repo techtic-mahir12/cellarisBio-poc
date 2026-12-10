@@ -1,0 +1,187 @@
+{
+ "thread_id": "th_0031",
+ "contact_email": "mwojciechowski@yarrow-univ.example",
+ "subject": "MICRO-TAG® Services for epigenetic regulation",
+ "messages": [
+  {
+   "id": "th_0031-m01",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "mwojciechowski@yarrow-univ.example",
+   "sent_at": "2026-08-06T14:48:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for epigenetic regulation",
+   "body": "Dear Dr. Wojciechowski,\n\nI hope this finds you well. I'm reaching out because University of Yarrow is doing interesting work in epigenetic regulation, and MICRO-TAG® Services may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk7926ea49c55a77aa30014c2d84f4320793d34e32b67d66fc"
+  },
+  {
+   "id": "th_0031-m02",
+   "thread_id": "th_0031",
+   "from": "mwojciechowski@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-10T11:34:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nRegards,\nMira Wojciechowski\nGroup Leader | University of Yarrow\n\nOn 2026-08-06, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Wojciechowski,\n> \n> I hope this finds you well. I'm reaching out because University of Yarrow is doing interesting work in epigenetic regulation, and MICRO-TAG® Services may fit some of the kinases questions your team is working on.",
+   "graph_id": "AAMkf58e6a7f9b1d491e85627f2f94efe8bdc2bdbb7cf16bf4d8"
+  },
+  {
+   "id": "th_0031-m03",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "mwojciechowski@yarrow-univ.example",
+   "sent_at": "2026-08-18T07:30:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Mira,\n\nGreat - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk81df020bf3faf32b8f73f8dd3212456b203506ed99963de6"
+  },
+  {
+   "id": "th_0031-m04",
+   "thread_id": "th_0031",
+   "from": "mwojciechowski@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-25T14:07:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Thanks, accepted. Talk then.\n\nBest wishes,\nMira\n\nOn 2026-08-18, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Mira,\n> \n> Great - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk69a3e1ed7c2c1c1894da421e908fecb73c34702233f66803"
+  },
+  {
+   "id": "th_0031-m05",
+   "thread_id": "th_0031",
+   "from": "mwojciechowski@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-28T08:56:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest wishes,\nMira\n\nOn 2026-08-25, Mira Wojciechowski <mwojciechowski@yarrow-univ.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Best wishes,",
+   "graph_id": "AAMke4c381bb1a9ee11713e39ec49256b67e7651aa65b302ae14"
+  },
+  {
+   "id": "th_0031-m06",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "mwojciechowski@yarrow-univ.example",
+   "sent_at": "2026-09-02T08:21:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Mira,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMke0fb281799b053050f19a050aad18208f17aa69e77ce25d3"
+  },
+  {
+   "id": "th_0031-m07",
+   "thread_id": "th_0031",
+   "from": "mwojciechowski@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-10T14:41:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Adding my colleague who runs the epigenetic regulation projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the kinases project.\n\nBest wishes,\nMira",
+   "graph_id": "AAMk42db91b0027d314ff7159234a3b9b5fc7e6eb9de9898e815"
+  },
+  {
+   "id": "th_0031-m08",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "mwojciechowski@yarrow-univ.example",
+   "sent_at": "2026-09-16T11:08:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Mira,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMk0f6234e62d3848d927b56fbf85ba624e5628be2a37e41ca1"
+  },
+  {
+   "id": "th_0031-m09",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "mwojciechowski@yarrow-univ.example",
+   "sent_at": "2026-09-17T11:44:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Mira,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar\n\nOn 2026-09-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Mira,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMkcad0d5cab61c517125bb445c0a8024d9907f8fde0cab9419",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0031-m10",
+   "thread_id": "th_0031",
+   "from": "mwojciechowski@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-22T09:49:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nMira",
+   "graph_id": "AAMkdba763d8b2ac30339610185699d71a981748ff6710d446a6",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0031-m11",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "mwojciechowski@yarrow-univ.example",
+   "sent_at": "2026-09-28T16:20:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Mira,\n\nThank you for the detailed discussion. Attached is our proposal for the kinases project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk9cca0b6a6294479051357b56e52ff5bb4990f31d79327b4f",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0031-m12",
+   "thread_id": "th_0031",
+   "from": "mwojciechowski@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-01T15:26:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nMira\n\nOn 2026-09-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Mira,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the kinases project, including scope, timeline and the quote for MICRO-TAG® Services.",
+   "graph_id": "AAMk46916d38e6e50ffab3a2e39078377e4ba8c2a09f518b9c57"
+  },
+  {
+   "id": "th_0031-m13",
+   "thread_id": "th_0031",
+   "from": "mwojciechowski@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T08:58:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nBest wishes,\nMira\n\nOn 2026-10-01, Mira Wojciechowski <mwojciechowski@yarrow-univ.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMke54e07678cd4e68dff7aed0ed03a0293635a6f815bde219c",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0031-m14",
+   "thread_id": "th_0031",
+   "from": "elmar@cellarisbio.example",
+   "to": "mwojciechowski@yarrow-univ.example",
+   "sent_at": "2026-10-09T20:54:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Mira,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nBest,\nElmar",
+   "graph_id": "AAMka890ad22032e559c459a52753e4aa4ea7e26cf52b451cd59"
+  }
+ ]
+}

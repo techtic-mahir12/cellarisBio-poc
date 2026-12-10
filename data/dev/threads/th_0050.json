@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0050",
+ "contact_email": "janessa.gladstone@sagebrook.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0050-m01",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-11T23:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Janessa -\n\nQuick introduction: CellarisBio builds tools for teams like yours at Sagebrook Preclinical Partners.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m02",
+   "thread_id": "th_0050",
+   "from": "janessa.gladstone@sagebrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-14T23:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Sagebrook Preclinical Partners.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nQuick introduction: CellarisBio builds tools for teams like yours at Sagebrook Preclinical Partners.\n\nRegards,\nJanessa\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m03",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-21T00:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Janessa,\n\nUnderstood; let me share a worked example from a similar group.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m04",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-25T03:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Janessa,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\n> Understood; let me share a worked example from a similar group.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m05",
+   "thread_id": "th_0050",
+   "from": "janessa.gladstone@sagebrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-26T09:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar -\n\nLegal has approved the CDA and it is now under signature on our side.\n\nBest,\nJanessa Gladstone"
+  },
+  {
+   "id": "th_0050-m06",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-28T12:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Janessa,\n\nI have attached a quote for OTI covering the compounds you described.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m07",
+   "thread_id": "th_0050",
+   "from": "janessa.gladstone@sagebrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-29T13:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThanks for the proposal; we will review it internally and come back to you.\n\nJanessa Gladstone\nProcurement Manager, Sagebrook Preclinical Partners\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m08",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-31T15:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Janessa,\n\nJust checking whether OTI is of interest for the work at Sagebrook Preclinical Partners.\n\n> Thanks for the proposal; we will review it internally and come back to you.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

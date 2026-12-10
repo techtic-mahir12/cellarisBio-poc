@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0065",
+ "contact_email": "alexander.bannerman@zenithale.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0065-m01",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.bannerman@zenithale.example",
+   "sent_at": "2024-05-25T08:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Alexander,\n\nWould it make sense to compare notes on ion channel screening? your reagents has been used for similar questions.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0065-m02",
+   "thread_id": "th_0065",
+   "from": "alexander.bannerman@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-05-29T09:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> Would it make sense to compare notes on ion channel screening? your reagents has been used for similar questions.\n\nRegards,\nAlexander"
+  },
+  {
+   "id": "th_0065-m03",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.bannerman@zenithale.example",
+   "sent_at": "2024-06-02T10:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Alexander,\n\nPlease find attached our proposal for the ion channel screening work, including scope and a quote.\n\n> Good timing.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0065-m04",
+   "thread_id": "th_0065",
+   "from": "alexander.bannerman@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-06T11:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\n> Please find attached our proposal for the ion channel screening work, including scope and a quote.\n\nThanks,\nAlexander\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0065-m05",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.bannerman@zenithale.example",
+   "sent_at": "2024-06-09T15:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Alexander,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\n> Could you adjust the terms on payment? Our finance team wants net 60.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0065-m06",
+   "thread_id": "th_0065",
+   "from": "alexander.bannerman@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-10T16:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nGood news: approval came through and we are proceeding. PO PO-25132 follows today.\n\nAlexander Bannerman\nStaff Scientist, Zenithale Research Services"
+  },
+  {
+   "id": "th_0065-m07",
+   "thread_id": "th_0065",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.bannerman@zenithale.example",
+   "sent_at": "2024-06-12T21:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Alexander,\n\nWonderful news; I will set up the project team and share a schedule.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

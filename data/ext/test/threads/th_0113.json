@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0113",
+ "contact_email": "keriksson@coldstream-ls.example",
+ "subject": "CellarisBio x Coldstream Pharma",
+ "messages": [
+  {
+   "id": "th_0113-m01",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "keriksson@coldstream-ls.example",
+   "sent_at": "2026-11-10T07:49:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Coldstream Pharma",
+   "body": "Dear Dr. Eriksson,\n\nI hope this finds you well. I'm reaching out because Coldstream Pharma is doing interesting work in epigenetic regulation, and MICRO-TAG® Services may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMka38dcaa812dc7724dfe85173ce578092e76fd25ece18f401"
+  },
+  {
+   "id": "th_0113-m02",
+   "thread_id": "th_0113",
+   "from": "keriksson@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T09:21:22",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: CellarisBio x Coldstream Pharma",
+   "body": "Thank you for your message. I am out of the office until Thursday with limited access to email. For urgent matters please contact the lab office.\n\nBest regards",
+   "graph_id": "AAMk62b0089ebfb0bef447c05eaa5eb020935efcda7f47088521"
+  },
+  {
+   "id": "th_0113-m03",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "keriksson@coldstream-ls.example",
+   "sent_at": "2026-11-12T13:27:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Coldstream Pharma",
+   "body": "Hi Karthik,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar",
+   "graph_id": "AAMkb537d1aac6305c46fab49b9eebed888809f139c35b7497b1"
+  },
+  {
+   "id": "th_0113-m04",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "keriksson@coldstream-ls.example",
+   "sent_at": "2026-11-17T07:57:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Coldstream Pharma",
+   "body": "Dear Dr. Eriksson,\n\nI wanted to check whether my earlier message reached you. If epigenetic regulation is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-11-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Karthik,\n> \n> A quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMkfb17ff825e8289218908a651562092e72204a9c1f2560509"
+  }
+ ]
+}

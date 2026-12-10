@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0068",
+ "contact_email": "delia.dovercourt@zeal.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0068-m01",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.dovercourt@zeal.example",
+   "sent_at": "2025-11-17T00:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Delia,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Zeal Pharmaceuticals.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m02",
+   "thread_id": "th_0068",
+   "from": "delia.dovercourt@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-18T02:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nDelia Dovercourt\nSenior Scientist, Zeal Pharmaceuticals"
+  },
+  {
+   "id": "th_0068-m03",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.dovercourt@zeal.example",
+   "sent_at": "2025-11-24T04:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Delia,\n\nAttached is the proposal with timelines and pricing for your review.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m04",
+   "thread_id": "th_0068",
+   "from": "delia.dovercourt@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-02T09:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe like the scope but would need a volume discount and a later start date.\n\nRegards,\nDelia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m05",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.dovercourt@zeal.example",
+   "sent_at": "2025-12-05T10:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Delia,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m06",
+   "thread_id": "th_0068",
+   "from": "delia.dovercourt@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-06T12:24:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Elmar,\n\nOut of office: I will respond when I return on the 14th.\n\nThanks,\nDelia"
+  },
+  {
+   "id": "th_0068-m07",
+   "thread_id": "th_0068",
+   "from": "delia.dovercourt@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-08T12:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGood news: approval came through and we are proceeding. PO PO-57071 follows today.\n\n> Out of office: I will respond when I return on the 14th.\n\nRegards,\nDelia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m08",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.dovercourt@zeal.example",
+   "sent_at": "2025-12-10T12:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Delia,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\n> Good news: approval came through and we are proceeding.\n\nThanks,\nElmar"
+  }
+ ]
+}

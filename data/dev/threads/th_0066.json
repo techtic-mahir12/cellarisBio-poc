@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0066",
+ "contact_email": "viktor.garrity@jaspermoor.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0066-m01",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.garrity@jaspermoor.example",
+   "sent_at": "2025-12-18T16:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Viktor,\n\nI'm reaching out because your work on allosteric modulator discovery looks like a good fit for MICRO-TAG® Reagents.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0066-m02",
+   "thread_id": "th_0066",
+   "from": "viktor.garrity@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-26T21:56:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis is timely. We have a project on allosteric modulator discovery and some budget set aside for new tools.\n\nRegards,\nViktor"
+  },
+  {
+   "id": "th_0066-m03",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.garrity@jaspermoor.example",
+   "sent_at": "2026-01-04T22:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Viktor,\n\nGreat, I will put together a short note on how we would approach your project.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThis is timely. We have a project on allosteric modulator discovery and some budget set aside for new tools.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m04",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.garrity@jaspermoor.example",
+   "sent_at": "2026-01-08T03:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Viktor -\n\nI've sent over the paperwork that lets us talk openly about the project.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m05",
+   "thread_id": "th_0066",
+   "from": "viktor.garrity@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-10T03:56:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nRegards,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m06",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.garrity@jaspermoor.example",
+   "sent_at": "2026-01-11T07:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Viktor,\n\nPlease find attached our proposal for the allosteric modulator discovery work, including scope and a quote.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m07",
+   "thread_id": "th_0066",
+   "from": "viktor.garrity@jaspermoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T12:56:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Elmar,\n\nStill undecided; we may proceed if the grant comes through.\n\nThanks,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

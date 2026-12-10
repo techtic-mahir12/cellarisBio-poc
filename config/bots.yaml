@@ -1,0 +1,22 @@
+# M3 automated-engagement rules B1-B4 (owner: B2).
+b1_seconds: 10                 # click within N seconds of the message's delivered_ts
+b2_min_links: 3                # >= N distinct link_ids of one message ...
+b2_window_seconds: 60          # ... all clicked inside this window ("same minute")
+scanner_user_agents:
+  - ProofpointURLDefense
+  - Mimecast-Link-Scanner
+  - Barracuda-LinkProtect
+  - Microsoft-SafeLinks
+scanner_ip_prefixes:
+  - "198.51.100."
+  - "203.0.113."
+b4_min_recipients: 3           # >= N recipients of one organisation opened one message in the same second
+
+# AR: replies whose body matches are automatic (out of office etc.), not substantive replies
+auto_reply_patterns:
+  - '^\s*automatic reply'
+  - 'out of (the )?office'
+  - 'auto-?reply'
+  - 'autoreply'
+  - 'on (annual )?leave'
+  - 'limited access to (e-?)?mail'

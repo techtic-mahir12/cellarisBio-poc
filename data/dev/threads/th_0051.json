@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0051",
+ "contact_email": "beatrix.yeoman@yarrowdale.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0051-m01",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.yeoman@yarrowdale.example",
+   "sent_at": "2026-01-04T11:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Beatrix,\n\nWould it make sense to compare notes on kinase selectivity panels? your MICRO-TAG® service offering has been used for similar questions.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0051-m02",
+   "thread_id": "th_0051",
+   "from": "beatrix.yeoman@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-13T13:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are evaluating options for the kinase selectivity panels work and would like to understand your MICRO-TAG® service offering.\n\nBeatrix Yeoman\nGroup Leader, Yarrowdale Biosciences Department\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m03",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.yeoman@yarrowdale.example",
+   "sent_at": "2026-01-16T19:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Beatrix -\n\nI have put the full project plan and costs in the attached document.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m04",
+   "thread_id": "th_0051",
+   "from": "beatrix.yeoman@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-25T23:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\n> I have put the full project plan and costs in the attached document.\n\nBeatrix Yeoman\nGroup Leader, Yarrowdale Biosciences Department"
+  },
+  {
+   "id": "th_0051-m05",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.yeoman@yarrowdale.example",
+   "sent_at": "2026-02-02T05:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Beatrix,\n\nWe can split the work into two phases to fit your budget.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0051-m06",
+   "thread_id": "th_0051",
+   "from": "beatrix.yeoman@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T11:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nPlease treat this as our acceptance; the signed agreement is attached.\n\nRegards,\nBeatrix\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0051-m07",
+   "thread_id": "th_0051",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.yeoman@yarrowdale.example",
+   "sent_at": "2026-02-05T14:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Beatrix,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# C1 cadence (owner: B2). Spec: T1 every 7-10 days, T2 every 3-5 business days, T3 task only.
+tiers:
+  1: {days: 8, unit: days}
+  2: {days: 4, unit: business_days}
+  3: {days: null, unit: none}

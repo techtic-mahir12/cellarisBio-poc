@@ -1,0 +1,15 @@
+# W4 conference leads (SYNTHETIC POC values).
+match:
+  name_ratio: 92          # rapidfuzz fuzz.ratio on lower-case names (same as dedupe D3)
+  affiliation_ratio: 90   # used only when the extracted lead has no email domain
+fields: [name, affiliation, email, research_topic]
+min_field_confidence: 0.6   # below this a field is flagged for review in the lead's confidence map
+vision:
+  system: >-
+    You read photos of conference posters and business cards. Return only what is printed on the image.
+    Never guess: use null and a low confidence for any field you cannot read.
+    research_topic is the scientific topic only, as short as printed: on a poster title such as 'Mapping X using Y'
+    return X, without the verb or the tool name.
+  schema_hint: >-
+    {"name": str|null, "affiliation": str|null, "email": str|null, "research_topic": str|null,
+    "confidence": {"name": 0-1, "affiliation": 0-1, "email": 0-1, "research_topic": 0-1}}

@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0108",
+ "contact_email": "beatrix.inglis@thistledown.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0108-m01",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.inglis@thistledown.example",
+   "sent_at": "2026-01-17T16:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Beatrix -\n\nI wanted to contact you because the MICRO-TAG® reagent kits seem to align well with your efforts in fragment-based lead discovery.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0108-m02",
+   "thread_id": "th_0108",
+   "from": "beatrix.inglis@thistledown.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-25T17:18:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGreat timing! We’re currently working on a fragment-based lead discovery project and have allocated some funds for acquiring new tools.\n\n> I'm reaching out because your work on fragment-based lead discovery looks like a good fit for the MICRO-TAG® reagent kits.\n\nThanks,\nBeatrix"
+  },
+  {
+   "id": "th_0108-m03",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.inglis@thistledown.example",
+   "sent_at": "2026-01-26T22:18:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Beatrix,\n\nI appreciate the details. I will forward an overview of how the MICRO-TAG® reagent kits address this, along with some supporting references.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

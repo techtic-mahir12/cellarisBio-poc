@@ -1,0 +1,139 @@
+{
+ "thread_id": "th_0040",
+ "contact_email": "eriksson@prestwick-inst.example",
+ "subject": "Cytokine receptors project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0040-m01",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "eriksson@prestwick-inst.example",
+   "sent_at": "2026-09-10T16:39:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Eriksson,\n\nI hope this finds you well. I'm reaching out because Prestwick Institute for Molecular Medicine is doing interesting work in chemical biology, and MICRO-TAG® Reagents may fit some of the cytokine receptors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk9e98de7ba7b083fa9118cc52a80a973ceba8f6b1cdaf03ae"
+  },
+  {
+   "id": "th_0040-m02",
+   "thread_id": "th_0040",
+   "from": "eriksson@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-15T14:15:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nRegards,\nLukas Eriksson\nAssociate Professor | Prestwick Institute for Molecular Medicine",
+   "graph_id": "AAMk38460e0240102efcbd0650426670fa74dcf6c8975b0d8b3b"
+  },
+  {
+   "id": "th_0040-m03",
+   "thread_id": "th_0040",
+   "from": "eriksson@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-22T09:05:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with cytokine receptors in primary cells?\n\nRegards,\nLukas Eriksson\nAssociate Professor | Prestwick Institute for Molecular Medicine\n\nOn 2026-09-15, Lukas Eriksson <eriksson@prestwick-inst.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk5d22771684a61f6370802f1c3dccbfbae8453d426cd9e1a5"
+  },
+  {
+   "id": "th_0040-m04",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "eriksson@prestwick-inst.example",
+   "sent_at": "2026-09-28T15:21:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Hi Lukas,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkac8e4c74a67c0f946aa81027c51677ada10eaa57f0c19d09"
+  },
+  {
+   "id": "th_0040-m05",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "eriksson@prestwick-inst.example",
+   "sent_at": "2026-09-30T15:35:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Hi Lukas,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-09-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Lukas,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk4c0df463afd2ab626d3d4cddef7d720ab78da5b764f55471",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0040-m06",
+   "thread_id": "th_0040",
+   "from": "eriksson@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T16:27:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nLukas\n\nLukas Eriksson\nAssociate Professor\nPrestwick Institute for Molecular Medicine",
+   "graph_id": "AAMkbafbb7fde7346474adeee360ecf6e25e91c955e990ff9bfa",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0040-m07",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "eriksson@prestwick-inst.example",
+   "sent_at": "2026-10-06T11:46:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Hi Lukas,\n\nThank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar\n\nOn 2026-10-05, Lukas Eriksson <eriksson@prestwick-inst.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Thanks,",
+   "graph_id": "AAMkf5ed6a848ca02eebf9c9301040851fddac640dac7764f6a1",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0040-m08",
+   "thread_id": "th_0040",
+   "from": "eriksson@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T14:25:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nLukas\n\nOn 2026-10-06, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Lukas,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the cytokine receptors project, including scope, timeline and the quote for MICRO-TAG® Reagents.",
+   "graph_id": "AAMk50d91d66f0973a0fd67e5545eb379dde0c4d8cb9df3a3549"
+  },
+  {
+   "id": "th_0040-m09",
+   "thread_id": "th_0040",
+   "from": "eriksson@prestwick-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T08:27:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nThanks,\nLukas\n\nLukas Eriksson\nAssociate Professor\nPrestwick Institute for Molecular Medicine",
+   "graph_id": "AAMk52efd3fccb99efe98f7a6d931acf323ea9c2b6f22eba93c1",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0040-m10",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "eriksson@prestwick-inst.example",
+   "sent_at": "2026-10-24T01:38:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Eriksson,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkef39b73f4d11013836380295e4566ce224fb818655e5dd47"
+  }
+ ]
+}

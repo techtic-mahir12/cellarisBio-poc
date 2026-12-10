@@ -1,0 +1,100 @@
+{
+ "thread_id": "th_0089",
+ "contact_email": "rosa.lange@rosedale-biosci.example",
+ "subject": "CellarisBio x Rosedale Biosciences",
+ "messages": [
+  {
+   "id": "th_0089-m01",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosa.lange@rosedale-biosci.example",
+   "sent_at": "2026-10-20T11:35:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Rosedale Biosciences",
+   "body": "Hi Rosa,\n\nI'm Elmar from CellarisBio. Your recent work on tumour microenvironment caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkaf824ff503686e4ae6a9d9a76f126183fcc9bc17433d3222"
+  },
+  {
+   "id": "th_0089-m02",
+   "thread_id": "th_0089",
+   "from": "rosa.lange@rosedale-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T16:52:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Rosedale Biosciences",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on kinases this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nRosa Lange",
+   "graph_id": "AAMkd1c5d590c106e132b60e69a2375a3d92cfc497529432ec72"
+  },
+  {
+   "id": "th_0089-m03",
+   "thread_id": "th_0089",
+   "from": "rosa.lange@rosedale-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T12:36:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Rosedale Biosciences",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nRosa Lange\nScientist | Rosedale Biosciences",
+   "graph_id": "AAMkf6495e4932453262aa4b09a8e6052f003c447dcc77ffbf64"
+  },
+  {
+   "id": "th_0089-m04",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosa.lange@rosedale-biosci.example",
+   "sent_at": "2026-11-09T07:44:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Rosedale Biosciences",
+   "body": "Hi Rosa,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk174ebd25833fa7134211f8a6215066f9c1ba6705a9a1b45f"
+  },
+  {
+   "id": "th_0089-m05",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosa.lange@rosedale-biosci.example",
+   "sent_at": "2026-11-11T16:16:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Rosedale Biosciences",
+   "body": "Dear Rosa Lange,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rosa,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMkc17bff1b456a39d34425df01acd6258b34c879619f27db06",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0089-m06",
+   "thread_id": "th_0089",
+   "from": "rosa.lange@rosedale-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T07:41:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Rosedale Biosciences",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nRosa Lange\n\nOn 2026-11-11, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Rosa Lange,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMkd655a807d99520a99241b1128f89e1c2e0372e47de540514",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0089-m07",
+   "thread_id": "th_0089",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosa.lange@rosedale-biosci.example",
+   "sent_at": "2026-11-19T16:37:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Rosedale Biosciences",
+   "body": "Dear Rosa Lange,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar\n\nOn 2026-11-13, Rosa Lange <rosa.lange@rosedale-biosci.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Kind regards,",
+   "graph_id": "AAMk273e3bdf4c1683c22b9018bfa54fdcf2ce7d878487200e65",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

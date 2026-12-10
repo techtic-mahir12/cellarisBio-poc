@@ -1,0 +1,10 @@
+{
+ "mailbox": "elmar@cellarisbio.example",
+ "folders": [
+  "Inbox",
+  "Sent Items",
+  "Drafts"
+ ],
+ "drafts": [],
+ "_note": "Message history lives in ../threads/ (Graph message shape)."
+}

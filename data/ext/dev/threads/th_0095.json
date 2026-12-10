@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0095",
+ "contact_email": "shoffmann@moorgate-biosci.example",
+ "subject": "CellarisBio x Moorgate Therapeutics",
+ "messages": [
+  {
+   "id": "th_0095-m01",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "shoffmann@moorgate-biosci.example",
+   "sent_at": "2026-10-26T09:31:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Moorgate Therapeutics",
+   "body": "Hi Sophie,\n\nI'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk335e59f3439f8185e41496af70ba8f573fb0b6030b53bcaf"
+  },
+  {
+   "id": "th_0095-m02",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "shoffmann@moorgate-biosci.example",
+   "sent_at": "2026-11-02T06:12:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Dear Dr. Hoffmann,\n\nI wanted to check whether my earlier message reached you. If inflammation biology is not a priority right now, no problem at all.\n\nBest regards,\nElmar\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Sophie,\n> \n> I'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMkfb82b086662b7b36fca89f41222468bbdd102aa7593ccaea"
+  },
+  {
+   "id": "th_0095-m03",
+   "thread_id": "th_0095",
+   "from": "shoffmann@moorgate-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T10:57:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on kinases this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nBest,\nSophie\n\nOn 2026-11-02, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Hoffmann,\n> \n> I wanted to check whether my earlier message reached you. If inflammation biology is not a priority right now, no problem at all.",
+   "graph_id": "AAMk5c357fa604db37a2d07ceb81cdb13dbf7b52bddfccb45d94"
+  }
+ ]
+}

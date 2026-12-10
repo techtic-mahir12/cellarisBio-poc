@@ -1,0 +1,166 @@
+{
+ "thread_id": "th_0080",
+ "contact_email": "marcus.silva@redfernbio.example",
+ "subject": "CellarisBio x Redfern Bio",
+ "messages": [
+  {
+   "id": "th_0080-m01",
+   "thread_id": "th_0080",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.silva@redfernbio.example",
+   "sent_at": "2026-10-16T11:07:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Redfern Bio",
+   "body": "Dear Dr. Silva,\n\nI hope this finds you well. I'm reaching out because Redfern Bio is doing interesting work in cell therapy, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkbe9727366c45d9f0c294992abe28c209a2688cc4e9f4fffb"
+  },
+  {
+   "id": "th_0080-m02",
+   "thread_id": "th_0080",
+   "from": "marcus.silva@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T09:17:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nKind regards,\nMarcus Silva",
+   "graph_id": "AAMk75d627692620acc045c3bb4e1ea2c6a754a13df4ce205e3f"
+  },
+  {
+   "id": "th_0080-m03",
+   "thread_id": "th_0080",
+   "from": "marcus.silva@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T15:13:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "One more question - do you have experience with kinases in primary cells?\n\nBest wishes,\nMarcus\n\nOn 2026-10-19, Marcus Silva <marcus.silva@redfernbio.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk6dca6a45cb49c70ec07d9667506c7a32729490cb9d8f5bc6"
+  },
+  {
+   "id": "th_0080-m04",
+   "thread_id": "th_0080",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.silva@redfernbio.example",
+   "sent_at": "2026-10-26T07:47:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Dear Dr. Silva,\n\nYes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf55a5e799ad79af14c28df9385a9ebbd9bdee203f0278f44"
+  },
+  {
+   "id": "th_0080-m05",
+   "thread_id": "th_0080",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.silva@redfernbio.example",
+   "sent_at": "2026-10-29T08:23:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Dear Dr. Silva,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Silva,\n> \n> Yes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk2963ecdefdb1f8c92d7d1729320b8f32bb8b4c9877ef9e0a",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0080-m06",
+   "thread_id": "th_0080",
+   "from": "marcus.silva@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-05T13:14:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest,\nMarcus\n\nOn 2026-10-29, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Silva,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk893214e75359b6ee5569f60ea6c1ba1859dd5738b0139ad1",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0080-m07",
+   "thread_id": "th_0080",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.silva@redfernbio.example",
+   "sent_at": "2026-11-10T11:12:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Dear Dr. Silva,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar\n\nOn 2026-11-05, Marcus Silva <marcus.silva@redfernbio.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Best,",
+   "graph_id": "AAMk44eec58e1bef7ff240805967a858fe41b855b7c7bb17981f",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0080-m08",
+   "thread_id": "th_0080",
+   "from": "marcus.silva@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T10:27:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nMarcus\n\nOn 2026-11-10, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Silva,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk86f5eececdc3eb830b6fae43771920af29f195f55da35fa3"
+  },
+  {
+   "id": "th_0080-m09",
+   "thread_id": "th_0080",
+   "from": "marcus.silva@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-18T09:32:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of April.\n\nBest,\nMarcus\n\nOn 2026-11-12, Marcus Silva <marcus.silva@redfernbio.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMk1ee388c8ec8475465ea49479cf7626debe17fe45d7334b5e"
+  },
+  {
+   "id": "th_0080-m10",
+   "thread_id": "th_0080",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.silva@redfernbio.example",
+   "sent_at": "2026-11-19T11:09:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Hi Marcus,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-18, Marcus Silva <marcus.silva@redfernbio.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of April.\n> \n> Best,",
+   "graph_id": "AAMk449ea79c3627e9581fed364f6b4c5994a8e6a2d1a0a4a826",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0080-m11",
+   "thread_id": "th_0080",
+   "from": "marcus.silva@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-20T16:55:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nRegards,\nMarcus Silva\nProfessor | Redfern Bio",
+   "graph_id": "AAMk347a429565668c696964560d7de635f94b48984a16e9caed"
+  },
+  {
+   "id": "th_0080-m12",
+   "thread_id": "th_0080",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.silva@redfernbio.example",
+   "sent_at": "2026-11-25T07:44:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Redfern Bio",
+   "body": "Hi Marcus,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk26ade281094a1eae5afccba3b20ac3bd0a2db1c65b86e37c",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

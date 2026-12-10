@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0120",
+ "contact_email": "jjohansson@bellmontbio.example",
+ "subject": "E3 ligases project - OTI",
+ "messages": [
+  {
+   "id": "th_0120-m01",
+   "thread_id": "th_0120",
+   "from": "elmar@cellarisbio.example",
+   "to": "jjohansson@bellmontbio.example",
+   "sent_at": "2026-11-22T21:10:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - OTI",
+   "body": "Dear Julia Johansson,\n\nI hope this finds you well. I'm reaching out because Bellmont Genomics is doing interesting work in antibody engineering, and OTI may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk8c7935a1e5782ed637579b6465d5ece276fbb4bca1235574"
+  },
+  {
+   "id": "th_0120-m02",
+   "thread_id": "th_0120",
+   "from": "elmar@cellarisbio.example",
+   "to": "jjohansson@bellmontbio.example",
+   "sent_at": "2026-11-23T11:31:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Julia,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk28f2e13c96664d102df7fb4a89ff2fe13498c31b39c52944"
+  }
+ ]
+}

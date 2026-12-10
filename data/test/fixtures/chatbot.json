@@ -1,0 +1,264 @@
+{
+ "conversations": [
+  {
+   "id": "conv_001",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Quentin Trevino."
+    },
+    {
+     "role": "user",
+     "text": "I work at Ivorygate Bio on orphan receptor deorphanisation."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at the OTI platform. You can reach me at quentin.trevino@ivorygate.example."
+    },
+    {
+     "role": "user",
+     "text": "What target classes can OTI be used with?"
+    }
+   ]
+  },
+  {
+   "id": "conv_002",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Benedict Oldfield."
+    },
+    {
+     "role": "user",
+     "text": "I work at Oakhurst Pharmaceuticals on kinase selectivity panels."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at the OTI platform. You can reach me at benedict.oldfield@oakhurst.example."
+    },
+    {
+     "role": "user",
+     "text": "What target classes can OTI be used with?"
+    },
+    {
+     "role": "user",
+     "text": "Great, thanks for the help."
+    }
+   ]
+  },
+  {
+   "id": "conv_003",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Good morning, thanks for having this chat. How does a MICRO-TAG® Services project usually start?"
+    },
+    {
+     "role": "user",
+     "text": "Thanks. My name is Wilhelmina Kestrel (wilhelmina.kestrel@peatmoss.example) and I'm at Peatmoss Biologics."
+    },
+    {
+     "role": "user",
+     "text": "Our research area is microbiome metabolite sensing, and we are interested in MICRO-TAG® Services."
+    },
+    {
+     "role": "user",
+     "text": "Great, thanks for the help."
+    }
+   ]
+  },
+  {
+   "id": "conv_004",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Good morning, thanks for having this chat. How should the MICRO-TAG® Reagents be stored?"
+    },
+    {
+     "role": "user",
+     "text": "Thanks. My name is Delia Sandoval (delia.sandoval@foxglove.example) and I'm at Foxglove Institute of Molecular Science."
+    },
+    {
+     "role": "user",
+     "text": "Our research area is protease substrate mapping, and we are interested in MICRO-TAG® Reagents."
+    },
+    {
+     "role": "user",
+     "text": "Please arrange a CDA for us to sign first."
+    }
+   ]
+  },
+  {
+   "id": "conv_005",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi, this is Ivor Ziegler, Bluecliff Preclinical Partners. Research area: antibody-drug target validation."
+    },
+    {
+     "role": "user",
+     "text": "Interested in your MICRO-TAG® reagent kits. Which cell lines do the reagents work with?"
+    },
+    {
+     "role": "user",
+     "text": "Happy to share my email for follow-up: ivor.ziegler@bluecliff.example. Thank you!"
+    },
+    {
+     "role": "user",
+     "text": "Great, thanks for the help."
+    }
+   ]
+  },
+  {
+   "id": "conv_006",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Ximena Grimaldi."
+    },
+    {
+     "role": "user",
+     "text": "I work at Thornfield Biosciences Department on orphan receptor deorphanisation."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at the OTI platform. You can reach me at ximena.grimaldi@thornfield.example."
+    },
+    {
+     "role": "user",
+     "text": "Can OTI follow binding in real time?"
+    },
+    {
+     "role": "user",
+     "text": "Could you send me a quote for this?"
+    }
+   ]
+  },
+  {
+   "id": "conv_007",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Beatrix Dunmore."
+    },
+    {
+     "role": "user",
+     "text": "I work at Oakhurst Pharmaceuticals on ligand-gated channel biophysics."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at OTI. You can reach me at beatrix.dunmore@oakhurst.example."
+    },
+    {
+     "role": "user",
+     "text": "Can OTI follow binding in real time?"
+    },
+    {
+     "role": "user",
+     "text": "We also have a custom project in mind and would like someone to scope it with us."
+    }
+   ]
+  },
+  {
+   "id": "conv_008",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi, this is Cormac Lindqvist, Bluecliff Preclinical Partners. Research area: ligand-gated channel biophysics."
+    },
+    {
+     "role": "user",
+     "text": "Interested in the OTI platform. Does OTI need a special plate reader?"
+    },
+    {
+     "role": "user",
+     "text": "Happy to share my email for follow-up: cormac.lindqvist@bluecliff.example. Thank you!"
+    },
+    {
+     "role": "user",
+     "text": "I would like to request a quote, please."
+    }
+   ]
+  },
+  {
+   "id": "conv_009",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Hi there, I'm Janessa Ziegler."
+    },
+    {
+     "role": "user",
+     "text": "I work at Fieldstone Contract Sciences on ion channel screening."
+    },
+    {
+     "role": "user",
+     "text": "We are looking at OTI. You can reach me at janessa.ziegler@fieldstone.example."
+    },
+    {
+     "role": "user",
+     "text": "Does OTI need a special plate reader?"
+    },
+    {
+     "role": "user",
+     "text": "We also have a custom project in mind and would like someone to scope it with us."
+    }
+   ]
+  },
+  {
+   "id": "conv_010",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Good morning, thanks for having this chat. Does OTI need a special plate reader?"
+    },
+    {
+     "role": "user",
+     "text": "Thanks. My name is Osric Crispin (osric.crispin@alderbrook.example) and I'm at Alderbrook Bio."
+    },
+    {
+     "role": "user",
+     "text": "Our research area is orphan receptor deorphanisation, and we are interested in OTI."
+    },
+    {
+     "role": "user",
+     "text": "Before we share details we would need a CDA in place, so could someone send one over?"
+    }
+   ]
+  },
+  {
+   "id": "conv_011",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Good morning, thanks for having this chat. What target classes can OTI be used with?"
+    },
+    {
+     "role": "user",
+     "text": "Thanks. My name is Rafael Montrose (rafael.montrose@cresthaven.example) and I'm at Cresthaven Research Services."
+    },
+    {
+     "role": "user",
+     "text": "Our research area is phenotypic screening of cardiac cells, and we are interested in the OTI platform."
+    }
+   ]
+  },
+  {
+   "id": "conv_012",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Good morning, thanks for having this chat. What target classes can OTI be used with?"
+    },
+    {
+     "role": "user",
+     "text": "Thanks. My name is Freya Underhill (freya.underhill@nutfield.example) and I'm at Nutfield Biosciences Department."
+    },
+    {
+     "role": "user",
+     "text": "Our research area is kinase selectivity panels, and we are interested in the OTI platform."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0045",
+ "contact_email": "priya.eastvale@inverlea.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0045-m01",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.eastvale@inverlea.example",
+   "sent_at": "2026-01-02T01:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Priya,\n\nI'm responsible for outreach at CellarisBio and believed that MICRO-TAG® Services might be of interest to Inverlea Research Centre.\n\nAll the best,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m02",
+   "thread_id": "th_0045",
+   "from": "priya.eastvale@inverlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-11T04:48:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nIndeed, we have a requirement here. We process around 40 compounds monthly, but our current system has its limitations.\n\nRegards,\nPriya\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m03",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.eastvale@inverlea.example",
+   "sent_at": "2026-01-19T07:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Priya -\n\nThat’s excellent news. I will prepare a brief summary outlining our proposed method for your project.\n\n> Yes, we have a need here.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m04",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.eastvale@inverlea.example",
+   "sent_at": "2026-01-23T13:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Priya -\n\nAttached is a proposal for MICRO-TAG® Services relating to the compounds you mentioned.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m05",
+   "thread_id": "th_0045",
+   "from": "priya.eastvale@inverlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-31T15:48:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe have opted to work with a different supplier after a thorough evaluation, so we will not be moving forward with your offer.\n\n> I have attached a quote for MICRO-TAG® Services covering the compounds you described.\n\nPriya Eastvale\nResearch Scientist, Inverlea Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0045-m06",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.eastvale@inverlea.example",
+   "sent_at": "2026-02-01T17:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Priya,\n\nI appreciate the update. Please consider us for any future needs.\n\n> After careful review we have decided to go with another vendor and will not be proceeding.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

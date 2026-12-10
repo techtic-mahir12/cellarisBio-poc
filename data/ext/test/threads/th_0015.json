@@ -1,0 +1,262 @@
+{
+ "thread_id": "th_0015",
+ "contact_email": "smorales@coldstream-ls.example",
+ "subject": "OTI for antibody engineering",
+ "messages": [
+  {
+   "id": "th_0015-m01",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-02-03T09:34:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for antibody engineering",
+   "body": "Dear Dr. Morales,\n\nI hope this finds you well. I'm reaching out because Coldstream Pharma is doing interesting work in antibody engineering, and OTI may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk1ca5ee72893d0d712a2ad38c074f98b4b828133043d77cc2"
+  },
+  {
+   "id": "th_0015-m02",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-02-09T08:45:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Selin,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar",
+   "graph_id": "AAMk2ee5efa9648ab407d4c0585b6298fdbd6fb9a4fca417275d"
+  },
+  {
+   "id": "th_0015-m03",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T16:05:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on E3 ligases this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nBest wishes,\nSelin",
+   "graph_id": "AAMk93b5ce634eedb82de06492760eb788a85e76d065e506c356"
+  },
+  {
+   "id": "th_0015-m04",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T11:36:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest wishes,\nSelin",
+   "graph_id": "AAMk2234bee51c8ee5665b640e761968f0c37fd5c75510e95055"
+  },
+  {
+   "id": "th_0015-m05",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-02-19T10:01:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Selin,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-02-12, Selin Morales <smorales@coldstream-ls.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Best wishes,",
+   "graph_id": "AAMk259228ed12252ee45c5f1edaddd0af7ec5c7d4895d550384"
+  },
+  {
+   "id": "th_0015-m06",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-27T07:02:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for antibody engineering",
+   "body": "Adding my colleague who runs the antibody engineering projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the E3 ligases project.\n\nThanks,\nSelin\n\nSelin Morales\nHead of Protein Sciences\nColdstream Pharma\n\nOn 2026-02-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Selin,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk406bf7e8e6fd45e864e443e3819f6b2d34424ae4ee9adc0a"
+  },
+  {
+   "id": "th_0015-m07",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-03-01T14:19:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Selin,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka08ed3e6f8661c7b5c7f52330ed0a82158c11ce9b477c46c"
+  },
+  {
+   "id": "th_0015-m08",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-03-02T10:12:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nSelin",
+   "graph_id": "AAMk36cc7adcd340e1b4e00dbed6a6c9efd9f79337e1dd41382e"
+  },
+  {
+   "id": "th_0015-m09",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-03-04T15:06:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Selin,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk96d60fc45d5a68f74dd97ab4516e479b998b7780c49b9006"
+  },
+  {
+   "id": "th_0015-m10",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-03-09T09:25:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Selin,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar",
+   "graph_id": "AAMk0176fe32052c2a29d90e7acf2441e478c41d87e1eec5a4af"
+  },
+  {
+   "id": "th_0015-m11",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-03-13T12:16:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Thanks, accepted. Talk then.\n\nRegards,\nSelin Morales\nHead of Protein Sciences | Coldstream Pharma\n\nOn 2026-03-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Selin,\n> \n> Great - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk51dca77d621787df38705b33b237e9bd6f1cde12effc874b"
+  },
+  {
+   "id": "th_0015-m12",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-03-20T16:25:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nRegards,\nSelin Morales\nHead of Protein Sciences | Coldstream Pharma\n\nOn 2026-03-13, Selin Morales <smorales@coldstream-ls.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Regards,",
+   "graph_id": "AAMk561502bf4d93f34f4a13f0a07a8db7759fd9c22030bf118c"
+  },
+  {
+   "id": "th_0015-m13",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-03-27T08:54:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Selin,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMk0d47a4eeb671b5163fdc35087a130fae5e7331f8bc269726",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0015-m14",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-03-31T16:55:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nThanks,\nSelin\n\nSelin Morales\nHead of Protein Sciences\nColdstream Pharma\n\nOn 2026-03-27, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Selin,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMka426db1ec4c24879bc508b38fa9ad68ae150c4e678182333"
+  },
+  {
+   "id": "th_0015-m15",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-05T16:43:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nRegards,\nSelin Morales\nHead of Protein Sciences | Coldstream Pharma",
+   "graph_id": "AAMk71f4d82cdc489c16034a9c808dfa220df617307d3a651e6b",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0015-m16",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-04-06T12:33:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Selin,\n\nThank you for the detailed discussion. Attached is our proposal for the E3 ligases project, including scope, timeline and the quote for OTI.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkfeebc036e8be1391e6e7df2b0859b2c1c70bf027c0cb1e57",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0015-m17",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-07T16:30:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nSelin",
+   "graph_id": "AAMkd4e2a5188f0aa1f0fa4be8996df6b1f365b260261de97297"
+  },
+  {
+   "id": "th_0015-m18",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-14T11:40:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of April.\n\nKind regards,\nSelin Morales\n\nOn 2026-04-07, Selin Morales <smorales@coldstream-ls.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMk66f517955f0d76077289f8e52fd8f23d6b4c4f391f376574"
+  },
+  {
+   "id": "th_0015-m19",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "smorales@coldstream-ls.example",
+   "sent_at": "2026-04-20T10:36:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Selin,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk8f42c5d9d5567b49b8ea515a932dcb3c492c80379ff041fe",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0015-m20",
+   "thread_id": "th_0015",
+   "from": "smorales@coldstream-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-27T08:02:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest wishes,\nSelin",
+   "graph_id": "AAMk156e8ae36edafd44fc1ab61a977a24dc26fe34a43302cc16",
+   "attachments": [
+    "PO.pdf"
+   ]
+  }
+ ]
+}

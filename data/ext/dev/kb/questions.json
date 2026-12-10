@@ -1,0 +1,244 @@
+{
+ "questions": [
+  {
+   "id": "q_001",
+   "text": "Can you sign an NDA or CDA before we share details?"
+  },
+  {
+   "id": "q_002",
+   "text": "Do you work with labs outside Europe?"
+  },
+  {
+   "id": "q_003",
+   "text": "Do you have application notes?"
+  },
+  {
+   "id": "q_004",
+   "text": "What's the difference between MICRO-TAG Reagents and Services?"
+  },
+  {
+   "id": "q_005",
+   "text": "Can you guarantee results within four weeks?"
+  },
+  {
+   "id": "q_006",
+   "text": "How can I contact the sales team?"
+  },
+  {
+   "id": "q_007",
+   "text": "Are you attending conferences?"
+  },
+  {
+   "id": "q_008",
+   "text": "Can I pay with a purchase order?"
+  },
+  {
+   "id": "q_009",
+   "text": "Do reagents ship internationally?"
+  },
+  {
+   "id": "q_010",
+   "text": "Can you start my project next Monday?"
+  },
+  {
+   "id": "q_011",
+   "text": "Can I get a summary of webinar questions?"
+  },
+  {
+   "id": "q_012",
+   "text": "How does an OTI project start?"
+  },
+  {
+   "id": "q_013",
+   "text": "Can we publish results obtained with your services?"
+  },
+  {
+   "id": "q_014",
+   "text": "What discount do academic labs get?"
+  },
+  {
+   "id": "q_015",
+   "text": "What happens after the scoping call?"
+  },
+  {
+   "id": "q_016",
+   "text": "Is there a data sheet for each reagent?"
+  },
+  {
+   "id": "q_017",
+   "text": "Is OTI a product I can buy off the shelf?"
+  },
+  {
+   "id": "q_018",
+   "text": "What are MICRO-TAG Reagents?"
+  },
+  {
+   "id": "q_019",
+   "text": "Can I book a consultation?"
+  },
+  {
+   "id": "q_020",
+   "text": "How much does an OTI project cost?"
+  },
+  {
+   "id": "q_021",
+   "text": "Which types of organisations do you work with?"
+  },
+  {
+   "id": "q_022",
+   "text": "Who owns the results of a services project?"
+  },
+  {
+   "id": "q_023",
+   "text": "What is the price of MICRO-TAG Reagents per vial?"
+  },
+  {
+   "id": "q_024",
+   "text": "Should I choose reagents or services?"
+  },
+  {
+   "id": "q_025",
+   "text": "What are MICRO-TAG Services?"
+  },
+  {
+   "id": "q_026",
+   "text": "What is your company's revenue?"
+  },
+  {
+   "id": "q_027",
+   "text": "Are you open to academic collaborations?"
+  },
+  {
+   "id": "q_028",
+   "text": "Will I get the webinar recording?"
+  },
+  {
+   "id": "q_029",
+   "text": "Which of your clients work on kinases?"
+  },
+  {
+   "id": "q_030",
+   "text": "How long will my services project take?"
+  },
+  {
+   "id": "q_031",
+   "text": "Who answers technical questions about reagents?"
+  },
+  {
+   "id": "q_032",
+   "text": "Can you send me a quote right now?"
+  },
+  {
+   "id": "q_033",
+   "text": "Do you run webinars?"
+  },
+  {
+   "id": "q_034",
+   "text": "Can someone from your team meet me at a conference?"
+  },
+  {
+   "id": "q_035",
+   "text": "How do you compare with other tagging vendors?"
+  },
+  {
+   "id": "q_036",
+   "text": "Do you offer training on the protocol?"
+  },
+  {
+   "id": "q_037",
+   "text": "How do I ship samples for a services project?"
+  },
+  {
+   "id": "q_038",
+   "text": "How does the CDA process work?"
+  },
+  {
+   "id": "q_039",
+   "text": "Is your technology better than your competitors'?"
+  },
+  {
+   "id": "q_040",
+   "text": "How should I store a MICRO-TAG reagent?"
+  },
+  {
+   "id": "q_041",
+   "text": "What are the steps of an OTI project?"
+  },
+  {
+   "id": "q_042",
+   "text": "Do you work with pharma companies?"
+  },
+  {
+   "id": "q_043",
+   "text": "What does CellarisBio offer?"
+  },
+  {
+   "id": "q_044",
+   "text": "Can you recommend a dose for my patient?"
+  },
+  {
+   "id": "q_045",
+   "text": "Is your method patented in the US?"
+  },
+  {
+   "id": "q_046",
+   "text": "Can I use my institution's CDA template?"
+  },
+  {
+   "id": "q_047",
+   "text": "What do I receive at the end of an OTI project?"
+  },
+  {
+   "id": "q_048",
+   "text": "How is a services project scoped?"
+  },
+  {
+   "id": "q_049",
+   "text": "Is support available on weekends?"
+  },
+  {
+   "id": "q_050",
+   "text": "Do reagents come with a protocol?"
+  },
+  {
+   "id": "q_051",
+   "text": "What is the weather in Berlin today?"
+  },
+  {
+   "id": "q_052",
+   "text": "Can you tell me the results other customers got?"
+  },
+  {
+   "id": "q_053",
+   "text": "Who do I talk to about a custom project?"
+  },
+  {
+   "id": "q_054",
+   "text": "How do I unsubscribe from the newsletter?"
+  },
+  {
+   "id": "q_055",
+   "text": "How can I order MICRO-TAG Reagents?"
+  },
+  {
+   "id": "q_056",
+   "text": "Do you provide processed data files?"
+  },
+  {
+   "id": "q_057",
+   "text": "What do you do with my contact details?"
+  },
+  {
+   "id": "q_058",
+   "text": "How do I get a quote?"
+  },
+  {
+   "id": "q_059",
+   "text": "Can the results review include my whole team?"
+  },
+  {
+   "id": "q_060",
+   "text": "How do I subscribe to your newsletter?"
+  }
+ ]
+}

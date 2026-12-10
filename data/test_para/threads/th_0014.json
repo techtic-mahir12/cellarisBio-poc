@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0014",
+ "contact_email": "gabrielle.upshaw@eskmouth.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0014-m01",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.upshaw@eskmouth.example",
+   "sent_at": "2026-02-03T13:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nWe assist screening teams focusing on fragment-based lead discovery. Would you find it beneficial to have a brief discussion regarding our MICRO-TAG® Reagents?\n\nWarm regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0014-m02",
+   "thread_id": "th_0014",
+   "from": "gabrielle.upshaw@eskmouth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T16:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe're currently considering multiple strategies for the upcoming phase of our project. I'm interested in learning about your approach.\n\nGabrielle Upshaw\nHead of Discovery, Eskmouth Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0014-m03",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.upshaw@eskmouth.example",
+   "sent_at": "2026-02-14T19:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nGot it; I'll provide you with an example from a comparable organization.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

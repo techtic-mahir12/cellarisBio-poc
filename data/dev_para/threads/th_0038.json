@@ -1,0 +1,18 @@
+{
+ "thread_id": "th_0038",
+ "contact_email": "una.valdespino@edgewater.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0038-m01",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.valdespino@edgewater.example",
+   "sent_at": "2025-12-19T14:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Una,\n\nI came across your latest paper about antibody-drug target validation. I believe our MICRO-TAG® Services could be beneficial for your group at the Edgewater Institute of Molecular Science.\n\nKind regards,\nElmar"
+  }
+ ]
+}

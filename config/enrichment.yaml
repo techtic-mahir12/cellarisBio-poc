@@ -1,0 +1,5 @@
+# Enrichment stand-in (spec "Stub": fixed lookup table, labelled as a stand-in).
+# The table itself is a fixture: data/<split>/fixtures/enrichment.json (by_email). No live provider is called.
+label: "STAND-IN lookup table (not live enrichment)"
+fields: [title, research_focus, target_class]   # copied only when the contact's own value is empty
+overwrite: false                                # never replace a value that a platform supplied

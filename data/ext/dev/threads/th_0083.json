@@ -1,0 +1,133 @@
+{
+ "thread_id": "th_0083",
+ "contact_email": "christoph.johansson@hollins-inst.example",
+ "subject": "MICRO-TAG® Reagents for RNA therapeutics",
+ "messages": [
+  {
+   "id": "th_0083-m01",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.johansson@hollins-inst.example",
+   "sent_at": "2026-10-19T12:04:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Dr. Johansson,\n\nI hope this finds you well. I'm reaching out because Hollins Cancer Research Centre is doing interesting work in RNA therapeutics, and MICRO-TAG® Reagents may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk41760d7fd1c68253ed20bb17bca93664fb886632114b7455"
+  },
+  {
+   "id": "th_0083-m02",
+   "thread_id": "th_0083",
+   "from": "christoph.johansson@hollins-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T08:16:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nRegards,\nChristoph Johansson\nPrincipal Investigator | Hollins Cancer Research Centre\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Johansson,\n> \n> I hope this finds you well. I'm reaching out because Hollins Cancer Research Centre is doing interesting work in RNA therapeutics, and MICRO-TAG® Reagents may fit some of the epigenetic readers questions your team is working on.",
+   "graph_id": "AAMkf85262864e374249e2651a6800409d862d6c91b8527cdc92"
+  },
+  {
+   "id": "th_0083-m03",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.johansson@hollins-inst.example",
+   "sent_at": "2026-11-01T15:43:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Thanks Christoph. Would Monday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-26, Christoph Johansson <christoph.johansson@hollins-inst.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMk7abcbc76d480c6310d035a81f1478be356d395ebdbbec0f4"
+  },
+  {
+   "id": "th_0083-m04",
+   "thread_id": "th_0083",
+   "from": "christoph.johansson@hollins-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T07:37:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Thanks, accepted. Talk then.\n\nThanks,\nChristoph\n\nChristoph Johansson\nPrincipal Investigator\nHollins Cancer Research Centre",
+   "graph_id": "AAMk97fce324e1ae377f94d9436fb3985fa1bbb2d2a5299eaccb"
+  },
+  {
+   "id": "th_0083-m05",
+   "thread_id": "th_0083",
+   "from": "christoph.johansson@hollins-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T16:18:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest,\nChristoph\n\nOn 2026-11-02, Christoph Johansson <christoph.johansson@hollins-inst.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Thanks,",
+   "graph_id": "AAMk089f32a9c00af9cdd38a228712e229f767c42fad65cb405f"
+  },
+  {
+   "id": "th_0083-m06",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.johansson@hollins-inst.example",
+   "sent_at": "2026-11-10T14:46:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Dr. Johansson,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-03, Christoph Johansson <christoph.johansson@hollins-inst.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Best,",
+   "graph_id": "AAMka0ee137f5cd9478886d97ddf0f0c72b573b2c44ff3e87b6a",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0083-m07",
+   "thread_id": "th_0083",
+   "from": "christoph.johansson@hollins-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T12:04:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nBest wishes,\nChristoph",
+   "graph_id": "AAMkc3c5f8be79220e699027a43bdca3809a9a23bda6040bdeb6"
+  },
+  {
+   "id": "th_0083-m08",
+   "thread_id": "th_0083",
+   "from": "christoph.johansson@hollins-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T08:22:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest wishes,\nChristoph",
+   "graph_id": "AAMkaf934ac8e6655c326d7bcfeb5feb90ff9417a48f3e614bfa",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0083-m09",
+   "thread_id": "th_0083",
+   "from": "christoph.johansson@hollins-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-27T16:32:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Elmar, we chose a different approach in-house, so we won't move forward. Appreciate your help.\n\nRegards,\nChristoph Johansson\nPrincipal Investigator | Hollins Cancer Research Centre\n\nOn 2026-11-23, Christoph Johansson <christoph.johansson@hollins-inst.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Best wishes,",
+   "graph_id": "AAMk04a9107b25c1831574831f79efd58481ab9d181d45932475"
+  },
+  {
+   "id": "th_0083-m10",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.johansson@hollins-inst.example",
+   "sent_at": "2026-11-30T15:17:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Christoph,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-27, Christoph Johansson <christoph.johansson@hollins-inst.example> wrote:\n> Elmar, we chose a different approach in-house, so we won't move forward. Appreciate your help.\n> \n> Regards,",
+   "graph_id": "AAMk35e2b34b0160692ac1ba1d9d281cead6dacf6e2a40a87630"
+  }
+ ]
+}

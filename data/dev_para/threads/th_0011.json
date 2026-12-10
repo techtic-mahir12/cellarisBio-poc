@@ -1,0 +1,18 @@
+{
+ "thread_id": "th_0011",
+ "contact_email": "yusuf.sandoval@juniperline.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0011-m01",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.sandoval@juniperline.example",
+   "sent_at": "2026-01-03T11:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Yusuf,\n\nI oversee outreach here at CellarisBio and believe that MICRO-TAG® Reagents might be suitable for Juniperline Discovery Labs.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

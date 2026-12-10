@@ -1,0 +1,94 @@
+{
+ "thread_id": "th_0105",
+ "contact_email": "thartmann@hexham-univ.example",
+ "subject": "Cytokine receptors project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0105-m01",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "thartmann@hexham-univ.example",
+   "sent_at": "2026-10-28T11:00:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Dear Tobias Hartmann,\n\nI hope this finds you well. I'm reaching out because Hexham Institute for Molecular Medicine is doing interesting work in stem cell differentiation, and MICRO-TAG® Reagents may fit some of the cytokine receptors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka3f59ce3a1b3281e9400b2467258aab8872790533b4df2f0"
+  },
+  {
+   "id": "th_0105-m02",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "thartmann@hexham-univ.example",
+   "sent_at": "2026-10-30T10:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Dear Tobias Hartmann,\n\nI wanted to check whether my earlier message reached you. If stem cell differentiation is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-10-28, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Tobias Hartmann,\n> \n> I hope this finds you well. I'm reaching out because Hexham Institute for Molecular Medicine is doing interesting work in stem cell differentiation, and MICRO-TAG® Reagents may fit some of the cytokine receptors questions your team is working on.",
+   "graph_id": "AAMk2de4b9a8737e350f185b1cd696c7e196fd5dea32aa5b8319"
+  },
+  {
+   "id": "th_0105-m03",
+   "thread_id": "th_0105",
+   "from": "thartmann@hexham-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-06T16:20:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for stem cell differentiation work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nBest,\nTobias\n\nOn 2026-10-30, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Tobias Hartmann,\n> \n> I wanted to check whether my earlier message reached you. If stem cell differentiation is not a priority right now, no problem at all.",
+   "graph_id": "AAMkc2bad59c1e9544ca3d50748af947253c22f6ff08316ab1fb"
+  },
+  {
+   "id": "th_0105-m04",
+   "thread_id": "th_0105",
+   "from": "thartmann@hexham-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T11:28:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Looping in our lab manager for the practical details.\n\nRegards,\nTobias Hartmann\nPostdoctoral Fellow | Hexham Institute for Molecular Medicine\n\nOn 2026-11-06, Tobias Hartmann <thartmann@hexham-univ.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for stem cell differentiation work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMk9b015c0ea96b17924612464d6c1e6f59b9a4a6e2de12a543"
+  },
+  {
+   "id": "th_0105-m05",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "thartmann@hexham-univ.example",
+   "sent_at": "2026-11-16T10:59:27",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Dear Tobias Hartmann,\n\nYes, we have worked on cytokine receptors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-13, Tobias Hartmann <thartmann@hexham-univ.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Regards,",
+   "graph_id": "AAMk9a6b1ed2fc15f5a2557ef5f2b818a888b2d363603778f8a4"
+  },
+  {
+   "id": "th_0105-m06",
+   "thread_id": "th_0105",
+   "from": "thartmann@hexham-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T15:24:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nThanks,\nTobias\n\nTobias Hartmann\nPostdoctoral Fellow\nHexham Institute for Molecular Medicine",
+   "graph_id": "AAMk37894287400c974e7314adc3d206d79782e245fbd93a1a48"
+  },
+  {
+   "id": "th_0105-m07",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "thartmann@hexham-univ.example",
+   "sent_at": "2026-11-23T11:56:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Cytokine receptors project - MICRO-TAG® Reagents",
+   "body": "Hi Tobias,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMk6ed4a20937fd3a70f88573f023f46d3da1ba307518abcd90",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

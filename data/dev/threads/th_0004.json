@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0004",
+ "contact_email": "gabrielle.sandoval@halden.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0004-m01",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.sandoval@halden.example",
+   "sent_at": "2026-01-15T03:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Gabrielle,\n\nI lead outreach for CellarisBio and thought MICRO-TAG® Services could be relevant to Halden Institute of Molecular Science.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m02",
+   "thread_id": "th_0004",
+   "from": "gabrielle.sandoval@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T06:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are evaluating options for the kinase selectivity panels work and would like to understand MICRO-TAG® Services.\n\nThanks,\nGabrielle"
+  },
+  {
+   "id": "th_0004-m03",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.sandoval@halden.example",
+   "sent_at": "2026-01-22T06:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nPlease find our standard confidentiality agreement attached for your review.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe are evaluating options for the kinase selectivity panels work and would like to understand MICRO-TAG® Services.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0004-m04",
+   "thread_id": "th_0004",
+   "from": "gabrielle.sandoval@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T07:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nBest,\nGabrielle Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m05",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.sandoval@halden.example",
+   "sent_at": "2026-02-02T07:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Gabrielle,\n\nPlease find attached our proposal for the kinase selectivity panels work, including scope and a quote.\n\n> We have returned the signed agreement.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m06",
+   "thread_id": "th_0004",
+   "from": "gabrielle.sandoval@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T07:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\nBest,\nGabrielle Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m07",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.sandoval@halden.example",
+   "sent_at": "2026-02-10T13:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m08",
+   "thread_id": "th_0004",
+   "from": "gabrielle.sandoval@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T13:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThe price is above what we budgeted. Is there any room on the fee for a larger batch?\n\nBest,\nGabrielle Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

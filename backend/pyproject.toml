@@ -5,6 +5,12 @@ target-version = "py310"
 [tool.ruff.lint]
 select = ["E", "F", "I", "B"]
 
+[tool.ruff.lint.per-file-ignores]
+"scripts/**/*.py" = ["E501", "E402", "E731"]
+"eval/*.py" = ["E501", "E402", "E731"]
+"backend/app/models.py" = ["E501"]
+"backend/app/engine/*.py" = ["E501", "E731"]
+
 [tool.ruff.lint.isort]
 known-first-party = ["app", "eval", "scripts"]
 

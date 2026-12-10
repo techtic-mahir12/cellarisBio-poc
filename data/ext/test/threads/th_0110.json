@@ -1,0 +1,94 @@
+{
+ "thread_id": "th_0110",
+ "contact_email": "rafael.lindgren@moorgate-tx.example",
+ "subject": "Membrane transporters project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0110-m01",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.lindgren@moorgate-tx.example",
+   "sent_at": "2026-11-05T14:30:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Lindgren,\n\nI came across your group's work on kinase signalling at Moorgate Therapeutics and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk48c9da3cb495dae3f3dbfabb8ef235b992064f47576ed88b"
+  },
+  {
+   "id": "th_0110-m02",
+   "thread_id": "th_0110",
+   "from": "rafael.lindgren@moorgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T10:36:42",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nRegards,\nRafael Lindgren\nGroup Leader | Moorgate Therapeutics",
+   "graph_id": "AAMk655190098cd368404dd51d7a99563f0613aec30b72b82f6c"
+  },
+  {
+   "id": "th_0110-m03",
+   "thread_id": "th_0110",
+   "from": "rafael.lindgren@moorgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T13:31:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nRafael\n\nOn 2026-11-10, Rafael Lindgren <rafael.lindgren@moorgate-tx.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?",
+   "graph_id": "AAMk8ae8d14e87ec64a7e7e1d9af25cacf0e9158879498ff95b8"
+  },
+  {
+   "id": "th_0110-m04",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.lindgren@moorgate-tx.example",
+   "sent_at": "2026-11-17T11:18:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Rafael,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar",
+   "graph_id": "AAMk4ef25d97bad9414658eb19f13844256b33fc2c259ea8ad10"
+  },
+  {
+   "id": "th_0110-m05",
+   "thread_id": "th_0110",
+   "from": "rafael.lindgren@moorgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T14:10:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Looping in our lab manager for the practical details.\n\nBest wishes,\nRafael",
+   "graph_id": "AAMk2d5f01895ccf63d868e96ff79f7a5f9e6ae8677c8d203a62"
+  },
+  {
+   "id": "th_0110-m06",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.lindgren@moorgate-tx.example",
+   "sent_at": "2026-11-27T12:08:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Lindgren,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2026-11-23, Rafael Lindgren <rafael.lindgren@moorgate-tx.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best wishes,",
+   "graph_id": "AAMk9faf2bdb1ae326cadc7c2b59654405e1dad878a6c7a7a219"
+  },
+  {
+   "id": "th_0110-m07",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "rafael.lindgren@moorgate-tx.example",
+   "sent_at": "2026-11-30T09:56:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Lindgren,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMkf1aa4e38a91124671c23f52fa4624403cdbfb80e26dea7dd",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

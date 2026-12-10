@@ -1,0 +1,223 @@
+{
+ "thread_id": "th_0027",
+ "contact_email": "ikaur@zephyrpharma.example",
+ "subject": "OTI for targeted protein degradation",
+ "messages": [
+  {
+   "id": "th_0027-m01",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-07-13T15:56:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for targeted protein degradation",
+   "body": "Dear Isabel Kaur,\n\nI hope this finds you well. I'm reaching out because Zephyr Life Sciences is doing interesting work in targeted protein degradation, and OTI may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkc3787e898f79de79dced818d687df08d1c2eb5e9c31c1247"
+  },
+  {
+   "id": "th_0027-m02",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-07-16T13:13:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Hi Isabel,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-07-13, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Isabel Kaur,\n> \n> I hope this finds you well. I'm reaching out because Zephyr Life Sciences is doing interesting work in targeted protein degradation, and OTI may fit some of the GPCRs questions your team is working on.",
+   "graph_id": "AAMk5fe4c26708d95bcf19663999934c7518f6393814f70bbaed"
+  },
+  {
+   "id": "th_0027-m03",
+   "thread_id": "th_0027",
+   "from": "ikaur@zephyrpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-21T08:10:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nRegards,\nIsabel Kaur\nScientist | Zephyr Life Sciences\n\nOn 2026-07-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Isabel,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMkd03263d8ff6e1ab8608d9f582614bf5f4686e4b2c1afe1c8"
+  },
+  {
+   "id": "th_0027-m04",
+   "thread_id": "th_0027",
+   "from": "ikaur@zephyrpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-27T10:32:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nKind regards,\nIsabel Kaur",
+   "graph_id": "AAMk1b7ef65d6908949e0370651d7ae7810fb0d90af003b34feb"
+  },
+  {
+   "id": "th_0027-m05",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-07-31T10:30:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Hi Isabel,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMkb1c01de420c64464913e7c846fad650dacecdfad74ecfc4e"
+  },
+  {
+   "id": "th_0027-m06",
+   "thread_id": "th_0027",
+   "from": "ikaur@zephyrpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-01T21:52:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for targeted protein degradation",
+   "body": "Looping in our lab manager for the practical details.\n\nRegards,\nIsabel Kaur\nScientist | Zephyr Life Sciences\n\nOn 2026-07-31, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Isabel,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMkdda4cf3a7480c63a4167e76891076fcde7141a584beaaeb5"
+  },
+  {
+   "id": "th_0027-m07",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-08-02T13:45:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Hi Isabel,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-08-01, Isabel Kaur <ikaur@zephyrpharma.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Regards,",
+   "graph_id": "AAMkbc306115c6d8bfc6cc90b47d454f90b6f1ce497991616312"
+  },
+  {
+   "id": "th_0027-m08",
+   "thread_id": "th_0027",
+   "from": "ikaur@zephyrpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-03T07:46:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for targeted protein degradation",
+   "body": "Adding my colleague who runs the targeted protein degradation projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nThanks,\nIsabel\n\nIsabel Kaur\nScientist\nZephyr Life Sciences\n\nOn 2026-08-02, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Isabel,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk78d92e64263584ceacae41a604b11911fd531f91b0540e9b"
+  },
+  {
+   "id": "th_0027-m09",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-08-05T15:53:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Hi Isabel,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk520173bcbcb22c54494148bdabdcdcb3720742501a8623e3"
+  },
+  {
+   "id": "th_0027-m10",
+   "thread_id": "th_0027",
+   "from": "ikaur@zephyrpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-12T09:55:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for targeted protein degradation",
+   "body": "Adding my colleague who runs the targeted protein degradation projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nBest wishes,\nIsabel",
+   "graph_id": "AAMkbb61a7ab0a030617d3651b3f49170965ad8c5431028b94d6"
+  },
+  {
+   "id": "th_0027-m11",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-08-17T07:46:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Dear Isabel Kaur,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-08-12, Isabel Kaur <ikaur@zephyrpharma.example> wrote:\n> Adding my colleague who runs the targeted protein degradation projects day to day.\n> \n> ---------- Forwarded message ---------",
+   "graph_id": "AAMk7789db7a838a9f588eba4bd52527a2593d4891289cc33e50"
+  },
+  {
+   "id": "th_0027-m12",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-08-20T14:10:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Hi Isabel,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk4a71f222fc60aac7a71213936a61ca2d833a49a84efacfbe",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0027-m13",
+   "thread_id": "th_0027",
+   "from": "ikaur@zephyrpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-25T16:44:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nRegards,\nIsabel Kaur\nScientist | Zephyr Life Sciences\n\nOn 2026-08-20, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Isabel,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMkeab9fb5aad408a39c93337d710e714ff4a8dfb7da12f3944",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0027-m14",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-08-31T13:00:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Hi Isabel,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for OTI.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkad84e8c316761b2abcd218906c96b3d927ebe50bfaefde31",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0027-m15",
+   "thread_id": "th_0027",
+   "from": "ikaur@zephyrpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-01T14:56:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nIsabel\n\nOn 2026-08-31, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Isabel,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for OTI.",
+   "graph_id": "AAMk6d3fdb75b554e5a4c76ae880df6aed029839bfb3e1adabfe"
+  },
+  {
+   "id": "th_0027-m16",
+   "thread_id": "th_0027",
+   "from": "ikaur@zephyrpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-08T12:26:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest,\nIsabel\n\nOn 2026-09-01, Isabel Kaur <ikaur@zephyrpharma.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMke0ac30de0bca6538f1c1f52a1381a346d2a2f94c13aae517",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0027-m17",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "ikaur@zephyrpharma.example",
+   "sent_at": "2026-09-09T15:16:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Dear Isabel Kaur,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk34c710b9aac72c88fd3a95e96a36e7841a1846db40f95b3a"
+  }
+ ]
+}

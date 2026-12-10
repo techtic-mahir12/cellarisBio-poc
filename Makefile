@@ -30,6 +30,11 @@ lint:
 data:
 	$(PY) scripts/generate_data.py
 
+# Convert the supplied CellarisBio_POC_synthetic_data folder into the format the app loads (data/ext/{dev,test}).
+EXTERNAL_DATA ?= ../CellarisBio_POC_synthetic_data/data
+data-ext:
+	$(PY) scripts/import_external_data.py --src $(EXTERNAL_DATA) --out data/ext
+
 eval:
 	$(PY) eval/run_eval.py
 

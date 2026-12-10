@@ -1,0 +1,103 @@
+{
+ "thread_id": "th_0097",
+ "contact_email": "ingrid.eriksson@thirsk-med.example",
+ "subject": "MICRO-TAG® Reagents for antibody engineering",
+ "messages": [
+  {
+   "id": "th_0097-m01",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "ingrid.eriksson@thirsk-med.example",
+   "sent_at": "2026-10-26T10:11:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for antibody engineering",
+   "body": "Dear Dr. Eriksson,\n\nI came across your group's work on antibody engineering at Thirsk Institute for Molecular Medicine and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkdbca6de33d395866c4cdea4ca0a9a6763dff7b43ebc5c311"
+  },
+  {
+   "id": "th_0097-m02",
+   "thread_id": "th_0097",
+   "from": "ingrid.eriksson@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T14:57:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nRegards,\nIngrid Eriksson\nGroup Leader | Thirsk Institute for Molecular Medicine",
+   "graph_id": "AAMkfde9e29d848b97f2c4e98c45c3f087b1cc4adec220096720"
+  },
+  {
+   "id": "th_0097-m03",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "ingrid.eriksson@thirsk-med.example",
+   "sent_at": "2026-11-02T10:08:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Thanks Ingrid. Would Friday morning work for a 30-minute call?\n\nBest,\nElmar",
+   "graph_id": "AAMk7271f6e0de4469cf1327040095bd1c0679897a2cd73f8b0e"
+  },
+  {
+   "id": "th_0097-m04",
+   "thread_id": "th_0097",
+   "from": "ingrid.eriksson@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T13:16:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nBest wishes,\nIngrid\n\nOn 2026-11-02, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Ingrid. Would Friday morning work for a 30-minute call?\n> \n> Best,",
+   "graph_id": "AAMk3360b4d5b7d30690532e86b9679a5f001b4f9453012b17b8"
+  },
+  {
+   "id": "th_0097-m05",
+   "thread_id": "th_0097",
+   "from": "ingrid.eriksson@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T16:51:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nIngrid\n\nOn 2026-11-03, Ingrid Eriksson <ingrid.eriksson@thirsk-med.example> wrote:\n> Could we move it by an hour? Something came up on our side.\n> \n> Best wishes,",
+   "graph_id": "AAMk44cf1726c7cb3d1ac874beff89ba87081359dcc4838961fc"
+  },
+  {
+   "id": "th_0097-m06",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "ingrid.eriksson@thirsk-med.example",
+   "sent_at": "2026-11-05T16:34:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Hi Ingrid,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk29708e0c88894bfed6baf0c518ee016801427612d5f1fb78"
+  },
+  {
+   "id": "th_0097-m07",
+   "thread_id": "th_0097",
+   "from": "ingrid.eriksson@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T09:28:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nBest,\nIngrid\n\nOn 2026-11-05, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ingrid,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMke67beb95af6365b1ec06b88e22fd2853a425e2682d287563"
+  },
+  {
+   "id": "th_0097-m08",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "ingrid.eriksson@thirsk-med.example",
+   "sent_at": "2026-11-09T14:41:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Hi Ingrid,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk238da98be0350e23915ae3b022e662699b9db476f19eb83f"
+  }
+ ]
+}

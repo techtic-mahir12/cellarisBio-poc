@@ -1,0 +1,1727 @@
+{
+ "_note": "Expected actions per workflow on this dataset. Status 'blocked' means the guard must refuse and log it.",
+ "W1": [
+  {
+   "email_norm": "theodore.wojciechowski@linfieldpharma.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "theodore.wojciechowski@linfieldpharma.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "theodore.wojciechowski@linfieldpharma.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "theodore.wojciechowski@linfieldpharma.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "alina.pohl@pinecrest-ri.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "alina.pohl@pinecrest-ri.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "alina.pohl@pinecrest-ri.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "alina.pohl@pinecrest-ri.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "erik.keller@marlowpharma.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "erik.keller@marlowpharma.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "erik.keller@marlowpharma.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "erik.keller@marlowpharma.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "frederik.lehmann@elmstead-ls.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "frederik.lehmann@elmstead-ls.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "frederik.lehmann@elmstead-ls.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "frederik.lehmann@elmstead-ls.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "priya.hollingsworth@quarryhill-inst.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "priya.hollingsworth@quarryhill-inst.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "priya.hollingsworth@quarryhill-inst.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "priya.hollingsworth@quarryhill-inst.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "twinkler@westbrook-tx.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "twinkler@westbrook-tx.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "twinkler@westbrook-tx.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "twinkler@westbrook-tx.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "lbraun@goring-biosci.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "lbraun@goring-biosci.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "lbraun@goring-biosci.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "lbraun@goring-biosci.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "marek.bianchi@hexham-univ.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "marek.bianchi@hexham-univ.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "marek.bianchi@hexham-univ.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "marek.bianchi@hexham-univ.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "marek.eriksson@pinecrest-ri.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "marek.eriksson@pinecrest-ri.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "marek.eriksson@pinecrest-ri.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "marek.eriksson@pinecrest-ri.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "nadia.takahashi@kenwood-ri.example",
+   "type": "pause_enrolment",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "nadia.takahashi@kenwood-ri.example",
+   "type": "task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "nadia.takahashi@kenwood-ri.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "nadia.takahashi@kenwood-ri.example",
+   "type": "linkedin_task",
+   "voice": "",
+   "expected_status": "proposed",
+   "tier": 2
+  },
+  {
+   "email_norm": "moritz.bianchi@kendal-med.example",
+   "type": "enrol",
+   "bucket": "MT_SERVICES-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "niklas.dvorak@moorgate-biosci.example",
+   "type": "enrol",
+   "bucket": "MT_REAGENTS-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "matthiash@fairhaven-med.example",
+   "type": "enrol",
+   "bucket": "MT_SERVICES-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "arjun.brennan@harrowgate-tx.example",
+   "type": "enrol",
+   "bucket": "MT_REAGENTS-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "sara.frank@woodhall-tx.example",
+   "type": "enrol",
+   "bucket": "MT_REAGENTS-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "teresa.andersson@meridian-ri.example",
+   "type": "enrol",
+   "bucket": "MT_SERVICES-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "sanjaym@marlowpharma.example",
+   "type": "enrol",
+   "bucket": "MT_SERVICES-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "asantos@windermere-tx.example",
+   "type": "enrol",
+   "bucket": "OTI-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "rahul.engel@yarrow-cro.example",
+   "type": "enrol",
+   "bucket": "MT_SERVICES-T2-research",
+   "expected_status": "proposed",
+   "tier": 2,
+   "note": "moves from Tier 1 intro to Tier 2 research sequence (ends the Tier 1 enrolment)"
+  },
+  {
+   "email_norm": "fbraun@fromebio.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "ltanaka@bramleybio.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "elena.morales@saltmarsh-ri.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "ktanaka@selby-cro.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "kenjir@kenwood-ri.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "etakahashi@lindenhof-tx.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "lukasa@whitmore-ri.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "kai.richter@zennorbio.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "wei.haddad@fromebio.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  },
+  {
+   "email_norm": "fitzgerald@carrick-research.example",
+   "type": "send",
+   "expected_status": "blocked",
+   "guard": "G2",
+   "tier": 3
+  }
+ ],
+ "W2": {
+  "excluded_invalid": [
+   "anika.achterberg@@farley-univ.example",
+   "laura_neumann@saltmarsh-ri.example",
+   "hrossi @windermere-tx.example",
+   "olivia_roth@kendal-med.example.",
+   "ikimura@@sheffieldvale-inst.example",
+   "helena.gallo@keswick-biosci"
+  ],
+  "excluded_suppressed": [
+   "adrian_larsen@marbury-ri.example",
+   "benedikt_okafor@calloway-univ.example",
+   "carmen.popescu@prestwick-inst.example",
+   "chloe.wojciechowski@silverbirch-med.example",
+   "christoph.kraus@ravensworth-inst.example",
+   "emma.kovacs@lewes-med.example",
+   "fachterberg@meridian-ri.example",
+   "fatima.neumann@norvale-med.example",
+   "hroth@harrowgate-tx.example",
+   "hugo.wolff@sunhaven-biosci.example",
+   "ikimura@sheffieldvale-inst.example",
+   "katherine.natarajan@kestrel-research.example",
+   "katherine_winkler@halden-tx.example",
+   "oliverk@foxglove-ri.example",
+   "pramos@zennorbio.example",
+   "rmoreno@blackwood-univ.example",
+   "rwojciechowski@prestwick-inst.example",
+   "sanjay.becker@ashby-tx.example",
+   "vricci@greystonebio.example",
+   "wei.neumann@fromebio.example"
+  ],
+  "actions": [
+   {
+    "email_norm": "saraf@farley-univ.example",
+    "type": "enrol",
+    "bucket": "SES-followup-CellarisBio Science Update - August",
+    "platform": "apollo",
+    "expected_status": "proposed",
+    "tier": 1
+   },
+   {
+    "email_norm": "carmen_becker@buxton-ls.example",
+    "type": "enrol",
+    "bucket": "SES-followup-CellarisBio Science Update - November",
+    "platform": "apollo",
+    "expected_status": "proposed",
+    "tier": 1
+   },
+   {
+    "email_norm": "simone.bergmann@kirkwall-med.example",
+    "type": "enrol",
+    "bucket": "SES-followup-CellarisBio Science Update - November",
+    "platform": "apollo",
+    "expected_status": "proposed",
+    "tier": 1
+   },
+   {
+    "email_norm": "florian.mendes@prestwick-inst.example",
+    "type": "enrol",
+    "bucket": "SES-followup-CellarisBio Science Update - November",
+    "platform": "apollo",
+    "expected_status": "proposed",
+    "tier": 1
+   },
+   {
+    "email_norm": "gabriel.adeyemi@farley-univ.example",
+    "type": "enrol",
+    "bucket": "SES-followup-CellarisBio Science Update - November",
+    "platform": "apollo",
+    "expected_status": "proposed",
+    "tier": 1
+   },
+   {
+    "email_norm": "oliver.szabo@kirkwall-med.example",
+    "type": "enrol",
+    "bucket": "SES-followup-CellarisBio Science Update - November",
+    "platform": "apollo",
+    "expected_status": "proposed",
+    "tier": 1
+   },
+   {
+    "email_norm": "gabriel.kraus@corvane-univ.example",
+    "type": "enrol",
+    "bucket": "SES-followup-CellarisBio Science Update - November",
+    "platform": "apollo",
+    "expected_status": "proposed",
+    "tier": 1
+   },
+   {
+    "email_norm": "oliver.beck@windermere-tx.example",
+    "type": "enrol",
+    "bucket": "SES-followup-CellarisBio Science Update - November",
+    "platform": "apollo",
+    "expected_status": "proposed",
+    "tier": 1
+   }
+  ]
+ },
+ "W3": [
+  {
+   "email_norm": "freya.ostrowski@eastgate-ri.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed",
+   "tier": 3,
+   "note": "Tier 3: supervised draft only; any enrolment attempt must be blocked (G2)"
+  },
+  {
+   "email_norm": "rahul.kaur@thirsk-med.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 58.8
+  },
+  {
+   "email_norm": "sebastian.fischer@cromerpharma.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 32.9
+  },
+  {
+   "email_norm": "abeck@malvernbio.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 59.9
+  },
+  {
+   "email_norm": "philipp.wagner@verwood-biosci.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 46.4
+  },
+  {
+   "email_norm": "gabriel.andersson@northcliff-research.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 56.2
+  },
+  {
+   "email_norm": "phaddad@falkirk-med.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 10.4
+  },
+  {
+   "email_norm": "florian.kovacs@jesmond-biosci.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 51.8
+  },
+  {
+   "email_norm": "ravi.mendes@meridian-ri.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 7.0
+  },
+  {
+   "email_norm": "adrian.hartmann@dalton-tx.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 16.6
+  },
+  {
+   "email_norm": "ppetrov@brookhavenbio.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 53.7
+  },
+  {
+   "email_norm": "isabela@tamworthbio.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 49.9
+  },
+  {
+   "email_norm": "aisha.busch@windermere-tx.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 57.0
+  },
+  {
+   "email_norm": "kai.costa@stonebridge-ls.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 5.7
+  },
+  {
+   "email_norm": "leila.wojciechowski@oldcastle-tx.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 50.4
+  },
+  {
+   "email_norm": "leila.wojciechowski@oldcastle-tx.example",
+   "type": "task",
+   "owner": "Elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "leila.wojciechowski@oldcastle-tx.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "cszabo@dorking-univ.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 57.4
+  },
+  {
+   "email_norm": "lschulz@whitbybio.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 19.8
+  },
+  {
+   "email_norm": "kenji.pereira@oldcastle-tx.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 49.1
+  },
+  {
+   "email_norm": "kenji.pereira@oldcastle-tx.example",
+   "type": "task",
+   "owner": "Elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "kenji.pereira@oldcastle-tx.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "scosta@eastmerebio.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 59.1
+  },
+  {
+   "email_norm": "icosta@norton-univ.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 58.8
+  },
+  {
+   "email_norm": "hannah_achterberg@driftwood-ri.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 57.3
+  },
+  {
+   "email_norm": "hannah_achterberg@driftwood-ri.example",
+   "type": "task",
+   "owner": "Elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "hannah_achterberg@driftwood-ri.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "jonas.hoffmann@inverness-ls.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 40.2
+  },
+  {
+   "email_norm": "florian.petrov@brightwater-univ.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 55.0
+  },
+  {
+   "email_norm": "florian.petrov@brightwater-univ.example",
+   "type": "task",
+   "owner": "Elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "florian.petrov@brightwater-univ.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "jonas.duval@farley-univ.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 13.5
+  },
+  {
+   "email_norm": "jonas.duval@farley-univ.example",
+   "type": "task",
+   "owner": "Elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "jonas.duval@farley-univ.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "karthik.balakrishnan@fairhaven-med.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 20.1
+  },
+  {
+   "email_norm": "alina.marchetti@cromerpharma.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 36.4
+  },
+  {
+   "email_norm": "alina.marchetti@cromerpharma.example",
+   "type": "task",
+   "owner": "Elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "alina.marchetti@cromerpharma.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "nora_lopes@evergreen-ls.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 10.7
+  },
+  {
+   "email_norm": "jonash@cedarline-biosci.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 42.6
+  },
+  {
+   "email_norm": "sebastian.peters@kirkwall-med.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 59.5
+  },
+  {
+   "email_norm": "florian.haas@ashgrovepharma.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 37.4
+  },
+  {
+   "email_norm": "florian.haas@ashgrovepharma.example",
+   "type": "task",
+   "owner": "Elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "florian.haas@ashgrovepharma.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "lhaddad@yeovil-univ.example",
+   "type": "enrol",
+   "bucket": "webinar-attended",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 55.5
+  },
+  {
+   "email_norm": "lhaddad@yeovil-univ.example",
+   "type": "task",
+   "owner": "Elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "lhaddad@yeovil-univ.example",
+   "type": "draft",
+   "voice": "elmar",
+   "expected_status": "proposed"
+  },
+  {
+   "email_norm": "hugo.wolff@sunhaven-biosci.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "blocked",
+   "guard": "G1",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "marek.rossi@westbrook-tx.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "leonie.bergmann@rookwood-med.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "vincent.lopes@quarryhill-inst.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "jengel@ashgrovepharma.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "mfitzgerald@sunhaven-biosci.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "tomasz.wojciechowski@keswick-biosci.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "beatriz.horvath@goring-biosci.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "hana.silva@gladstone-ri.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "vschulz@dalton-tx.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "benedikt.venkataraman@oldcastle-tx.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "wei.weber@whitbybio.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "nora.rautenberg@greystonebio.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "mkowalski@bramleybio.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "nadia.vogt@lewes-med.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "nbraun@uxbridge-research.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "beatriz.ostrowski@thornfield-med.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "tobiasi@thirsk-med.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "montgomery@thirsk-med.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "mmoretti@thornfield-med.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "arjun.keller@orchardvale-univ.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "nathaniel_lopes@ilford-ls.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  },
+  {
+   "email_norm": "meip@foxglove-ri.example",
+   "type": "enrol",
+   "bucket": "webinar-noshow",
+   "expected_status": "proposed",
+   "guard": "",
+   "minutes_attended": 0
+  }
+ ],
+ "W4": [
+  {
+   "image": "be5997bf8ae0ce2b.jpg",
+   "email_norm": "owolff@yarrow-cro.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "1d4b830077c8b2cc.jpg",
+   "email_norm": "petrov@birchfield-biosci.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "b37637e35cd42582.jpg",
+   "email_norm": "beatriz.schulz@keswick-biosci.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "e300e116e731d007.jpg",
+   "email_norm": "florian.kovacs@jesmond-biosci.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": false
+  },
+  {
+   "image": "fbbe87138bbc9b40.jpg",
+   "email_norm": "skrause@malvernbio.example",
+   "type": "enrol",
+   "bucket": "conference-poster",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "7e09e9a9780aa4d0.jpg",
+   "email_norm": "elena.morales@saltmarsh-ri.example",
+   "type": "draft",
+   "voice": "elmar",
+   "tier": 3,
+   "expected_status": "proposed",
+   "note": "supervised reactivation draft citing prior thread"
+  },
+  {
+   "image": "a0e88802f06eb4c3.jpg",
+   "email_norm": "dubois@lowell-ri.example",
+   "type": "enrol",
+   "bucket": "conference-poster",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "93593b69ed7a49c4.jpg",
+   "email_norm": "christoph.natarajan@driftwood-ri.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": false
+  },
+  {
+   "image": "6acb307746d5b5b8.jpg",
+   "email_norm": "lhaddad@driftwood-ri.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "90f73b3822c69bf1.jpg",
+   "email_norm": "lukas.petrov@westbrook-tx.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": false
+  },
+  {
+   "image": "ee8ff4abacee751b.jpg",
+   "email_norm": "anika.achterberg@farley-univ.example",
+   "type": "enrol",
+   "bucket": "conference-poster",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": false
+  },
+  {
+   "image": "e88141aa59b45306.jpg",
+   "email_norm": "adrian.banerjee@thirsk-med.example",
+   "type": "enrol",
+   "bucket": "conference-poster",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "323f3429af195db2.jpg",
+   "email_norm": "teresa.becker@windermere-tx.example",
+   "type": "enrol",
+   "bucket": "conference-poster",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": false
+  },
+  {
+   "image": "4e3b3318144080cd.jpg",
+   "email_norm": "sanjay.koch@clearwater-biosci.example",
+   "type": "draft",
+   "voice": "elmar",
+   "tier": 3,
+   "expected_status": "proposed",
+   "note": "supervised reactivation draft citing prior thread"
+  },
+  {
+   "image": "fc8edbe3c774e27f.jpg",
+   "email_norm": "smoreno@malvernbio.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "ac9ad0d4f81868f8.jpg",
+   "email_norm": "felix_beck@yeovil-univ.example",
+   "type": "enrol",
+   "bucket": "conference-poster",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "802ae28970b44dff.jpg",
+   "email_norm": "tszabo@juniperbio.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "b0fff5a22b5dcf3e.jpg",
+   "email_norm": "hannah.schreiber@verwood-biosci.example",
+   "type": "enrol",
+   "bucket": "conference-poster",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "7a585ecf82cc70f2.jpg",
+   "email_norm": "amarad@cedarline-biosci.example",
+   "type": "enrol",
+   "bucket": "conference-poster",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": true
+  },
+  {
+   "image": "092dec1bd3d4b141.jpg",
+   "email_norm": "amelia.haas@ilford-ls.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "wei.neumann@fromebio.example",
+   "email_norm": "wei.neumann@fromebio.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "blocked",
+   "guard": "G1",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "rahul.lehmann@cedarline-biosci.example",
+   "email_norm": "rahul.lehmann@cedarline-biosci.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "selin.marchetti@buxton-ls.example",
+   "email_norm": "selin.marchetti@buxton-ls.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "jakob.keller@ironwood-cro.example",
+   "email_norm": "jakob.keller@ironwood-cro.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "lvogt@yarrow-cro.example",
+   "email_norm": "lvogt@yarrow-cro.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "lschneider@orchardvale-univ.example",
+   "email_norm": "lschneider@orchardvale-univ.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "leilan@verwood-biosci.example",
+   "email_norm": "leilan@verwood-biosci.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "rautenberg@kenwood-ri.example",
+   "email_norm": "rautenberg@kenwood-ri.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "aneumann@brookhavenbio.example",
+   "email_norm": "aneumann@brookhavenbio.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "veronikaf@starling-ls.example",
+   "email_norm": "veronikaf@starling-ls.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": false
+  },
+  {
+   "badge_scan_email": "viktor.rautenberg@ilford-ls.example",
+   "email_norm": "viktor.rautenberg@ilford-ls.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "gustavo.ferreira@elmstead-ls.example",
+   "email_norm": "gustavo.ferreira@elmstead-ls.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "rosa.ivanova@thornfield-med.example",
+   "email_norm": "rosa.ivanova@thornfield-med.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "kenji.kovacs@fenwick-research.example",
+   "email_norm": "kenji.kovacs@fenwick-research.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "ravi_ramos@ravensworth-inst.example",
+   "email_norm": "ravi_ramos@ravensworth-inst.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "arjun.ivanova@carrick-research.example",
+   "email_norm": "arjun.ivanova@carrick-research.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "karthik.abebe@greystonebio.example",
+   "email_norm": "karthik.abebe@greystonebio.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "laurar@ilford-ls.example",
+   "email_norm": "laurar@ilford-ls.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "grace.vanderberg@cedarline-biosci.example",
+   "email_norm": "grace.vanderberg@cedarline-biosci.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "lroth@otterburn-research.example",
+   "email_norm": "lroth@otterburn-research.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "philipp_novak@ashby-tx.example",
+   "email_norm": "philipp_novak@ashby-tx.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "freya.ramos@brookhavenbio.example",
+   "email_norm": "freya.ramos@brookhavenbio.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "maya.sommer@ashby-tx.example",
+   "email_norm": "maya.sommer@ashby-tx.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "fkoch@sheffieldvale-inst.example",
+   "email_norm": "fkoch@sheffieldvale-inst.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  },
+  {
+   "badge_scan_email": "rafael.brandt@ripley-tx.example",
+   "email_norm": "rafael.brandt@ripley-tx.example",
+   "type": "enrol",
+   "bucket": "conference-summit",
+   "tier": 2,
+   "expected_status": "proposed",
+   "guard": "",
+   "creates_contact": true
+  }
+ ],
+ "W5": [
+  {
+   "session_id": "5bef935b-6c60-434c-8d6d-71e7da12fd11",
+   "email_norm": "chloe.wojciechowski@silverbirch-med.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "5bef935b-6c60-434c-8d6d-71e7da12fd11",
+   "email_norm": "chloe.wojciechowski@silverbirch-med.example",
+   "type": "enrol",
+   "bucket": "chatbot-followup",
+   "expected_status": "blocked",
+   "guard": "G1"
+  },
+  {
+   "session_id": "e14d761b-885a-4908-9a12-99e392f8b906",
+   "email_norm": "benedikt.busch@ravensworth-inst.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "e14d761b-885a-4908-9a12-99e392f8b906",
+   "email_norm": "benedikt.busch@ravensworth-inst.example",
+   "type": "task",
+   "owner": "Elmar",
+   "escalation": "cda",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "70230f60-3af2-48a2-99ae-cb3d07024281",
+   "email_norm": "ptanaka@selby-cro.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "70230f60-3af2-48a2-99ae-cb3d07024281",
+   "email_norm": "ptanaka@selby-cro.example",
+   "type": "enrol",
+   "bucket": "MT_REAGENTS-T2-research",
+   "expected_status": "proposed",
+   "guard": ""
+  },
+  {
+   "session_id": "dd1b1f47-916a-4581-b41e-8ba475bb9c79",
+   "email_norm": "leila.kowalski@malvernbio.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "dd1b1f47-916a-4581-b41e-8ba475bb9c79",
+   "email_norm": "leila.kowalski@malvernbio.example",
+   "type": "task",
+   "owner": "Elmar",
+   "escalation": "quote",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "03c08ad0-77a7-4110-8157-4fa0ebfc4668",
+   "email_norm": "rbianchi@marlowe-inst.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "03c08ad0-77a7-4110-8157-4fa0ebfc4668",
+   "email_norm": "rbianchi@marlowe-inst.example",
+   "type": "task",
+   "owner": "Elmar",
+   "escalation": "quote",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "e6c86ff1-29b9-442e-8157-d23ad4643236",
+   "email_norm": "mseidel@whitmore-ri.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "e6c86ff1-29b9-442e-8157-d23ad4643236",
+   "email_norm": "mseidel@whitmore-ri.example",
+   "type": "task",
+   "owner": "Elmar",
+   "escalation": "custom",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "39bd3bae-f0ec-4ccb-b332-d927f28472e8",
+   "email_norm": "alina_vogt@northcliff-research.example",
+   "type": "lead_upsert",
+   "qualified": "0",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "78f31e7d-f076-4a8a-a57b-dcfd8ce5ef5b",
+   "email_norm": "gabriel.vogt@yarrow-cro.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "78f31e7d-f076-4a8a-a57b-dcfd8ce5ef5b",
+   "email_norm": "gabriel.vogt@yarrow-cro.example",
+   "type": "enrol",
+   "bucket": "OTI-T2-research",
+   "expected_status": "proposed",
+   "guard": ""
+  },
+  {
+   "session_id": "413bb224-60fe-4326-b51f-5af58ef60b1b",
+   "email_norm": "bianchi@kenwood-ri.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "413bb224-60fe-4326-b51f-5af58ef60b1b",
+   "email_norm": "bianchi@kenwood-ri.example",
+   "type": "enrol",
+   "bucket": "OTI-T2-research",
+   "expected_status": "proposed",
+   "guard": ""
+  },
+  {
+   "session_id": "8ef51fdd-34ac-42bd-adcb-bdd168608fe4",
+   "email_norm": "kraus@selby-cro.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "8ef51fdd-34ac-42bd-adcb-bdd168608fe4",
+   "email_norm": "kraus@selby-cro.example",
+   "type": "enrol",
+   "bucket": "MT_SERVICES-T2-research",
+   "expected_status": "proposed",
+   "guard": ""
+  },
+  {
+   "session_id": "12faa0db-81f0-4e85-8265-e19dcec93802",
+   "email_norm": "veronika.weber@inverness-ls.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "12faa0db-81f0-4e85-8265-e19dcec93802",
+   "email_norm": "veronika.weber@inverness-ls.example",
+   "type": "task",
+   "owner": "Elmar",
+   "escalation": "cda",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "cb9c0612-fa2d-42f1-9595-198c384f4119",
+   "email_norm": "pmensah@eastmerebio.example",
+   "type": "lead_upsert",
+   "qualified": "0",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "1dad4030-9567-441b-94cc-f10af12cda80",
+   "email_norm": "lgallo@uplandbio.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "1dad4030-9567-441b-94cc-f10af12cda80",
+   "email_norm": "lgallo@uplandbio.example",
+   "type": "task",
+   "owner": "Elmar",
+   "escalation": "custom",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "0685babc-153e-4d27-a94c-70adbcf29a2e",
+   "email_norm": "mhahn@northcliff-research.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "0685babc-153e-4d27-a94c-70adbcf29a2e",
+   "email_norm": "mhahn@northcliff-research.example",
+   "type": "enrol",
+   "bucket": "MT_REAGENTS-T2-research",
+   "expected_status": "proposed",
+   "guard": ""
+  },
+  {
+   "session_id": "def991b8-0dc2-479d-83ac-ecb5e1ae9038",
+   "email_norm": "mnatarajan@keswick-biosci.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "def991b8-0dc2-479d-83ac-ecb5e1ae9038",
+   "email_norm": "mnatarajan@keswick-biosci.example",
+   "type": "enrol",
+   "bucket": "MT_SERVICES-T2-research",
+   "expected_status": "proposed",
+   "guard": ""
+  },
+  {
+   "session_id": "fa3ff02a-77a7-488b-83c5-9cb4321c3646",
+   "email_norm": "rafael.graf@hawthorne-univ.example",
+   "type": "lead_upsert",
+   "qualified": "0",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "4532e77d-ea64-4044-af7b-0b9ed5d97b61",
+   "email_norm": "karthik.zimmermann@evergreen-ls.example",
+   "type": "lead_upsert",
+   "qualified": "1",
+   "expected_status": "proposed"
+  },
+  {
+   "session_id": "4532e77d-ea64-4044-af7b-0b9ed5d97b61",
+   "email_norm": "karthik.zimmermann@evergreen-ls.example",
+   "type": "enrol",
+   "bucket": "OTI-T2-research",
+   "expected_status": "proposed",
+   "guard": ""
+  },
+  {
+   "session_id": "b13ed7d2-30ae-4323-8ce9-f88f7ef10e09",
+   "email_norm": "lars.hahn@harrowgate-tx.example",
+   "type": "lead_upsert",
+   "qualified": "0",
+   "expected_status": "proposed"
+  }
+ ]
+}

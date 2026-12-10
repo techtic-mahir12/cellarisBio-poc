@@ -1,0 +1,29 @@
+{
+ "thread_id": "th_0097",
+ "contact_email": "marcus.kestrel@redwillow.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0097-m01",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.kestrel@redwillow.example",
+   "sent_at": "2025-12-19T05:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Marcus,\n\nI wanted to contact you as it seems your research on microbiome metabolite sensing aligns well with our OTI technology.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0097-m02",
+   "thread_id": "th_0097",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.kestrel@redwillow.example",
+   "sent_at": "2025-12-26T09:32:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Marcus -\n\nI am following up to see if you are interested in discussing the potential fit of OTI technology with your projects at Redwillow Institute of Molecular Science.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

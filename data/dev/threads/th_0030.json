@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0030",
+ "contact_email": "gideon.fenwick@zenithale.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0030-m01",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.fenwick@zenithale.example",
+   "sent_at": "2025-10-19T17:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Gideon,\n\nI'm reaching out because your work on ion channel screening looks like a good fit for your OTI technology.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m02",
+   "thread_id": "th_0030",
+   "from": "gideon.fenwick@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-26T19:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nBest,\nGideon Fenwick"
+  },
+  {
+   "id": "th_0030-m03",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.fenwick@zenithale.example",
+   "sent_at": "2025-10-29T21:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Gideon,\n\nI have attached a quote for your OTI technology covering the compounds you described.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0030-m04",
+   "thread_id": "th_0030",
+   "from": "gideon.fenwick@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-31T01:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\nGideon Fenwick\nGroup Leader, Zenithale Research Services\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m05",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.fenwick@zenithale.example",
+   "sent_at": "2025-11-03T03:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Gideon,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0030-m06",
+   "thread_id": "th_0030",
+   "from": "gideon.fenwick@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-10T06:52:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOut of office: I will respond when I return on the 14th.\n\n> I can offer a 10% volume discount and a start date in April.\n\nRegards,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m07",
+   "thread_id": "th_0030",
+   "from": "gideon.fenwick@zenithale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-15T08:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar,\n\nPlease treat this as our acceptance; the signed agreement is attached.\n\nThanks,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m08",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.fenwick@zenithale.example",
+   "sent_at": "2025-11-17T09:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Gideon,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\n> Please treat this as our acceptance; the signed agreement is attached.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

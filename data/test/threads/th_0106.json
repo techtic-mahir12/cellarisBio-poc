@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0106",
+ "contact_email": "alexander.petrovic@saltmarsh.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0106-m01",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.petrovic@saltmarsh.example",
+   "sent_at": "2026-01-05T22:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Alexander,\n\nWe help screening groups working on microbiome metabolite sensing. Would a short call about MICRO-TAG® Reagents be useful?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0106-m02",
+   "thread_id": "th_0106",
+   "from": "alexander.petrovic@saltmarsh.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-09T03:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nBest,\nAlexander Petrovic\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0106-m03",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.petrovic@saltmarsh.example",
+   "sent_at": "2026-01-17T09:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Alexander,\n\nThanks for the context. I'll send a summary of how MICRO-TAG® Reagents handles this and a few references.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0106-m04",
+   "thread_id": "th_0106",
+   "from": "alexander.petrovic@saltmarsh.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T14:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nCould you send the confidentiality paperwork? Legal will not let us discuss the target otherwise.\n\n> Thanks for the context.\n\nBest,\nAlexander Petrovic"
+  }
+ ]
+}

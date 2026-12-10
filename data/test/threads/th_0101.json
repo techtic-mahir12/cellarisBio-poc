@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0101",
+ "contact_email": "lucinda.jarvinen@oldmoor.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0101-m01",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "lucinda.jarvinen@oldmoor.example",
+   "sent_at": "2025-12-17T21:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Lucinda,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Oldmoor Pharma Group.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0101-m02",
+   "thread_id": "th_0101",
+   "from": "lucinda.jarvinen@oldmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-24T00:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about MICRO-TAG® Reagents.\n\nLucinda Jarvinen\nProfessor, Oldmoor Pharma Group\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m03",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "lucinda.jarvinen@oldmoor.example",
+   "sent_at": "2025-12-29T00:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Lucinda,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m04",
+   "thread_id": "th_0101",
+   "from": "lucinda.jarvinen@oldmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-31T03:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\n> Attached is our CDA for signature.\n\nThanks,\nLucinda\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m05",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "lucinda.jarvinen@oldmoor.example",
+   "sent_at": "2026-01-03T08:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Lucinda,\n\nI have attached a quote for MICRO-TAG® Reagents covering the compounds you described.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0101-m06",
+   "thread_id": "th_0101",
+   "from": "lucinda.jarvinen@oldmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-04T14:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar,\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\n> I have attached a quote for MICRO-TAG® Reagents covering the compounds you described.\n\nLucinda Jarvinen\nProfessor, Oldmoor Pharma Group\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m07",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "lucinda.jarvinen@oldmoor.example",
+   "sent_at": "2026-01-08T15:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Lucinda,\n\nWe can split the work into two phases to fit your budget.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m08",
+   "thread_id": "th_0101",
+   "from": "lucinda.jarvinen@oldmoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-17T17:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe like the scope but would need a volume discount and a later start date.\n\nBest,\nLucinda Jarvinen\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

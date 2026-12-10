@@ -1,0 +1,564 @@
+[
+ {
+  "image": "be5997bf8ae0ce2b.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-7.0",
+   "blur"
+  ],
+  "persons": [
+   {
+    "name": "Olivia Wolff",
+    "affiliation": "Yarrow Research Services",
+    "email": "owolff@yarrow-cro.example",
+    "title": "Postdoctoral Fellow",
+    "research_topic": "targeted protein degradation",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "1d4b830077c8b2cc.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-5.8",
+   "blur",
+   "crop_r"
+  ],
+  "persons": [
+   {
+    "name": "Simone Petrov",
+    "affiliation": "Birchfield Bio",
+    "email": "petrov@birchfield-biosci.example",
+    "title": "Principal Investigator",
+    "research_topic": "targeted protein degradation",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "b37637e35cd42582.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-10.1",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Beatriz Schulz",
+    "affiliation": "Keswick Therapeutics",
+    "email": "beatriz.schulz@keswick-biosci.example",
+    "title": "Professor",
+    "research_topic": null,
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "e300e116e731d007.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+0.0",
+   "blur",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Florian Kovacs",
+    "affiliation": "Jesmond Biologics",
+    "email": "florian.kovacs@jesmond-biosci.example",
+    "title": "Research Associate",
+    "research_topic": "membrane protein biology",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "5bcef505-054e-4422-a318-358c983c15b0",
+  "matched_email": "florian.kovacs@jesmond-biosci.example",
+  "matched_thread_file": "11ef821fcfcbfc31.json",
+  "matched_stage": "Lose"
+ },
+ {
+  "image": "fbbe87138bbc9b40.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate+11.8",
+   "blur",
+   "glare",
+   "crop_t"
+  ],
+  "persons": [
+   {
+    "name": "Samuel Krause",
+    "affiliation": "Malvern Therapeutics",
+    "email": "skrause@malvernbio.example",
+    "research_topic": "Quantitative readouts for single-cell proteomics: lessons from three screens",
+    "is_contact": true
+   },
+   {
+    "name": "Teresa Fitzgerald",
+    "affiliation": "Malvern Therapeutics",
+    "email": null,
+    "research_topic": "Quantitative readouts for single-cell proteomics: lessons from three screens",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "7e09e9a9780aa4d0.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-6.4",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Elena Morales",
+    "affiliation": "Saltmarsh University Medical Center",
+    "email": "elena.morales@saltmarsh-ri.example",
+    "title": "Director, Translational Research",
+    "research_topic": null,
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "6d179905-45d2-4b49-96d8-b09682999c8c",
+  "matched_email": "elena.morales@saltmarsh-ri.example",
+  "matched_thread_file": "8a396e9f993c036b.json",
+  "matched_stage": "Old clients"
+ },
+ {
+  "image": "a0e88802f06eb4c3.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-8.7",
+   "blur"
+  ],
+  "persons": [
+   {
+    "name": "Laura Vogt",
+    "affiliation": "Alderwick Preclinical CRO",
+    "email": null,
+    "research_topic": "Mapping kinases engagement in epigenetic regulation using a tagging approach",
+    "is_contact": false
+   },
+   {
+    "name": "Amara Dubois",
+    "affiliation": "University of Lowell",
+    "email": "dubois@lowell-ri.example",
+    "research_topic": "Mapping kinases engagement in epigenetic regulation using a tagging approach",
+    "is_contact": true
+   },
+   {
+    "name": "Nathaniel Kristiansen",
+    "affiliation": "University of Lowell",
+    "email": null,
+    "research_topic": "Mapping kinases engagement in epigenetic regulation using a tagging approach",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "93593b69ed7a49c4.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-4.6",
+   "blur",
+   "crop_b"
+  ],
+  "persons": [
+   {
+    "name": "Christoph Natarajan",
+    "affiliation": "University of Driftwood",
+    "email": "christoph.natarajan@driftwood-ri.example",
+    "title": "Principal Scientist",
+    "research_topic": "tumour microenvironment",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "0927644f-50c8-4f56-9698-8f68a5a80ef9",
+  "matched_email": "christoph.natarajan@driftwood-ri.example",
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "6acb307746d5b5b8.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate+8.5",
+   "blur",
+   "glare",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Lars Haddad",
+    "affiliation": "University of Driftwood",
+    "email": "lhaddad@driftwood-ri.example",
+    "title": "Associate Professor",
+    "research_topic": "cell therapy",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "90f73b3822c69bf1.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-7.3",
+   "blur",
+   "crop_b"
+  ],
+  "persons": [
+   {
+    "name": "Lukas Petrov",
+    "affiliation": "Westbrook Genomics",
+    "email": "lukas.petrov@westbrook-tx.example",
+    "title": "Staff Scientist",
+    "research_topic": "epigenetic regulation",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "95133e42-dba9-4e62-9126-0da56ec48e2f",
+  "matched_email": "lukas.petrov@westbrook-tx.example",
+  "matched_thread_file": "36f0d57005dd9010.json",
+  "matched_stage": "Silent"
+ },
+ {
+  "image": "ee8ff4abacee751b.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate+10.3",
+   "blur"
+  ],
+  "persons": [
+   {
+    "name": "Anika Achterberg",
+    "affiliation": "Farley University Medical Center",
+    "email": "anika.achterberg@farley-univ.example",
+    "research_topic": "Quantitative readouts for antibody engineering: lessons from three screens",
+    "is_contact": true
+   },
+   {
+    "name": "Florian Horvath",
+    "affiliation": "Farley University Medical Center",
+    "email": null,
+    "research_topic": "Quantitative readouts for antibody engineering: lessons from three screens",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": "056d543c-354f-45f4-85c3-359b22329623",
+  "matched_email": "anika.achterberg@farley-univ.example",
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "e88141aa59b45306.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate+4.1"
+  ],
+  "persons": [
+   {
+    "name": "Adrian Banerjee",
+    "affiliation": "Thirsk Institute for Molecular Medicine",
+    "email": "adrian.banerjee@thirsk-med.example",
+    "research_topic": "Selective profiling of ion channels in primary immune cells",
+    "is_contact": true
+   },
+   {
+    "name": "Anna Natarajan",
+    "affiliation": "Thirsk Institute for Molecular Medicine",
+    "email": null,
+    "research_topic": "Selective profiling of ion channels in primary immune cells",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "323f3429af195db2.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-2.9",
+   "blur",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Lars Rahman",
+    "affiliation": "University of Epsom",
+    "email": null,
+    "research_topic": "Selective profiling of E3 ligases in primary immune cells",
+    "is_contact": false
+   },
+   {
+    "name": "Teresa Becker",
+    "affiliation": "Windermere Genomics",
+    "email": "teresa.becker@windermere-tx.example",
+    "research_topic": "Selective profiling of E3 ligases in primary immune cells",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "85b7e13d-5b5b-4414-a5a2-329d1837ca3f",
+  "matched_email": "teresa.becker@windermere-tx.example",
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "4e3b3318144080cd.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-12.0",
+   "blur",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Sanjay Koch",
+    "affiliation": "Clearwater Biologics",
+    "email": "sanjay.koch@clearwater-biosci.example",
+    "title": "Group Leader",
+    "research_topic": null,
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "d560c83e-d8ad-4cc6-a9f6-0b2faa228107",
+  "matched_email": "sanjay.koch@clearwater-biosci.example",
+  "matched_thread_file": "296b030146e1470e.json",
+  "matched_stage": "Old clients"
+ },
+ {
+  "image": "fc8edbe3c774e27f.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-2.9",
+   "crop_b"
+  ],
+  "persons": [
+   {
+    "name": "Samuel Moreno",
+    "affiliation": "Malvern Therapeutics",
+    "email": "smoreno@malvernbio.example",
+    "title": "Professor",
+    "research_topic": "stem cell differentiation",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "ac9ad0d4f81868f8.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate+2.9",
+   "blur"
+  ],
+  "persons": [
+   {
+    "name": "Leonie Hansen",
+    "affiliation": "Yeovil University Medical Center",
+    "email": null,
+    "research_topic": "Quantitative readouts for stem cell differentiation: lessons from three screens",
+    "is_contact": false
+   },
+   {
+    "name": "Felix Beck",
+    "affiliation": "Yeovil University Medical Center",
+    "email": "felix_beck@yeovil-univ.example",
+    "research_topic": "Quantitative readouts for stem cell differentiation: lessons from three screens",
+    "is_contact": true
+   },
+   {
+    "name": "Henrik Duval",
+    "affiliation": "Yeovil University Medical Center",
+    "email": null,
+    "research_topic": "Quantitative readouts for stem cell differentiation: lessons from three screens",
+    "is_contact": false
+   },
+   {
+    "name": "Freya Holm",
+    "affiliation": "Fenwick Discovery Partners",
+    "email": null,
+    "research_topic": "Quantitative readouts for stem cell differentiation: lessons from three screens",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "802ae28970b44dff.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-4.4",
+   "blur",
+   "crop_l"
+  ],
+  "persons": [
+   {
+    "name": "Teresa Szabo",
+    "affiliation": "Juniper Bio",
+    "email": "tszabo@juniperbio.example",
+    "title": "Postdoctoral Fellow",
+    "research_topic": null,
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "b0fff5a22b5dcf3e.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate-4.5",
+   "glare"
+  ],
+  "persons": [
+   {
+    "name": "Christoph Ivanova",
+    "affiliation": "Verwood Bio",
+    "email": null,
+    "research_topic": "Selective profiling of transcription factors in primary immune cells",
+    "is_contact": false
+   },
+   {
+    "name": "Lucia Eriksson",
+    "affiliation": "Verwood Bio",
+    "email": null,
+    "research_topic": "Selective profiling of transcription factors in primary immune cells",
+    "is_contact": false
+   },
+   {
+    "name": "Hannah Schreiber",
+    "affiliation": "Verwood Bio",
+    "email": "hannah.schreiber@verwood-biosci.example",
+    "research_topic": "Selective profiling of transcription factors in primary immune cells",
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "7a585ecf82cc70f2.jpg",
+  "kind": "poster",
+  "degradations": [
+   "perspective",
+   "rotate+6.2",
+   "blur",
+   "glare",
+   "crop_b"
+  ],
+  "persons": [
+   {
+    "name": "Amara Duval",
+    "affiliation": "Cedarline Biologics",
+    "email": "amarad@cedarline-biosci.example",
+    "research_topic": "A workflow for validating GPCRs hits in cell therapy",
+    "is_contact": true
+   },
+   {
+    "name": "Daniel Hartmann",
+    "affiliation": "Cedarline Biologics",
+    "email": null,
+    "research_topic": "A workflow for validating GPCRs hits in cell therapy",
+    "is_contact": false
+   },
+   {
+    "name": "Rosa Fitzgerald",
+    "affiliation": "Fairhaven Institute of Biochemistry",
+    "email": null,
+    "research_topic": "A workflow for validating GPCRs hits in cell therapy",
+    "is_contact": false
+   },
+   {
+    "name": "Philipp Ricci",
+    "affiliation": "Cedarline Biologics",
+    "email": null,
+    "research_topic": "A workflow for validating GPCRs hits in cell therapy",
+    "is_contact": false
+   }
+  ],
+  "matched_person_id": null,
+  "matched_email": null,
+  "matched_thread_file": null,
+  "matched_stage": null
+ },
+ {
+  "image": "092dec1bd3d4b141.jpg",
+  "kind": "card",
+  "degradations": [
+   "perspective",
+   "rotate-6.1",
+   "blur"
+  ],
+  "persons": [
+   {
+    "name": "Amelia Haas",
+    "affiliation": "Ilford Life Sciences",
+    "email": "amelia.haas@ilford-ls.example",
+    "title": "VP Research",
+    "research_topic": null,
+    "is_contact": true
+   }
+  ],
+  "matched_person_id": "e048ad6a-01f8-4dbf-a444-ec89f72dea2e",
+  "matched_email": "amelia.haas@ilford-ls.example",
+  "matched_thread_file": null,
+  "matched_stage": null
+ }
+]

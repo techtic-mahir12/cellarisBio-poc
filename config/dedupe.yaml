@@ -1,0 +1,40 @@
+# M1 identity / dedupe (owner: B2). Thresholds proposed, client to confirm.
+fuzzy_threshold: 0.92        # D3: rapidfuzz fuzz.ratio/100 on lower-case "first last"
+d4_focus_threshold: 0.9      # D4: research focus similarity counted as "same focus"
+d4_title_fallback: true      # when no research focus is known on either side, compare titles instead
+d4_title_threshold: 0.8
+domain_aliases_extra: {}     # alias domain -> canonical domain, merged with reference.json
+
+# Title keywords -> seniority (stand-in for enrichment). First match wins, case-insensitive.
+title_seniority:
+  - [chief, c_level]
+  - [ceo, c_level]
+  - [cto, c_level]
+  - [cso, c_level]
+  - [cmo, c_level]
+  - [founder, c_level]
+  - [president, c_level]
+  - [vice president, vp]
+  - [vp, vp]
+  - [head of, head]
+  - [director, director]
+  - [principal, principal]
+  - [professor, principal]
+  - [group leader, principal]
+  - [senior, senior]
+  - [lead, senior]
+  - [manager, manager]
+  - [associate scientist, scientist]
+  - [scientist, scientist]
+  - [investigator, scientist]
+  - [research associate, researcher]
+  - [researcher, researcher]
+  - [postdoc, researcher]
+  - [engineer, researcher]
+  - [technician, junior]
+  - [student, junior]
+  - [intern, junior]
+
+# Keys looked up (in order) in RawRecord.raw for a research focus, and for a source timestamp.
+focus_keys: [research_focus, research_area, research_topic, focus]
+timestamp_keys: [updated_at, created_at, timestamp, ts, last_seen, date_added]

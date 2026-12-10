@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0114",
+ "contact_email": "dalia.ostrander@rosehaven.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0114-m01",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.ostrander@rosehaven.example",
+   "sent_at": "2025-08-23T15:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Dalia,\n\nI came across your recent work on kinase selectivity panels, and I believe that our MICRO-TAG® Services could be beneficial to your laboratory at Rosehaven University.\n\nWarm regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m02",
+   "thread_id": "th_0114",
+   "from": "dalia.ostrander@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-25T21:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nSounds intriguing. Could you describe how MICRO-TAG® Services would complement a project like ours?\n\nThank you,\nDalia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m03",
+   "thread_id": "th_0114",
+   "from": "dalia.ostrander@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-28T00:34:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nI am currently out of the office and will reply upon my return on the 14th.\n\nThanks,\nDalia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m04",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.ostrander@rosehaven.example",
+   "sent_at": "2025-08-30T01:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dalia,\n\nI've attached the proposal that includes the timelines and pricing for your consideration.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m05",
+   "thread_id": "th_0114",
+   "from": "dalia.ostrander@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-01T04:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe budget set by our funding body limits spending per item significantly below your quote. Is there anything you can adjust?\n\nThank you,\nDalia"
+  },
+  {
+   "id": "th_0114-m06",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.ostrander@rosehaven.example",
+   "sent_at": "2025-09-03T09:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dalia,\n\nTo accommodate your budget, we can divide the work into two phases.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m07",
+   "thread_id": "th_0114",
+   "from": "dalia.ostrander@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-06T09:34:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur team received approval. Please send over the required documents to get started.\n\nBest,\nDalia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0114-m08",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.ostrander@rosehaven.example",
+   "sent_at": "2025-09-08T09:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Dalia,\n\nThat's excellent news. I'll organize the project team and provide you with a timeline.\n\n> The team has the green light.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

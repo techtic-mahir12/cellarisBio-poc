@@ -1,0 +1,18 @@
+{
+ "thread_id": "th_0062",
+ "contact_email": "jocelyn.keswick@jessamine.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0062-m01",
+   "thread_id": "th_0062",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.keswick@jessamine.example",
+   "sent_at": "2025-11-24T08:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Jocelyn,\n\nWe help screening groups working on ligand-gated channel biophysics. Would a short call about your MICRO-TAG® service offering be useful?\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

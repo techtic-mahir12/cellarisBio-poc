@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0099",
+ "contact_email": "fiona.vasquez@greywell.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0099-m01",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.vasquez@greywell.example",
+   "sent_at": "2025-11-04T23:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Fiona,\n\nYour recent publication on kinase selectivity panels caught my eye; your MICRO-TAG® service offering may help your team at Greywell Pharma Group.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0099-m02",
+   "thread_id": "th_0099",
+   "from": "fiona.vasquez@greywell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-07T04:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> Your recent publication on kinase selectivity panels caught my eye; your MICRO-TAG® service offering may help your team at Greywell Pharma Group.\n\nFiona Vasquez\nDirector of Screening, Greywell Pharma Group"
+  },
+  {
+   "id": "th_0099-m03",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.vasquez@greywell.example",
+   "sent_at": "2025-11-16T04:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Fiona,\n\nThanks for the context. I'll send a summary of how your MICRO-TAG® service offering handles this and a few references.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0099-m04",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.vasquez@greywell.example",
+   "sent_at": "2025-11-21T08:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Fiona,\n\nI have put the full project plan and costs in the attached document.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThanks for the context. I'll send a summary of how your MICRO-TAG® service offering handles this and a few references.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0099-m05",
+   "thread_id": "th_0099",
+   "from": "fiona.vasquez@greywell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-22T12:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nWe have settled on a different route for this study, so we will pass.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI have put the full project plan and costs in the attached document.\n\nRegards,\nFiona"
+  },
+  {
+   "id": "th_0099-m06",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.vasquez@greywell.example",
+   "sent_at": "2025-11-24T15:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Fiona -\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

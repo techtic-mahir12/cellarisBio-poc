@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0074",
+ "contact_email": "rosalind.hargreave@willowmere.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0074-m01",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.hargreave@willowmere.example",
+   "sent_at": "2025-09-05T10:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Rosalind -\n\nQuick introduction: CellarisBio builds tools for teams like yours at Willowmere Research Centre.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m02",
+   "thread_id": "th_0074",
+   "from": "rosalind.hargreave@willowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-09T16:57:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about your reagents.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nQuick introduction: CellarisBio builds tools for teams like yours at Willowmere Research Centre.\n\nBest,\nRosalind Hargreave\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m03",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.hargreave@willowmere.example",
+   "sent_at": "2025-09-10T17:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Rosalind,\n\nThanks for the context. I'll send a summary of how your reagents handles this and a few references.\n\n> Thanks for getting in touch.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m04",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.hargreave@willowmere.example",
+   "sent_at": "2025-09-15T22:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Rosalind -\n\nPlease find our standard confidentiality agreement attached for your review.\n\n> Thanks for the context.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m05",
+   "thread_id": "th_0074",
+   "from": "rosalind.hargreave@willowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-25T04:57:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\nThanks,\nRosalind\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m06",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.hargreave@willowmere.example",
+   "sent_at": "2025-09-29T08:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Rosalind -\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m07",
+   "thread_id": "th_0074",
+   "from": "rosalind.hargreave@willowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-04T12:57:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Elmar,\n\nThanks for the proposal; we will review it internally and come back to you.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\nRosalind Hargreave\nDirector of Screening, Willowmere Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m08",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.hargreave@willowmere.example",
+   "sent_at": "2025-10-06T14:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Rosalind,\n\nA brief reminder in case my earlier message got buried.\n\n> Thanks for the proposal; we will review it internally and come back to you.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m09",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.hargreave@willowmere.example",
+   "sent_at": "2025-10-08T18:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Rosalind,\n\nJust checking whether your reagents is of interest for the work at Willowmere Research Centre.\n\nThanks,\nElmar"
+  }
+ ]
+}

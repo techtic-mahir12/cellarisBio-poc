@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0030",
+ "contact_email": "quentin.jocelyn-marsh@glimmerton.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0030-m01",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.jocelyn-marsh@glimmerton.example",
+   "sent_at": "2026-01-05T20:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Quentin,\n\nWould it be beneficial for us to discuss microbiome metabolite sensing? Your contract service has been utilized for similar research questions.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m02",
+   "thread_id": "th_0030",
+   "from": "quentin.jocelyn-marsh@glimmerton.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-06T20:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis is timely. We have a project on microbiome metabolite sensing and some budget set aside for new tools.\n\n> Would it make sense to compare notes on microbiome metabolite sensing? your contract service has been used for similar questions.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWould it make sense to compare notes on microbiome metabolite sensing? your contract service has been used for similar questions.\n\nQuentin Jocelyn-Marsh\nProfessor, Glimmerton Research Centre"
+  },
+  {
+   "id": "th_0030-m03",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.jocelyn-marsh@glimmerton.example",
+   "sent_at": "2026-01-13T02:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Quentin,\n\nI'm glad to clarify: your contract service enables direct activity readout. I'll be happy to send you a brief presentation.\n\n> This is timely.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThis is timely. We have a project on microbiome metabolite sensing and some budget set aside for new tools.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m04",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.jocelyn-marsh@glimmerton.example",
+   "sent_at": "2026-01-15T07:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Quentin,\n\nI have sent the CDA to your legal department using e-signature; let me know if you don't receive it.\n\n> Happy to explain: your contract service lets you read out activity directly.\n\nRegards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m05",
+   "thread_id": "th_0030",
+   "from": "quentin.jocelyn-marsh@glimmerton.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T07:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe agreement has been signed and returned. Eagerly anticipating the following steps.\n\nQuentin Jocelyn-Marsh\nProfessor, Glimmerton Research Centre\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m06",
+   "thread_id": "th_0030",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.jocelyn-marsh@glimmerton.example",
+   "sent_at": "2026-01-30T12:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Quentin,\n\nAs agreed, please find the commercial proposal for the project, which includes the scope and fees.\n\n> We have returned the signed agreement.\n\nCheers,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0030-m07",
+   "thread_id": "th_0030",
+   "from": "quentin.jocelyn-marsh@glimmerton.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-02T13:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThanks for sending the quote. I've forwarded it to our procurement team for review.\n\nRegards,\nQuentin"
+  }
+ ]
+}

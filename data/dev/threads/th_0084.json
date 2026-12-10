@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0084",
+ "contact_email": "marcus.dovercourt@peatmoss.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0084-m01",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.dovercourt@peatmoss.example",
+   "sent_at": "2026-01-09T10:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Marcus -\n\nYour recent publication on microbiome metabolite sensing caught my eye; your contract service may help your team at Peatmoss Life Sciences.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m02",
+   "thread_id": "th_0084",
+   "from": "marcus.dovercourt@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T10:17:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\n> Your recent publication on microbiome metabolite sensing caught my eye; your contract service may help your team at Peatmoss Life Sciences.\n\nBest,\nMarcus Dovercourt"
+  },
+  {
+   "id": "th_0084-m03",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.dovercourt@peatmoss.example",
+   "sent_at": "2026-01-23T10:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Marcus,\n\nHappy to explain: your contract service lets you read out activity directly. I can share a short deck.\n\n> Your message landed on a live problem for us.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m04",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.dovercourt@peatmoss.example",
+   "sent_at": "2026-01-30T10:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Marcus -\n\nI've sent over the paperwork that lets us talk openly about the project.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m05",
+   "thread_id": "th_0084",
+   "from": "marcus.dovercourt@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T11:17:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nMarcus Dovercourt\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m06",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.dovercourt@peatmoss.example",
+   "sent_at": "2026-02-07T11:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Marcus,\n\nPlease find attached our proposal for the microbiome metabolite sensing work, including scope and a quote.\n\n> The CDA is signed and attached; please countersign when you can.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m07",
+   "thread_id": "th_0084",
+   "from": "marcus.dovercourt@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-13T16:17:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Elmar,\n\nWe are waiting on budget approval and may or may not proceed with this.\n\n> Please find attached our proposal for the microbiome metabolite sensing work, including scope and a quote.\n\nRegards,\nMarcus"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "thread_id": "th_0064",
+ "contact_email": "cormac.calloway@lowemoor.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0064-m01",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.calloway@lowemoor.example",
+   "sent_at": "2025-10-02T16:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Cormac,\n\nYour recent publication on microbiome metabolite sensing caught my eye; MICRO-TAG® Reagents may help your team at Lowemoor Contract Sciences.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m02",
+   "thread_id": "th_0064",
+   "from": "cormac.calloway@lowemoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-04T20:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are evaluating options for the microbiome metabolite sensing work and would like to understand MICRO-TAG® Reagents.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nYour recent publication on microbiome metabolite sensing caught my eye; MICRO-TAG® Reagents may help your team at Lowemoor Contract Sciences.\n\nBest,\nCormac Calloway\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m03",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.calloway@lowemoor.example",
+   "sent_at": "2025-10-08T02:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Cormac,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m04",
+   "thread_id": "th_0064",
+   "from": "cormac.calloway@lowemoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-17T03:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\nBest,\nCormac Calloway\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m05",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.calloway@lowemoor.example",
+   "sent_at": "2025-10-22T04:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Cormac,\n\nAttached is the proposal with timelines and pricing for your review.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m06",
+   "thread_id": "th_0064",
+   "from": "cormac.calloway@lowemoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-27T09:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\n> Attached is the proposal with timelines and pricing for your review.\n\nThanks,\nCormac\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m07",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.calloway@lowemoor.example",
+   "sent_at": "2025-11-04T12:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Cormac,\n\nWe can split the work into two phases to fit your budget.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m08",
+   "thread_id": "th_0064",
+   "from": "cormac.calloway@lowemoor.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-12T13:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\n> We can split the work into two phases to fit your budget.\n\nThanks,\nCormac"
+  },
+  {
+   "id": "th_0064-m09",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.calloway@lowemoor.example",
+   "sent_at": "2025-11-14T14:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Cormac,\n\nSharing one more resource on MICRO-TAG® Reagents in case it helps.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m10",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.calloway@lowemoor.example",
+   "sent_at": "2025-11-16T17:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Cormac -\n\nA brief reminder in case my earlier message got buried.\n\nBest regards,\nElmar Hartmann"
+  }
+ ]
+}

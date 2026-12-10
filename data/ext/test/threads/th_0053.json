@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0053",
+ "contact_email": "felix.bianchi@falkirk-univ.example",
+ "subject": "OTI for epigenetic regulation",
+ "messages": [
+  {
+   "id": "th_0053-m01",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.bianchi@falkirk-univ.example",
+   "sent_at": "2026-09-22T11:41:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for epigenetic regulation",
+   "body": "Dear Dr. Bianchi,\n\nI hope this finds you well. I'm reaching out because University of Falkirk is doing interesting work in epigenetic regulation, and OTI may fit some of the transcription factors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk6abaa7093ae719e30f23d138b041330969118ba81da7ef5b"
+  },
+  {
+   "id": "th_0053-m02",
+   "thread_id": "th_0053",
+   "from": "felix.bianchi@falkirk-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T07:55:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for epigenetic regulation",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nFelix Bianchi",
+   "graph_id": "AAMk2371ebf48f4f44914b492f4194793c98aea9fdce09ffdda5"
+  },
+  {
+   "id": "th_0053-m03",
+   "thread_id": "th_0053",
+   "from": "felix.bianchi@falkirk-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T09:32:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for epigenetic regulation",
+   "body": "Adding my colleague who runs the epigenetic regulation projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the transcription factors project.\n\nThanks,\nFelix\n\nFelix Bianchi\nPrincipal Scientist\nUniversity of Falkirk",
+   "graph_id": "AAMk0e57ad552b8904c61759c2869df5363ac9b0c65f67672105"
+  },
+  {
+   "id": "th_0053-m04",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.bianchi@falkirk-univ.example",
+   "sent_at": "2026-10-06T13:19:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for epigenetic regulation",
+   "body": "Hi Felix,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkdb33ab4e0be38e3a71a86845d4626a5411059ebdec4700be"
+  },
+  {
+   "id": "th_0053-m05",
+   "thread_id": "th_0053",
+   "from": "felix.bianchi@falkirk-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T08:27:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for epigenetic regulation",
+   "body": "One more question - do you have experience with transcription factors in primary cells?\n\nRegards,\nFelix Bianchi\nPrincipal Scientist | University of Falkirk\n\nOn 2026-10-06, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Felix,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk4fd8ab2961100a3ad403df06b09d0679eab90092b6d2cf21"
+  },
+  {
+   "id": "th_0053-m06",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.bianchi@falkirk-univ.example",
+   "sent_at": "2026-10-19T13:21:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for epigenetic regulation",
+   "body": "Dear Dr. Bianchi,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk5eb4e1314eeac58fdffd17a7336dfb4c18236b1079d2e94a"
+  },
+  {
+   "id": "th_0053-m07",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.bianchi@falkirk-univ.example",
+   "sent_at": "2026-10-26T08:57:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for epigenetic regulation",
+   "body": "Hi Felix,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk646c2e235f87fc54a9029d71eb2f1e4c35d9a5c3d1c28a74",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0053-m08",
+   "thread_id": "th_0053",
+   "from": "felix.bianchi@falkirk-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T07:46:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for epigenetic regulation",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nRegards,\nFelix Bianchi\nPrincipal Scientist | University of Falkirk",
+   "graph_id": "AAMk8bf6c6e87fb66ff60f351e0ec65304d399d1a5cea7df61ad"
+  }
+ ]
+}

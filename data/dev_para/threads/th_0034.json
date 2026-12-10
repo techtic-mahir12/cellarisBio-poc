@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0034",
+ "contact_email": "una.hargreave@tidewell.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0034-m01",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.hargreave@tidewell.example",
+   "sent_at": "2025-10-26T20:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Una,\n\nI wanted to contact you because your kinase inhibitor profiling work seems well-suited for our MICRO-TAG® service options.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m02",
+   "thread_id": "th_0034",
+   "from": "una.hargreave@tidewell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-29T02:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThank you for your email. We're planning a screening next quarter and need an improved readout method. Could you provide more details about your MICRO-TAG® services?\n\nUna Hargreave\nProcurement Manager, Tidewell Bio\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m03",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.hargreave@tidewell.example",
+   "sent_at": "2025-11-05T02:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Una,\n\nAs we talked about, here is the business offer outlining the project's scope and associated costs.\n\n> Thanks for getting in touch.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m04",
+   "thread_id": "th_0034",
+   "from": "una.hargreave@tidewell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-09T05:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe cost exceeds our budget. Is there any potential to adjust the fee for a larger batch?\n\nThanks,\nUna\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m05",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.hargreave@tidewell.example",
+   "sent_at": "2025-11-15T05:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Una,\n\nWe could divide the project into two phases to better match your budget constraints.\n\n> The price is above what we budgeted.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0034-m06",
+   "thread_id": "th_0034",
+   "from": "una.hargreave@tidewell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-22T10:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nConsider this email as our approval; I have attached the signed agreement.\n\n> We can split the work into two phases to fit your budget.\n\nRegards,\nUna\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m07",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.hargreave@tidewell.example",
+   "sent_at": "2025-11-24T14:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Una,\n\nThank you. We'll confirm the project start date and provide onboarding instructions.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

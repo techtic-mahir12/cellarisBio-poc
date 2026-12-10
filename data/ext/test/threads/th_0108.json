@@ -1,0 +1,91 @@
+{
+ "thread_id": "th_0108",
+ "contact_email": "busch@ravensworthpharma.example",
+ "subject": "Gpcrs project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0108-m01",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "busch@ravensworthpharma.example",
+   "sent_at": "2026-11-04T07:29:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - MICRO-TAG® Services",
+   "body": "Dear Hannah Busch,\n\nI came across your group's work on RNA therapeutics at Ravensworth Life Sciences and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk8ebf5eccf428c19e025ca76e09be84f4045d4463641e937e"
+  },
+  {
+   "id": "th_0108-m02",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "busch@ravensworthpharma.example",
+   "sent_at": "2026-11-06T09:07:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Hi Hannah,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkca3d6d9ba315a701f75f4a0bf9f55322ec3688a4928f4dba"
+  },
+  {
+   "id": "th_0108-m03",
+   "thread_id": "th_0108",
+   "from": "busch@ravensworthpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T10:07:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for RNA therapeutics work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nBest wishes,\nHannah\n\nOn 2026-11-06, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Hannah,\n> \n> A quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk92af45e4dae42fb98821b50139f728579a43fafb3e74d1d3"
+  },
+  {
+   "id": "th_0108-m04",
+   "thread_id": "th_0108",
+   "from": "busch@ravensworthpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T11:24:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nHannah\n\nOn 2026-11-09, Hannah Busch <busch@ravensworthpharma.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for RNA therapeutics work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMk1126df5da4363a5750f11a4453d0bb7f848af7f6f8156e91"
+  },
+  {
+   "id": "th_0108-m05",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "busch@ravensworthpharma.example",
+   "sent_at": "2026-11-16T11:59:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Dear Hannah Busch,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk30b58b0e6cbc1e3a80699947610394a474de13681cbaf6f4"
+  },
+  {
+   "id": "th_0108-m06",
+   "thread_id": "th_0108",
+   "from": "busch@ravensworthpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-19T07:07:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThank you for your time. After internal discussion we have decided to go with another provider for this project.\n\nKind regards,\nHannah Busch\n\nOn 2026-11-16, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Hannah Busch,\n> \n> Yes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk649bffe3497c09ef95cae4619f6ec9b1981b865cd94b0bf7"
+  },
+  {
+   "id": "th_0108-m07",
+   "thread_id": "th_0108",
+   "from": "elmar@cellarisbio.example",
+   "to": "busch@ravensworthpharma.example",
+   "sent_at": "2026-11-20T15:24:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Hi Hannah,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-19, Hannah Busch <busch@ravensworthpharma.example> wrote:\n> Hi Elmar,\n> \n> Thank you for your time. After internal discussion we have decided to go with another provider for this project.",
+   "graph_id": "AAMk4667df2fa80a267b398e7fd549b337ea94239112f381dfa1"
+  }
+ ]
+}

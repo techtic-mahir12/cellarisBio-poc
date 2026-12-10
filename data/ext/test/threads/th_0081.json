@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0081",
+ "contact_email": "elena.bergmann@greystone-biosci.example",
+ "subject": "MICRO-TAG® Services for stem cell differentiation",
+ "messages": [
+  {
+   "id": "th_0081-m01",
+   "thread_id": "th_0081",
+   "from": "elmar@cellarisbio.example",
+   "to": "elena.bergmann@greystone-biosci.example",
+   "sent_at": "2026-10-14T10:23:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for stem cell differentiation",
+   "body": "Dear Dr. Bergmann,\n\nI came across your group's work on stem cell differentiation at Greystone Biosciences and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMkc08477d00ea3ed3555065f9490611067c2f49c270cd13dcc"
+  },
+  {
+   "id": "th_0081-m02",
+   "thread_id": "th_0081",
+   "from": "elena.bergmann@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T12:34:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for stem cell differentiation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nRegards,\nElena Bergmann\nAssociate Professor | Greystone Biosciences",
+   "graph_id": "AAMkcf32f25fc4d30e7fa14f1229d1b3a9da125fdb39829aaa50"
+  },
+  {
+   "id": "th_0081-m03",
+   "thread_id": "th_0081",
+   "from": "elena.bergmann@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T12:57:46",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for stem cell differentiation",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nRegards,\nElena Bergmann\nAssociate Professor | Greystone Biosciences\n\nOn 2026-10-19, Elena Bergmann <elena.bergmann@greystone-biosci.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMkef38491aad02b9b08ac62fdb446a7156efba252bca4a4838"
+  },
+  {
+   "id": "th_0081-m04",
+   "thread_id": "th_0081",
+   "from": "elmar@cellarisbio.example",
+   "to": "elena.bergmann@greystone-biosci.example",
+   "sent_at": "2026-10-28T07:01:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for stem cell differentiation",
+   "body": "Dear Dr. Bergmann,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk91fc10f3bbdbf58768916f81a6b16e4a42375c3b63fb4320"
+  },
+  {
+   "id": "th_0081-m05",
+   "thread_id": "th_0081",
+   "from": "elena.bergmann@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T16:14:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for stem cell differentiation",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nBest wishes,\nElena",
+   "graph_id": "AAMk93f083d6517d8120372f6a9551f1bbec46b1b2e474f44873"
+  },
+  {
+   "id": "th_0081-m06",
+   "thread_id": "th_0081",
+   "from": "elmar@cellarisbio.example",
+   "to": "elena.bergmann@greystone-biosci.example",
+   "sent_at": "2026-11-03T13:58:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for stem cell differentiation",
+   "body": "Hi Elena,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk63c9e819f5b77bf0c9e147c97ab26d85ab80d26dae4dbebe"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "domain_aliases": {
+  "lowell-mail.example": "lowell-inst.example",
+  "cromer-mail.example": "cromer-inst.example",
+  "saltmarsh-mail.example": "saltmarsh-cro.example",
+  "amberley-mail.example": "amberley-med.example",
+  "holloway-mail.example": "holloway-inst.example",
+  "marlow-mail.example": "marlow-ri.example",
+  "keswick-mail.example": "keswick-med.example",
+  "garston-mail.example": "garston-research.example",
+  "farley-mail.example": "farley-tx.example",
+  "northcliff-mail.example": "northcliff-biosci.example",
+  "elmstead-mail.example": "elmstead-med.example",
+  "newhall-mail.example": "newhall-ri.example",
+  "dorking-mail.example": "dorking-cro.example",
+  "halden-mail.example": "haldenpharma.example",
+  "lindenhof-mail.example": "lindenhof-tx.example",
+  "silverbirch-mail.example": "silverbirch-inst.example",
+  "sunhaven-mail.example": "sunhaven-inst.example"
+ }
+}

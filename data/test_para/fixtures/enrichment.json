@@ -1,0 +1,1967 @@
+{
+ "_note": "STAND-IN for an enrichment provider (Apollo/Clearbit-style lookup). Fixed table, SYNTHETIC, covers about 85% of raw emails on purpose; the engine only fills fields that are empty.",
+ "by_email": {
+  "aiden.eastvale@dewmoor.example": {
+   "title": "Senior Scientist",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "dewmoor.example"
+  },
+  "aiden.falconer@lochwood.example": {
+   "title": "Group Leader",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "lochwood.example"
+  },
+  "aiden.haverford@pollenby.example": {
+   "title": "Staff Scientist",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "pollenby.example"
+  },
+  "aiden.inglis@briarwood.example": {
+   "title": "VP Research",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "briarwood.example"
+  },
+  "aiden.kowalczyk@inverlea.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "inverlea.example"
+  },
+  "aiden.trevino@whinmoor.example": {
+   "title": "Research Associate",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "whinmoor.example"
+  },
+  "aiden.wexford@fernhaven.example": {
+   "title": "Head of Discovery",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "fernhaven.example"
+  },
+  "aiden.yoshimura@umberlea.example": {
+   "title": "Research Associate",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "umberlea.example"
+  },
+  "alexander.brandvold@tidewell.example": {
+   "title": "Head of Discovery",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "tidewell.example"
+  },
+  "alexander.drummond@rosehaven.example": {
+   "title": "VP Research",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "rosehaven.example"
+  },
+  "alexander.juniper@peatmoss.example": {
+   "title": "Lab Manager",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "peatmoss.example"
+  },
+  "alexander.petrovic@saltmarsh.example": {
+   "title": "VP Research",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "saltmarsh.example"
+  },
+  "alexander.ziegler@larkspur.example": {
+   "title": "Principal Investigator",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "larkspur.example"
+  },
+  "anselm.brandvold@dovedale.example": {
+   "title": "VP Research",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "dovedale.example"
+  },
+  "beatrix.dunmore@oakhurst-group.example": {
+   "title": "Graduate Student",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "oakhurst.example"
+  },
+  "beatrix.dunmore@oakhurst.example": {
+   "title": "Graduate Student",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "oakhurst.example"
+  },
+  "beatrix.forsythe@oakhurst.example": {
+   "title": "VP Research",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "oakhurst.example"
+  },
+  "beatrix.inglis@thistledown.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "thistledown.example"
+  },
+  "beatrix.keswick@kestrelhill.example": {
+   "title": "Head of Discovery",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "kestrelhill.example"
+  },
+  "beatrix.montrose@underwood.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "underwood.example"
+  },
+  "beatrix.thackeray@glenmora.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "glenmora.example"
+  },
+  "benadict.abernathy@silverfen.example": {
+   "title": "Senior Scientist",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "silverfen.example"
+  },
+  "benadict.elphick@cresthaven.example": {
+   "title": "Staff Scientist",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "cresthaven.example"
+  },
+  "benedict.abernathy@silverfen.example": {
+   "title": "Senior Scientist",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "silverfen.example"
+  },
+  "benedict.fairbourne@jessamine.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "jessamine.example"
+  },
+  "benedict.galloway@sagebrook.example": {
+   "title": "Procurement Manager",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "sagebrook.example"
+  },
+  "benedict.oldfield@oakhurst-group.example": {
+   "title": "Graduate Student",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "oakhurst.example"
+  },
+  "benedict.oldfield@oakhurst.example": {
+   "title": "Graduate Student",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "oakhurst.example"
+  },
+  "brigid.ashgrove@corvane.example": {
+   "title": "Staff Scientist",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "corvane.example"
+  },
+  "brigid.lindqvist@wheatley.example": {
+   "title": "Lab Manager",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "wheatley.example"
+  },
+  "brigid.northcott@quincefield.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "quincefield.example"
+  },
+  "brigid.tennyson@brightwater.example": {
+   "title": "Director of Screening",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "brightwater.example"
+  },
+  "caspar.brandvold@ashmoor.example": {
+   "title": "Director of Screening",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "ashmoor.example"
+  },
+  "caspar.dovercourt@greenholme.example": {
+   "title": "Research Associate",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "greenholme.example"
+  },
+  "caspar.sutherland@foxglove.example": {
+   "title": "Staff Scientist",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "foxglove.example"
+  },
+  "caspar.trevino@elmstead-group.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "elmstead.example"
+  },
+  "caspar.trevino@elmstead.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "elmstead.example"
+  },
+  "caspar.xanthos@lavender.example": {
+   "title": "Head of Discovery",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "lavender.example"
+  },
+  "chistopher.yoshimura@mossvale.example": {
+   "title": "Research Associate",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "mossvale.example"
+  },
+  "christopher.jessop@ardmore.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "ardmore.example"
+  },
+  "christopher.yoshimura@mossvale.example": {
+   "title": "Research Associate",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "mossvale.example"
+  },
+  "cormac.bannerman@eskmouth.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "eskmouth.example"
+  },
+  "cormac.calloway@lowemoor.example": {
+   "title": "Group Leader",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "lowemoor.example"
+  },
+  "cormac.eastvale@gorsemere.example": {
+   "title": "Head of Discovery",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "gorsemere.example"
+  },
+  "cormac.lindqvist@bluecliff.example": {
+   "title": "Professor",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "bluecliff.example"
+  },
+  "dalia.crispin@cresthaven.example": {
+   "title": "Professor",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "cresthaven.example"
+  },
+  "dalia.isaksen@zephyrhill.example": {
+   "title": "Director of Screening",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "zephyrhill.example"
+  },
+  "dalia.jocelyn-marsh@hartsease.example": {
+   "title": "Senior Scientist",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "hartsease.example"
+  },
+  "dalia.nakamura-reyes@jovian.example": {
+   "title": "Lab Manager",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "jovian.example"
+  },
+  "dalia.ostrander@rosehaven.example": {
+   "title": "Staff Scientist",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "rosehaven.example"
+  },
+  "dalia.winterbourne@parkgate.example": {
+   "title": "Graduate Student",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "parkgate.example"
+  },
+  "delia.dovercourt@zeal.example": {
+   "title": "Senior Scientist",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "zeal.example"
+  },
+  "delia.ingram@rushmere.example": {
+   "title": "Head of Discovery",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "rushmere.example"
+  },
+  "delia.jessop+zoom@driftwood.example": {
+   "title": "Principal Investigator",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "driftwood.example"
+  },
+  "delia.jessop@driftwood.example": {
+   "title": "Principal Investigator",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "driftwood.example"
+  },
+  "delia.rasmussen@ottermere.example": {
+   "title": "VP Research",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "ottermere.example"
+  },
+  "delia.sandoval@foxglove.example": {
+   "title": "VP Research",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "foxglove.example"
+  },
+  "delia.stanhope@zinnia-group.example": {
+   "title": "Group Leader",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "zinnia.example"
+  },
+  "delia.stanhope@zinnia.example": {
+   "title": "Group Leader",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "zinnia.example"
+  },
+  "emeric.aldous@brackenridge.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "brackenridge.example"
+  },
+  "emeric.crispin@pollenby.example": {
+   "title": "Procurement Manager",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "pollenby.example"
+  },
+  "emeric.yarrowby@daleview.example": {
+   "title": "Professor",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "daleview.example"
+  },
+  "evander.brandvold@yarrowdale.example": {
+   "title": "Graduate Student",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "yarrowdale.example"
+  },
+  "evander.drummond@bluecliff.example": {
+   "title": "Lab Manager",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "bluecliff.example"
+  },
+  "evander.forsythe+ses@aspenvale.example": {
+   "title": "Research Associate",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "aspenvale.example"
+  },
+  "evander.forsythe@aspenvale.example": {
+   "title": "Research Associate",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "aspenvale.example"
+  },
+  "evander.ingram+zoom@yellowstone.example": {
+   "title": "Research Scientist",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "yellowstone.example"
+  },
+  "evander.ingram@yellowstone.example": {
+   "title": "Research Scientist",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "yellowstone.example"
+  },
+  "evander.jessop@quillon.example": {
+   "title": "Procurement Manager",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "quillon.example"
+  },
+  "evander.keswick@pollenby.example": {
+   "title": "Procurement Manager",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "pollenby.example"
+  },
+  "evander.kowalczyk@yellowstone.example": {
+   "title": "Head of Discovery",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "yellowstone.example"
+  },
+  "fiona.bellweather@zenithale.example": {
+   "title": "Lab Manager",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "zenithale.example"
+  },
+  "fiona.vasquez@greywell.example": {
+   "title": "Director of Screening",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "greywell.example"
+  },
+  "freya.aldous@dunmere.example": {
+   "title": "Senior Scientist",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "dunmere.example"
+  },
+  "freya.fairbourne@zinnia.example": {
+   "title": "VP Research",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "zinnia.example"
+  },
+  "freya.iverson@lavender.example": {
+   "title": "Head of Discovery",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "lavender.example"
+  },
+  "freya.underhill@nutfield.example": {
+   "title": "Graduate Student",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "nutfield.example"
+  },
+  "freya.vasquez@dunhollow.example": {
+   "title": "Lab Manager",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "dunhollow.example"
+  },
+  "freya.zimmermann@eskmouth.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "eskmouth.example"
+  },
+  "gabrielle.chadwick@violetbank.example": {
+   "title": "Head of Discovery",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "violetbank.example"
+  },
+  "gabrielle.elphick@zinnia-group.example": {
+   "title": "Graduate Student",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "zinnia.example"
+  },
+  "gabrielle.elphick@zinnia.example": {
+   "title": "Graduate Student",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "zinnia.example"
+  },
+  "gabrielle.trevino@lavender.example": {
+   "title": "Research Associate",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "lavender.example"
+  },
+  "gabrielle.upshaw@eskmouth.example": {
+   "title": "Head of Discovery",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "eskmouth.example"
+  },
+  "gareth.dovercourt+ses@tidewell.example": {
+   "title": "Staff Scientist",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "tidewell.example"
+  },
+  "gareth.dovercourt@tidewell.example": {
+   "title": "Staff Scientist",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "tidewell.example"
+  },
+  "gareth.maddox@ravenscar.example": {
+   "title": "Graduate Student",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "ravenscar.example"
+  },
+  "gideon.galloway+ses@ashmoor.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "ashmoor.example"
+  },
+  "gideon.galloway@ashmoor.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "ashmoor.example"
+  },
+  "gideon.haverford@jaspermoor.example": {
+   "title": "Senior Scientist",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "jaspermoor.example"
+  },
+  "gideon.jarvinen@vinecroft.example": {
+   "title": "VP Research",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "vinecroft.example"
+  },
+  "gideon.lindqvist@heatherlea.example": {
+   "title": "Principal Investigator",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "heatherlea.example"
+  },
+  "gideon.montrose@brackenridge.example": {
+   "title": "Graduate Student",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "brackenridge.example"
+  },
+  "gideon.nightingale@coldharbor.example": {
+   "title": "Research Associate",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "coldharbor.example"
+  },
+  "hana.forsythe@daleview.example": {
+   "title": "Research Scientist",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "daleview.example"
+  },
+  "hana.jocelyn-marsh@zenithale.example": {
+   "title": "Senior Scientist",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "zenithale.example"
+  },
+  "hana.rosecrans@hazelmere.example": {
+   "title": "Staff Scientist",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "hazelmere.example"
+  },
+  "hana.valdespino@nettlebed.example": {
+   "title": "Head of Discovery",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "nettlebed.example"
+  },
+  "helena.chadwick@alderbrook.example": {
+   "title": "Research Scientist",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "alderbrook.example"
+  },
+  "helena.lindqvist@redwillow.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "redwillow.example"
+  },
+  "helena.ostrander@oakhurst.example": {
+   "title": "Director of Screening",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "oakhurst.example"
+  },
+  "helena.thackeray@vervain.example": {
+   "title": "Senior Scientist",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "vervain.example"
+  },
+  "helena.vanterpool@heatherlea.example": {
+   "title": "Group Leader",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "heatherlea.example"
+  },
+  "ignatius.eastvale@zinnia.example": {
+   "title": "Graduate Student",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "zinnia.example"
+  },
+  "ignatius.holloway@quincefield.example": {
+   "title": "Graduate Student",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "quincefield.example"
+  },
+  "ignatius.sutherland@edgewater.example": {
+   "title": "Lab Manager",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "edgewater.example"
+  },
+  "ignatyus.sutherland@edgewater.example": {
+   "title": "Lab Manager",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "edgewater.example"
+  },
+  "ivor.drummond@stonebridge.example": {
+   "title": "Principal Investigator",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "stonebridge.example"
+  },
+  "ivor.garrity@yarrowmere.example": {
+   "title": "Research Associate",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "yarrowmere.example"
+  },
+  "ivor.rosecrans@teaselmere.example": {
+   "title": "Research Associate",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "teaselmere.example"
+  },
+  "ivor.ziegler@bluecliff.example": {
+   "title": "Staff Scientist",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "bluecliff.example"
+  },
+  "janessa.jocelyn-marsh@wheatley.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "wheatley.example"
+  },
+  "janessa.radcliffe@ironvale.example": {
+   "title": "Procurement Manager",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "ironvale.example"
+  },
+  "jocelyn.blackwood@millbrook.example": {
+   "title": "Staff Scientist",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "millbrook.example"
+  },
+  "jocelyn.drummond@cresthaven.example": {
+   "title": "Director of Screening",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "cresthaven.example"
+  },
+  "jocelyn.fenwick@jovian.example": {
+   "title": "Senior Scientist",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "jovian.example"
+  },
+  "jocelyn.hargreave@brackenridge.example": {
+   "title": "Research Associate",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "brackenridge.example"
+  },
+  "jocelyn.keswick@jessamine.example": {
+   "title": "Research Scientist",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "jessamine.example"
+  },
+  "jocelyn.sandoval@teaselmere.example": {
+   "title": "Staff Scientist",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "teaselmere.example"
+  },
+  "jocelyn.yeoman@sagebrook.example": {
+   "title": "Research Scientist",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "sagebrook.example"
+  },
+  "jonatan.zeller@fernhaven.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "fernhaven.example"
+  },
+  "jonathan.aldous@upperton.example": {
+   "title": "Head of Discovery",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "upperton.example"
+  },
+  "jonathan.elphick@kelpie.example": {
+   "title": "Professor",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "kelpie.example"
+  },
+  "jonathan.jessop@parkgate.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "parkgate.example"
+  },
+  "jonathan.vasquez@daleview.example": {
+   "title": "Lab Manager",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "daleview.example"
+  },
+  "jonathan.zeller@fernhaven.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "fernhaven.example"
+  },
+  "katharine.lockhart@kelpie.example": {
+   "title": "Professor",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "kelpie.example"
+  },
+  "katherine.dovercourt@bramblewick.example": {
+   "title": "VP Research",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "bramblewick.example"
+  },
+  "katherine.ellingham@velvetleaf.example": {
+   "title": "Research Associate",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "velvetleaf.example"
+  },
+  "katherine.hargreave@heatherlea.example": {
+   "title": "Professor",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "heatherlea.example"
+  },
+  "katherine.lockhart@kelpie.example": {
+   "title": "Professor",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "kelpie.example"
+  },
+  "katherine.nakamura-reyes@ivybridge.example": {
+   "title": "VP Research",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "ivybridge.example"
+  },
+  "katherine.uzoma@birchcombe.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "birchcombe.example"
+  },
+  "katherine.yoshimura@aspenvale.example": {
+   "title": "Head of Discovery",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "aspenvale.example"
+  },
+  "katheryne.dovercourt@bramblewick.example": {
+   "title": "VP Research",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "bramblewick.example"
+  },
+  "kieran.calloway@hawksworth.example": {
+   "title": "Senior Scientist",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "hawksworth.example"
+  },
+  "kieran.eastvale@ullswater.example": {
+   "title": "Lab Manager",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "ullswater.example"
+  },
+  "kieran.fenwick@hartsease.example": {
+   "title": "Group Leader",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "hartsease.example"
+  },
+  "kieran.haverford+ses@brightwater.example": {
+   "title": "Research Scientist",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "brightwater.example"
+  },
+  "kieran.haverford@brightwater.example": {
+   "title": "Research Scientist",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "brightwater.example"
+  },
+  "kieran.holloway@brightwater.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "brightwater.example"
+  },
+  "kieran.jarvinen@zinnia.example": {
+   "title": "Senior Scientist",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "zinnia.example"
+  },
+  "kieran.quantrill@zephyrhill.example": {
+   "title": "Head of Discovery",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "zephyrhill.example"
+  },
+  "kieran.zeller@fieldstone.example": {
+   "title": "Research Associate",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "fieldstone.example"
+  },
+  "konrad.ashby@ashmoor.example": {
+   "title": "Graduate Student",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "ashmoor.example"
+  },
+  "konrad.fenwick@fallowfield.example": {
+   "title": "VP Research",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "fallowfield.example"
+  },
+  "konrad.garrity@bluecliff.example": {
+   "title": "Graduate Student",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "bluecliff.example"
+  },
+  "konrad.gladstone@corvane.example": {
+   "title": "Group Leader",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "corvane.example"
+  },
+  "konrad.isaksen@zephyrhill.example": {
+   "title": "Graduate Student",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "zephyrhill.example"
+  },
+  "konrad.radcliffe@clearwater.example": {
+   "title": "Principal Investigator",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "clearwater.example"
+  },
+  "konrad.upshaw@glenhollow.example": {
+   "title": "Staff Scientist",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "glenhollow.example"
+  },
+  "konrad.ziegler@bramblewick.example": {
+   "title": "Research Scientist",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "bramblewick.example"
+  },
+  "leona.calloway@inverlea.example": {
+   "title": "Group Leader",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "inverlea.example"
+  },
+  "leona.ellingham@saltmarsh.example": {
+   "title": "VP Research",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "saltmarsh.example"
+  },
+  "leona.ostrander@copperfield.example": {
+   "title": "Graduate Student",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "copperfield.example"
+  },
+  "leona.xanthos+zoom@dovedale.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "dovedale.example"
+  },
+  "leona.xanthos@dovedale.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "dovedale.example"
+  },
+  "leona.yarrowby@upperton.example": {
+   "title": "Director of Screening",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "upperton.example"
+  },
+  "lucinda.bannerman@fernbank.example": {
+   "title": "Principal Investigator",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "fernbank.example"
+  },
+  "lucinda.fairbourne@hartsease.example": {
+   "title": "Director of Screening",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "hartsease.example"
+  },
+  "lucinda.jarvinen@oldmoor.example": {
+   "title": "Professor",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "oldmoor.example"
+  },
+  "magnus.galloway@bluecliff.example": {
+   "title": "Graduate Student",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "bluecliff.example"
+  },
+  "magnus.mercado@orchardlea.example": {
+   "title": "Staff Scientist",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "orchardlea.example"
+  },
+  "magnus.vanterpool@dunhollow.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "dunhollow.example"
+  },
+  "marcus.aldous@clearwater.example": {
+   "title": "Principal Investigator",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "clearwater.example"
+  },
+  "marcus.aldous@marrowfield.example": {
+   "title": "Research Associate",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "marrowfield.example"
+  },
+  "marcus.elphick@thistledown.example": {
+   "title": "Group Leader",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "thistledown.example"
+  },
+  "marcus.kestrel+ses@redwillow.example": {
+   "title": "VP Research",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "redwillow.example"
+  },
+  "marcus.kestrel@redwillow.example": {
+   "title": "VP Research",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "redwillow.example"
+  },
+  "marcus.lindqvist@yellowstone.example": {
+   "title": "Procurement Manager",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "yellowstone.example"
+  },
+  "marcus.upshaw@stonebridge.example": {
+   "title": "Director of Screening",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "stonebridge.example"
+  },
+  "margaet.castellan@alderbrook.example": {
+   "title": "Procurement Manager",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "alderbrook.example"
+  },
+  "margaret.castellan@alderbrook.example": {
+   "title": "Procurement Manager",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "alderbrook.example"
+  },
+  "margaret.ellingham@hazelmere.example": {
+   "title": "Procurement Manager",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "hazelmere.example"
+  },
+  "margaret.embers@yarrowdale.example": {
+   "title": "Group Leader",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "yarrowdale.example"
+  },
+  "margaret.quantrill@coldharbor.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "coldharbor.example"
+  },
+  "margaret.yarrowby@flintlock.example": {
+   "title": "Senior Scientist",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "flintlock.example"
+  },
+  "nadia.ashby@marrowfield.example": {
+   "title": "Director of Screening",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "marrowfield.example"
+  },
+  "nadia.bellweather@oldmoor.example": {
+   "title": "Research Associate",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "oldmoor.example"
+  },
+  "nadia.haverford+instantly@daleview.example": {
+   "title": "Lab Manager",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "daleview.example"
+  },
+  "nadia.haverford@daleview.example": {
+   "title": "Lab Manager",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "daleview.example"
+  },
+  "nadia.lockhart@cedarmoor.example": {
+   "title": "Research Scientist",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "cedarmoor.example"
+  },
+  "nadia.nightingale@marrowfield.example": {
+   "title": "Senior Scientist",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "marrowfield.example"
+  },
+  "nadia.oyelaran@coldharbor.example": {
+   "title": "Graduate Student",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "coldharbor.example"
+  },
+  "nadia.radcliffe@pollenby.example": {
+   "title": "Procurement Manager",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "pollenby.example"
+  },
+  "nadia.trevino@yarrowmere.example": {
+   "title": "Principal Investigator",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "yarrowmere.example"
+  },
+  "neve.chadwick@marrowfield.example": {
+   "title": "Lab Manager",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "marrowfield.example"
+  },
+  "neve.fenwick@ironvale-group.example": {
+   "title": "Group Leader",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "ironvale.example"
+  },
+  "neve.fenwick@ironvale.example": {
+   "title": "Group Leader",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "ironvale.example"
+  },
+  "neve.nightingale@peatmoss.example": {
+   "title": "Procurement Manager",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "peatmoss.example"
+  },
+  "neve.ostrander@jessamine.example": {
+   "title": "Principal Investigator",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "jessamine.example"
+  },
+  "neve.sandoval@kelpie.example": {
+   "title": "Lab Manager",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "kelpie.example"
+  },
+  "neve.zeller@ironwood.example": {
+   "title": "Group Leader",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "ironwood.example"
+  },
+  "octavia.castellan@dunhollow.example": {
+   "title": "Head of Discovery",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "dunhollow.example"
+  },
+  "octavia.castellan@lowemoor.example": {
+   "title": "Head of Discovery",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "lowemoor.example"
+  },
+  "octavia.crispin@yarrowdale.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "yarrowdale.example"
+  },
+  "octavia.kilbride@alderbrook.example": {
+   "title": "Research Scientist",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "alderbrook.example"
+  },
+  "octavia.pemberton@ashmoor.example": {
+   "title": "Procurement Manager",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "ashmoor.example"
+  },
+  "octavia.yarrowby@corvane.example": {
+   "title": "Graduate Student",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "corvane.example"
+  },
+  "octavia.yarrowby@dunhollow.example": {
+   "title": "Graduate Student",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "dunhollow.example"
+  },
+  "otis.vanterpool@marrowfield.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "marrowfield.example"
+  },
+  "philippa.brandvold@elmstead.example": {
+   "title": "Group Leader",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "elmstead.example"
+  },
+  "philippa.inglis+ses@kinloch.example": {
+   "title": "VP Research",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "kinloch.example"
+  },
+  "philippa.inglis@kinloch.example": {
+   "title": "VP Research",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "kinloch.example"
+  },
+  "philippa.mercado@pennywhistle.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "pennywhistle.example"
+  },
+  "philippa.thackeray@kittiwake.example": {
+   "title": "Lab Manager",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "kittiwake.example"
+  },
+  "philyppa.brandvold@elmstead.example": {
+   "title": "Group Leader",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "elmstead.example"
+  },
+  "phylippa.thackeray@kittiwake.example": {
+   "title": "Lab Manager",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "kittiwake.example"
+  },
+  "priya.aldous@yewdale.example": {
+   "title": "Research Scientist",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "yewdale.example"
+  },
+  "priya.eastvale@inverlea.example": {
+   "title": "Research Scientist",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "inverlea.example"
+  },
+  "priya.underhill@tidewell.example": {
+   "title": "VP Research",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "tidewell.example"
+  },
+  "quentin.jocelyn-marsh@glimmerton.example": {
+   "title": "Professor",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "glimmerton.example"
+  },
+  "quentin.juniper@hartsease.example": {
+   "title": "Senior Scientist",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "hartsease.example"
+  },
+  "quentin.pemberton@kinloch.example": {
+   "title": "Principal Investigator",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "kinloch.example"
+  },
+  "quentin.trevino@ivorygate.example": {
+   "title": "VP Research",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "ivorygate.example"
+  },
+  "quentin.underhill@fieldstone.example": {
+   "title": "Research Associate",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "fieldstone.example"
+  },
+  "quentin.xanthos@rosehaven.example": {
+   "title": "Procurement Manager",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "rosehaven.example"
+  },
+  "rafael.calloway@nettlebed.example": {
+   "title": "Graduate Student",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "nettlebed.example"
+  },
+  "rafael.calloway@zephyrhill.example": {
+   "title": "Director of Screening",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "zephyrhill.example"
+  },
+  "rafael.embers@whinmoor.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "whinmoor.example"
+  },
+  "rafael.forsythe@meadowsweet.example": {
+   "title": "Lab Manager",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "meadowsweet.example"
+  },
+  "rafael.iverson@corvane.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "corvane.example"
+  },
+  "rafael.montrose@cresthaven.example": {
+   "title": "Group Leader",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "cresthaven.example"
+  },
+  "rafael.rasmussen@vinecroft.example": {
+   "title": "Research Associate",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "vinecroft.example"
+  },
+  "rafael.xanthos@everdawn.example": {
+   "title": "Graduate Student",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "everdawn.example"
+  },
+  "rafael.zeller@underwood.example": {
+   "title": "Graduate Student",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "underwood.example"
+  },
+  "rosalind.drummond@pinecrest.example": {
+   "title": "Procurement Manager",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "pinecrest.example"
+  },
+  "rosalind.hargreave@willowmere.example": {
+   "title": "Director of Screening",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "willowmere.example"
+  },
+  "rosalind.kestrel@vervain.example": {
+   "title": "Director of Screening",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "vervain.example"
+  },
+  "rosalind.kilbride@bramblewick.example": {
+   "title": "VP Research",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "bramblewick.example"
+  },
+  "rosalind.kowalczyk@kestrelhill.example": {
+   "title": "Principal Investigator",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "kestrelhill.example"
+  },
+  "sabine.aldous@zinnia-group.example": {
+   "title": "Head of Discovery",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "zinnia.example"
+  },
+  "sabine.aldous@zinnia.example": {
+   "title": "Head of Discovery",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "zinnia.example"
+  },
+  "sabine.bannerman@jovian.example": {
+   "title": "Procurement Manager",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "jovian.example"
+  },
+  "sabine.quillfeather@vervain.example": {
+   "title": "Research Scientist",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "vervain.example"
+  },
+  "sabine.tennyson@kittiwake.example": {
+   "title": "Group Leader",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "kittiwake.example"
+  },
+  "sabine.thackeray+ses@yellowstone.example": {
+   "title": "Procurement Manager",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "yellowstone.example"
+  },
+  "sabine.thackeray@yellowstone.example": {
+   "title": "Procurement Manager",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "yellowstone.example"
+  },
+  "sebasian.isaksen@everdawn.example": {
+   "title": "Director of Screening",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "everdawn.example"
+  },
+  "sebastian.aldous@zinnia.example": {
+   "title": "Graduate Student",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "zinnia.example"
+  },
+  "sebastian.dunmore@hazelmere.example": {
+   "title": "Director of Screening",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "hazelmere.example"
+  },
+  "sebastian.isaksen@everdawn.example": {
+   "title": "Director of Screening",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "everdawn.example"
+  },
+  "sebastian.lombardi@umberlea.example": {
+   "title": "Procurement Manager",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "umberlea.example"
+  },
+  "sebastian.lombardi@whinmoor.example": {
+   "title": "Research Scientist",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "whinmoor.example"
+  },
+  "sebastian.montrose@ravenscar.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "ravenscar.example"
+  },
+  "sebastian.quantrill@wheatley.example": {
+   "title": "Director of Screening",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "wheatley.example"
+  },
+  "silas.abernathy@orchardlea.example": {
+   "title": "Graduate Student",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "orchardlea.example"
+  },
+  "silas.aldous@wheatley.example": {
+   "title": "Procurement Manager",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "wheatley.example"
+  },
+  "silas.crispin@pinecrest.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "pinecrest.example"
+  },
+  "silas.winterbourne@dunhollow.example": {
+   "title": "Professor",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "dunhollow.example"
+  },
+  "silas.winterbourne@rushmere.example": {
+   "title": "Professor",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "rushmere.example"
+  },
+  "silas.yeoman@nutfield.example": {
+   "title": "Principal Investigator",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "nutfield.example"
+  },
+  "tamsin.bannerman@halden.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "halden.example"
+  },
+  "tamsin.bellweather@dunmere.example": {
+   "title": "Research Associate",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "dunmere.example"
+  },
+  "tamsin.kilbride@foxglove.example": {
+   "title": "Graduate Student",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "foxglove.example"
+  },
+  "tamsin.kowalczyk+instantly@glimmerton.example": {
+   "title": "Research Scientist",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "glimmerton.example"
+  },
+  "tamsin.kowalczyk@glimmerton.example": {
+   "title": "Research Scientist",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "glimmerton.example"
+  },
+  "tamsin.prescott@dovedale.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "dovedale.example"
+  },
+  "tamsin.thackeray@ardmore.example": {
+   "title": "Professor",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "ardmore.example"
+  },
+  "theadora.chadwick@wheatley.example": {
+   "title": "Research Scientist",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "wheatley.example"
+  },
+  "theodora.blackwood@glenhollow.example": {
+   "title": "Procurement Manager",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "glenhollow.example"
+  },
+  "theodora.chadwick@wheatley.example": {
+   "title": "Research Scientist",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "wheatley.example"
+  },
+  "theodora.stanhope@pennywhistle.example": {
+   "title": "Lab Manager",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "pennywhistle.example"
+  },
+  "tobias.ashgrove@dunhollow.example": {
+   "title": "Senior Scientist",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "dunhollow.example"
+  },
+  "tobias.ashgrove@ironbridge.example": {
+   "title": "Senior Scientist",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "ironbridge.example"
+  },
+  "tobias.dovercourt@daleview.example": {
+   "title": "Head of Discovery",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "daleview.example"
+  },
+  "tobias.dunmore@peatmoss.example": {
+   "title": "Senior Scientist",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "peatmoss.example"
+  },
+  "tobias.lombardi@greywell.example": {
+   "title": "Research Associate",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "greywell.example"
+  },
+  "tobias.valdespino@umberlea.example": {
+   "title": "Lab Manager",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "umberlea.example"
+  },
+  "tobias.yeoman@ambergate.example": {
+   "title": "Staff Scientist",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "ambergate.example"
+  },
+  "ulrich.galloway@millbrook.example": {
+   "title": "Staff Scientist",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "millbrook.example"
+  },
+  "ulrich.hartwell@pollenby.example": {
+   "title": "Research Associate",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "pollenby.example"
+  },
+  "ulrich.isaksen@violetbank.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "violetbank.example"
+  },
+  "ulrich.stanhope@teaselmere.example": {
+   "title": "Research Associate",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "teaselmere.example"
+  },
+  "una.eastvale@coldharbor.example": {
+   "title": "Staff Scientist",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "coldharbor.example"
+  },
+  "una.ingram@pennywhistle.example": {
+   "title": "VP Research",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "pennywhistle.example"
+  },
+  "una.isaksen@violetbank.example": {
+   "title": "Staff Scientist",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "violetbank.example"
+  },
+  "una.lockhart@brackenridge.example": {
+   "title": "Group Leader",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "brackenridge.example"
+  },
+  "una.maddox@kestrelhill.example": {
+   "title": "Research Associate",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "kestrelhill.example"
+  },
+  "una.northcott@violetbank.example": {
+   "title": "Procurement Manager",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "violetbank.example"
+  },
+  "una.prescott@clearwater.example": {
+   "title": "VP Research",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "clearwater.example"
+  },
+  "una.underhill@cresthaven.example": {
+   "title": "Research Associate",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "cresthaven.example"
+  },
+  "una.xanthos@tidewell.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "tidewell.example"
+  },
+  "una.yarrowby@oatley.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "oatley.example"
+  },
+  "vera.aldous@jovian.example": {
+   "title": "Head of Discovery",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "jovian.example"
+  },
+  "vera.bellweather@yarrowmere.example": {
+   "title": "Research Associate",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "yarrowmere.example"
+  },
+  "vera.ellingham@heatherlea.example": {
+   "title": "Principal Investigator",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "heatherlea.example"
+  },
+  "vera.inglis@jovian.example": {
+   "title": "Professor",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "jovian.example"
+  },
+  "vera.isaksen@fieldstone.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "ion channel screening",
+   "target_class": "ion channel",
+   "org_domain": "fieldstone.example"
+  },
+  "vera.isaksen@greenholme.example": {
+   "title": "Director of Screening",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "greenholme.example"
+  },
+  "vera.upshaw@inverlea.example": {
+   "title": "Group Leader",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "inverlea.example"
+  },
+  "vera.yarrowby@norwick.example": {
+   "title": "Head of Discovery",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "norwick.example"
+  },
+  "viktor.abernathy@brackenridge.example": {
+   "title": "Professor",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "brackenridge.example"
+  },
+  "viktor.bellweather@lowemoor.example": {
+   "title": "Procurement Manager",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "lowemoor.example"
+  },
+  "viktor.holloway@quietwater.example": {
+   "title": "Head of Discovery",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "quietwater.example"
+  },
+  "viktor.uzoma@halden.example": {
+   "title": "Professor",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "halden.example"
+  },
+  "warren.ellingham@pollenby.example": {
+   "title": "Procurement Manager",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "pollenby.example"
+  },
+  "warren.jarvinen@knollcrest-group.example": {
+   "title": "Professor",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "knollcrest.example"
+  },
+  "warren.jarvinen@knollcrest.example": {
+   "title": "Professor",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "knollcrest.example"
+  },
+  "warren.rosecrans@stonebridge.example": {
+   "title": "Group Leader",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "stonebridge.example"
+  },
+  "wilelmina.kestrel@peatmoss.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "peatmoss.example"
+  },
+  "wilhelmina.falconer@aspenvale.example": {
+   "title": "Professor",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "aspenvale.example"
+  },
+  "wilhelmina.trevino@alderbrook.example": {
+   "title": "Research Associate",
+   "research_focus": "kinase inhibitor profiling",
+   "target_class": "kinase",
+   "org_domain": "alderbrook.example"
+  },
+  "xavier.aldous@wrenfield.example": {
+   "title": "Senior Scientist",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "wrenfield.example"
+  },
+  "xavier.falconer@rosehaven.example": {
+   "title": "Graduate Student",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "rosehaven.example"
+  },
+  "xavier.quantrill@dunmere.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "dunmere.example"
+  },
+  "xavier.thackeray@lavender.example": {
+   "title": "VP Research",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "lavender.example"
+  },
+  "ximena.bellweather@zinnia.example": {
+   "title": "Professor",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "zinnia.example"
+  },
+  "ximena.grimaldi@thornfield.example": {
+   "title": "Professor",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "thornfield.example"
+  },
+  "ximena.hargreave@quillon.example": {
+   "title": "Head of Discovery",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "quillon.example"
+  },
+  "ximena.holloway@cedarmoor.example": {
+   "title": "Head of Discovery",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "cedarmoor.example"
+  },
+  "ximena.oldfield@pinecrest.example": {
+   "title": "Principal Investigator",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "pinecrest.example"
+  },
+  "ximena.upshaw@yarrowmere.example": {
+   "title": "Lab Manager",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "yarrowmere.example"
+  },
+  "ximena.valdespino@brightwater.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "allosteric modulator discovery",
+   "target_class": "GPCR",
+   "org_domain": "brightwater.example"
+  },
+  "yara.brandvold@fernhaven.example": {
+   "title": "VP Research",
+   "research_focus": "protease substrate mapping",
+   "target_class": "protease",
+   "org_domain": "fernhaven.example"
+  },
+  "yara.eastvale@alderbrook.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "fragment-based lead discovery",
+   "target_class": "kinase",
+   "org_domain": "alderbrook.example"
+  },
+  "yara.eastvale@kittiwake.example": {
+   "title": "Research Scientist",
+   "research_focus": "GPCR signalling in neurons",
+   "target_class": "GPCR",
+   "org_domain": "kittiwake.example"
+  },
+  "yara.sandoval@fernhaven.example": {
+   "title": "Procurement Manager",
+   "research_focus": "orphan receptor deorphanisation",
+   "target_class": "GPCR",
+   "org_domain": "fernhaven.example"
+  },
+  "yara.xanthos@ottermere.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "ottermere.example"
+  },
+  "yusuf.jocelyn-marsh+ses@everdawn.example": {
+   "title": "Procurement Manager",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "everdawn.example"
+  },
+  "yusuf.jocelyn-marsh@everdawn.example": {
+   "title": "Procurement Manager",
+   "research_focus": "kinase selectivity panels",
+   "target_class": "kinase",
+   "org_domain": "everdawn.example"
+  },
+  "yusuf.thackeray@kinloch.example": {
+   "title": "Staff Scientist",
+   "research_focus": "microbiome metabolite sensing",
+   "target_class": "other",
+   "org_domain": "kinloch.example"
+  },
+  "yusuf.vasquez@lavender.example": {
+   "title": "VP Research",
+   "research_focus": "ligand-gated channel biophysics",
+   "target_class": "ion channel",
+   "org_domain": "lavender.example"
+  },
+  "zelda.dunmore@ambergate.example": {
+   "title": "Director of Screening",
+   "research_focus": "membrane transporter assays",
+   "target_class": "transporter",
+   "org_domain": "ambergate.example"
+  },
+  "zelda.gladstone@parkgate.example": {
+   "title": "Head of Discovery",
+   "research_focus": "nuclear receptor pharmacology",
+   "target_class": "nuclear receptor",
+   "org_domain": "parkgate.example"
+  },
+  "zelda.petrovic@silverfen.example": {
+   "title": "Director of Screening",
+   "research_focus": "antibody-drug target validation",
+   "target_class": "other",
+   "org_domain": "silverfen.example"
+  },
+  "zelda.underhill@sagebrook.example": {
+   "title": "Staff Scientist",
+   "research_focus": "phenotypic screening of cardiac cells",
+   "target_class": "ion channel",
+   "org_domain": "sagebrook.example"
+  }
+ }
+}

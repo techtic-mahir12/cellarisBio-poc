@@ -1,0 +1,214 @@
+{
+ "thread_id": "th_0007",
+ "contact_email": "nathanieln@ellsworthbio.example",
+ "subject": "Gpcrs project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0007-m01",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "nathanieln@ellsworthbio.example",
+   "sent_at": "2025-05-09T09:03:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Neumann,\n\nI hope this finds you well. I'm reaching out because Ellsworth Bio is doing interesting work in tumour microenvironment, and MICRO-TAG® Reagents may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk9ec8616e770f3db5f4739a8cfc65654845e4d8dd909267b5"
+  },
+  {
+   "id": "th_0007-m02",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-16T08:47:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nKind regards,\nNathaniel Neumann\n\nOn 2025-05-09, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Neumann,\n> \n> I hope this finds you well. I'm reaching out because Ellsworth Bio is doing interesting work in tumour microenvironment, and MICRO-TAG® Reagents may fit some of the GPCRs questions your team is working on.",
+   "graph_id": "AAMk3e426ffeb5cee5739e38be34b8c2772df7f37bbd5834f4fc"
+  },
+  {
+   "id": "th_0007-m03",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-19T10:13:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nNathaniel Neumann\nDirector of Biology | Ellsworth Bio",
+   "graph_id": "AAMk40fcc4889bfa320fc41793ad5af1913657be914d6c9c2217"
+  },
+  {
+   "id": "th_0007-m04",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "nathanieln@ellsworthbio.example",
+   "sent_at": "2025-05-26T16:55:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Nathaniel,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkda0f855e1194c0cc02fd90ada0d8f4409da4d06f6f093f84"
+  },
+  {
+   "id": "th_0007-m05",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-02T09:02:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nThanks,\nNathaniel\n\nNathaniel Neumann\nDirector of Biology\nEllsworth Bio",
+   "graph_id": "AAMk6d4ea419e8db6b5e44236ec11fe6987be5ab28daf6beabb2"
+  },
+  {
+   "id": "th_0007-m06",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "nathanieln@ellsworthbio.example",
+   "sent_at": "2025-06-04T09:26:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Nathaniel,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2025-06-02, Nathaniel Neumann <nathanieln@ellsworthbio.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Thanks,",
+   "graph_id": "AAMk1e232dfa98f76531c9fb42438cc89a09604932995ab868a4"
+  },
+  {
+   "id": "th_0007-m07",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-06T15:34:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nKind regards,\nNathaniel Neumann",
+   "graph_id": "AAMk49041c41715932e8d77170b049040cc0af1ae945cedb2d0d"
+  },
+  {
+   "id": "th_0007-m08",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "nathanieln@ellsworthbio.example",
+   "sent_at": "2025-06-13T14:55:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Neumann,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar\n\nOn 2025-06-06, Nathaniel Neumann <nathanieln@ellsworthbio.example> wrote:\n> Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n> \n> Kind regards,",
+   "graph_id": "AAMkee7621cb99b42d3670e4c7a165501685b8905b9fadaf865c",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m09",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-17T10:30:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nRegards,\nNathaniel Neumann\nDirector of Biology | Ellsworth Bio",
+   "graph_id": "AAMk40359612c56cd03ca5bb804953cf960c1e615321b129fc70"
+  },
+  {
+   "id": "th_0007-m10",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-19T08:38:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nNathaniel\n\nNathaniel Neumann\nDirector of Biology\nEllsworth Bio\n\nOn 2025-06-17, Nathaniel Neumann <nathanieln@ellsworthbio.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Regards,",
+   "graph_id": "AAMk2ae9d9e8a1cab70bab770c18883d3c7b286f2556aff4020d",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m11",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "nathanieln@ellsworthbio.example",
+   "sent_at": "2025-06-24T10:08:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Neumann,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar",
+   "graph_id": "AAMk613492363dd47b084192241f9323ade7624856ea370a1331",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m12",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-30T11:25:44",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nNathaniel\n\nOn 2025-06-24, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Neumann,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk988db7df6e3171bd6ad0da3b283b3c32fa8ad12664e0912e"
+  },
+  {
+   "id": "th_0007-m13",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-04T08:57:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nRegards,\nNathaniel Neumann\nDirector of Biology | Ellsworth Bio",
+   "graph_id": "AAMk57ad16c979cdbd5526f27f42f2f2653b7756c8dc11c0ae89"
+  },
+  {
+   "id": "th_0007-m14",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "nathanieln@ellsworthbio.example",
+   "sent_at": "2025-07-07T08:53:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Neumann,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest regards,\nElmar\n\nOn 2025-07-04, Nathaniel Neumann <nathanieln@ellsworthbio.example> wrote:\n> Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n> \n> Regards,",
+   "graph_id": "AAMk29920786e1474a96df77b541d6a93dc13cce1b56f61e84f4",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m15",
+   "thread_id": "th_0007",
+   "from": "nathanieln@ellsworthbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-14T13:10:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest,\nNathaniel",
+   "graph_id": "AAMkef9b287715f34cf64c9ea98965732f7cd732f5ef9b253663",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m16",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "nathanieln@ellsworthbio.example",
+   "sent_at": "2025-07-17T06:25:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Nathaniel,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-07-14, Nathaniel Neumann <nathanieln@ellsworthbio.example> wrote:\n> Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n> \n> Best,",
+   "graph_id": "AAMk1d4e643c85e0066f3aa71f1d88b77ea8c2a559f568894268"
+  }
+ ]
+}

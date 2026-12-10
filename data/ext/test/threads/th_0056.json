@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0056",
+ "contact_email": "rmarchetti@ilfordpharma.example",
+ "subject": "MICRO-TAG® Reagents for RNA therapeutics",
+ "messages": [
+  {
+   "id": "th_0056-m01",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "rmarchetti@ilfordpharma.example",
+   "sent_at": "2026-09-25T07:58:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Dr. Marchetti,\n\nI hope this finds you well. I'm reaching out because Ilford Life Sciences is doing interesting work in RNA therapeutics, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk5b2f8fd23c03b8a1de0bb5a756c8343bac3f20c175a3462f"
+  },
+  {
+   "id": "th_0056-m02",
+   "thread_id": "th_0056",
+   "from": "rmarchetti@ilfordpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-30T12:37:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on kinases this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nKind regards,\nRosa Marchetti",
+   "graph_id": "AAMk777f02604c1034eb156ed56f235885213b9bd3ea62f8f55c"
+  },
+  {
+   "id": "th_0056-m03",
+   "thread_id": "th_0056",
+   "from": "rmarchetti@ilfordpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T10:14:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Looping in our lab manager for the practical details.\n\nThanks,\nRosa\n\nRosa Marchetti\nVP Discovery Biology\nIlford Life Sciences\n\nOn 2026-09-30, Rosa Marchetti <rmarchetti@ilfordpharma.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on kinases this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMk9584f1e1da9486df4219d8a1b0e6f6e19316635be798963e"
+  },
+  {
+   "id": "th_0056-m04",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "rmarchetti@ilfordpharma.example",
+   "sent_at": "2026-10-08T10:00:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Dr. Marchetti,\n\nYes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk72133559f2a7e0a07a27541cd152ae12cef0e59435fcdeb7"
+  },
+  {
+   "id": "th_0056-m05",
+   "thread_id": "th_0056",
+   "from": "rmarchetti@ilfordpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T12:46:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nThanks,\nRosa\n\nRosa Marchetti\nVP Discovery Biology\nIlford Life Sciences\n\nOn 2026-10-08, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Marchetti,\n> \n> Yes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk65e2b484c29ff91a065e0d6df363c7b6038ac4fd8ea2ee23"
+  },
+  {
+   "id": "th_0056-m06",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "rmarchetti@ilfordpharma.example",
+   "sent_at": "2026-10-15T09:52:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Rosa,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-14, Rosa Marchetti <rmarchetti@ilfordpharma.example> wrote:\n> Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n> \n> Thanks,",
+   "graph_id": "AAMkc681635edc838ff9df990cd99dfa54a2c9903902e726d33c",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0056-m07",
+   "thread_id": "th_0056",
+   "from": "rmarchetti@ilfordpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T07:47:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nThanks,\nRosa\n\nRosa Marchetti\nVP Discovery Biology\nIlford Life Sciences\n\nOn 2026-10-15, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rosa,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk0004a345478677f8d034167323a5edeee10b2da6f685f3a3"
+  },
+  {
+   "id": "th_0056-m08",
+   "thread_id": "th_0056",
+   "from": "rmarchetti@ilfordpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T16:15:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nRosa",
+   "graph_id": "AAMkfe82d5319178c763b7f129e4bc82670cec5c5bbce7a0369e",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0056-m09",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "rmarchetti@ilfordpharma.example",
+   "sent_at": "2026-10-27T11:39:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Rosa,\n\nThank you for the detailed discussion. Attached is our proposal for the kinases project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkd60a74e8127c62b7e670c1af37b4846888c8dbf1e46fe8b5",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0056-m10",
+   "thread_id": "th_0056",
+   "from": "rmarchetti@ilfordpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T10:02:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Elmar, we chose a different approach in-house, so we won't move forward. Appreciate your help.\n\nThanks,\nRosa\n\nRosa Marchetti\nVP Discovery Biology\nIlford Life Sciences\n\nOn 2026-10-27, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rosa,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the kinases project, including scope, timeline and the quote for MICRO-TAG® Reagents.",
+   "graph_id": "AAMkfae2cbbab3a33343cdb6b36ba0897f7d612583bc9e7f7981"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0027",
+ "contact_email": "sebastian.galloway@foxglove.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0027-m01",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.galloway@foxglove.example",
+   "sent_at": "2025-12-23T09:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Sebastian,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Foxglove Life Sciences.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0027-m02",
+   "thread_id": "th_0027",
+   "from": "sebastian.galloway@foxglove.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-28T12:43:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Foxglove Life Sciences.\n\nRegards,\nSebastian\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0027-m03",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.galloway@foxglove.example",
+   "sent_at": "2026-01-01T13:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Dear Sebastian,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0027-m04",
+   "thread_id": "th_0027",
+   "from": "sebastian.galloway@foxglove.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-06T17:43:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar -\n\nLegal has approved the CDA and it is now under signature on our side.\n\n> I have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nSebastian Galloway\nGraduate Student, Foxglove Life Sciences"
+  },
+  {
+   "id": "th_0027-m05",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.galloway@foxglove.example",
+   "sent_at": "2026-01-07T21:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Sebastian,\n\nI have put the full project plan and costs in the attached document.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0027-m06",
+   "thread_id": "th_0027",
+   "from": "sebastian.galloway@foxglove.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-09T21:43:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nBest,\nSebastian Galloway\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0027-m07",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.galloway@foxglove.example",
+   "sent_at": "2026-01-18T02:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Sebastian -\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0027-m08",
+   "thread_id": "th_0027",
+   "from": "sebastian.galloway@foxglove.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-27T08:43:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\nRegards,\nSebastian\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

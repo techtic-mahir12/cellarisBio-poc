@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0083",
+ "contact_email": "rosalind.drummond@ravenscar.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0083-m01",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.drummond@ravenscar.example",
+   "sent_at": "2025-12-22T04:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Rosalind,\n\nWe collaborate with research teams focusing on kinase selectivity panels. Would you be interested in a brief call to discuss our MICRO-TAG® service offerings?\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0083-m02",
+   "thread_id": "th_0083",
+   "from": "rosalind.drummond@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-27T04:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar -\n\nThis comes at a good time. We're working on a project regarding kinase selectivity panels and have allocated some budget towards acquiring new tools.\n\nRosalind Drummond\nPostdoctoral Fellow, Ravenscar Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m03",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.drummond@ravenscar.example",
+   "sent_at": "2026-01-04T08:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Rosalind -\n\nI've included a quote for the MICRO-TAG® service you mentioned, addressing the compounds you specified.\n\n> This is timely.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m04",
+   "thread_id": "th_0083",
+   "from": "rosalind.drummond@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-13T11:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe cost exceeds our current budget. Is there a possibility of adjusting the fee for a larger order?\n\nRegards,\nRosalind\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m05",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.drummond@ravenscar.example",
+   "sent_at": "2026-01-21T13:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Rosalind -\n\nI am able to offer a 10% discount for larger volumes and can begin in April. Would that be acceptable?\n\nBest,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0083-m06",
+   "thread_id": "th_0083",
+   "from": "rosalind.drummond@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T13:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nWe have decided to proceed with you for the entire project.\n\nRegards,\nRosalind Drummond"
+  },
+  {
+   "id": "th_0083-m07",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.drummond@ravenscar.example",
+   "sent_at": "2026-01-23T17:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Rosalind,\n\nThank you for choosing us. We'll confirm the start date and provide onboarding information shortly.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

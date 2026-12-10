@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0063",
+ "contact_email": "charlotte.winkler@greystonebio.example",
+ "subject": "Kinases project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0063-m01",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.winkler@greystonebio.example",
+   "sent_at": "2026-10-05T16:54:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinases project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nI'm Elmar from CellarisBio. Your recent work on cell therapy caught my attention, especially the kinases angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk9f8d0f6dc0e8a33408822251b60c38abc5f06b49fcde2ca9"
+  },
+  {
+   "id": "th_0063-m02",
+   "thread_id": "th_0063",
+   "from": "charlotte.winkler@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-09T09:50:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for cell therapy work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.\n\nBest,\nCharlotte",
+   "graph_id": "AAMk3d3394ff81e93b21e7e86d3e8e6895c4f621ed0e695bcefb"
+  },
+  {
+   "id": "th_0063-m03",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.winkler@greystonebio.example",
+   "sent_at": "2026-10-12T11:59:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-09, Charlotte Winkler <charlotte.winkler@greystonebio.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for cell therapy work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.",
+   "graph_id": "AAMk71a6e7d3dd2221fb5b978735c93e92d4957c324dafd0076a"
+  },
+  {
+   "id": "th_0063-m04",
+   "thread_id": "th_0063",
+   "from": "charlotte.winkler@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T09:13:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Thanks, accepted. Talk then.\n\nRegards,\nCharlotte Winkler\nDirector, Translational Research | Greystone Biosciences\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Charlotte,\n> \n> Great - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMkb3e86fd7f004b0335096f783a1d3f77783bbe3bab8db6cd2"
+  },
+  {
+   "id": "th_0063-m05",
+   "thread_id": "th_0063",
+   "from": "charlotte.winkler@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T15:21:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nKind regards,\nCharlotte Winkler",
+   "graph_id": "AAMkfd51a9370a5d7a9424de3e651311f543cc1c192c0a142e7a"
+  },
+  {
+   "id": "th_0063-m06",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.winkler@greystonebio.example",
+   "sent_at": "2026-10-16T08:53:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk4015a9150ffd0d366ad652441c2f60e08aa07e7e26491b6d",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0063-m07",
+   "thread_id": "th_0063",
+   "from": "charlotte.winkler@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T12:31:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest wishes,\nCharlotte\n\nOn 2026-10-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Charlotte,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMka12b9148e818cda07f51987631de5bfba255d8f5d97c86cb"
+  },
+  {
+   "id": "th_0063-m08",
+   "thread_id": "th_0063",
+   "from": "charlotte.winkler@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T13:46:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nCharlotte Winkler",
+   "graph_id": "AAMk92fca660248953860cf01b14df6f789502c652fc8db43875",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0063-m09",
+   "thread_id": "th_0063",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.winkler@greystonebio.example",
+   "sent_at": "2026-10-30T11:11:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Winkler,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkbf37f84fd5f27b1b56227c1f056240e032284e4f8ab341ea",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0063-m10",
+   "thread_id": "th_0063",
+   "from": "charlotte.winkler@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T10:01:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "We like the proposal but funding is uncertain until the grant decision. Can we hold this for now?\n\nRegards,\nCharlotte Winkler\nDirector, Translational Research | Greystone Biosciences",
+   "graph_id": "AAMk21decad083719e2ee69af1aed16ff403085a322301195d73"
+  }
+ ]
+}

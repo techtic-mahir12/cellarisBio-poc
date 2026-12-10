@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0037",
+ "contact_email": "rosalind.oyelaran@rosehaven.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0037-m01",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.oyelaran@rosehaven.example",
+   "sent_at": "2026-01-10T19:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Rosalind,\n\nWould you be interested in discussing orphan receptor deorphanisation? I noticed your contract service has been applied to similar inquiries.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0037-m02",
+   "thread_id": "th_0037",
+   "from": "rosalind.oyelaran@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T22:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nIndeed, we do have a requirement in this area. We process around 40 compounds monthly, and our current readout capabilities are limited.\n\nRosalind Oyelaran\nResearch Associate, Rosehaven Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m03",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.oyelaran@rosehaven.example",
+   "sent_at": "2026-01-19T04:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Rosalind -\n\nGot it; I'll send over an example from another group we've worked with.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nIndeed, we do have a requirement in this area. We process around 40 compounds monthly, and our current readout capabilities are limited.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m04",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.oyelaran@rosehaven.example",
+   "sent_at": "2026-01-26T07:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Rosalind,\n\nAttached you'll find our CDA. Once signed, we can move forward with a detailed target discussion.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0037-m05",
+   "thread_id": "th_0037",
+   "from": "rosalind.oyelaran@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-02T08:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI've signed the CDA and attached it to this email; please add your signature at your convenience.\n\nRegards,\nRosalind\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m06",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.oyelaran@rosehaven.example",
+   "sent_at": "2026-02-03T13:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Rosalind -\n\nEnclosed you'll find our proposal for the orphan receptor deorphanisation project, which includes the scope and a quotation.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m07",
+   "thread_id": "th_0037",
+   "from": "rosalind.oyelaran@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T14:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar -\n\nWe appreciate the proposal; we will review it and get back to you with our thoughts.\n\n> Please find attached our proposal for the orphan receptor deorphanisation work, including scope and a quote.\n\nRosalind Oyelaran\nResearch Associate, Rosehaven Institute of Molecular Science"
+  }
+ ]
+}

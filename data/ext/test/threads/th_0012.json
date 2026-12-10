@@ -1,0 +1,238 @@
+{
+ "thread_id": "th_0012",
+ "contact_email": "gabriel.kraus@yeovil-biosci.example",
+ "subject": "MICRO-TAG® Services for epigenetic regulation",
+ "messages": [
+  {
+   "id": "th_0012-m01",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2025-12-08T08:18:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for epigenetic regulation",
+   "body": "Dear Dr. Kraus,\n\nI came across your group's work on epigenetic regulation at Yeovil Biologics and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMkc2d461093ea874470151da13c0ee75e7edf849c75128f64a"
+  },
+  {
+   "id": "th_0012-m02",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-08T13:17:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nThanks,\nGabriel\n\nGabriel Kraus\nDirector, Translational Research\nYeovil Biologics",
+   "graph_id": "AAMk34bbdff93c5c9e94aab3d04892cfac672f102a1fde4ee5a1"
+  },
+  {
+   "id": "th_0012-m03",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-09T13:47:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nGabriel Kraus\nDirector, Translational Research | Yeovil Biologics",
+   "graph_id": "AAMkf42ff8d191d3315496cd36dc9e1eb1b3b369d32770079a68"
+  },
+  {
+   "id": "th_0012-m04",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2025-12-15T09:02:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Gabriel,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar",
+   "graph_id": "AAMked87c646380365b974f6b7712140e7fad0e8fe5dc68416f8"
+  },
+  {
+   "id": "th_0012-m05",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2025-12-17T12:11:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Thanks Gabriel. Would Tuesday morning work for a 30-minute call?\n\nBest,\nElmar",
+   "graph_id": "AAMk8e537dc4e4297f5a2e7472f705e0ffb591a63e07a93f4c4b"
+  },
+  {
+   "id": "th_0012-m06",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-19T11:29:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Thanks, accepted. Talk then.\n\nKind regards,\nGabriel Kraus",
+   "graph_id": "AAMk39a4942b262ff06b9d5a98a3dff7a6f69a6b6542b5e3c91a"
+  },
+  {
+   "id": "th_0012-m07",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2025-12-22T15:48:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Thanks Gabriel. Would Wednesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-12-19, Gabriel Kraus <gabriel.kraus@yeovil-biosci.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Kind regards,",
+   "graph_id": "AAMk4cbb965eba4bf5769c41f7c48a7ad1dc7b7fab7c53e1b9c3"
+  },
+  {
+   "id": "th_0012-m08",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-24T07:21:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Wednesday works. I'll bring my postdoc along as well.\n\nThanks,\nGabriel\n\nGabriel Kraus\nDirector, Translational Research\nYeovil Biologics",
+   "graph_id": "AAMk6ae2452887ef37f60258fc7d95ddfcdcf00af9aea6f79e08"
+  },
+  {
+   "id": "th_0012-m09",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-29T13:38:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nGabriel Kraus",
+   "graph_id": "AAMk8ee9110e2cc6d38f5cdfea92aa3fe2e93f79398ad806516e"
+  },
+  {
+   "id": "th_0012-m10",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2026-01-01T10:18:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Dear Dr. Kraus,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2025-12-29, Gabriel Kraus <gabriel.kraus@yeovil-biosci.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Kind regards,",
+   "graph_id": "AAMk80e7f9e656beefecdb0ccfb0790d084f7baa01d70cf700e6"
+  },
+  {
+   "id": "th_0012-m11",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2026-01-08T08:31:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Dear Dr. Kraus,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk8471522830d30356721e435bdbf3e393d568736840dbc200",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m12",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T16:55:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nGabriel Kraus\n\nOn 2026-01-08, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Kraus,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk7bebd97cf3f92af1126cfa21b8ec86dd08d7f3482d517418",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m13",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2026-01-16T14:47:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Gabriel,\n\nThank you for the detailed discussion. Attached is our proposal for the transcription factors project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nBest regards,\nElmar\n\nOn 2026-01-12, Gabriel Kraus <gabriel.kraus@yeovil-biosci.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Kind regards,",
+   "graph_id": "AAMka8112c64f98d6c2e7d8693a02467bd0808932d1992b501aa",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m14",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T12:30:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nKind regards,\nGabriel Kraus",
+   "graph_id": "AAMkf0c1977fd685a745458ee81c7f071f2a7df35c0d6d411f3b"
+  },
+  {
+   "id": "th_0012-m15",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T10:30:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nThanks,\nGabriel\n\nGabriel Kraus\nDirector, Translational Research\nYeovil Biologics\n\nOn 2026-01-19, Gabriel Kraus <gabriel.kraus@yeovil-biosci.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Kind regards,",
+   "graph_id": "AAMk104314f11fdb307c79ec88bd4635f82b98999b7f5c155efd"
+  },
+  {
+   "id": "th_0012-m16",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2026-01-29T15:27:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Dear Dr. Kraus,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk2d458bb7846cbbe83ec25a8535fb10fd89f00db9dd2a88e2",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m17",
+   "thread_id": "th_0012",
+   "from": "gabriel.kraus@yeovil-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-06T13:01:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n\nRegards,\nGabriel Kraus\nDirector, Translational Research | Yeovil Biologics\n\nOn 2026-01-29, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Kraus,\n> \n> We can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.",
+   "graph_id": "AAMk72578c20e0fa5ffb862c88d53e57c3255ebeb5db0e9934ca",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m18",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.kraus@yeovil-biosci.example",
+   "sent_at": "2026-02-11T12:01:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Dear Dr. Kraus,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest,\nElmar\n\nOn 2026-02-06, Gabriel Kraus <gabriel.kraus@yeovil-biosci.example> wrote:\n> We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n> \n> Regards,",
+   "graph_id": "AAMk8857d7713f1bcc2622f13a24d6971d29f48fbc9f15da934f"
+  }
+ ]
+}

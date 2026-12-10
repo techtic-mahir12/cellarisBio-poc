@@ -1,0 +1,175 @@
+{
+ "thread_id": "th_0041",
+ "contact_email": "ines.banerjee@kenwood-ls.example",
+ "subject": "MICRO-TAG® Reagents for kinase signalling",
+ "messages": [
+  {
+   "id": "th_0041-m01",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.banerjee@kenwood-ls.example",
+   "sent_at": "2026-09-07T14:21:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for kinase signalling",
+   "body": "Dear Dr. Banerjee,\n\nI came across your group's work on kinase signalling at Kenwood Pharma and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkeeb58a35c33b8ff3258e024bfd540b826e0a0b11cc435877"
+  },
+  {
+   "id": "th_0041-m02",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.banerjee@kenwood-ls.example",
+   "sent_at": "2026-09-08T15:36:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Hi Ines,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkaa8e95a89e59f06396d52093296f142eaeabd3acbbc51bd8"
+  },
+  {
+   "id": "th_0041-m03",
+   "thread_id": "th_0041",
+   "from": "ines.banerjee@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-11T16:04:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nThanks,\nInes\n\nInes Banerjee\nPrincipal Investigator\nKenwood Pharma",
+   "graph_id": "AAMkdd2befaa07f9bee07644e4e440d2a728874e3f058386e873"
+  },
+  {
+   "id": "th_0041-m04",
+   "thread_id": "th_0041",
+   "from": "ines.banerjee@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T08:23:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Looping in our lab manager for the practical details.\n\nThanks,\nInes\n\nInes Banerjee\nPrincipal Investigator\nKenwood Pharma",
+   "graph_id": "AAMka1cc04b3191c89efc1e2f0bc9d15cdcf519077045fd246f6"
+  },
+  {
+   "id": "th_0041-m05",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.banerjee@kenwood-ls.example",
+   "sent_at": "2026-09-16T11:49:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Dear Dr. Banerjee,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk7d7bdca435990380f9a5e593b691148eef9a44ed3959c876"
+  },
+  {
+   "id": "th_0041-m06",
+   "thread_id": "th_0041",
+   "from": "ines.banerjee@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-22T13:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nRegards,\nInes Banerjee\nPrincipal Investigator | Kenwood Pharma",
+   "graph_id": "AAMkeba863991cef75a88fb54e93a71d4ab90e4372e5d28f5011"
+  },
+  {
+   "id": "th_0041-m07",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.banerjee@kenwood-ls.example",
+   "sent_at": "2026-09-24T15:31:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Hi Ines,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar\n\nOn 2026-09-22, Ines Banerjee <ines.banerjee@kenwood-ls.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Regards,",
+   "graph_id": "AAMkf46b71717617fe1ae2d3a2df6c0a0faca2141ca93840c9c2",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0041-m08",
+   "thread_id": "th_0041",
+   "from": "ines.banerjee@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-29T08:02:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest,\nInes",
+   "graph_id": "AAMkd0bd7de66aa62373edbba0c976b90ea60e8544a91ceb2c04"
+  },
+  {
+   "id": "th_0041-m09",
+   "thread_id": "th_0041",
+   "from": "ines.banerjee@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-06T11:23:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nInes",
+   "graph_id": "AAMk0584c6f8bc153c678e1c7a962f4ff5bc6e02d07995d6b77d",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0041-m10",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.banerjee@kenwood-ls.example",
+   "sent_at": "2026-10-14T10:11:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Dear Dr. Banerjee,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd3acde470fafd375c822faa7c65386cf84a08c3d7abd262a",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0041-m11",
+   "thread_id": "th_0041",
+   "from": "ines.banerjee@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-22T09:39:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nThanks,\nInes\n\nInes Banerjee\nPrincipal Investigator\nKenwood Pharma\n\nOn 2026-10-14, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Banerjee,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk4da55059784bf3ed86c9e19dfb8b9651a03e92a16bb5be16"
+  },
+  {
+   "id": "th_0041-m12",
+   "thread_id": "th_0041",
+   "from": "ines.banerjee@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T16:57:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of April.\n\nRegards,\nInes Banerjee\nPrincipal Investigator | Kenwood Pharma\n\nOn 2026-10-22, Ines Banerjee <ines.banerjee@kenwood-ls.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Thanks,",
+   "graph_id": "AAMk514668151107a2b1a42c569b7c72548503421fc26458f17d"
+  },
+  {
+   "id": "th_0041-m13",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines.banerjee@kenwood-ls.example",
+   "sent_at": "2026-10-26T16:35:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for kinase signalling",
+   "body": "Hi Ines,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-23, Ines Banerjee <ines.banerjee@kenwood-ls.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of April.\n> \n> Regards,",
+   "graph_id": "AAMkd86f57c8dbb599aa6407da8046b56d761c65ca78b5be7fdd",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

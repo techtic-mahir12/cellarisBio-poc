@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0068",
+ "contact_email": "delia.dovercourt@zeal.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0068-m01",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.dovercourt@zeal.example",
+   "sent_at": "2025-11-17T00:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Delia,\n\nA brief intro: At CellarisBio, we create tools tailored for teams such as yours at Zeal Pharmaceuticals.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m02",
+   "thread_id": "th_0068",
+   "from": "delia.dovercourt@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-18T02:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe're currently considering several strategies for the upcoming phase of our program. Interested in hearing what you suggest.\n\nDelia Dovercourt\nSenior Scientist, Zeal Pharmaceuticals"
+  },
+  {
+   "id": "th_0068-m03",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.dovercourt@zeal.example",
+   "sent_at": "2025-11-24T04:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Delia,\n\nI've attached the proposal, which includes timelines and pricing, for you to look over.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m04",
+   "thread_id": "th_0068",
+   "from": "delia.dovercourt@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-02T09:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are satisfied with the scope but require a discount for volume and a later start date.\n\nBest,\nDelia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m05",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.dovercourt@zeal.example",
+   "sent_at": "2025-12-05T10:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Delia,\n\nI can provide a 10% discount for volume and begin in April. Is this acceptable?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m06",
+   "thread_id": "th_0068",
+   "from": "delia.dovercourt@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-06T12:24:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI'm currently out of the office but will reply once I'm back on the 14th.\n\nThank you,\nDelia"
+  },
+  {
+   "id": "th_0068-m07",
+   "thread_id": "th_0068",
+   "from": "delia.dovercourt@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-08T12:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nGreat news: approval has been obtained, and we are moving forward. Expect to receive PO PO-57071 today.\n\n> Out of office: I will respond when I return on the 14th.\n\nRegards,\nDelia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0068-m08",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "delia.dovercourt@zeal.example",
+   "sent_at": "2025-12-10T12:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Delia,\n\nThank you for the update. We will confirm the start date and provide onboarding information shortly.\n\n> Good news: approval came through and we are proceeding.\n\nThanks,\nElmar"
+  }
+ ]
+}

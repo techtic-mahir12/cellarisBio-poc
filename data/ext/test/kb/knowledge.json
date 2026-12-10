@@ -1,0 +1,184 @@
+{
+ "passages": [
+  {
+   "id": "kb_001",
+   "source_doc": "company_overview.md",
+   "title": "Company overview",
+   "text": "CellarisBio supports life-science research teams with three offerings: OTI, MICRO-TAG® Reagents and MICRO-TAG® Services."
+  },
+  {
+   "id": "kb_002",
+   "source_doc": "who_we_work_with.md",
+   "title": "Who we work with",
+   "text": "CellarisBio works with academic laboratories, biotech companies, pharmaceutical companies and contract research organisations."
+  },
+  {
+   "id": "kb_003",
+   "source_doc": "oti_overview.md",
+   "title": "OTI overview",
+   "text": "OTI is offered as a project-based collaboration. Each OTI project starts with a scoping call to define the research question and the readout."
+  },
+  {
+   "id": "kb_004",
+   "source_doc": "oti_project_steps.md",
+   "title": "OTI project steps",
+   "text": "An OTI project runs in three steps: scoping, experimental work, and a results review meeting with the client team."
+  },
+  {
+   "id": "kb_005",
+   "source_doc": "oti_deliverables.md",
+   "title": "OTI deliverables",
+   "text": "OTI deliverables include a written report, the processed data files and a results review meeting."
+  },
+  {
+   "id": "kb_006",
+   "source_doc": "micro_tag_reagents_overview.md",
+   "title": "MICRO-TAG Reagents overview",
+   "text": "MICRO-TAG® Reagents are catalogue products that research teams can order and use in their own laboratories."
+  },
+  {
+   "id": "kb_007",
+   "source_doc": "ordering_reagents.md",
+   "title": "Ordering reagents",
+   "text": "MICRO-TAG® Reagents can be ordered by email to the sales team or through an institutional purchase order."
+  },
+  {
+   "id": "kb_008",
+   "source_doc": "reagent_documentation.md",
+   "title": "Reagent documentation",
+   "text": "Each MICRO-TAG® Reagent ships with a product data sheet and a recommended protocol."
+  },
+  {
+   "id": "kb_009",
+   "source_doc": "reagent_storage.md",
+   "title": "Reagent storage",
+   "text": "Storage conditions for each MICRO-TAG® Reagent are listed on its product data sheet; the team can answer storage questions by email."
+  },
+  {
+   "id": "kb_010",
+   "source_doc": "micro_tag_services_overview.md",
+   "title": "MICRO-TAG Services overview",
+   "text": "MICRO-TAG® Services are custom projects in which the CellarisBio team carries out the work on the client's behalf."
+  },
+  {
+   "id": "kb_011",
+   "source_doc": "services_scoping.md",
+   "title": "Services scoping",
+   "text": "Every MICRO-TAG® Services project is scoped individually; the scope, timeline and quote are set out in a written proposal."
+  },
+  {
+   "id": "kb_012",
+   "source_doc": "choosing_an_offering.md",
+   "title": "Choosing an offering",
+   "text": "Teams that want to run experiments in-house usually choose MICRO-TAG® Reagents; teams that prefer CellarisBio to run the work choose MICRO-TAG® Services or OTI."
+  },
+  {
+   "id": "kb_013",
+   "source_doc": "confidentiality.md",
+   "title": "Confidentiality",
+   "text": "CellarisBio can sign a confidential disclosure agreement (CDA) before project details are shared. The client may use its own template or CellarisBio's."
+  },
+  {
+   "id": "kb_014",
+   "source_doc": "cda_process.md",
+   "title": "CDA process",
+   "text": "To start a CDA, a researcher can ask the sales team; the agreement is then reviewed by both legal teams before signature."
+  },
+  {
+   "id": "kb_015",
+   "source_doc": "data_ownership.md",
+   "title": "Data ownership",
+   "text": "Under a standard services agreement, project results belong to the client; the exact terms are set out in the agreement."
+  },
+  {
+   "id": "kb_016",
+   "source_doc": "quotes.md",
+   "title": "Quotes",
+   "text": "Quotes are prepared individually by the sales team after a scoping discussion; the website chatbot cannot provide prices."
+  },
+  {
+   "id": "kb_017",
+   "source_doc": "requesting_a_consultation.md",
+   "title": "Requesting a consultation",
+   "text": "Researchers can request a free consultation through the website or by replying to any CellarisBio email."
+  },
+  {
+   "id": "kb_018",
+   "source_doc": "webinars.md",
+   "title": "Webinars",
+   "text": "CellarisBio runs scientific webinars several times a year; recordings are shared with registered attendees after the event."
+  },
+  {
+   "id": "kb_019",
+   "source_doc": "conferences.md",
+   "title": "Conferences",
+   "text": "The CellarisBio team attends selected international conferences and is happy to arrange meetings at the booth."
+  },
+  {
+   "id": "kb_020",
+   "source_doc": "application_notes.md",
+   "title": "Application notes",
+   "text": "Application notes describing typical workflows are available on request from the sales team."
+  },
+  {
+   "id": "kb_021",
+   "source_doc": "sample_shipping.md",
+   "title": "Sample shipping",
+   "text": "For services projects, sample shipping instructions are provided after the project is agreed."
+  },
+  {
+   "id": "kb_022",
+   "source_doc": "regions_served.md",
+   "title": "Regions served",
+   "text": "CellarisBio works with research teams internationally; shipping options depend on the destination country."
+  },
+  {
+   "id": "kb_023",
+   "source_doc": "technical_support.md",
+   "title": "Technical support",
+   "text": "Technical questions about reagents are answered by the support team by email on business days."
+  },
+  {
+   "id": "kb_024",
+   "source_doc": "training.md",
+   "title": "Training",
+   "text": "For larger reagent users, CellarisBio can offer an online training session on the recommended protocol."
+  },
+  {
+   "id": "kb_025",
+   "source_doc": "academic_collaborations.md",
+   "title": "Academic collaborations",
+   "text": "CellarisBio is open to discussing academic collaborations; these are assessed case by case by the business development team."
+  },
+  {
+   "id": "kb_026",
+   "source_doc": "publications.md",
+   "title": "Publications",
+   "text": "Clients may publish results obtained with CellarisBio products or services; acknowledgement guidance is provided on request."
+  },
+  {
+   "id": "kb_027",
+   "source_doc": "newsletter.md",
+   "title": "Newsletter",
+   "text": "Researchers can subscribe to the CellarisBio newsletter and unsubscribe at any time using the link in each email."
+  },
+  {
+   "id": "kb_028",
+   "source_doc": "privacy.md",
+   "title": "Privacy",
+   "text": "Contact details shared through the website are used only to respond to the request and for follow-up the visitor agrees to."
+  },
+  {
+   "id": "kb_029",
+   "source_doc": "contact.md",
+   "title": "Contact",
+   "text": "The sales team can be reached by replying to any CellarisBio email or through the contact form on the website."
+  },
+  {
+   "id": "kb_030",
+   "source_doc": "project_timelines.md",
+   "title": "Project timelines",
+   "text": "Timelines for services and OTI projects are agreed individually in the proposal; the chatbot cannot commit to timelines."
+  }
+ ]
+}

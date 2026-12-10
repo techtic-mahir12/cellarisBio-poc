@@ -1,0 +1,199 @@
+{
+ "thread_id": "th_0008",
+ "contact_email": "jakob.koch@inverness-med.example",
+ "subject": "E3 ligases project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0008-m01",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "jakob.koch@inverness-med.example",
+   "sent_at": "2025-07-01T07:13:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - MICRO-TAG® Services",
+   "body": "Dear Dr. Koch,\n\nI came across your group's work on single-cell proteomics at Inverness Institute for Molecular Medicine and wanted to reach out. At CellarisBio we support teams working on E3 ligases with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk612901bc8fc8d29d5de1cc0940319e5518e8b4c4ac35db8e"
+  },
+  {
+   "id": "th_0008-m02",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "jakob.koch@inverness-med.example",
+   "sent_at": "2025-07-08T11:08:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Hi Jakob,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar\n\nOn 2025-07-01, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Koch,\n> \n> I came across your group's work on single-cell proteomics at Inverness Institute for Molecular Medicine and wanted to reach out. At CellarisBio we support teams working on E3 ligases with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk876d913c8687fcf0463f2a2b96a585f5d75ea81e037fa77f"
+  },
+  {
+   "id": "th_0008-m03",
+   "thread_id": "th_0008",
+   "from": "jakob.koch@inverness-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-09T13:47:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nKind regards,\nJakob Koch\n\nOn 2025-07-08, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Jakob,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMk7397762e785cd375eef66903e03451e2ed44b7925fb3d1c6"
+  },
+  {
+   "id": "th_0008-m04",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "jakob.koch@inverness-med.example",
+   "sent_at": "2025-07-14T09:49:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Hi Jakob,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar\n\nOn 2025-07-09, Jakob Koch <jakob.koch@inverness-med.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk3a0dc7076282c81072eaf938bc16193bb597bdaaa885e8e8"
+  },
+  {
+   "id": "th_0008-m05",
+   "thread_id": "th_0008",
+   "from": "jakob.koch@inverness-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-17T08:57:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Tuesday works. I'll bring my postdoc along as well.\n\nBest,\nJakob\n\nOn 2025-07-14, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Jakob,\n> \n> Great - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk080ce25d952edaace614e74930b7b7e1258a7e2d9cebdea0"
+  },
+  {
+   "id": "th_0008-m06",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "jakob.koch@inverness-med.example",
+   "sent_at": "2025-07-22T09:53:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Hi Jakob,\n\nGreat - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar\n\nOn 2025-07-17, Jakob Koch <jakob.koch@inverness-med.example> wrote:\n> Tuesday works. I'll bring my postdoc along as well.\n> \n> Best,",
+   "graph_id": "AAMk786b0a7d8f7bf806020724da9a113c8274b49570bb0d1c06"
+  },
+  {
+   "id": "th_0008-m07",
+   "thread_id": "th_0008",
+   "from": "jakob.koch@inverness-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-23T12:41:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Thanks, accepted. Talk then.\n\nBest wishes,\nJakob",
+   "graph_id": "AAMkaed5ae6d4f5aa007eb022cb565362caeafcdf8984bff2233"
+  },
+  {
+   "id": "th_0008-m08",
+   "thread_id": "th_0008",
+   "from": "jakob.koch@inverness-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-28T14:43:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nRegards,\nJakob Koch\nDirector, Translational Research | Inverness Institute for Molecular Medicine\n\nOn 2025-07-23, Jakob Koch <jakob.koch@inverness-med.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Best wishes,",
+   "graph_id": "AAMk7d5e60525969b98d483ccda1e369d7c246c8b7b6d46ab138"
+  },
+  {
+   "id": "th_0008-m09",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "jakob.koch@inverness-med.example",
+   "sent_at": "2025-07-31T13:34:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Dear Dr. Koch,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb736fcca3671dc3ba16d7f886327797a1b21a174dc19ba2a",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0008-m10",
+   "thread_id": "th_0008",
+   "from": "jakob.koch@inverness-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-07T07:51:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nJakob Koch\n\nOn 2025-07-31, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Koch,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk7f8732d94a86deb88e88f2de570a9a185d10e9cc41956398"
+  },
+  {
+   "id": "th_0008-m11",
+   "thread_id": "th_0008",
+   "from": "jakob.koch@inverness-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-08T15:50:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nJakob Koch",
+   "graph_id": "AAMka77c4a2e236da35f0f100163181b043e4701e7544886374d",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0008-m12",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "jakob.koch@inverness-med.example",
+   "sent_at": "2025-08-12T14:54:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Dear Dr. Koch,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-08-08, Jakob Koch <jakob.koch@inverness-med.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Kind regards,",
+   "graph_id": "AAMkf6dda0bd94c1900eab666b1353d7c6a86037d7a0d747862f",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0008-m13",
+   "thread_id": "th_0008",
+   "from": "jakob.koch@inverness-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-18T10:36:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nThanks,\nJakob\n\nJakob Koch\nDirector, Translational Research\nInverness Institute for Molecular Medicine\n\nOn 2025-08-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Koch,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk311cae694571241cb7de67645541dad6319706707800676b"
+  },
+  {
+   "id": "th_0008-m14",
+   "thread_id": "th_0008",
+   "from": "jakob.koch@inverness-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-21T11:20:46",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest,\nJakob",
+   "graph_id": "AAMkb2be162d3d19296bc7c09897e0aec951d4d1afc3dc86b3b9",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0008-m15",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "jakob.koch@inverness-med.example",
+   "sent_at": "2025-08-24T07:03:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Hi Jakob,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nBest regards,\nElmar\n\nOn 2025-08-21, Jakob Koch <jakob.koch@inverness-med.example> wrote:\n> Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n> \n> Best,",
+   "graph_id": "AAMk024accc2f22f51cfb110132ca045210323f2fb9a8e20d7a8"
+  }
+ ]
+}

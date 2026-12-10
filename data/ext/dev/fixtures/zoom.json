@@ -1,0 +1,1039 @@
+{
+ "webinar": {
+  "id": "82459640077",
+  "topic": "Finding the right target: OTI case studies",
+  "start_time": "2026-10-22T15:00:00",
+  "duration_min": 60,
+  "campaign_id": "web_1",
+  "topic_deal_type": "OTI"
+ },
+ "registrants": [
+  {
+   "id": "e660f2f580128f75ca2931",
+   "email": "vincent.lopes@quarryhill-inst.example",
+   "first_name": "Vincent",
+   "last_name": "Lopes",
+   "job_title": "Head of Discovery",
+   "org": "Quarry Hill Institute for Molecular Medicine",
+   "org_domain": "quarryhill-inst.example",
+   "registered_at": "2026-10-13T13:34:42",
+   "status": "approved"
+  },
+  {
+   "id": "50ab4b810e29815cb80ce3",
+   "email": "vschulz@dalton-tx.example",
+   "first_name": "Viktor",
+   "last_name": "Schulz",
+   "job_title": "VP Discovery Biology",
+   "org": "Dalton Therapeutics",
+   "org_domain": "dalton-tx.example",
+   "registered_at": "2026-09-27T15:13:10",
+   "status": "approved"
+  },
+  {
+   "id": "d30e500353d81823923a88",
+   "email": "arjun.keller@orchardvale-univ.example",
+   "first_name": "Arjun",
+   "last_name": "Keller",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Orchard Vale Cancer Research Centre",
+   "org_domain": "orchardvale-univ.example",
+   "registered_at": "2026-10-01T21:45:53",
+   "status": "approved"
+  },
+  {
+   "id": "4defb57cede0c17137ba3e",
+   "email": "mkowalski@bramleybio.example",
+   "first_name": "Margarethe",
+   "last_name": "Kowalski",
+   "job_title": "Chief Scientific Officer",
+   "org": "Bramley Bio",
+   "org_domain": "bramleybio.example",
+   "registered_at": "2026-10-01T13:50:23",
+   "status": "approved"
+  },
+  {
+   "id": "79f667b497bdcd6db0e4c6",
+   "email": "freya.ostrowski@eastgate-ri.example",
+   "first_name": "Freya",
+   "last_name": "Ostrowski",
+   "job_title": "Head of Discovery",
+   "org": "Eastgate Cancer Research Centre",
+   "org_domain": "eastgate-ri.example",
+   "registered_at": "2026-09-28T11:56:06",
+   "status": "approved"
+  },
+  {
+   "id": "ef16daf97dba86be2f7529",
+   "email": "karthik.balakrishnan@fairhaven-med.example",
+   "first_name": "Karthik",
+   "last_name": "Balakrishnan",
+   "job_title": "Staff Scientist",
+   "org": "Fairhaven Institute of Biochemistry",
+   "org_domain": "fairhaven-med.example",
+   "registered_at": "2026-10-05T19:07:36",
+   "status": "approved"
+  },
+  {
+   "id": "522278f6ca583f578aa707",
+   "email": "mmoretti@thornfield-med.example",
+   "first_name": "Margarethe",
+   "last_name": "Moretti",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Thornfield Cancer Research Centre",
+   "org_domain": "thornfield-med.example",
+   "registered_at": "2026-10-15T11:48:34",
+   "status": "approved"
+  },
+  {
+   "id": "69725927c1cfb9904653fc",
+   "email": "ppetrov@brookhavenbio.example",
+   "first_name": "Priya",
+   "last_name": "Petrov",
+   "job_title": "Associate Professor",
+   "org": "Brookhaven Genomics",
+   "org_domain": "brookhavenbio.example",
+   "registered_at": "2026-10-06T01:09:25",
+   "status": "approved"
+  },
+  {
+   "id": "92c6730de7ee7ee69e3491",
+   "email": "beatriz.horvath@goring-biosci.example",
+   "first_name": "Beatriz",
+   "last_name": "Horvath",
+   "job_title": "Head of Protein Sciences",
+   "org": "Goring Bio",
+   "org_domain": "goring-biosci.example",
+   "registered_at": "2026-10-17T14:52:48",
+   "status": "approved"
+  },
+  {
+   "id": "6ff235b7f47d3c375950b3",
+   "email": "nora.rautenberg@greystonebio.example",
+   "first_name": "Nora",
+   "last_name": "Rautenberg",
+   "job_title": "Staff Scientist",
+   "org": "Greystone Biosciences",
+   "org_domain": "greystonebio.example",
+   "registered_at": "2026-09-28T00:11:28",
+   "status": "approved"
+  },
+  {
+   "id": "1fd04bc0fad8f275937948",
+   "email": "sebastian.fischer@cromerpharma.example",
+   "first_name": "Sebastian",
+   "last_name": "Fischer",
+   "job_title": "Staff Scientist",
+   "org": "Cromer Life Sciences",
+   "org_domain": "cromerpharma.example",
+   "registered_at": "2026-10-14T17:48:08",
+   "status": "approved"
+  },
+  {
+   "id": "8de653cba628bd45304144",
+   "email": "nadia.vogt@lewes-med.example",
+   "first_name": "Nadia",
+   "last_name": "Vogt",
+   "job_title": "Research Associate",
+   "org": "University of Lewes",
+   "org_domain": "lewes-med.example",
+   "registered_at": "2026-10-20T04:04:11",
+   "status": "approved"
+  },
+  {
+   "id": "675cd922936364f601aa90",
+   "email": "cszabo@dorking-univ.example",
+   "first_name": "Christoph",
+   "last_name": "Szabo",
+   "job_title": "Director, Translational Research",
+   "org": "Dorking Institute of Biochemistry",
+   "org_domain": "dorking-univ.example",
+   "registered_at": "2026-10-01T14:48:05",
+   "status": "approved"
+  },
+  {
+   "id": "4b0b39439fecf09f99c913",
+   "email": "tomasz.wojciechowski@keswick-biosci.example",
+   "first_name": "Tomasz",
+   "last_name": "Wojciechowski",
+   "job_title": "Associate Professor",
+   "org": "Keswick Therapeutics",
+   "org_domain": "keswick-biosci.example",
+   "registered_at": "2026-10-20T02:06:46",
+   "status": "approved"
+  },
+  {
+   "id": "5afc8cd1d049ba23ac86ff",
+   "email": "abeck@malvernbio.example",
+   "first_name": "Andreas",
+   "last_name": "Beck",
+   "job_title": "Scientist",
+   "org": "Malvern Therapeutics",
+   "org_domain": "malvernbio.example",
+   "registered_at": "2026-10-09T16:05:50",
+   "status": "approved"
+  },
+  {
+   "id": "b2d25c0b0ab2a63999a96d",
+   "email": "jonash@cedarline-biosci.example",
+   "first_name": "Jonas",
+   "last_name": "Haddad",
+   "job_title": "Professor",
+   "org": "Cedarline Biologics",
+   "org_domain": "cedarline-biosci.example",
+   "registered_at": "2026-10-01T10:37:53",
+   "status": "approved"
+  },
+  {
+   "id": "a79e7918ea24aa205bfcba",
+   "email": "jonas.duval@farley-univ.example",
+   "first_name": "Jonas",
+   "last_name": "Duval",
+   "job_title": "Scientist",
+   "org": "Farley University Medical Center",
+   "org_domain": "farley-univ.example",
+   "registered_at": "2026-10-07T01:47:31",
+   "status": "approved"
+  },
+  {
+   "id": "58413a5a371b23823044f4",
+   "email": "rahul.kaur@thirsk-med.example",
+   "first_name": "Rahul",
+   "last_name": "Kaur",
+   "job_title": "Professor",
+   "org": "Thirsk Institute for Molecular Medicine",
+   "org_domain": "thirsk-med.example",
+   "registered_at": "2026-10-16T09:54:48",
+   "status": "approved"
+  },
+  {
+   "id": "f40f22f0bcb2984a57e65c",
+   "email": "hugo.wolff@sunhaven-biosci.example",
+   "first_name": "Hugo",
+   "last_name": "Wolff",
+   "job_title": "Scientist",
+   "org": "Sunhaven Bio",
+   "org_domain": "sunhaven-biosci.example",
+   "registered_at": "2026-10-22T13:00:00",
+   "status": "approved"
+  },
+  {
+   "id": "885a66ab6e4bf6027a910d",
+   "email": "ravi.mendes@meridian-ri.example",
+   "first_name": "Ravi",
+   "last_name": "Mendes",
+   "job_title": "Principal Investigator",
+   "org": "Meridian Institute for Molecular Medicine",
+   "org_domain": "meridian-ri.example",
+   "registered_at": "2026-10-16T04:52:32",
+   "status": "approved"
+  },
+  {
+   "id": "c665bcee47cc12b5fed564",
+   "email": "lschulz@whitbybio.example",
+   "first_name": "Leonie",
+   "last_name": "Schulz",
+   "job_title": "Associate Professor",
+   "org": "Whitby Biosciences",
+   "org_domain": "whitbybio.example",
+   "registered_at": "2026-10-17T18:04:56",
+   "status": "approved"
+  },
+  {
+   "id": "f7150d4d625ac895249c88",
+   "email": "emmam@brookhavenbio.example",
+   "first_name": "Emma",
+   "last_name": "Moreno",
+   "job_title": "Graduate Student",
+   "org": "Brookhaven Genomics",
+   "org_domain": "brookhavenbio.example",
+   "registered_at": "2026-10-19T06:59:01",
+   "status": "approved"
+  },
+  {
+   "id": "573255ab4d29cdae083405",
+   "email": "florian.haas@ashgrovepharma.example",
+   "first_name": "Florian",
+   "last_name": "Haas",
+   "job_title": "Group Leader",
+   "org": "Ashgrove Life Sciences",
+   "org_domain": "ashgrovepharma.example",
+   "registered_at": "2026-09-29T11:09:41",
+   "status": "approved"
+  },
+  {
+   "id": "331b09e45cd703f774df83",
+   "email": "liesel.lindgren@westbrook-tx.example",
+   "first_name": "Liesel",
+   "last_name": "Lindgren",
+   "job_title": "Office Administrator",
+   "org": "Westbrook Genomics",
+   "org_domain": "westbrook-tx.example",
+   "registered_at": "2026-10-03T05:38:59",
+   "status": "approved"
+  },
+  {
+   "id": "6fb1f071a6bc2cd9418148",
+   "email": "lhaddad@yeovil-univ.example",
+   "first_name": "Laura",
+   "last_name": "Haddad",
+   "job_title": "Senior Scientist",
+   "org": "Yeovil University Medical Center",
+   "org_domain": "yeovil-univ.example",
+   "registered_at": "2026-10-18T06:44:46",
+   "status": "approved"
+  },
+  {
+   "id": "2c7d86a39cd52ff52ad510",
+   "email": "gabriel.andersson@northcliff-research.example",
+   "first_name": "Gabriel",
+   "last_name": "Andersson",
+   "job_title": "Scientist",
+   "org": "Northcliff Preclinical CRO",
+   "org_domain": "northcliff-research.example",
+   "registered_at": "2026-10-13T11:48:06",
+   "status": "approved"
+  },
+  {
+   "id": "d2f0155ee139fef6a75074",
+   "email": "nora_lopes@evergreen-ls.example",
+   "first_name": "Nora",
+   "last_name": "Lopes",
+   "job_title": "Professor",
+   "org": "Evergreen Life Sciences",
+   "org_domain": "evergreen-ls.example",
+   "registered_at": "2026-09-28T22:57:52",
+   "status": "approved"
+  },
+  {
+   "id": "533712f01a71788cfee57f",
+   "email": "nbraun@uxbridge-research.example",
+   "first_name": "Nora",
+   "last_name": "Braun",
+   "job_title": "Research Associate",
+   "org": "Uxbridge Preclinical CRO",
+   "org_domain": "uxbridge-research.example",
+   "registered_at": "2026-10-15T19:14:30",
+   "status": "approved"
+  },
+  {
+   "id": "96ba1ee08d28a081cd891d",
+   "email": "mfitzgerald@sunhaven-biosci.example",
+   "first_name": "Matthias",
+   "last_name": "Fitzgerald",
+   "job_title": "Associate Professor",
+   "org": "Sunhaven Bio",
+   "org_domain": "sunhaven-biosci.example",
+   "registered_at": "2026-10-03T18:31:15",
+   "status": "approved"
+  },
+  {
+   "id": "f511ee3223330bbb964d6a",
+   "email": "florian.kovacs@jesmond-biosci.example",
+   "first_name": "Florian",
+   "last_name": "Kovacs",
+   "job_title": "Research Associate",
+   "org": "Jesmond Biologics",
+   "org_domain": "jesmond-biosci.example",
+   "registered_at": "2026-10-01T21:17:36",
+   "status": "approved"
+  },
+  {
+   "id": "8607f9da7b9fbc4f3b78be",
+   "email": "benedikt.venkataraman@oldcastle-tx.example",
+   "first_name": "Benedikt",
+   "last_name": "Venkataraman",
+   "job_title": "Group Leader",
+   "org": "Oldcastle Genomics",
+   "org_domain": "oldcastle-tx.example",
+   "registered_at": "2026-10-04T21:35:29",
+   "status": "approved"
+  },
+  {
+   "id": "a75a96588c20182597c6a0",
+   "email": "amelia.castellanos@whitmore-ri.example",
+   "first_name": "Amelia",
+   "last_name": "Castellanos",
+   "job_title": "Marketing Associate",
+   "org": "Whitmore Institute for Molecular Medicine",
+   "org_domain": "whitmore-ri.example",
+   "registered_at": "2026-10-15T03:13:09",
+   "status": "approved"
+  },
+  {
+   "id": "a90beb628bc96699f3d068",
+   "email": "hana.silva@gladstone-ri.example",
+   "first_name": "Hana",
+   "last_name": "Silva",
+   "job_title": "Principal Scientist",
+   "org": "University of Gladstone",
+   "org_domain": "gladstone-ri.example",
+   "registered_at": "2026-10-02T14:26:20",
+   "status": "approved"
+  },
+  {
+   "id": "480b1eeb9cbc183869bb16",
+   "email": "kai.costa@stonebridge-ls.example",
+   "first_name": "Kai",
+   "last_name": "Costa",
+   "job_title": "Associate Professor",
+   "org": "Stonebridge Pharmaceuticals",
+   "org_domain": "stonebridge-ls.example",
+   "registered_at": "2026-09-28T20:34:44",
+   "status": "approved"
+  },
+  {
+   "id": "3623bdbf5a38bd88d6c4d7",
+   "email": "wei.weber@whitbybio.example",
+   "first_name": "Wei",
+   "last_name": "Weber",
+   "job_title": "Chief Scientific Officer",
+   "org": "Whitby Biosciences",
+   "org_domain": "whitbybio.example",
+   "registered_at": "2026-09-29T09:40:02",
+   "status": "approved"
+  },
+  {
+   "id": "43e7bb2272fac1f48ffe73",
+   "email": "jonas.hoffmann@inverness-ls.example",
+   "first_name": "Jonas",
+   "last_name": "Hoffmann",
+   "job_title": "VP Research",
+   "org": "Inverness Pharma",
+   "org_domain": "inverness-ls.example",
+   "registered_at": "2026-09-29T03:33:19",
+   "status": "approved"
+  },
+  {
+   "id": "125aeec03e8de53ae40341",
+   "email": "meip@foxglove-ri.example",
+   "first_name": "Mei",
+   "last_name": "Pereira",
+   "job_title": "Senior Scientist",
+   "org": "Foxglove University Medical Center",
+   "org_domain": "foxglove-ri.example",
+   "registered_at": "2026-10-07T20:09:14",
+   "status": "approved"
+  },
+  {
+   "id": "56b01e9da496a385ed1f8b",
+   "email": "beatriz.ostrowski@thornfield-med.example",
+   "first_name": "Beatriz",
+   "last_name": "Ostrowski",
+   "job_title": "Head of Discovery",
+   "org": "Thornfield Cancer Research Centre",
+   "org_domain": "thornfield-med.example",
+   "registered_at": "2026-10-02T11:12:40",
+   "status": "approved"
+  },
+  {
+   "id": "b2e68df5c808ae8c9ac6b4",
+   "email": "philipp.wagner@verwood-biosci.example",
+   "first_name": "Philipp",
+   "last_name": "Wagner",
+   "job_title": "Scientist",
+   "org": "Verwood Bio",
+   "org_domain": "verwood-biosci.example",
+   "registered_at": "2026-10-15T20:25:14",
+   "status": "approved"
+  },
+  {
+   "id": "ca33623ad3990027f0a917",
+   "email": "ekrause@rookwood-med.example",
+   "first_name": "Ella",
+   "last_name": "Krause",
+   "job_title": "Marketing Associate",
+   "org": "Rookwood University Medical Center",
+   "org_domain": "rookwood-med.example",
+   "registered_at": "2026-10-15T14:06:58",
+   "status": "approved"
+  },
+  {
+   "id": "4ffd2a90d26949c6fabe15",
+   "email": "isabela@tamworthbio.example",
+   "first_name": "Isabel",
+   "last_name": "Abebe",
+   "job_title": "Research Associate",
+   "org": "Tamworth Genomics",
+   "org_domain": "tamworthbio.example",
+   "registered_at": "2026-09-30T22:36:17",
+   "status": "approved"
+  },
+  {
+   "id": "46c6d1d82b05fad50b5c37",
+   "email": "phaddad@falkirk-med.example",
+   "first_name": "Philipp",
+   "last_name": "Haddad",
+   "job_title": "Associate Professor",
+   "org": "Falkirk Cancer Research Centre",
+   "org_domain": "falkirk-med.example",
+   "registered_at": "2026-10-14T23:44:45",
+   "status": "approved"
+  },
+  {
+   "id": "22cc1842adc87c89d28b23",
+   "email": "alina.marchetti@cromerpharma.example",
+   "first_name": "Alina",
+   "last_name": "Marchetti",
+   "job_title": "Research Associate",
+   "org": "Cromer Life Sciences",
+   "org_domain": "cromerpharma.example",
+   "registered_at": "2026-10-06T22:05:48",
+   "status": "approved"
+  },
+  {
+   "id": "21ecfa89e952ba1d93ae02",
+   "email": "leila.wojciechowski@oldcastle-tx.example",
+   "first_name": "Leila",
+   "last_name": "Wojciechowski",
+   "job_title": "Professor",
+   "org": "Oldcastle Genomics",
+   "org_domain": "oldcastle-tx.example",
+   "registered_at": "2026-10-11T15:52:52",
+   "status": "approved"
+  },
+  {
+   "id": "ba95a3caeebbd1fad009d8",
+   "email": "priya.mensah@eastgate-ri.example",
+   "first_name": "Priya",
+   "last_name": "Mensah",
+   "job_title": "Marketing Associate",
+   "org": "Eastgate Cancer Research Centre",
+   "org_domain": "eastgate-ri.example",
+   "registered_at": "2026-10-03T17:15:28",
+   "status": "approved"
+  },
+  {
+   "id": "ba3834f3ac11b8f49109de",
+   "email": "adrian.hartmann@dalton-tx.example",
+   "first_name": "Adrian",
+   "last_name": "Hartmann",
+   "job_title": "Head of Discovery",
+   "org": "Dalton Therapeutics",
+   "org_domain": "dalton-tx.example",
+   "registered_at": "2026-10-18T02:35:31",
+   "status": "approved"
+  },
+  {
+   "id": "035b83db0a29fb97cbef7d",
+   "email": "florian.petrov@brightwater-univ.example",
+   "first_name": "Florian",
+   "last_name": "Petrov",
+   "job_title": "Research Associate",
+   "org": "Brightwater Institute of Biochemistry",
+   "org_domain": "brightwater-univ.example",
+   "registered_at": "2026-10-16T07:07:20",
+   "status": "approved"
+  },
+  {
+   "id": "c6081cc854cb025ea11484",
+   "email": "icosta@norton-univ.example",
+   "first_name": "Ines",
+   "last_name": "Costa",
+   "job_title": "Head of Protein Sciences",
+   "org": "Norton Institute for Molecular Medicine",
+   "org_domain": "norton-univ.example",
+   "registered_at": "2026-10-21T06:21:55",
+   "status": "approved"
+  },
+  {
+   "id": "041eac3107f91a5f391b67",
+   "email": "nathaniel_lopes@ilford-ls.example",
+   "first_name": "Nathaniel",
+   "last_name": "Lopes",
+   "job_title": "Associate Professor",
+   "org": "Ilford Life Sciences",
+   "org_domain": "ilford-ls.example",
+   "registered_at": "2026-09-29T02:12:50",
+   "status": "approved"
+  },
+  {
+   "id": "0d5eac01b324f53e9135e3",
+   "email": "sebastian.peters@kirkwall-med.example",
+   "first_name": "Sebastian",
+   "last_name": "Peters",
+   "job_title": "Director, Translational Research",
+   "org": "Kirkwall University Medical Center",
+   "org_domain": "kirkwall-med.example",
+   "registered_at": "2026-10-19T03:44:54",
+   "status": "approved"
+  },
+  {
+   "id": "f574a457ca131d4aaf512d",
+   "email": "jengel@ashgrovepharma.example",
+   "first_name": "Jonas",
+   "last_name": "Engel",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Ashgrove Life Sciences",
+   "org_domain": "ashgrovepharma.example",
+   "registered_at": "2026-10-08T06:53:55",
+   "status": "approved"
+  },
+  {
+   "id": "f16a954fbe516952093ce5",
+   "email": "aisha.busch@windermere-tx.example",
+   "first_name": "Aisha",
+   "last_name": "Busch",
+   "job_title": "VP Discovery Biology",
+   "org": "Windermere Genomics",
+   "org_domain": "windermere-tx.example",
+   "registered_at": "2026-09-28T17:24:28",
+   "status": "approved"
+  },
+  {
+   "id": "d15f60a7947cd17d40451a",
+   "email": "jonas.horvath@moorgate-biosci.example",
+   "first_name": "Jonas",
+   "last_name": "Horvath",
+   "job_title": "Marketing Associate",
+   "org": "Moorgate Therapeutics",
+   "org_domain": "moorgate-biosci.example",
+   "registered_at": "2026-10-11T10:13:31",
+   "status": "approved"
+  },
+  {
+   "id": "5462765754e37ea7401a44",
+   "email": "scosta@eastmerebio.example",
+   "first_name": "Sophie",
+   "last_name": "Costa",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Eastmere Genomics",
+   "org_domain": "eastmerebio.example",
+   "registered_at": "2026-09-28T22:41:28",
+   "status": "approved"
+  },
+  {
+   "id": "d8bc48633580f0b58faa99",
+   "email": "hannah_achterberg@driftwood-ri.example",
+   "first_name": "Hannah",
+   "last_name": "Achterberg",
+   "job_title": "Associate Professor",
+   "org": "University of Driftwood",
+   "org_domain": "driftwood-ri.example",
+   "registered_at": "2026-10-07T14:08:25",
+   "status": "approved"
+  },
+  {
+   "id": "42a35780175bbdb97426fc",
+   "email": "marek.rossi@westbrook-tx.example",
+   "first_name": "Marek",
+   "last_name": "Rossi",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Westbrook Genomics",
+   "org_domain": "westbrook-tx.example",
+   "registered_at": "2026-10-16T17:40:22",
+   "status": "approved"
+  },
+  {
+   "id": "7257fb1978cdd0e4e2df0c",
+   "email": "kenji.pereira@oldcastle-tx.example",
+   "first_name": "Kenji",
+   "last_name": "Pereira",
+   "job_title": "Group Leader",
+   "org": "Oldcastle Genomics",
+   "org_domain": "oldcastle-tx.example",
+   "registered_at": "2026-10-08T14:54:49",
+   "status": "approved"
+  },
+  {
+   "id": "76d85564454a1165542be6",
+   "email": "tobiasi@thirsk-med.example",
+   "first_name": "Tobias",
+   "last_name": "Ivanova",
+   "job_title": "Research Associate",
+   "org": "Thirsk Institute for Molecular Medicine",
+   "org_domain": "thirsk-med.example",
+   "registered_at": "2026-10-05T02:43:52",
+   "status": "approved"
+  },
+  {
+   "id": "fee7a0a19958914777f7ce",
+   "email": "montgomery@thirsk-med.example",
+   "first_name": "Nathaniel",
+   "last_name": "Montgomery",
+   "job_title": "Director, Translational Research",
+   "org": "Thirsk Institute for Molecular Medicine",
+   "org_domain": "thirsk-med.example",
+   "registered_at": "2026-09-30T13:34:09",
+   "status": "approved"
+  },
+  {
+   "id": "c6ba992c20ad6a7529a917",
+   "email": "leonie.bergmann@rookwood-med.example",
+   "first_name": "Leonie",
+   "last_name": "Bergmann",
+   "job_title": "Professor",
+   "org": "Rookwood University Medical Center",
+   "org_domain": "rookwood-med.example",
+   "registered_at": "2026-09-29T17:25:00",
+   "status": "approved"
+  }
+ ],
+ "participants": [
+  {
+   "registrant_id": "c6081cc854cb025ea11484",
+   "email": "icosta@norton-univ.example",
+   "name": "Ines Costa",
+   "join_time": "2026-10-22T14:57:40",
+   "leave_time": "2026-10-22T15:56:29",
+   "duration_min": 58.8,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "a79e7918ea24aa205bfcba",
+   "email": "jonas.duval@farley-univ.example",
+   "name": "Jonas Duval",
+   "join_time": "2026-10-22T14:57:44",
+   "leave_time": "2026-10-22T15:12:33",
+   "duration_min": 13.5,
+   "sessions": 2
+  },
+  {
+   "registrant_id": "22cc1842adc87c89d28b23",
+   "email": "alina.marchetti@cromerpharma.example",
+   "name": "Alina Marchetti",
+   "join_time": "2026-10-22T14:57:50",
+   "leave_time": "2026-10-22T15:34:17",
+   "duration_min": 36.4,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "21ecfa89e952ba1d93ae02",
+   "email": "leila.wojciechowski@oldcastle-tx.example",
+   "name": "Leila Wojciechowski",
+   "join_time": "2026-10-22T14:57:53",
+   "leave_time": "2026-10-22T15:48:18",
+   "duration_min": 50.4,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "675cd922936364f601aa90",
+   "email": "cszabo@dorking-univ.example",
+   "name": "Christoph Szabo",
+   "join_time": "2026-10-22T14:58:32",
+   "leave_time": "2026-10-22T15:56:56",
+   "duration_min": 57.3,
+   "sessions": 2
+  },
+  {
+   "registrant_id": "b2e68df5c808ae8c9ac6b4",
+   "email": "philipp.wagner@verwood-biosci.example",
+   "name": "Philipp Wagner",
+   "join_time": "2026-10-22T14:59:00",
+   "leave_time": "2026-10-22T15:49:14",
+   "duration_min": 46.4,
+   "sessions": 2
+  },
+  {
+   "registrant_id": "79f667b497bdcd6db0e4c6",
+   "email": "freya.ostrowski@eastgate-ri.example",
+   "name": "Freya Ostrowski",
+   "join_time": "2026-10-22T14:59:03",
+   "leave_time": "2026-10-22T15:50:34",
+   "duration_min": 51.5,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "480b1eeb9cbc183869bb16",
+   "email": "kai.costa@stonebridge-ls.example",
+   "name": "Kai Costa",
+   "join_time": "2026-10-22T14:59:09",
+   "leave_time": "2026-10-22T15:04:50",
+   "duration_min": 5.7,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "ef16daf97dba86be2f7529",
+   "email": "karthik.balakrishnan@fairhaven-med.example",
+   "name": "Karthik Balakrishnan",
+   "join_time": "2026-10-22T14:59:10",
+   "leave_time": "2026-10-22T15:21:07",
+   "duration_min": 20.1,
+   "sessions": 2
+  },
+  {
+   "registrant_id": "035b83db0a29fb97cbef7d",
+   "email": "florian.petrov@brightwater-univ.example",
+   "name": "Florian Petrov",
+   "join_time": "2026-10-22T14:59:18",
+   "leave_time": "2026-10-22T15:54:18",
+   "duration_min": 55.0,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "f511ee3223330bbb964d6a",
+   "email": "florian.kovacs@jesmond-biosci.example",
+   "name": "Florian Kovacs",
+   "join_time": "2026-10-22T14:59:25",
+   "leave_time": "2026-10-22T15:51:10",
+   "duration_min": 51.8,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "7257fb1978cdd0e4e2df0c",
+   "email": "kenji.pereira@oldcastle-tx.example",
+   "name": "Kenji Pereira",
+   "join_time": "2026-10-22T14:59:44",
+   "leave_time": "2026-10-22T15:51:48",
+   "duration_min": 49.0,
+   "sessions": 2
+  },
+  {
+   "registrant_id": "6fb1f071a6bc2cd9418148",
+   "email": "lhaddad@yeovil-univ.example",
+   "name": "Laura Haddad",
+   "join_time": "2026-10-22T14:59:48",
+   "leave_time": "2026-10-22T15:55:17",
+   "duration_min": 55.5,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "885a66ab6e4bf6027a910d",
+   "email": "ravi.mendes@meridian-ri.example",
+   "name": "Ravi Mendes",
+   "join_time": "2026-10-22T15:00:25",
+   "leave_time": "2026-10-22T15:07:27",
+   "duration_min": 7.0,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "1fd04bc0fad8f275937948",
+   "email": "sebastian.fischer@cromerpharma.example",
+   "name": "Sebastian Fischer",
+   "join_time": "2026-10-22T15:00:38",
+   "leave_time": "2026-10-22T15:33:29",
+   "duration_min": 32.9,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "f7150d4d625ac895249c88",
+   "email": "emmam@brookhavenbio.example",
+   "name": "Emma Moreno",
+   "join_time": "2026-10-22T15:01:10",
+   "leave_time": "2026-10-22T16:00:52",
+   "duration_min": 58.0,
+   "sessions": 2
+  },
+  {
+   "registrant_id": "d2f0155ee139fef6a75074",
+   "email": "nora_lopes@evergreen-ls.example",
+   "name": "Nora Lopes",
+   "join_time": "2026-10-22T15:01:33",
+   "leave_time": "2026-10-22T15:12:16",
+   "duration_min": 10.7,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "43e7bb2272fac1f48ffe73",
+   "email": "jonas.hoffmann@inverness-ls.example",
+   "name": "Jonas Hoffmann",
+   "join_time": "2026-10-22T15:02:32",
+   "leave_time": "2026-10-22T15:42:42",
+   "duration_min": 40.2,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "58413a5a371b23823044f4",
+   "email": "rahul.kaur@thirsk-med.example",
+   "name": "Rahul Kaur",
+   "join_time": "2026-10-22T15:02:32",
+   "leave_time": "2026-10-22T16:01:20",
+   "duration_min": 58.8,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "4ffd2a90d26949c6fabe15",
+   "email": "isabela@tamworthbio.example",
+   "name": "Isabel Abebe",
+   "join_time": "2026-10-22T15:02:35",
+   "leave_time": "2026-10-22T15:52:30",
+   "duration_min": 49.9,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "5462765754e37ea7401a44",
+   "email": "scosta@eastmerebio.example",
+   "name": "Sophie Costa",
+   "join_time": "2026-10-22T15:02:57",
+   "leave_time": "2026-10-22T16:02:05",
+   "duration_min": 59.1,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "b2d25c0b0ab2a63999a96d",
+   "email": "jonash@cedarline-biosci.example",
+   "name": "Jonas Haddad",
+   "join_time": "2026-10-22T15:03:36",
+   "leave_time": "2026-10-22T15:46:13",
+   "duration_min": 42.6,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "5afc8cd1d049ba23ac86ff",
+   "email": "abeck@malvernbio.example",
+   "name": "Andreas Beck",
+   "join_time": "2026-10-22T15:03:59",
+   "leave_time": "2026-10-22T16:03:53",
+   "duration_min": 59.9,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "ba3834f3ac11b8f49109de",
+   "email": "adrian.hartmann@dalton-tx.example",
+   "name": "Adrian Hartmann",
+   "join_time": "2026-10-22T15:04:05",
+   "leave_time": "2026-10-22T15:20:40",
+   "duration_min": 16.6,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "a75a96588c20182597c6a0",
+   "email": "amelia.castellanos@whitmore-ri.example",
+   "name": "Amelia Castellanos",
+   "join_time": "2026-10-22T15:04:37",
+   "leave_time": "2026-10-22T15:25:21",
+   "duration_min": 20.7,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "d15f60a7947cd17d40451a",
+   "email": "jonas.horvath@moorgate-biosci.example",
+   "name": "Jonas Horvath",
+   "join_time": "2026-10-22T15:05:19",
+   "leave_time": "2026-10-22T15:19:48",
+   "duration_min": 14.5,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "331b09e45cd703f774df83",
+   "email": "liesel.lindgren@westbrook-tx.example",
+   "name": "Liesel Lindgren",
+   "join_time": "2026-10-22T15:05:46",
+   "leave_time": "2026-10-22T15:35:42",
+   "duration_min": 29.9,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "2c7d86a39cd52ff52ad510",
+   "email": "gabriel.andersson@northcliff-research.example",
+   "name": "Gabriel Andersson",
+   "join_time": "2026-10-22T15:05:47",
+   "leave_time": "2026-10-22T16:03:41",
+   "duration_min": 56.1,
+   "sessions": 2
+  },
+  {
+   "registrant_id": "573255ab4d29cdae083405",
+   "email": "florian.haas@ashgrovepharma.example",
+   "name": "Florian Haas",
+   "join_time": "2026-10-22T15:06:18",
+   "leave_time": "2026-10-22T15:43:43",
+   "duration_min": 37.4,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "69725927c1cfb9904653fc",
+   "email": "ppetrov@brookhavenbio.example",
+   "name": "Priya Petrov",
+   "join_time": "2026-10-22T15:06:25",
+   "leave_time": "2026-10-22T16:00:05",
+   "duration_min": 53.7,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "d8bc48633580f0b58faa99",
+   "email": "hannah_achterberg@driftwood-ri.example",
+   "name": "Hannah Achterberg",
+   "join_time": "2026-10-22T15:06:34",
+   "leave_time": "2026-10-22T16:03:50",
+   "duration_min": 57.2,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "f16a954fbe516952093ce5",
+   "email": "aisha.busch@windermere-tx.example",
+   "name": "Aisha Busch",
+   "join_time": "2026-10-22T15:06:54",
+   "leave_time": "2026-10-22T16:03:54",
+   "duration_min": 57.0,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "46c6d1d82b05fad50b5c37",
+   "email": "phaddad@falkirk-med.example",
+   "name": "Philipp Haddad",
+   "join_time": "2026-10-22T15:07:15",
+   "leave_time": "2026-10-22T15:17:41",
+   "duration_min": 10.4,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "0d5eac01b324f53e9135e3",
+   "email": "sebastian.peters@kirkwall-med.example",
+   "name": "Sebastian Peters",
+   "join_time": "2026-10-22T15:07:44",
+   "leave_time": "2026-10-22T16:07:13",
+   "duration_min": 59.5,
+   "sessions": 1
+  },
+  {
+   "registrant_id": "c665bcee47cc12b5fed564",
+   "email": "lschulz@whitbybio.example",
+   "name": "Leonie Schulz",
+   "join_time": "2026-10-22T15:07:48",
+   "leave_time": "2026-10-22T15:27:34",
+   "duration_min": 19.8,
+   "sessions": 1
+  }
+ ],
+ "qa": [
+  {
+   "registrant_id": "7257fb1978cdd0e4e2df0c",
+   "email": "kenji.pereira@oldcastle-tx.example",
+   "question": "What sample format do you need for a pilot?",
+   "time": "2026-10-22T15:22:08"
+  },
+  {
+   "registrant_id": "a79e7918ea24aa205bfcba",
+   "email": "jonas.duval@farley-univ.example",
+   "question": "How do you handle off-target effects in structural biology?",
+   "time": "2026-10-22T15:25:05"
+  },
+  {
+   "registrant_id": "6fb1f071a6bc2cd9418148",
+   "email": "lhaddad@yeovil-univ.example",
+   "question": "How long does a typical project take?",
+   "time": "2026-10-22T15:35:12"
+  },
+  {
+   "registrant_id": "035b83db0a29fb97cbef7d",
+   "email": "florian.petrov@brightwater-univ.example",
+   "question": "Have you published a stem cell differentiation case study?",
+   "time": "2026-10-22T15:36:54"
+  },
+  {
+   "registrant_id": "d8bc48633580f0b58faa99",
+   "email": "hannah_achterberg@driftwood-ri.example",
+   "question": "Is there a version for membrane proteins?",
+   "time": "2026-10-22T15:37:17"
+  },
+  {
+   "registrant_id": "573255ab4d29cdae083405",
+   "email": "florian.haas@ashgrovepharma.example",
+   "question": "Does this approach work with cytokine receptors in primary cells?",
+   "time": "2026-10-22T15:46:17"
+  },
+  {
+   "registrant_id": "21ecfa89e952ba1d93ae02",
+   "email": "leila.wojciechowski@oldcastle-tx.example",
+   "question": "Can we discuss a project for our epigenetic readers programme?",
+   "time": "2026-10-22T15:48:11"
+  },
+  {
+   "registrant_id": "22cc1842adc87c89d28b23",
+   "email": "alina.marchetti@cromerpharma.example",
+   "question": "Could OTI be combined with our existing screening data?",
+   "time": "2026-10-22T15:52:09"
+  }
+ ]
+}

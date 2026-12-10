@@ -1,0 +1,202 @@
+{
+ "thread_id": "th_0056",
+ "contact_email": "ravi_silva@lowell-ri.example",
+ "subject": "CellarisBio x University of Lowell",
+ "messages": [
+  {
+   "id": "th_0056-m01",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi_silva@lowell-ri.example",
+   "sent_at": "2026-10-01T09:19:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x University of Lowell",
+   "body": "Dear Dr. Silva,\n\nI came across your group's work on structural biology at University of Lowell and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkbfadc1a849f9123cba6651523097d4df3bae96c52480acbe"
+  },
+  {
+   "id": "th_0056-m02",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T09:26:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on transcription factors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nRegards,\nRavi Silva\nHead of Protein Sciences | University of Lowell\n\nOn 2026-10-01, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Silva,\n> \n> I came across your group's work on structural biology at University of Lowell and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk8c7a2ee7792bf5a6dd0c6ec5110a2bc6be9282e5d20e3bff"
+  },
+  {
+   "id": "th_0056-m03",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-08T14:33:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nRavi",
+   "graph_id": "AAMk6267825a510c3bd36e6f9abb80a84f9729ba6cc751c8e1cc"
+  },
+  {
+   "id": "th_0056-m04",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi_silva@lowell-ri.example",
+   "sent_at": "2026-10-14T16:03:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Dear Dr. Silva,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk6fbf72f4c850019c94d8cdb9f97d99c0b6aadc195c10d199"
+  },
+  {
+   "id": "th_0056-m05",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T16:46:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nRegards,\nRavi Silva\nHead of Protein Sciences | University of Lowell\n\nOn 2026-10-14, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Silva,\n> \n> Yes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMke1b4701060839f06de63de7e89890581a95634eefa82d992"
+  },
+  {
+   "id": "th_0056-m06",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi_silva@lowell-ri.example",
+   "sent_at": "2026-10-26T16:56:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Dear Dr. Silva,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-21, Ravi Silva <ravi_silva@lowell-ri.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Regards,",
+   "graph_id": "AAMkf7a6e962eab8e504ddd2c54a6f2997b745af2a9aa61c33b6",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0056-m07",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T16:29:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nRavi Silva\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Silva,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk28386ceec58dfca3fe418591c936052d7676c5599c0449d3"
+  },
+  {
+   "id": "th_0056-m08",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T10:46:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest,\nRavi\n\nOn 2026-10-28, Ravi Silva <ravi_silva@lowell-ri.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Kind regards,",
+   "graph_id": "AAMke343e7e9f25b83c4d087c4d2d59dc13b9a2715f68ce92eb8",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0056-m09",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi_silva@lowell-ri.example",
+   "sent_at": "2026-10-30T14:52:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Dear Dr. Silva,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk733785f121184c49aa42fad8faebb5694b21dcdfb9723512",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0056-m10",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-06T07:43:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest wishes,\nRavi\n\nOn 2026-10-30, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Silva,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMkeebdbd5ad507290b47ded4ddcf93b727777f02dc32c91a93"
+  },
+  {
+   "id": "th_0056-m11",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T10:46:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nRegards,\nRavi Silva\nHead of Protein Sciences | University of Lowell",
+   "graph_id": "AAMkdda371c27c880dc95bfc605d4a8da77aee7ed7e52098e88f"
+  },
+  {
+   "id": "th_0056-m12",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi_silva@lowell-ri.example",
+   "sent_at": "2026-11-18T15:42:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Hi Ravi,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest,\nElmar",
+   "graph_id": "AAMkc0ad72489275d4f8c5c21a471512a72fc41f71cf838bca13",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0056-m13",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T08:12:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nBest,\nRavi\n\nOn 2026-11-18, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ravi,\n> \n> Thanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.",
+   "graph_id": "AAMk58e221e62f89c5854818d4b8190ee8a2d2d56a46ef2e074a"
+  },
+  {
+   "id": "th_0056-m14",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi_silva@lowell-ri.example",
+   "sent_at": "2026-11-23T08:57:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Hi Ravi,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest,\nElmar",
+   "graph_id": "AAMk9b6cb98e50fd5dae2aafde68b884799218289fb8fa2483b7",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0056-m15",
+   "thread_id": "th_0056",
+   "from": "ravi_silva@lowell-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-27T12:41:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Lowell",
+   "body": "Let's put the pricing discussion on hold for a few weeks; our department head is reviewing all external spend.\n\nKind regards,\nRavi Silva",
+   "graph_id": "AAMkac33fef824d6d4ed739dd11e1bffc938aaa0fe4b5145eca5"
+  }
+ ]
+}

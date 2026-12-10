@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0106",
+ "contact_email": "adrian.gallo@corvane-univ.example",
+ "subject": "OTI for antibody engineering",
+ "messages": [
+  {
+   "id": "th_0106-m01",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "adrian.gallo@corvane-univ.example",
+   "sent_at": "2026-10-28T15:49:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for antibody engineering",
+   "body": "Hi Adrian,\n\nI'm Elmar from CellarisBio. Your recent work on antibody engineering caught my attention, especially the transcription factors angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkaebd2482b92703a0d614dc6c43401330b720f386a125a378"
+  },
+  {
+   "id": "th_0106-m02",
+   "thread_id": "th_0106",
+   "from": "adrian.gallo@corvane-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-05T09:06:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nThanks,\nAdrian\n\nAdrian Gallo\nDirector, Translational Research\nCorvane Institute for Molecular Medicine",
+   "graph_id": "AAMkbbd510884b2d6af9d982d61770f06c4e290b0dbe80cbc878"
+  },
+  {
+   "id": "th_0106-m03",
+   "thread_id": "th_0106",
+   "from": "adrian.gallo@corvane-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T08:11:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Sounds promising. We'd probably need some kind of CDA before going into specifics, but let's first see whether it fits.\n\nThanks,\nAdrian\n\nAdrian Gallo\nDirector, Translational Research\nCorvane Institute for Molecular Medicine\n\nOn 2026-11-05, Adrian Gallo <adrian.gallo@corvane-univ.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?",
+   "graph_id": "AAMk442de74009510783bb50d04058ad95a6f6d997b11b851770"
+  },
+  {
+   "id": "th_0106-m04",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "adrian.gallo@corvane-univ.example",
+   "sent_at": "2026-11-12T15:23:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Adrian,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-11-09, Adrian Gallo <adrian.gallo@corvane-univ.example> wrote:\n> Sounds promising. We'd probably need some kind of CDA before going into specifics, but let's first see whether it fits.\n> \n> Thanks,",
+   "graph_id": "AAMk03c3a7146e749f418e91d869ab794461292b32744628bdda"
+  }
+ ]
+}

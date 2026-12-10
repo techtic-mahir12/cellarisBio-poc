@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0052",
+ "contact_email": "ngallo@selby-cro.example",
+ "subject": "CellarisBio x Selby Research Services",
+ "messages": [
+  {
+   "id": "th_0052-m01",
+   "thread_id": "th_0052",
+   "from": "elmar@cellarisbio.example",
+   "to": "ngallo@selby-cro.example",
+   "sent_at": "2026-09-23T13:47:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Selby Research Services",
+   "body": "Dear Nathaniel Gallo,\n\nI came across your group's work on neurodegeneration at Selby Research Services and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk9ddc47974196cbe429fd873f62e606c741969a4b1b4ee32d"
+  },
+  {
+   "id": "th_0052-m02",
+   "thread_id": "th_0052",
+   "from": "ngallo@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T16:25:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nKind regards,\nNathaniel Gallo",
+   "graph_id": "AAMkabe3747622fa7ccbc07c15c63b0b14f203c0a916119d4804"
+  },
+  {
+   "id": "th_0052-m03",
+   "thread_id": "th_0052",
+   "from": "elmar@cellarisbio.example",
+   "to": "ngallo@selby-cro.example",
+   "sent_at": "2026-09-30T09:12:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Hi Nathaniel,\n\nGreat - I've sent an invite for Tuesday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar",
+   "graph_id": "AAMk85aeab0d7f0f9991a4aa9b05eb96de084af14cbcf770f9f3"
+  },
+  {
+   "id": "th_0052-m04",
+   "thread_id": "th_0052",
+   "from": "ngallo@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-06T08:01:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nBest wishes,\nNathaniel\n\nOn 2026-09-30, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Nathaniel,\n> \n> Great - I've sent an invite for Tuesday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk6e1a1c537ef70b9610d0f5c7bbc7e45b4a6cb7e2dbf5b386"
+  },
+  {
+   "id": "th_0052-m05",
+   "thread_id": "th_0052",
+   "from": "ngallo@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-09T09:32:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nThanks,\nNathaniel\n\nNathaniel Gallo\nPostdoctoral Fellow\nSelby Research Services",
+   "graph_id": "AAMkb24298b9fa4edd0ed0882c859e820038fc5f69ad42ab5bb1"
+  },
+  {
+   "id": "th_0052-m06",
+   "thread_id": "th_0052",
+   "from": "elmar@cellarisbio.example",
+   "to": "ngallo@selby-cro.example",
+   "sent_at": "2026-10-16T10:20:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Dear Nathaniel Gallo,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf0eaa7c38e63710b0b1971be7232e4294666eafb2ae3612e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0052-m07",
+   "thread_id": "th_0052",
+   "from": "ngallo@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T07:58:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nKind regards,\nNathaniel Gallo\n\nOn 2026-10-16, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Nathaniel Gallo,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk2ddad1269697218fa310000bfb7cde4bec60d2d95b220072"
+  },
+  {
+   "id": "th_0052-m08",
+   "thread_id": "th_0052",
+   "from": "ngallo@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T13:22:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest wishes,\nNathaniel\n\nOn 2026-10-19, Nathaniel Gallo <ngallo@selby-cro.example> wrote:\n> We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n> \n> Kind regards,",
+   "graph_id": "AAMkb5a147aa01adaa24f2e5122647799a448a01e41c08f334a8",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0052-m09",
+   "thread_id": "th_0052",
+   "from": "elmar@cellarisbio.example",
+   "to": "ngallo@selby-cro.example",
+   "sent_at": "2026-10-28T08:30:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Dear Nathaniel Gallo,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk831a23bd4b0ed481f52846404ec5cb53f10c9358202ac188",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0052-m10",
+   "thread_id": "th_0052",
+   "from": "ngallo@selby-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T15:57:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Selby Research Services",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nNathaniel\n\nOn 2026-10-28, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Nathaniel Gallo,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk2f9f466a6bd3ef674be7f1b18a9fb449fa5b61b43f6039a4"
+  }
+ ]
+}

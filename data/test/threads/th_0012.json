@@ -1,0 +1,29 @@
+{
+ "thread_id": "th_0012",
+ "contact_email": "brigid.lindqvist@wheatley.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0012-m01",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.lindqvist@wheatley.example",
+   "sent_at": "2025-11-20T10:22:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Brigid,\n\nWould it make sense to compare notes on GPCR signalling in neurons? your reagents has been used for similar questions.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0012-m02",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.lindqvist@wheatley.example",
+   "sent_at": "2025-11-22T13:22:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Brigid,\n\nFollowing up on my note below; happy to send a short overview of your reagents.\n\n> Would it make sense to compare notes on GPCR signalling in neurons? your reagents has been used for similar questions.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

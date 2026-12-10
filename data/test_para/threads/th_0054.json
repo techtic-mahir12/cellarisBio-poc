@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0054",
+ "contact_email": "tamsin.thackeray@ardmore.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0054-m01",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.thackeray@ardmore.example",
+   "sent_at": "2023-10-19T19:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Tamsin,\n\nWe specialize in assisting screening teams focused on fragment-based lead discovery. Would you be interested in a brief call to discuss your reagent needs?\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0054-m02",
+   "thread_id": "th_0054",
+   "from": "tamsin.thackeray@ardmore.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-10-20T20:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Elmar,\n\nI'm intrigued. Could you elaborate on how your reagents might be applicable to a project such as ours?\n\n> We help screening groups working on fragment-based lead discovery.\n\nRegards,\nTamsin Thackeray"
+  },
+  {
+   "id": "th_0054-m03",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.thackeray@ardmore.example",
+   "sent_at": "2023-10-29T22:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Tamsin,\n\nFollowing our conversation, please find attached the commercial proposal for your project, including the scope and associated fees.\n\n> Interesting.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0054-m04",
+   "thread_id": "th_0054",
+   "from": "tamsin.thackeray@ardmore.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-06T01:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe appreciate the project scope but would require a volume discount and also prefer a delayed start date.\n\nBest regards,\nTamsin Thackeray"
+  },
+  {
+   "id": "th_0054-m05",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.thackeray@ardmore.example",
+   "sent_at": "2023-11-14T07:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Tamsin,\n\nWe can divide the project into two phases to accommodate your financial requirements.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0054-m06",
+   "thread_id": "th_0054",
+   "from": "tamsin.thackeray@ardmore.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-11-17T08:49:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Elmar,\n\nConsider this our formal acceptance; the signed agreement is attached for your records.\n\n> We can split the work into two phases to fit your budget.\n\nRegards,\nTamsin\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0054-m07",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "tamsin.thackeray@ardmore.example",
+   "sent_at": "2023-11-19T10:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Tamsin,\n\nThank you for that. We will confirm the start date and provide you with onboarding information.\n\nSincerely,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

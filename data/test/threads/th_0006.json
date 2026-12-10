@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0006",
+ "contact_email": "jonathan.vasquez@daleview.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0006-m01",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.vasquez@daleview.example",
+   "sent_at": "2025-11-16T18:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Jonathan,\n\nI lead outreach for CellarisBio and thought the OTI platform could be relevant to Daleview Research Services.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0006-m02",
+   "thread_id": "th_0006",
+   "from": "jonathan.vasquez@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-25T21:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nInteresting. Could you explain how the OTI platform would fit a project like ours?\n\n> I lead outreach for CellarisBio and thought the OTI platform could be relevant to Daleview Research Services.\n\nRegards,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0006-m03",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.vasquez@daleview.example",
+   "sent_at": "2025-11-27T01:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nUnderstood; let me share a worked example from a similar group.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0006-m04",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.vasquez@daleview.example",
+   "sent_at": "2025-11-28T07:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nI have attached a quote for the OTI platform covering the compounds you described.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0006-m05",
+   "thread_id": "th_0006",
+   "from": "jonathan.vasquez@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-30T09:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar -\n\nAfter careful review we have decided to go with another vendor and will not be proceeding.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI have attached a quote for the OTI platform covering the compounds you described.\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0006-m06",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.vasquez@daleview.example",
+   "sent_at": "2025-12-02T11:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\n> After careful review we have decided to go with another vendor and will not be proceeding.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAfter careful review we have decided to go with another vendor and will not be proceeding.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

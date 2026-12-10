@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0049",
+ "contact_email": "oliver.gallo@buxton-univ.example",
+ "subject": "Transcription factors project - OTI",
+ "messages": [
+  {
+   "id": "th_0049-m01",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "oliver.gallo@buxton-univ.example",
+   "sent_at": "2026-09-18T10:36:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Transcription factors project - OTI",
+   "body": "Hi Oliver,\n\nI'm Elmar from CellarisBio. Your recent work on GPCR pharmacology caught my attention, especially the transcription factors angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkef753f74d2756b8807656891cac54453a1bf408df7f89058"
+  },
+  {
+   "id": "th_0049-m02",
+   "thread_id": "th_0049",
+   "from": "oliver.gallo@buxton-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T07:02:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for GPCR pharmacology work next year and are comparing approaches. A call next week would be good - Monday afternoon works.\n\nRegards,\nOliver Gallo\nSenior Scientist | University of Buxton",
+   "graph_id": "AAMkeb693a623b2edc1e86767af8f8d7ea3363e6255953a55175"
+  },
+  {
+   "id": "th_0049-m03",
+   "thread_id": "th_0049",
+   "from": "elmar@cellarisbio.example",
+   "to": "oliver.gallo@buxton-univ.example",
+   "sent_at": "2026-10-12T12:54:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - OTI",
+   "body": "Dear Dr. Gallo,\n\nI wanted to check whether my earlier message reached you. If GPCR pharmacology is not a priority right now, no problem at all.\n\nBest,\nElmar",
+   "graph_id": "AAMkb408952703c6a4c8db21e9b3b7b62eccc928814bc1a435ee"
+  }
+ ]
+}

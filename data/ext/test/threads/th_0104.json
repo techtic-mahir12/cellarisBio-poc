@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0104",
+ "contact_email": "leila.varga@frome-ls.example",
+ "subject": "OTI for cell therapy",
+ "messages": [
+  {
+   "id": "th_0104-m01",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila.varga@frome-ls.example",
+   "sent_at": "2026-11-02T08:46:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for cell therapy",
+   "body": "Dear Dr. Varga,\n\nI came across your group's work on cell therapy at Frome Life Sciences and wanted to reach out. At CellarisBio we support teams working on membrane transporters with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk28aab17c0cb91af5598589ad661018dbdc6fbb4782ad9695"
+  },
+  {
+   "id": "th_0104-m02",
+   "thread_id": "th_0104",
+   "from": "leila.varga@frome-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T11:33:49",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: OTI for cell therapy",
+   "body": "Automatic reply: I am currently travelling and will respond to your email after my return. Kind regards",
+   "graph_id": "AAMk8553e5fd825f4cfb6545d5e344b471457f8306d97b1918ae"
+  },
+  {
+   "id": "th_0104-m03",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila.varga@frome-ls.example",
+   "sent_at": "2026-11-04T12:33:45",
+   "direction": "outbound",
+   "automated": true,
+   "subject": "RE: OTI for cell therapy",
+   "body": "Hi Leila,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-02, Leila Varga <leila.varga@frome-ls.example> wrote:\n> Automatic reply: I am currently travelling and will respond to your email after my return. Kind regards",
+   "graph_id": "AAMk27c8f45d7a098831ba4161bf23607a72675b8df175c3ba89"
+  }
+ ]
+}

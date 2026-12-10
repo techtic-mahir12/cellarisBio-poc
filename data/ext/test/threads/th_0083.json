@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0083",
+ "contact_email": "freya.moreno@epsom-cro.example",
+ "subject": "OTI for targeted protein degradation",
+ "messages": [
+  {
+   "id": "th_0083-m01",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "freya.moreno@epsom-cro.example",
+   "sent_at": "2026-10-16T10:37:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for targeted protein degradation",
+   "body": "Dear Dr. Moreno,\n\nI came across your group's work on targeted protein degradation at Epsom Discovery Partners and wanted to reach out. At CellarisBio we support teams working on membrane transporters with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk58d45834af5f40efd1a759fb822547f021c4d41c5dbbde76"
+  },
+  {
+   "id": "th_0083-m02",
+   "thread_id": "th_0083",
+   "from": "freya.moreno@epsom-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T11:18:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for targeted protein degradation work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nBest wishes,\nFreya\n\nOn 2026-10-16, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Moreno,\n> \n> I came across your group's work on targeted protein degradation at Epsom Discovery Partners and wanted to reach out. At CellarisBio we support teams working on membrane transporters with OTI, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk1f3748057feba9c0a04201d2ca111a61215f43b23c61ee1d"
+  },
+  {
+   "id": "th_0083-m03",
+   "thread_id": "th_0083",
+   "from": "freya.moreno@epsom-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T11:33:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest wishes,\nFreya\n\nOn 2026-10-19, Freya Moreno <freya.moreno@epsom-cro.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for targeted protein degradation work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.",
+   "graph_id": "AAMk3fb838bd3b2263d83351604baae95f39d0baa45ad7304f2f"
+  },
+  {
+   "id": "th_0083-m04",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "freya.moreno@epsom-cro.example",
+   "sent_at": "2026-10-21T15:27:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Dear Dr. Moreno,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk53f46dcc0e8b42d91be098c980c5a210c792c5dafadb8e34"
+  },
+  {
+   "id": "th_0083-m05",
+   "thread_id": "th_0083",
+   "from": "freya.moreno@epsom-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T13:05:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for targeted protein degradation",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nFreya",
+   "graph_id": "AAMkc4d80479072759f37824eb536810750a05e42d5fb565d290"
+  },
+  {
+   "id": "th_0083-m06",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "freya.moreno@epsom-cro.example",
+   "sent_at": "2026-10-28T13:01:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for targeted protein degradation",
+   "body": "Hi Freya,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkd9fe207daf42740bd4737a35d2f85554bbd71a85a5c3cba5"
+  }
+ ]
+}

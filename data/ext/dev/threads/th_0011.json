@@ -1,0 +1,211 @@
+{
+ "thread_id": "th_0011",
+ "contact_email": "omarv@buxton-ls.example",
+ "subject": "Kinases project - OTI",
+ "messages": [
+  {
+   "id": "th_0011-m01",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "omarv@buxton-ls.example",
+   "sent_at": "2025-08-21T09:06:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinases project - OTI",
+   "body": "Hi Omar,\n\nI'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkcaf632697ad08363c645b43a17798dc7ec7b925e1c7c51c3"
+  },
+  {
+   "id": "th_0011-m02",
+   "thread_id": "th_0011",
+   "from": "omarv@buxton-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-29T15:53:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nRegards,\nOmar Vogt\nVP Research | Buxton Pharma\n\nOn 2025-08-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Omar,\n> \n> I'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMk7d172d5c9d1c2e850d635aa0f555d1701f083798e5ca6e9e"
+  },
+  {
+   "id": "th_0011-m03",
+   "thread_id": "th_0011",
+   "from": "omarv@buxton-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-03T11:06:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Kinases project - OTI",
+   "body": "Looping in our lab manager for the practical details.\n\nThanks,\nOmar\n\nOmar Vogt\nVP Research\nBuxton Pharma\n\nOn 2025-08-29, Omar Vogt <omarv@buxton-ls.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on kinases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk6baaf05be91f25b81dccc3a0545c14baf19b47f95d23bf2e"
+  },
+  {
+   "id": "th_0011-m04",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "omarv@buxton-ls.example",
+   "sent_at": "2025-09-09T15:46:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Dear Dr. Vogt,\n\nYes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkee0a84ccd1d696114a7a96f71ad68bfe73f1ef10d8c338b5"
+  },
+  {
+   "id": "th_0011-m05",
+   "thread_id": "th_0011",
+   "from": "omarv@buxton-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-16T10:37:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Kinases project - OTI",
+   "body": "Looping in our lab manager for the practical details.\n\nRegards,\nOmar Vogt\nVP Research | Buxton Pharma",
+   "graph_id": "AAMkd5d8f00e014e7f0055b968f133a4fd64f3834e97d285d258"
+  },
+  {
+   "id": "th_0011-m06",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "omarv@buxton-ls.example",
+   "sent_at": "2025-09-22T11:10:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Omar,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMke45ff6e60cbaed18828ad47ccb0018ed317757d163259436"
+  },
+  {
+   "id": "th_0011-m07",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "omarv@buxton-ls.example",
+   "sent_at": "2025-09-24T10:00:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Thanks Omar. Would Thursday morning work for a 30-minute call?\n\nBest,\nElmar",
+   "graph_id": "AAMk2a613a66fe68d6a193d165855c777bb8615105b365e8be91"
+  },
+  {
+   "id": "th_0011-m08",
+   "thread_id": "th_0011",
+   "from": "omarv@buxton-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-29T07:23:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Thanks, accepted. Talk then.\n\nRegards,\nOmar Vogt\nVP Research | Buxton Pharma\n\nOn 2025-09-24, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Omar. Would Thursday morning work for a 30-minute call?\n> \n> Best,",
+   "graph_id": "AAMked0d0a815e222e5959c5e98e524c6aaf8b040a79059a190d"
+  },
+  {
+   "id": "th_0011-m09",
+   "thread_id": "th_0011",
+   "from": "omarv@buxton-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-30T15:18:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "One more question - do you have experience with kinases in primary cells?\n\nThanks,\nOmar\n\nOmar Vogt\nVP Research\nBuxton Pharma",
+   "graph_id": "AAMk05b5673b3860c582d00eef92f7bd34ec89878f3dde4e5ac3"
+  },
+  {
+   "id": "th_0011-m10",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "omarv@buxton-ls.example",
+   "sent_at": "2025-10-03T16:34:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Omar,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMkd73141536a3eac3916101f8522c03723164419c58d8d991f"
+  },
+  {
+   "id": "th_0011-m11",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "omarv@buxton-ls.example",
+   "sent_at": "2025-10-10T13:53:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Dear Dr. Vogt,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMkc1a9d2b941488b10f880ce647630a908a0f64b06466a8097",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0011-m12",
+   "thread_id": "th_0011",
+   "from": "omarv@buxton-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-14T09:32:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nOmar\n\nOmar Vogt\nVP Research\nBuxton Pharma\n\nOn 2025-10-10, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Vogt,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk7cc58465189042dfa55222ef087e05688ad3e7a7b015cf6a",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0011-m13",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "omarv@buxton-ls.example",
+   "sent_at": "2025-10-21T09:26:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Dear Dr. Vogt,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkc069013112375fccca9805303e89644c4b059444e64c0dae",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0011-m14",
+   "thread_id": "th_0011",
+   "from": "omarv@buxton-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-27T12:03:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nOmar\n\nOn 2025-10-21, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Vogt,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk60a856570b44d2848bf35c94780f71193b57701e4c5a2367"
+  },
+  {
+   "id": "th_0011-m15",
+   "thread_id": "th_0011",
+   "from": "omarv@buxton-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-30T13:58:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n\nBest wishes,\nOmar\n\nOn 2025-10-27, Omar Vogt <omarv@buxton-ls.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Best,",
+   "graph_id": "AAMk50eae219be4b6d9587bd3ce05bdac31501a90107d2509a80",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0011-m16",
+   "thread_id": "th_0011",
+   "from": "elmar@cellarisbio.example",
+   "to": "omarv@buxton-ls.example",
+   "sent_at": "2025-11-05T09:42:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Dear Dr. Vogt,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest regards,\nElmar\n\nOn 2025-10-30, Omar Vogt <omarv@buxton-ls.example> wrote:\n> We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n> \n> Best wishes,",
+   "graph_id": "AAMkbe5d625328070fe8de67f06da08906c9d87d67fdfb731e71"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0066",
+ "contact_email": "sebastian.montrose@ravenscar.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0066-m01",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-08-31T08:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Sebastian -\n\nQuick introduction: CellarisBio builds tools for teams like yours at Ravenscar Discovery Labs.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m02",
+   "thread_id": "th_0066",
+   "from": "sebastian.montrose@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-07T10:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nBest,\nSebastian Montrose\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m03",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-09-14T14:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Sebastian,\n\nGreat, I will put together a short note on how we would approach your project.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m04",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-09-23T20:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Sebastian,\n\nI've sent over the paperwork that lets us talk openly about the project.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0066-m05",
+   "thread_id": "th_0066",
+   "from": "sebastian.montrose@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-01T02:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\nThanks,\nSebastian\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m06",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-10-06T05:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Sebastian -\n\nI have attached a quote for your contract service covering the compounds you described.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m07",
+   "thread_id": "th_0066",
+   "from": "sebastian.montrose@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-07T10:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGot the document. We will read it through this week.\n\nSebastian Montrose\nPostdoctoral Fellow, Ravenscar Discovery Labs\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0066-m08",
+   "thread_id": "th_0066",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.montrose@ravenscar.example",
+   "sent_at": "2025-10-08T10:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Sebastian,\n\nFollowing up on my note below; happy to send a short overview of your contract service.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

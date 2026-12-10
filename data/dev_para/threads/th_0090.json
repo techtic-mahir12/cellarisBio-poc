@@ -1,0 +1,117 @@
+{
+ "thread_id": "th_0090",
+ "contact_email": "brigid.mercado@heatherlea.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0090-m01",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.mercado@heatherlea.example",
+   "sent_at": "2025-10-31T22:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Brigid,\n\nI was intrigued by your latest paper on fragment-based lead discovery. It seems that OTI technology might benefit the team at Heatherlea Biosciences Department.\n\nWarm regards,\nElmar"
+  },
+  {
+   "id": "th_0090-m02",
+   "thread_id": "th_0090",
+   "from": "brigid.mercado@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-06T00:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour email addresses an immediate issue we're facing. Could you explain how a pilot project would be conducted?\n\nBest,\nBrigid\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0090-m03",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.mercado@heatherlea.example",
+   "sent_at": "2025-11-08T02:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Brigid,\n\nAttached is our confidentiality agreement. Please sign it so we can further discuss the target.\n\n> Your message landed on a live problem for us.\n\nBest wishes,\nElmar"
+  },
+  {
+   "id": "th_0090-m04",
+   "thread_id": "th_0090",
+   "from": "brigid.mercado@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-09T03:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe have sent back the signed contract. Eager to proceed with the upcoming steps.\n\nBrigid Mercado\nStaff Scientist, Heatherlea Biosciences Department\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0090-m05",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.mercado@heatherlea.example",
+   "sent_at": "2025-11-18T04:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Brigid,\n\nHere is the proposed commercial offer for the project, including the scope and fees.\n\nKind regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0090-m06",
+   "thread_id": "th_0090",
+   "from": "brigid.mercado@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-26T04:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hey Elmar,\n\nThe proposed timeline isn't feasible for us; could we possibly start in the second quarter?\n\nRegards,\nBrigid\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0090-m07",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.mercado@heatherlea.example",
+   "sent_at": "2025-11-29T06:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Brigid,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\n> The timing does not work for us as written; could you start in the second quarter instead?.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0090-m08",
+   "thread_id": "th_0090",
+   "from": "brigid.mercado@heatherlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-01T10:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur funding restrictions limit us below this price. Can you offer any adjustments?\n\nBest,\nBrigid"
+  },
+  {
+   "id": "th_0090-m09",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.mercado@heatherlea.example",
+   "sent_at": "2025-12-03T13:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Brigid,\n\nI'm following up to see if your OTI technology is of value for Heatherlea Biosciences Department's needs.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0090-m10",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.mercado@heatherlea.example",
+   "sent_at": "2025-12-04T13:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Brigid,\n\nI'm including another resource on your OTI technology that might be useful.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

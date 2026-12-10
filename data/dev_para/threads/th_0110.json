@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0110",
+ "contact_email": "gareth.chadwick@nightshade.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0110-m01",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.chadwick@nightshade.example",
+   "sent_at": "2025-10-24T04:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Gareth,\n\nAllow me to introduce CellarisBio. We create tools that could be beneficial for Nightshade Pharmaceuticals' projects.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0110-m02",
+   "thread_id": "th_0110",
+   "from": "gareth.chadwick@nightshade.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-27T05:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYour message is well-timed. We're currently involved in a kinase inhibitor profiling project and have allocated budget for acquiring new tools.\n\nThanks,\nGareth\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m03",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.chadwick@nightshade.example",
+   "sent_at": "2025-11-04T06:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Gareth,\n\nI've sent over a quote for our MICRO-TAG® Services that includes the compounds you mentioned.\n\n> This is timely.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m04",
+   "thread_id": "th_0110",
+   "from": "gareth.chadwick@nightshade.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-12T11:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe can only move forward with half of the compounds this year. Would it be possible to adjust the offer accordingly?\n\n> I have attached a quote for MICRO-TAG® Services covering the compounds you described.\n\nGareth Chadwick\nHead of Discovery, Nightshade Pharmaceuticals"
+  },
+  {
+   "id": "th_0110-m05",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.chadwick@nightshade.example",
+   "sent_at": "2025-11-17T11:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Gareth,\n\nI'll look into our options for adjusting the terms and get back to you by tomorrow.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m06",
+   "thread_id": "th_0110",
+   "from": "gareth.chadwick@nightshade.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-18T17:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGreat news: we've received approval to proceed, and PO PO-89783 will be sent over today.\n\nThanks,\nGareth\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0110-m07",
+   "thread_id": "th_0110",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.chadwick@nightshade.example",
+   "sent_at": "2025-11-19T20:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Gareth,\n\nMany thanks. We'll confirm the project start date and provide onboarding information shortly.\n\n> Good news: approval came through and we are proceeding.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

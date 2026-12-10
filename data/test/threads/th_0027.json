@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0027",
+ "contact_email": "kieran.haverford@brightwater.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0027-m01",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.haverford@brightwater.example",
+   "sent_at": "2026-01-25T11:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Kieran -\n\nQuick introduction: CellarisBio builds tools for teams like yours at Brightwater Biologics.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0027-m02",
+   "thread_id": "th_0027",
+   "from": "kieran.haverford@brightwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T13:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Elmar,\n\nThis is timely. We have a project on ligand-gated channel biophysics and some budget set aside for new tools.\n\nBest,\nKieran Haverford\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0027-m03",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.haverford@brightwater.example",
+   "sent_at": "2026-01-28T16:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Kieran,\n\nHappy to explain: your OTI technology lets you read out activity directly. I can share a short deck.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0027-m04",
+   "thread_id": "th_0027",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.haverford@brightwater.example",
+   "sent_at": "2026-01-29T17:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Kieran,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\n> Happy to explain: your OTI technology lets you read out activity directly.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

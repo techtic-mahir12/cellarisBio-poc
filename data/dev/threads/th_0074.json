@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0074",
+ "contact_email": "evander.haverford@jadeport.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0074-m01",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.haverford@jadeport.example",
+   "sent_at": "2023-08-17T20:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Evander,\n\nYour recent publication on fragment-based lead discovery caught my eye; the MICRO-TAG® reagent kits may help your team at Jadeport Pharma Group.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m02",
+   "thread_id": "th_0074",
+   "from": "evander.haverford@jadeport.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-08-22T00:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\nBest,\nEvander Haverford\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0074-m03",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.haverford@jadeport.example",
+   "sent_at": "2023-08-31T06:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Evander,\n\nPlease find attached our proposal for the fragment-based lead discovery work, including scope and a quote.\n\n> Yes, we have a need here.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0074-m04",
+   "thread_id": "th_0074",
+   "from": "evander.haverford@jadeport.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-09-09T10:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Elmar,\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\n> Please find attached our proposal for the fragment-based lead discovery work, including scope and a quote.\n\nThanks,\nEvander"
+  },
+  {
+   "id": "th_0074-m05",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.haverford@jadeport.example",
+   "sent_at": "2023-09-16T11:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Evander -\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0074-m06",
+   "thread_id": "th_0074",
+   "from": "evander.haverford@jadeport.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2023-09-20T16:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGood news: approval came through and we are proceeding. PO PO-14932 follows today.\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nRegards,\nEvander"
+  },
+  {
+   "id": "th_0074-m07",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.haverford@jadeport.example",
+   "sent_at": "2023-09-22T21:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Evander,\n\nWonderful news; I will set up the project team and share a schedule.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

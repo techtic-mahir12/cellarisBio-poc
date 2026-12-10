@@ -1,0 +1,112 @@
+{
+ "thread_id": "th_0102",
+ "contact_email": "tabebe@larchmont-biosci.example",
+ "subject": "CellarisBio x Larchmont Bio",
+ "messages": [
+  {
+   "id": "th_0102-m01",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "tabebe@larchmont-biosci.example",
+   "sent_at": "2026-10-30T15:42:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Larchmont Bio",
+   "body": "Hi Tobias,\n\nI'm Elmar from CellarisBio. Your recent work on epigenetic regulation caught my attention, especially the membrane transporters angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb6b4cf0bf15bd7e3a952b39e9ac2d1d506f4c15e69b0324b"
+  },
+  {
+   "id": "th_0102-m02",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "tabebe@larchmont-biosci.example",
+   "sent_at": "2026-11-04T12:13:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Larchmont Bio",
+   "body": "Hi Tobias,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk9673009ddf0b109aad0b7cd64b4d44d75e63cf8b5119582b"
+  },
+  {
+   "id": "th_0102-m03",
+   "thread_id": "th_0102",
+   "from": "tabebe@larchmont-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-06T14:28:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Larchmont Bio",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for epigenetic regulation work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nBest wishes,\nTobias\n\nOn 2026-11-04, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Tobias,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk70f8443f1a240a4a2eb0e84bade191173a61e2abed197501"
+  },
+  {
+   "id": "th_0102-m04",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "tabebe@larchmont-biosci.example",
+   "sent_at": "2026-11-09T15:01:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Larchmont Bio",
+   "body": "Hi Tobias,\n\nGreat - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf818d780a2028b9f081ab587d891074e84a918e341e99967"
+  },
+  {
+   "id": "th_0102-m05",
+   "thread_id": "th_0102",
+   "from": "tabebe@larchmont-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T11:51:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Larchmont Bio",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nKind regards,\nTobias Abebe\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Tobias,\n> \n> Great - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk002e04ab62ba735c44fa024a84360bced60b4cd39f3be8cc"
+  },
+  {
+   "id": "th_0102-m06",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "tabebe@larchmont-biosci.example",
+   "sent_at": "2026-11-19T13:33:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Larchmont Bio",
+   "body": "Hi Tobias,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-11-13, Tobias Abebe <tabebe@larchmont-biosci.example> wrote:\n> Monday works. I'll bring my postdoc along as well.\n> \n> Kind regards,",
+   "graph_id": "AAMk5b2e5111b3c92731fb112f00fbab61b685f8cc57fc2c97fd",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0102-m07",
+   "thread_id": "th_0102",
+   "from": "tabebe@larchmont-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-20T16:14:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Larchmont Bio",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nRegards,\nTobias Abebe\nStaff Scientist | Larchmont Bio",
+   "graph_id": "AAMk3f79018d03b5b1a14b6748c6f88bd97d448d11c59cea15d9",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0102-m08",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "tabebe@larchmont-biosci.example",
+   "sent_at": "2026-11-23T15:57:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Larchmont Bio",
+   "body": "Dear Dr. Abebe,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk376341e54e215b56ab10b6545590b38b5fa2d4a0c2f0cbbe",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0119",
+ "contact_email": "tobias.dovercourt@daleview.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0119-m01",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.dovercourt@daleview.example",
+   "sent_at": "2026-01-09T12:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Tobias,\n\nI wanted to contact you because your research on protease substrate mapping seems really well suited for our MICRO-TAG® Services.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m02",
+   "thread_id": "th_0119",
+   "from": "tobias.dovercourt@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T13:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nAppreciate your message. We're organizing a screen for the coming quarter and are in need of an improved readout. Could you provide more details about MICRO-TAG® Services?\n\n> I'm reaching out because your work on protease substrate mapping looks like a good fit for MICRO-TAG® Services.\n\nCheers,\nTobias\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m03",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.dovercourt@daleview.example",
+   "sent_at": "2026-01-18T15:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Tobias,\n\nI have forwarded the documents needed for us to discuss the project freely.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m04",
+   "thread_id": "th_0119",
+   "from": "tobias.dovercourt@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T19:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur legal team has cleared the CDA, and it's currently pending signature from our side.\n\nBest wishes,\nTobias Dovercourt"
+  },
+  {
+   "id": "th_0119-m05",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.dovercourt@daleview.example",
+   "sent_at": "2026-01-31T01:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Tobias,\n\nAttached is our detailed proposal for the protease substrate mapping project, which includes the scope and pricing information.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m06",
+   "thread_id": "th_0119",
+   "from": "tobias.dovercourt@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-06T05:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe maximum our funding body permits per item is significantly lower than your quote. Can we find a solution?\n\n> Please find attached our proposal for the protease substrate mapping work, including scope and a quote.\n\nBest,\nTobias Dovercourt"
+  },
+  {
+   "id": "th_0119-m07",
+   "thread_id": "th_0119",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.dovercourt@daleview.example",
+   "sent_at": "2026-02-09T08:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Tobias,\n\nI'll investigate any possible adjustments we might be able to offer and update you by tomorrow.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0119-m08",
+   "thread_id": "th_0119",
+   "from": "tobias.dovercourt@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-13T10:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe have the budget to address only half of the compounds this year. Is it possible to modify the proposal accordingly?\n\nThank you,\nTobias\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

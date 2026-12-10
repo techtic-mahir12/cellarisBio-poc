@@ -1,0 +1,19 @@
+senders:
+  - key: elmar
+    name: Elmar
+    channel: outlook
+    domains: [cellarisbio.example]
+    daily_cap: 30
+  - key: alexa
+    name: Alexa
+    channel: apollo
+    domains: [cellaris-sci.example, cellarisbio-labs.example]
+    daily_cap: 150
+  - key: amanda
+    name: Amanda
+    channel: instantly
+    domains: [cellarisbio-research.example, cellarisbio-bio.example]
+    daily_cap: 150
+thresholds:
+  bounce_rate: 0.05
+  complaint_rate: 0.003

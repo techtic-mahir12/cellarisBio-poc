@@ -1,0 +1,160 @@
+{
+ "thread_id": "th_0084",
+ "contact_email": "zara.busch@hexhambio.example",
+ "subject": "MICRO-TAG® Reagents for RNA therapeutics",
+ "messages": [
+  {
+   "id": "th_0084-m01",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.busch@hexhambio.example",
+   "sent_at": "2026-10-18T14:00:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Zara,\n\nI'm Elmar from CellarisBio. Your recent work on RNA therapeutics caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkdaac6f96aa3962edf372cfb53ba4ab0472813f21be352ca2"
+  },
+  {
+   "id": "th_0084-m02",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.busch@hexhambio.example",
+   "sent_at": "2026-10-19T07:35:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Zara,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar\n\nOn 2026-10-18, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Zara,\n> \n> I'm Elmar from CellarisBio. Your recent work on RNA therapeutics caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Reagents on exactly this kind of question.",
+   "graph_id": "AAMkcde330f4bebd53a657c9c8185637000f07e31020791fce4a"
+  },
+  {
+   "id": "th_0084-m03",
+   "thread_id": "th_0084",
+   "from": "zara.busch@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T09:27:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for RNA therapeutics work next year and are comparing approaches. A call next week would be good - Monday afternoon works.\n\nBest,\nZara",
+   "graph_id": "AAMk165175283c478f1fa2b15ea220ed6a26d3cd66f5810719d9"
+  },
+  {
+   "id": "th_0084-m04",
+   "thread_id": "th_0084",
+   "from": "zara.busch@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T17:00:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "One more question - do you have experience with transcription factors in primary cells?\n\nBest,\nZara\n\nOn 2026-10-19, Zara Busch <zara.busch@hexhambio.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for RNA therapeutics work next year and are comparing approaches. A call next week would be good - Monday afternoon works.",
+   "graph_id": "AAMkd81be2b49764fba97e446721539bd7ba79139a53220d425b"
+  },
+  {
+   "id": "th_0084-m05",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.busch@hexhambio.example",
+   "sent_at": "2026-10-26T08:37:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Zara,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk7b18dd20026aaa919d87542fde914f0a9f8076b9417a2656"
+  },
+  {
+   "id": "th_0084-m06",
+   "thread_id": "th_0084",
+   "from": "zara.busch@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T13:13:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nThanks,\nZara\n\nZara Busch\nProfessor\nHexham Genomics",
+   "graph_id": "AAMkf6777f7d039b3cbf7c44871ff732bf8e1a77fcd776b044d9"
+  },
+  {
+   "id": "th_0084-m07",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.busch@hexhambio.example",
+   "sent_at": "2026-11-02T09:39:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Zara,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk1718ac2fa1a1ab96eb40ffa54d0b29e07a496a0576ec6991",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0084-m08",
+   "thread_id": "th_0084",
+   "from": "zara.busch@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-05T11:45:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest,\nZara",
+   "graph_id": "AAMk8d06f5c475714d57e8dc036d9b4f026e2a740a96f84b0fea"
+  },
+  {
+   "id": "th_0084-m09",
+   "thread_id": "th_0084",
+   "from": "zara.busch@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T14:34:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nZara\n\nZara Busch\nProfessor\nHexham Genomics\n\nOn 2026-11-05, Zara Busch <zara.busch@hexhambio.example> wrote:\n> We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n> \n> Best,",
+   "graph_id": "AAMkcbb5a2afb1a9770d832cfc0a42e611f45faf6458ba4c3613",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0084-m10",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.busch@hexhambio.example",
+   "sent_at": "2026-11-16T07:59:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Dr. Busch,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-09, Zara Busch <zara.busch@hexhambio.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Thanks,",
+   "graph_id": "AAMk185067615aba13b6c5d7714b51b482d564dc89073faa926b",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0084-m11",
+   "thread_id": "th_0084",
+   "from": "zara.busch@hexhambio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-19T13:07:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nRegards,\nZara Busch\nProfessor | Hexham Genomics\n\nOn 2026-11-16, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Busch,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk0e81157433f3ac0e0ea323ad4c32263fe79a79908b60d26d"
+  },
+  {
+   "id": "th_0084-m12",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "zara.busch@hexhambio.example",
+   "sent_at": "2026-11-24T16:06:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Zara,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk7380805dc9d06017e6749b1fe2cd7d391036ae5fe2fc424d"
+  }
+ ]
+}

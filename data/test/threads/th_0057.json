@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0057",
+ "contact_email": "aiden.inglis@briarwood.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0057-m01",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.inglis@briarwood.example",
+   "sent_at": "2024-10-08T19:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Aiden,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Briarwood University Laboratory.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m02",
+   "thread_id": "th_0057",
+   "from": "aiden.inglis@briarwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-09T22:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Briarwood University Laboratory.\n\nBest,\nAiden Inglis\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m03",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.inglis@briarwood.example",
+   "sent_at": "2024-10-16T03:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Aiden,\n\nI have attached a quote for MICRO-TAG® Reagents covering the compounds you described.\n\n> Yes, we have a need here.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m04",
+   "thread_id": "th_0057",
+   "from": "aiden.inglis@briarwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-22T06:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nRegards,\nAiden\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m05",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.inglis@briarwood.example",
+   "sent_at": "2024-10-25T07:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Aiden -\n\nWe can split the work into two phases to fit your budget.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0057-m06",
+   "thread_id": "th_0057",
+   "from": "aiden.inglis@briarwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-28T09:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe are happy to accept the proposal. Our purchase order PO-94511 is attached.\n\n> We can split the work into two phases to fit your budget.\n\nBest,\nAiden Inglis\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0057-m07",
+   "thread_id": "th_0057",
+   "from": "elmar@cellarisbio.example",
+   "to": "aiden.inglis@briarwood.example",
+   "sent_at": "2024-10-30T11:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Aiden -\n\nWonderful news; I will set up the project team and share a schedule.\n\n> We are happy to accept the proposal.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

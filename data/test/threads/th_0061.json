@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0061",
+ "contact_email": "emeric.yarrowby@daleview.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0061-m01",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "emeric.yarrowby@daleview.example",
+   "sent_at": "2025-12-05T20:28:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Emeric,\n\nYour recent publication on ion channel screening caught my eye; OTI may help your team at Daleview Research Services.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0061-m02",
+   "thread_id": "th_0061",
+   "from": "emeric.yarrowby@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-08T21:28:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThis is timely. We have a project on ion channel screening and some budget set aside for new tools.\n\n> Your recent publication on ion channel screening caught my eye; OTI may help your team at Daleview Research Services.\n\nThanks,\nEmeric\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0061-m03",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "emeric.yarrowby@daleview.example",
+   "sent_at": "2025-12-16T02:28:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Emeric,\n\nUnderstood; let me share a worked example from a similar group.\n\n> This is timely.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0061-m04",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "emeric.yarrowby@daleview.example",
+   "sent_at": "2025-12-18T02:28:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Emeric,\n\nAttached is the proposal with timelines and pricing for your review.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0061-m05",
+   "thread_id": "th_0061",
+   "from": "emeric.yarrowby@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-22T08:28:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThank you for the effort, but we have chosen a competitor for this work.\n\nBest,\nEmeric Yarrowby\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0061-m06",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "emeric.yarrowby@daleview.example",
+   "sent_at": "2025-12-24T08:28:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Emeric,\n\nThanks for letting me know; I'll stay in touch in case plans change.\n\n> Thank you for the effort, but we have chosen a competitor for this work.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0090",
+ "contact_email": "neve.sandoval@kelpie.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0090-m01",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "neve.sandoval@kelpie.example",
+   "sent_at": "2026-01-09T02:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Neve -\n\nI oversee outreach at CellarisBio and believe your contract service might be beneficial for Kelpie Research Centre.\n\nCheers,\nElmar"
+  },
+  {
+   "id": "th_0090-m02",
+   "thread_id": "th_0090",
+   "from": "neve.sandoval@kelpie.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-14T06:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYour email is well-timed. We're working on a nuclear receptor pharmacology project and have allocated some budget for acquiring new tools.\n\nRegards,\nNeve\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0090-m03",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "neve.sandoval@kelpie.example",
+   "sent_at": "2026-01-23T10:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Neve -\n\nThat's excellent to hear. I'll prepare a brief overview of our proposed approach for your project.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0090-m04",
+   "thread_id": "th_0090",
+   "from": "neve.sandoval@kelpie.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-29T10:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe might consider a CDA in the future, but there's no need for it yet.\n\nThank you,\nNeve\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

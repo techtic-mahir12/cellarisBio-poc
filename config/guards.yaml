@@ -1,0 +1,9 @@
+# Guard settings (G1-G5). Order of checks in code: G1, G2, G4, G3, G5.
+tier3_draft_only: true
+elmar_domains: [cellarisbio.example]
+elmar_sender_key: elmar
+draft_folder: outlook_drafts
+# Action types that stop outreach: never blocked by any guard.
+always_allowed_types: [pause, pause_enrolment]
+# Stages from which an inbound non-automated reply counts as substantive (C2).
+substantive_stages: [Qualify, Sign CDA, Proposal, Negotiate, Win, Old clients]

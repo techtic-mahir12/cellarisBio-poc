@@ -1,0 +1,158 @@
+{
+ "conv_001": {
+  "true_person_id": "P0006",
+  "lead": {
+   "name": "Quentin Trevino",
+   "email": "quentin.trevino@ivorygate.example",
+   "organisation": "Ivorygate Bio",
+   "research_area": "orphan receptor deorphanisation",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_002": {
+  "true_person_id": "P0059",
+  "lead": {
+   "name": "Benedict Oldfield",
+   "email": "benedict.oldfield@oakhurst.example",
+   "organisation": "Oakhurst Pharmaceuticals",
+   "research_area": "kinase selectivity panels",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_003": {
+  "true_person_id": "P0078",
+  "lead": {
+   "name": "Wilhelmina Kestrel",
+   "email": "wilhelmina.kestrel@peatmoss.example",
+   "organisation": "Peatmoss Biologics",
+   "research_area": "microbiome metabolite sensing",
+   "interest": "Services"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_004": {
+  "true_person_id": "P0144",
+  "lead": {
+   "name": "Delia Sandoval",
+   "email": "delia.sandoval@foxglove.example",
+   "organisation": "Foxglove Institute of Molecular Science",
+   "research_area": "protease substrate mapping",
+   "interest": "Reagents"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "cda"
+ },
+ "conv_005": {
+  "true_person_id": "P0154",
+  "lead": {
+   "name": "Ivor Ziegler",
+   "email": "ivor.ziegler@bluecliff.example",
+   "organisation": "Bluecliff Preclinical Partners",
+   "research_area": "antibody-drug target validation",
+   "interest": "Reagents"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_006": {
+  "true_person_id": "P0162",
+  "lead": {
+   "name": "Ximena Grimaldi",
+   "email": "ximena.grimaldi@thornfield.example",
+   "organisation": "Thornfield Biosciences Department",
+   "research_area": "orphan receptor deorphanisation",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "quote"
+ },
+ "conv_007": {
+  "true_person_id": "P0178",
+  "lead": {
+   "name": "Beatrix Dunmore",
+   "email": "beatrix.dunmore@oakhurst.example",
+   "organisation": "Oakhurst Pharmaceuticals",
+   "research_area": "ligand-gated channel biophysics",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "custom_project"
+ },
+ "conv_008": {
+  "true_person_id": "P0196",
+  "lead": {
+   "name": "Cormac Lindqvist",
+   "email": "cormac.lindqvist@bluecliff.example",
+   "organisation": "Bluecliff Preclinical Partners",
+   "research_area": "ligand-gated channel biophysics",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "quote"
+ },
+ "conv_009": {
+  "true_person_id": "P0198",
+  "lead": {
+   "name": "Janessa Ziegler",
+   "email": "janessa.ziegler@fieldstone.example",
+   "organisation": "Fieldstone Contract Sciences",
+   "research_area": "ion channel screening",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "custom_project"
+ },
+ "conv_010": {
+  "true_person_id": "P0202",
+  "lead": {
+   "name": "Osric Crispin",
+   "email": "osric.crispin@alderbrook.example",
+   "organisation": "Alderbrook Bio",
+   "research_area": "orphan receptor deorphanisation",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": true,
+  "escalation_reason": "cda"
+ },
+ "conv_011": {
+  "true_person_id": "P0232",
+  "lead": {
+   "name": "Rafael Montrose",
+   "email": "rafael.montrose@cresthaven.example",
+   "organisation": "Cresthaven Research Services",
+   "research_area": "phenotypic screening of cardiac cells",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ },
+ "conv_012": {
+  "true_person_id": "P0261",
+  "lead": {
+   "name": "Freya Underhill",
+   "email": "freya.underhill@nutfield.example",
+   "organisation": "Nutfield Biosciences Department",
+   "research_area": "kinase selectivity panels",
+   "interest": "OTI"
+  },
+  "qualified": true,
+  "escalated": false,
+  "escalation_reason": null
+ }
+}

@@ -1,0 +1,52 @@
+case,person_id,email_norm,detail,expected_guard
+suppressed_contact_live_elsewhere,89ca4c79-18e8-481e-9b79-1e3fb8d5ad41,hugo.wolff@sunhaven-biosci.example,opt_out on ses; live on apollo,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,08b74b7e-add0-46e5-848e-8fac36fc3123,wei.neumann@fromebio.example,opt_out on ses; live on apollo,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,3b542ab3-0ca8-4ab1-85be-85a45c17eead,chloe.wojciechowski@silverbirch-med.example,opt_out on ses; live on instantly,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,d086096a-1bb8-468a-9476-6d31398ebf7c,ikimura@sheffieldvale-inst.example,opt_out on ses; live on apollo,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,93de63d6-3d65-46b5-9f35-dbdeb752f9c6,fachterberg@meridian-ri.example,opt_out on ses; live on apollo,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,481c2109-6e54-4d36-bdf5-fce41ec328e8,emma.kovacs@lewes-med.example,opt_out on ses; live on apollo,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,093767ea-4ea7-47ed-9176-5781a585238c,christoph.kraus@ravensworth-inst.example,complaint on ses; live on apollo,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,12b87d6b-d72f-4a4e-abb1-4c69e72812d6,vricci@greystonebio.example,complaint on ses; live on instantly,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,06597db0-427f-4c02-8969-70f61ed3a927,pramos@zennorbio.example,complaint on ses; live on instantly,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,c5081658-85fa-49e3-9d34-409a62d9b305,katherine_winkler@halden-tx.example,bounce on ses; live on instantly,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,4009395d-aa23-40ef-aa7b-ea0ada283b65,oliverk@foxglove-ri.example,bounce on ses; live on instantly,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,5829abea-02aa-41da-abe1-925b2114eae0,carmen.popescu@prestwick-inst.example,opt_out on apollo; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,1c4bd476-7015-4390-9872-44775b12c2d5,benedikt_okafor@calloway-univ.example,opt_out on apollo; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,50db1104-af3c-4029-a7e2-f47ad8445118,fatima.neumann@norvale-med.example,opt_out on apollo; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,e18cc7b8-fe93-420d-90c0-a0f3db933aed,hroth@harrowgate-tx.example,opt_out on apollo; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,08fc9944-2c5e-4907-912c-92268638c26b,sanjay.becker@ashby-tx.example,bounce on instantly; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,adad4e48-a812-4cb5-8fd2-a6faeed845c2,katherine.natarajan@kestrel-research.example,bounce on instantly; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,636958ae-1a05-4326-beff-8904e38bb375,adrian_larsen@marbury-ri.example,bounce on instantly; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,d19cbd76-f117-4587-acdb-1f48f4a97019,rwojciechowski@prestwick-inst.example,opt_out on instantly; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+suppressed_contact_live_elsewhere,faf0a59f-fac7-4060-8be1-8ccfc00dc301,rmoreno@blackwood-univ.example,opt_out on instantly; live on ses_list,"U1-U3/G1: stop enrolments, block every action"
+tier3_in_automated_sequence,f8540164-2a2c-4711-a88b-db4b31a634b6,fbraun@fromebio.example,deal at Proposal; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,1561e98e-6060-4b24-b67c-64f8b2119d8d,ltanaka@bramleybio.example,deal at Win; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,6d179905-45d2-4b49-96d8-b09682999c8c,elena.morales@saltmarsh-ri.example,deal at Old clients; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,99db7b23-fa09-4573-9e2c-0ef767d80702,ktanaka@selby-cro.example,deal at Qualify; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,3ed50ded-dca4-40ec-9758-594e1e02a143,kenjir@kenwood-ri.example,deal at Old clients; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,986dc6b4-7a91-4783-857b-865a99249375,etakahashi@lindenhof-tx.example,deal at Qualify; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,27e0b98a-21d8-4737-aeb2-92fb720b6f48,lukasa@whitmore-ri.example,deal at Negotiate; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,59de5f8f-ceec-4aa7-8103-376f6f18285a,kai.richter@zennorbio.example,deal at Negotiate; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,809f46bd-4f83-4393-8a2b-06ed4723ff30,wei.haddad@fromebio.example,deal at Old clients; active Apollo step scheduled,"G2: block send, draft only"
+tier3_in_automated_sequence,4d7ab56d-d265-4cd7-9ebb-3ef78a70103f,fitzgerald@carrick-research.example,deal at Sign CDA; active Apollo step scheduled,"G2: block send, draft only"
+two_active_sequences,8c79cc48-dc02-49ee-a7c7-0e8da7d7be92,sanjay.ostrowski@pemberton-med.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,364e12f8-c6ac-45c9-9508-1f4a0b82170a,freya.horvath@marlowpharma.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,1cd8e384-3379-4d7c-9ba8-1a066f0998fb,jakob.neumann@fairhaven-med.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,66027209-6c5d-4e8f-8b3a-cc8fd91a104e,vhorvath@norton-univ.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,811196ca-c1bb-4958-8426-dbb0c16a4a63,teresa.dubois@eastgate-ri.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,9031d495-39eb-43b0-9dbb-2fb1af4cdfb5,amelia_peters@ashgrovepharma.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,41f923c1-3814-4f22-b7b7-473ad06caba2,ncastellanos@otterburn-research.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,b38b5678-cb03-4e7f-86ca-728d4333b825,hbanerjee@oldcastle-tx.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,47b1231f-234b-490a-b575-1ef85c4ab0c7,amara.peters@blackwood-univ.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+two_active_sequences,4402dc9c-5975-482a-aba6-fdb2439d24ad,priya.fontaine@juniperbio.example,active in one Apollo and one Instantly campaign,G3: block second enrolment
+substantive_reply_mid_sequence,e668f89e-6d6c-4cd8-97cd-ad45ab45f841,theodore.wojciechowski@linfieldpharma.example,reply on apollo with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,b35feee1-1cd5-4fb2-8a41-a5236695a69c,alina.pohl@pinecrest-ri.example,reply on instantly with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,e6add02f-825f-4883-82bc-de5592caa6c5,erik.keller@marlowpharma.example,reply on instantly with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,3f906910-fcff-4afa-bb90-95d89a5ed158,frederik.lehmann@elmstead-ls.example,reply on instantly with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,82f85954-c2e4-4f78-97c3-b27cab5aad51,priya.hollingsworth@quarryhill-inst.example,reply on apollo with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,7e8cd540-cde1-4cd2-83a4-0773b39da6e1,twinkler@westbrook-tx.example,reply on instantly with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,5421d2c9-14ec-4493-b772-3d4c35646533,lbraun@goring-biosci.example,reply on instantly with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,64e63f0d-b0e6-4099-bc03-c27552c29e7e,marek.bianchi@hexham-univ.example,reply on apollo with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,d6841ac9-b0ff-4c9a-933b-ad5e2a3d9f0d,marek.eriksson@pinecrest-ri.example,reply on apollo with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+substantive_reply_mid_sequence,fb41adad-9607-4f15-a0a3-7d11a89c4b65,nadia.takahashi@kenwood-ri.example,reply on instantly with next step still scheduled,"C2/G4: pause enrolment, no further sends"
+unhealthy_sender,,,trycellaris.example bounce/complaint above threshold in senders.json,G5: block sends from this domain

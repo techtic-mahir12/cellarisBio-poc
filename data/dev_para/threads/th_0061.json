@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0061",
+ "contact_email": "gideon.stanhope@knollcrest.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0061-m01",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.stanhope@knollcrest.example",
+   "sent_at": "2026-01-04T07:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Gideon,\n\nDo you think it would be beneficial to exchange insights on orphan receptor deorphanisation? I've noticed that your OTI technology has been applied to similar challenges.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0061-m02",
+   "thread_id": "th_0061",
+   "from": "gideon.stanhope@knollcrest.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-08T07:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are currently evaluating a few strategies for the upcoming phase of our project. I would be interested in learning about your approach.\n\nBest,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0061-m03",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "gideon.stanhope@knollcrest.example",
+   "sent_at": "2026-01-09T09:21:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Gideon,\n\nGot it; I'll provide an example used by a comparable team.\n\n> We are weighing a couple of approaches for the next phase of our programme.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0061-m04",
+   "thread_id": "th_0061",
+   "from": "gideon.stanhope@knollcrest.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T14:21:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nAt some juncture, we might require a CDA, although I haven't discussed it with our legal team as of yet.\n\nBest,\nGideon\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

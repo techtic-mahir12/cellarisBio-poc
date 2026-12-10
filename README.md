@@ -9,13 +9,21 @@ a synthetic-data generator and an evaluation harness. It contains no POC-specifi
 ## Quick start
 ```bash
 make setup     # creates .env from .env.example and installs dependencies
-# edit .env: your Postgres user/password + a database name for this POC (and ANTHROPIC_API_KEY)
+# edit .env: your Postgres user/password + a database name for this POC (and OPENAI_API_KEY)
 make db-create
 make db-check
 make dev       # backend :8000, frontend :5173
 ```
 Details: [docs/local-database.md](docs/local-database.md). Deploying: [docs/deploy.md](docs/deploy.md).
 Try the example data and scoring with `make data && make eval`.
+
+CellarisBio POC notes:
+- `make eval` scores `data/test` on a temp SQLite file. `python eval/run_eval.py --db postgres` runs the same
+  evaluation inside a throwaway schema of the Postgres in `.env` and drops that schema afterwards.
+  `LLM_MODE=offline` forces the rules mode (no API calls, S8 reads NOT RUN).
+- The LLM is OpenAI `gpt-4o` through `backend/app/llm.py` (see `poc/poc_brief.md`, "LLM provider").
+- Never run `make db-create` or `make db-reset` against the shared Postgres in `.env`.
+- Results and status: `poc/eval_report.md`, `poc/coverage.md`, `poc/blockers.md`, `poc/demo_script.md`.
 
 ## Make targets
 | Target | What it does |

@@ -1,0 +1,115 @@
+{
+ "thread_id": "th_0024",
+ "contact_email": "ravi.kimura@frome-ls.example",
+ "subject": "Membrane transporters project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0024-m01",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.kimura@frome-ls.example",
+   "sent_at": "2026-07-05T14:25:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Kimura,\n\nI came across your group's work on inflammation biology at Frome Life Sciences and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk0a777f684bc45527434a5396971d99b1a65b106b1350038a"
+  },
+  {
+   "id": "th_0024-m02",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.kimura@frome-ls.example",
+   "sent_at": "2026-07-06T08:33:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Ravi,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar\n\nOn 2026-07-05, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Kimura,\n> \n> I came across your group's work on inflammation biology at Frome Life Sciences and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMkfcb8089810edf5401338ac3b9173ba8ec9ed06210ea62e42"
+  },
+  {
+   "id": "th_0024-m03",
+   "thread_id": "th_0024",
+   "from": "ravi.kimura@frome-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-10T10:21:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on membrane transporters where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest,\nRavi",
+   "graph_id": "AAMk2038bd417d80dc80417f54068914a3bafe5ec3234b3abf4f"
+  },
+  {
+   "id": "th_0024-m04",
+   "thread_id": "th_0024",
+   "from": "ravi.kimura@frome-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-16T07:30:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nRavi\n\nOn 2026-07-10, Ravi Kimura <ravi.kimura@frome-ls.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on membrane transporters where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk0323968977caec204f36559dc2de8c3f601e35d3e5a65ec2"
+  },
+  {
+   "id": "th_0024-m05",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.kimura@frome-ls.example",
+   "sent_at": "2026-07-17T13:13:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Ravi,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkffe02c81c0059df7d055a9a60e8d756c711f2805122ccd1e"
+  },
+  {
+   "id": "th_0024-m06",
+   "thread_id": "th_0024",
+   "from": "ravi.kimura@frome-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-21T12:11:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nRavi Kimura",
+   "graph_id": "AAMkaa534cecd26f255e1a0ce388d82e20ef6bb0e0987682a902"
+  },
+  {
+   "id": "th_0024-m07",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.kimura@frome-ls.example",
+   "sent_at": "2026-07-24T17:46:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Dr. Kimura,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMkd8d9fec52bf13903924978be7b8febdc4ebeec9411cfe7f8"
+  },
+  {
+   "id": "th_0024-m08",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.kimura@frome-ls.example",
+   "sent_at": "2026-08-12T12:56:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Ravi,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar\n\nOn 2026-07-24, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Kimura,\n> \n> Yes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk113caf0b462c067d40810c241a16c87d218593a5b4c85621"
+  },
+  {
+   "id": "th_0024-m09",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.kimura@frome-ls.example",
+   "sent_at": "2026-09-04T15:49:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Ravi,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar\n\nOn 2026-08-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ravi,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMkf0a1eee1ce5eb899a51bf9d7773f3762f9b388a4424518fe"
+  }
+ ]
+}

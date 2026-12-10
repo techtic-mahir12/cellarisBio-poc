@@ -1,0 +1,187 @@
+{
+ "thread_id": "th_0039",
+ "contact_email": "marchetti@lindenhof-tx.example",
+ "subject": "OTI for structural biology",
+ "messages": [
+  {
+   "id": "th_0039-m01",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "marchetti@lindenhof-tx.example",
+   "sent_at": "2026-09-03T12:33:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for structural biology",
+   "body": "Dear Henrik Marchetti,\n\nI hope this finds you well. I'm reaching out because Lindenhof Biosciences is doing interesting work in structural biology, and OTI may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk90909f45e3af86b3396ef642e94e81c91112a644cd872d7c"
+  },
+  {
+   "id": "th_0039-m02",
+   "thread_id": "th_0039",
+   "from": "marchetti@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-08T10:04:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on E3 ligases this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nHenrik Marchetti\n\nOn 2026-09-03, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Henrik Marchetti,\n> \n> I hope this finds you well. I'm reaching out because Lindenhof Biosciences is doing interesting work in structural biology, and OTI may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMked60570157d44bfbc78fb60b38098b666c2cee2f09be62fc"
+  },
+  {
+   "id": "th_0039-m03",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "marchetti@lindenhof-tx.example",
+   "sent_at": "2026-09-14T11:49:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Hi Henrik,\n\nGreat - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar\n\nOn 2026-09-08, Henrik Marchetti <marchetti@lindenhof-tx.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on E3 ligases this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?",
+   "graph_id": "AAMk57bf90042a1136f029ae36f892c0637ce9c1a67b3ffc2dad"
+  },
+  {
+   "id": "th_0039-m04",
+   "thread_id": "th_0039",
+   "from": "marchetti@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-16T08:06:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Thursday works. I'll bring my postdoc along as well.\n\nRegards,\nHenrik Marchetti\nResearch Associate | Lindenhof Biosciences\n\nOn 2026-09-14, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Henrik,\n> \n> Great - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMke27a166b68080ed1cc60bff80b5ebcc9196747876b23562c"
+  },
+  {
+   "id": "th_0039-m05",
+   "thread_id": "th_0039",
+   "from": "marchetti@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T15:17:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for structural biology",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nHenrik Marchetti\n\nOn 2026-09-16, Henrik Marchetti <marchetti@lindenhof-tx.example> wrote:\n> Thursday works. I'll bring my postdoc along as well.\n> \n> Regards,",
+   "graph_id": "AAMkd8023bc85ef3c8ddb319da3b53253eb2aaae989ca659240a"
+  },
+  {
+   "id": "th_0039-m06",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "marchetti@lindenhof-tx.example",
+   "sent_at": "2026-09-24T07:44:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Hi Henrik,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2026-09-21, Henrik Marchetti <marchetti@lindenhof-tx.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Kind regards,",
+   "graph_id": "AAMk370ffc456e7e8239ccaa7bfa56752230c5f2938fe352f7ec"
+  },
+  {
+   "id": "th_0039-m07",
+   "thread_id": "th_0039",
+   "from": "marchetti@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T07:45:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for structural biology",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nHenrik",
+   "graph_id": "AAMk9edfc79b750860d7ace89e4ba1312f79f0bf922d125a23da"
+  },
+  {
+   "id": "th_0039-m08",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "marchetti@lindenhof-tx.example",
+   "sent_at": "2026-10-05T14:51:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Dear Henrik Marchetti,\n\nYes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk89c2c3f1d7042a67ac64abce3e59c07c860d8b6de6de687c"
+  },
+  {
+   "id": "th_0039-m09",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "marchetti@lindenhof-tx.example",
+   "sent_at": "2026-10-12T15:09:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Hi Henrik,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk89a124f2c9a39fbe089a484574ff506556dac2a81eb4dd58",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0039-m10",
+   "thread_id": "th_0039",
+   "from": "marchetti@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T10:02:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nHenrik Marchetti",
+   "graph_id": "AAMk07e4cbc664ae9103b25cf615dc8683068d7426a8916d1e19",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0039-m11",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "marchetti@lindenhof-tx.example",
+   "sent_at": "2026-10-23T15:54:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Hi Henrik,\n\nThank you for the detailed discussion. Attached is our proposal for the E3 ligases project, including scope, timeline and the quote for OTI.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk622c107c2af14ea05abe0005983e518e350c61c29817b576",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0039-m12",
+   "thread_id": "th_0039",
+   "from": "marchetti@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T09:09:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nHenrik",
+   "graph_id": "AAMk353841d1d5f95e97e1c51d1901c06a0cbfc3519e5fb7400f"
+  },
+  {
+   "id": "th_0039-m13",
+   "thread_id": "th_0039",
+   "from": "marchetti@lindenhof-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T16:04:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of March.\n\nBest wishes,\nHenrik",
+   "graph_id": "AAMk2e72940cb3f3ccf25efed5a6c07b03d0b67748bcbfcd6d2a"
+  },
+  {
+   "id": "th_0039-m14",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "marchetti@lindenhof-tx.example",
+   "sent_at": "2026-11-09T15:05:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for structural biology",
+   "body": "Hi Henrik,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest,\nElmar",
+   "graph_id": "AAMk1fe9f5883e94eeeaf139fd8849d0eb54833a73df28fa4688",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

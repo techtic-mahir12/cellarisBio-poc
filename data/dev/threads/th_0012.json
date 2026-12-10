@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0012",
+ "contact_email": "viktor.galloway@ironvale.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0012-m01",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.galloway@ironvale.example",
+   "sent_at": "2025-10-27T09:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Viktor,\n\nWe help screening groups working on fragment-based lead discovery. Would a short call about your reagents be useful?\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0012-m02",
+   "thread_id": "th_0012",
+   "from": "viktor.galloway@ironvale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-02T13:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\n> We help screening groups working on fragment-based lead discovery.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe help screening groups working on fragment-based lead discovery. Would a short call about your reagents be useful?\n\nThanks,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0012-m03",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.galloway@ironvale.example",
+   "sent_at": "2025-11-10T13:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Viktor,\n\nPlease find attached our proposal for the fragment-based lead discovery work, including scope and a quote.\n\n> Yes, we have a need here.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0012-m04",
+   "thread_id": "th_0012",
+   "from": "viktor.galloway@ironvale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-18T14:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\n> Please find attached our proposal for the fragment-based lead discovery work, including scope and a quote.\n\nBest,\nViktor Galloway\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0012-m05",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.galloway@ironvale.example",
+   "sent_at": "2025-11-25T16:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Viktor,\n\nWe can split the work into two phases to fit your budget.\n\n> The timing does not work for us as written; could you start in the second quarter instead?.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0012-m06",
+   "thread_id": "th_0012",
+   "from": "viktor.galloway@ironvale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-27T17:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe are happy to accept the proposal. Our purchase order PO-62119 is attached.\n\nViktor Galloway\nResearch Associate, Ironvale Institute of Molecular Science"
+  },
+  {
+   "id": "th_0012-m07",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.galloway@ironvale.example",
+   "sent_at": "2025-11-28T18:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Viktor,\n\nWonderful news; I will set up the project team and share a schedule.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

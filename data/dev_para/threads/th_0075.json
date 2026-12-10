@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0075",
+ "contact_email": "konrad.whitlock@zeal.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0075-m01",
+   "thread_id": "th_0075",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.whitlock@zeal.example",
+   "sent_at": "2025-11-25T13:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Konrad,\n\nHow about we discuss our experiences with GPCR signaling in neurons? The OTI platform is often tapped for such inquiries.\n\nBest wishes,\nElmar"
+  },
+  {
+   "id": "th_0075-m02",
+   "thread_id": "th_0075",
+   "from": "konrad.whitlock@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-02T14:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour email touches on an active issue for us. Could you explain the logistics of a pilot project?\n\nRegards,\nKonrad"
+  },
+  {
+   "id": "th_0075-m03",
+   "thread_id": "th_0075",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.whitlock@zeal.example",
+   "sent_at": "2025-12-10T19:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Konrad,\n\nI've attached our CDA for you to review and sign. After it is signed by both parties, we can delve into the specifics of the target.\n\n> Your message landed on a live problem for us.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m04",
+   "thread_id": "th_0075",
+   "from": "konrad.whitlock@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-16T21:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI've signed the CDA and attached it for your counter-signature at your earliest convenience.\n\nBest regards,\nKonrad Whitlock\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m05",
+   "thread_id": "th_0075",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.whitlock@zeal.example",
+   "sent_at": "2025-12-25T00:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Konrad,\n\nAttached you will find a proposal for the OTI platform that includes the compounds we've discussed.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m06",
+   "thread_id": "th_0075",
+   "from": "konrad.whitlock@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-01T04:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are only able to go forward with half of the compounds this year. Can the proposal be modified accordingly?\n\nBest regards,\nKonrad Whitlock\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m07",
+   "thread_id": "th_0075",
+   "from": "elmar@cellarisbio.example",
+   "to": "konrad.whitlock@zeal.example",
+   "sent_at": "2026-01-07T05:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Konrad,\n\nI can extend a 10% discount for volume and propose initiating in April. Would this arrangement suit you?\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0075-m08",
+   "thread_id": "th_0075",
+   "from": "konrad.whitlock@zeal.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T11:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nUnfortunately, the proposed timing is not ideal. Could we look at starting in the second quarter instead?\n\nBest,\nKonrad\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

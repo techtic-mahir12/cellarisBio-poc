@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0043",
+ "contact_email": "vera.upshaw@inverlea.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0043-m01",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.upshaw@inverlea.example",
+   "sent_at": "2026-01-13T01:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Vera,\n\nYour recent publication on kinase inhibitor profiling caught my eye; your OTI technology may help your team at Inverlea Research Centre.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0043-m02",
+   "thread_id": "th_0043",
+   "from": "vera.upshaw@inverlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-17T04:35:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nOut of office: I will respond when I return on the 14th.\n\n> Your recent publication on kinase inhibitor profiling caught my eye; your OTI technology may help your team at Inverlea Research Centre.\n\nThanks,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0043-m03",
+   "thread_id": "th_0043",
+   "from": "vera.upshaw@inverlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T09:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\nBest,\nVera Upshaw"
+  },
+  {
+   "id": "th_0043-m04",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.upshaw@inverlea.example",
+   "sent_at": "2026-01-24T10:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Vera -\n\nThanks for the context. I'll send a summary of how your OTI technology handles this and a few references.\n\nThanks,\nElmar"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0096",
+ "contact_email": "philippa.brandvold@elmstead.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0096-m01",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.brandvold@elmstead.example",
+   "sent_at": "2025-12-31T14:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Philippa,\n\nI was wondering if it would be beneficial for us to discuss ion channel screening. Your OTI technology has been applied to similar research areas.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m02",
+   "thread_id": "th_0096",
+   "from": "philippa.brandvold@elmstead.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T17:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour message is well-timed. We are working on an ion channel screening project and have allocated some funds for acquiring new technologies.\n\nPhilippa Brandvold\nGroup Leader, Elmstead Biosciences Department\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m03",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.brandvold@elmstead.example",
+   "sent_at": "2026-01-06T17:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Philippa,\n\nI've forwarded the necessary documentation that will enable us to discuss the project freely.\n\n> This is timely.\n\nSincerely,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m04",
+   "thread_id": "th_0096",
+   "from": "philippa.brandvold@elmstead.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T21:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe have completed and returned the signed documentation. Excited for our next steps.\n\nBest regards,\nPhilippa\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m05",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.brandvold@elmstead.example",
+   "sent_at": "2026-01-20T23:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Philippa,\n\nI've included all the project details and costs in the attached file.\n\nBest wishes,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m06",
+   "thread_id": "th_0096",
+   "from": "philippa.brandvold@elmstead.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T05:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur underwriting organization limits expenditure per item below the quoted amount. What are your suggestions?\n\n> I have put the full project plan and costs in the attached document.\n\nPhilippa Brandvold\nGroup Leader, Elmstead Biosciences Department\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m07",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.brandvold@elmstead.example",
+   "sent_at": "2026-01-31T08:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Philippa -\n\nI'm able to provide a 10% discount on volume and offer a start date in April. Does this meet your needs?\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m08",
+   "thread_id": "th_0096",
+   "from": "philippa.brandvold@elmstead.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-02T13:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar,\n\nWould it be possible to modify the payment terms to net 60, as required by our finance department?\n\n> I can offer a 10% volume discount and a start date in April.\n\nSincerely,\nPhilippa\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

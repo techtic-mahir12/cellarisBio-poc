@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0041",
+ "contact_email": "margaret.forsythe@edgewater.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0041-m01",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.forsythe@edgewater.example",
+   "sent_at": "2026-01-25T11:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Margaret,\n\nI lead outreach for CellarisBio and thought OTI could be relevant to Edgewater Institute of Molecular Science.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0041-m02",
+   "thread_id": "th_0041",
+   "from": "margaret.forsythe@edgewater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T15:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nThanks,\nMargaret"
+  },
+  {
+   "id": "th_0041-m03",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.forsythe@edgewater.example",
+   "sent_at": "2026-02-05T16:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Margaret,\n\nThanks for the context. I'll send a summary of how OTI handles this and a few references.\n\n> We are weighing a couple of approaches for the next phase of our programme.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0041-m04",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "margaret.forsythe@edgewater.example",
+   "sent_at": "2026-02-07T16:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Margaret,\n\nPlease find our standard confidentiality agreement attached for your review.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThanks for the context. I'll send a summary of how OTI handles this and a few references.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

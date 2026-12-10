@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0118",
+ "contact_email": "amelia.wagner@falkirk-univ.example",
+ "subject": "Membrane transporters project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0118-m01",
+   "thread_id": "th_0118",
+   "from": "elmar@cellarisbio.example",
+   "to": "amelia.wagner@falkirk-univ.example",
+   "sent_at": "2026-11-18T16:40:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Wagner,\n\nI came across your group's work on antibody engineering at University of Falkirk and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2dc00caed780529120244bec937397e67f80d8b5e1223563"
+  },
+  {
+   "id": "th_0118-m02",
+   "thread_id": "th_0118",
+   "from": "elmar@cellarisbio.example",
+   "to": "amelia.wagner@falkirk-univ.example",
+   "sent_at": "2026-11-26T09:46:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Hi Amelia,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-18, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Wagner,\n> \n> I came across your group's work on antibody engineering at University of Falkirk and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk7bb972d726f8e93b797e897616822cdbd81249d98be705c2"
+  }
+ ]
+}

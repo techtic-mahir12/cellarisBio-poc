@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0069",
+ "contact_email": "philippa.garrity@willowmere.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0069-m01",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.garrity@willowmere.example",
+   "sent_at": "2025-09-09T21:38:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Philippa,\n\nWe support screening teams focused on protease substrate mapping. Would you be interested in a brief conversation about MICRO-TAG® Reagents?\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0069-m02",
+   "thread_id": "th_0069",
+   "from": "philippa.garrity@willowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-18T21:38:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour email reached us right when we needed it. Could you explain how a pilot program would operate?\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe support screening teams focused on protease substrate mapping. Would you be interested in a brief conversation about MICRO-TAG® Reagents?\n\nRegards,\nPhilippa"
+  },
+  {
+   "id": "th_0069-m03",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.garrity@willowmere.example",
+   "sent_at": "2025-09-24T03:38:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Philippa,\n\nGot it. I'll provide a detailed example from a comparable team.\n\n> Your message landed on a live problem for us.\n\nWarm regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0069-m04",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.garrity@willowmere.example",
+   "sent_at": "2025-09-26T09:38:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Philippa,\n\nI've included a proposal for MICRO-TAG® Reagents that matches the compounds you highlighted.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0069-m05",
+   "thread_id": "th_0069",
+   "from": "philippa.garrity@willowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-03T12:38:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nRegrettably, our budget has been reassigned, so we must pass at this time.\n\nThanks,\nPhilippa"
+  },
+  {
+   "id": "th_0069-m06",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.garrity@willowmere.example",
+   "sent_at": "2025-10-04T13:38:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Dear Philippa,\n\nI understand, and I appreciate the update. Please consider us for your upcoming projects.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

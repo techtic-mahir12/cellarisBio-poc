@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0111",
+ "contact_email": "mlindqvist@farley-tx.example",
+ "subject": "CellarisBio x Farley Therapeutics",
+ "messages": [
+  {
+   "id": "th_0111-m01",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "mlindqvist@farley-tx.example",
+   "sent_at": "2026-11-09T08:45:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Farley Therapeutics",
+   "body": "Hi Mateo,\n\nI'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the cytokine receptors angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkc03904e0895ffec7bd11b4468e3286e312f34ca7cd6cefe5"
+  },
+  {
+   "id": "th_0111-m02",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "mlindqvist@farley-tx.example",
+   "sent_at": "2026-11-16T12:31:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Farley Therapeutics",
+   "body": "Hi Mateo,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Mateo,\n> \n> I'm Elmar from CellarisBio. Your recent work on inflammation biology caught my attention, especially the cytokine receptors angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMk9af734453717e9d51189a86936eca9b4ae318b31d36799d5"
+  },
+  {
+   "id": "th_0111-m03",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "mlindqvist@farley-tx.example",
+   "sent_at": "2026-11-20T09:34:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Farley Therapeutics",
+   "body": "Hi Mateo,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-11-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Mateo,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMkcb81a5b0230a8c341c4c03636493d392b351c5846fae9660"
+  }
+ ]
+}

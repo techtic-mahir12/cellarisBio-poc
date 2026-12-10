@@ -1,0 +1,214 @@
+{
+ "thread_id": "th_0003",
+ "contact_email": "kenjir@kenwood-ri.example",
+ "subject": "CellarisBio x Kenwood University Medical Center",
+ "messages": [
+  {
+   "id": "th_0003-m01",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenjir@kenwood-ri.example",
+   "sent_at": "2024-07-22T07:55:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Kenwood University Medical Center",
+   "body": "Dear Dr. Roth,\n\nI came across your group's work on epigenetic regulation at Kenwood University Medical Center and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk074bcd4ad8c7a6fdb1776dc4c28c2a0ac91709bdda5e78e0"
+  },
+  {
+   "id": "th_0003-m02",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-26T16:29:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nBest wishes,\nKenji",
+   "graph_id": "AAMkf3cec215c13da5a74ebe0873b2971b5dd7fea4e1b704043a"
+  },
+  {
+   "id": "th_0003-m03",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-01T12:46:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nKenji",
+   "graph_id": "AAMk9c596838ff4aa926e2c3f2e431d75f5e38c33d2b6de8e1ea"
+  },
+  {
+   "id": "th_0003-m04",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenjir@kenwood-ri.example",
+   "sent_at": "2024-08-07T11:32:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Hi Kenji,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar\n\nOn 2024-08-01, Kenji Roth <kenjir@kenwood-ri.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Best,",
+   "graph_id": "AAMkd6ba79cd50511649811821a62f1a83ea57627634f67b2f34"
+  },
+  {
+   "id": "th_0003-m05",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-13T10:48:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Kenwood University Medical Center",
+   "body": "Adding my colleague who runs the epigenetic regulation projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nKind regards,\nKenji Roth",
+   "graph_id": "AAMkad32fec3df27b3de4547cfcccb5e040e6bdf614511d52737"
+  },
+  {
+   "id": "th_0003-m06",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenjir@kenwood-ri.example",
+   "sent_at": "2024-08-16T15:36:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Dear Dr. Roth,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk972be951bacb602de6ae14704146e04c082382ad2ce50bda"
+  },
+  {
+   "id": "th_0003-m07",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-22T08:18:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nKind regards,\nKenji Roth",
+   "graph_id": "AAMk6d81640ddb7e862da544cc10bfd58d94441ba22f048bb03c"
+  },
+  {
+   "id": "th_0003-m08",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenjir@kenwood-ri.example",
+   "sent_at": "2024-08-29T09:40:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Dear Dr. Roth,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMk39995207314f6fc207320b93aa5c2bfdae5e643ad2d6c935",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0003-m09",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-02T07:36:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest wishes,\nKenji",
+   "graph_id": "AAMk74494c2278737d0f8b041e1c94bd34ed32b394144e1519d9"
+  },
+  {
+   "id": "th_0003-m10",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-09T14:28:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nKenji",
+   "graph_id": "AAMkd20f9d870404d83fb8418c1b7ce0f46804169e881dce9ad4",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0003-m11",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenjir@kenwood-ri.example",
+   "sent_at": "2024-09-11T12:28:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Hi Kenji,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar\n\nOn 2024-09-09, Kenji Roth <kenjir@kenwood-ri.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best wishes,",
+   "graph_id": "AAMk1fc72e98c04e7eea67c43f8769c9eedd64cce2a2adb4ca55",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0003-m12",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-17T08:47:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nKenji",
+   "graph_id": "AAMkb97b67d3824e5b23e4c7150f40403a699028632f1b97f4e1"
+  },
+  {
+   "id": "th_0003-m13",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-23T09:33:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nThanks,\nKenji\n\nKenji Roth\nPrincipal Investigator\nKenwood University Medical Center\n\nOn 2024-09-17, Kenji Roth <kenjir@kenwood-ri.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Best,",
+   "graph_id": "AAMk129e5cc04a385552d2fa4a19645bd560ecc8e4f32d92d90b"
+  },
+  {
+   "id": "th_0003-m14",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenjir@kenwood-ri.example",
+   "sent_at": "2024-09-23T16:45:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Hi Kenji,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest,\nElmar\n\nOn 2024-09-23, Kenji Roth <kenjir@kenwood-ri.example> wrote:\n> Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n> \n> Thanks,",
+   "graph_id": "AAMk65497d435c6b02d6f01b164273a5c4ade9484db7db15aaa2",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0003-m15",
+   "thread_id": "th_0003",
+   "from": "kenjir@kenwood-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-26T09:07:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nKind regards,\nKenji Roth",
+   "graph_id": "AAMkb25628e10c51f9bdc0595fdef36395ccd7a6256b3654c86d",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0003-m16",
+   "thread_id": "th_0003",
+   "from": "elmar@cellarisbio.example",
+   "to": "kenjir@kenwood-ri.example",
+   "sent_at": "2024-09-27T23:04:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Kenwood University Medical Center",
+   "body": "Hi Kenji,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nBest,\nElmar",
+   "graph_id": "AAMkcdd7be3df51320fb23d7211314bd1618ebcc731a50e523dc"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0016",
+ "contact_email": "janessa.jocelyn-marsh@wheatley.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0016-m01",
+   "thread_id": "th_0016",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.jocelyn-marsh@wheatley.example",
+   "sent_at": "2025-12-24T14:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Janessa -\n\nQuick introduction: CellarisBio builds tools for teams like yours at Wheatley Research Services.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0016-m02",
+   "thread_id": "th_0016",
+   "from": "janessa.jocelyn-marsh@wheatley.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-01T19:57:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nInteresting. Could you explain how MICRO-TAG® Reagents would fit a project like ours?\n\nBest,\nJanessa Jocelyn-Marsh\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0016-m03",
+   "thread_id": "th_0016",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.jocelyn-marsh@wheatley.example",
+   "sent_at": "2026-01-03T00:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Janessa,\n\nI have attached a quote for MICRO-TAG® Reagents covering the compounds you described.\n\n> Interesting.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0016-m04",
+   "thread_id": "th_0016",
+   "from": "janessa.jocelyn-marsh@wheatley.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-07T02:57:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\nThanks,\nJanessa\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0016-m05",
+   "thread_id": "th_0016",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.jocelyn-marsh@wheatley.example",
+   "sent_at": "2026-01-08T05:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Janessa,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\n> Our funding body caps spend per item well below this.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nOur funding body caps spend per item well below this. What can you do?\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0016-m06",
+   "thread_id": "th_0016",
+   "from": "janessa.jocelyn-marsh@wheatley.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-10T09:57:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThe team has the green light. Send over the paperwork and we will start.\n\nRegards,\nJanessa\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0016-m07",
+   "thread_id": "th_0016",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.jocelyn-marsh@wheatley.example",
+   "sent_at": "2026-01-11T09:57:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Dear Janessa,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

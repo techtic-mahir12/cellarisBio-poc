@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0105",
+ "contact_email": "brigid.ashgrove@corvane.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0105-m01",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.ashgrove@corvane.example",
+   "sent_at": "2024-02-12T23:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Brigid,\n\nI handle outreach at CellarisBio and I believe our contract service might be beneficial for Corvane Therapeutics.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0105-m02",
+   "thread_id": "th_0105",
+   "from": "brigid.ashgrove@corvane.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-02-14T03:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nSounds intriguing. Could you clarify how your service could be integrated into a project like ours?\n\nRegards,\nBrigid\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0105-m03",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.ashgrove@corvane.example",
+   "sent_at": "2024-02-22T03:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Brigid,\n\nPlease find attached the proposal with details on timelines and costs for your consideration.\n\n> Interesting.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0105-m04",
+   "thread_id": "th_0105",
+   "from": "brigid.ashgrove@corvane.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-02-27T06:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe proposed cost exceeds our budget. Can we discuss a price adjustment for a larger batch?\n\n> Attached is the proposal with timelines and pricing for your review.\n\nBest,\nBrigid Ashgrove\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0105-m05",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.ashgrove@corvane.example",
+   "sent_at": "2024-03-06T08:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hey Brigid,\n\nWe could divide the project into two phases to align with your budget constraints.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0105-m06",
+   "thread_id": "th_0105",
+   "from": "brigid.ashgrove@corvane.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-03-10T09:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nPlease treat this as our acceptance; the signed agreement is attached.\n\n> We can split the work into two phases to fit your budget.\n\nThanks,\nBrigid\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0105-m07",
+   "thread_id": "th_0105",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.ashgrove@corvane.example",
+   "sent_at": "2024-03-12T14:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Brigid,\n\nThat's great to hear; I'll organize the project team and share a timeline.\n\n> Please treat this as our acceptance; the signed agreement is attached.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0073",
+ "contact_email": "tobias.ashgrove@glenhollow.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0073-m01",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.ashgrove@glenhollow.example",
+   "sent_at": "2025-12-08T11:08:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Tobias,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Glenhollow Discovery Labs.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0073-m02",
+   "thread_id": "th_0073",
+   "from": "tobias.ashgrove@glenhollow.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-12T11:08:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nBest,\nTobias Ashgrove"
+  },
+  {
+   "id": "th_0073-m03",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.ashgrove@glenhollow.example",
+   "sent_at": "2025-12-14T14:08:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Tobias,\n\nFollowing up on my note below; happy to send a short overview of the OTI platform.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0073-m04",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "tobias.ashgrove@glenhollow.example",
+   "sent_at": "2025-12-15T17:08:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Tobias,\n\nSharing one more resource on the OTI platform in case it helps.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

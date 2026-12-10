@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0021",
+ "contact_email": "rosalind.nakamura-reyes@hazelmere.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0021-m01",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.nakamura-reyes@hazelmere.example",
+   "sent_at": "2026-02-01T12:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Rosalind,\n\nWould it be beneficial to discuss our approaches to fragment-based lead discovery? MICRO-TAG® Reagents have been successfully utilized for similar inquiries.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0021-m02",
+   "thread_id": "th_0021",
+   "from": "rosalind.nakamura-reyes@hazelmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-06T13:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Elmar,\n\nAbsolutely, we do have a requirement in this area. We are processing approximately 40 compounds per month, and our current analysis method has its limitations.\n\n> Would it make sense to compare notes on fragment-based lead discovery? MICRO-TAG® Reagents has been used for similar questions.\n\nBest,\nRosalind\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0021-m03",
+   "thread_id": "th_0021",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.nakamura-reyes@hazelmere.example",
+   "sent_at": "2026-02-07T14:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Rosalind,\n\nGot it. I'll provide you with an example that was successful for a similar organization.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

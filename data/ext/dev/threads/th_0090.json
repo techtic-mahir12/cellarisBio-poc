@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0090",
+ "contact_email": "stefanr@newhall-med.example",
+ "subject": "OTI for stem cell differentiation",
+ "messages": [
+  {
+   "id": "th_0090-m01",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "stefanr@newhall-med.example",
+   "sent_at": "2026-10-21T14:45:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for stem cell differentiation",
+   "body": "Dear Dr. Roth,\n\nI came across your group's work on stem cell differentiation at Newhall University Medical Center and wanted to reach out. At CellarisBio we support teams working on E3 ligases with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk9e50c38a53e58e0c78cbe896f1080f137e8770a5e54bf788"
+  },
+  {
+   "id": "th_0090-m02",
+   "thread_id": "th_0090",
+   "from": "stefanr@newhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T07:42:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nRegards,\nStefan Roth\nVP Discovery Biology | Newhall University Medical Center",
+   "graph_id": "AAMkff5314f5aee8bbc5fc4192c5448b14b865d2ee87828b0d95"
+  },
+  {
+   "id": "th_0090-m03",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "stefanr@newhall-med.example",
+   "sent_at": "2026-11-02T15:13:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Hi Stefan,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar\n\nOn 2026-10-29, Stefan Roth <stefanr@newhall-med.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk258a6249f9acd132aea1a548b775e7165f586a253dd649b2"
+  },
+  {
+   "id": "th_0090-m04",
+   "thread_id": "th_0090",
+   "from": "stefanr@newhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T09:31:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Friday works. I'll bring my postdoc along as well.\n\nKind regards,\nStefan Roth",
+   "graph_id": "AAMk2238e2a8637e342ae4c4dbd16007b1cfabd501362c5005f1"
+  }
+ ]
+}

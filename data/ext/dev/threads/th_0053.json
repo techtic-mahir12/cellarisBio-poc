@@ -1,0 +1,124 @@
+{
+ "thread_id": "th_0053",
+ "contact_email": "paolo.pohl@starling-ls.example",
+ "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0053-m01",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "paolo.pohl@starling-ls.example",
+   "sent_at": "2026-09-28T07:06:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Pohl,\n\nI came across your group's work on cell therapy at Starling Pharma and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk26f39f3ff671311a2ed753d0c7c3aac309496772db0c1bcb"
+  },
+  {
+   "id": "th_0053-m02",
+   "thread_id": "th_0053",
+   "from": "paolo.pohl@starling-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-02T15:09:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nThanks,\nPaolo\n\nPaolo Pohl\nProfessor\nStarling Pharma",
+   "graph_id": "AAMk90c8167500b50e6ff3eeed4539eba2715261a7243255060f"
+  },
+  {
+   "id": "th_0053-m03",
+   "thread_id": "th_0053",
+   "from": "paolo.pohl@starling-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-09T16:11:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nPaolo Pohl\nProfessor | Starling Pharma\n\nOn 2026-10-02, Paolo Pohl <paolo.pohl@starling-ls.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk6f252c31d481d0be981bb83e99001c87ecbb8a6062c7c23a"
+  },
+  {
+   "id": "th_0053-m04",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "paolo.pohl@starling-ls.example",
+   "sent_at": "2026-10-12T07:33:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Paolo,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2026-10-09, Paolo Pohl <paolo.pohl@starling-ls.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Regards,",
+   "graph_id": "AAMk490a81bdbf0f81b9c4bee92fbee2640aa51df091ac9071a2"
+  },
+  {
+   "id": "th_0053-m05",
+   "thread_id": "th_0053",
+   "from": "paolo.pohl@starling-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T08:03:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nRegards,\nPaolo Pohl\nProfessor | Starling Pharma",
+   "graph_id": "AAMk1893a0c219300d4613bd288933e73fbee0ed395b10b0223e"
+  },
+  {
+   "id": "th_0053-m06",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "paolo.pohl@starling-ls.example",
+   "sent_at": "2026-10-20T15:06:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Paolo,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-10-15, Paolo Pohl <paolo.pohl@starling-ls.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Regards,",
+   "graph_id": "AAMkfedf802389677ef94b2dc90cd70c02c55a87f1af10781291",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0053-m07",
+   "thread_id": "th_0053",
+   "from": "paolo.pohl@starling-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T09:28:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nRegards,\nPaolo Pohl\nProfessor | Starling Pharma",
+   "graph_id": "AAMk3dc852751f556fe1f3b862353e2be73657348104ce06bd59"
+  },
+  {
+   "id": "th_0053-m08",
+   "thread_id": "th_0053",
+   "from": "paolo.pohl@starling-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T07:29:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nRegards,\nPaolo Pohl\nProfessor | Starling Pharma",
+   "graph_id": "AAMk59e64ce287f904ee4efad593bf741250d51a2d8401bdd7e5",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0053-m09",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "paolo.pohl@starling-ls.example",
+   "sent_at": "2026-11-02T15:59:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Pohl,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar",
+   "graph_id": "AAMk2ed8bb890b4b06df9b7d47187f58611d7e28195183931eee",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "thread_id": "th_0013",
+ "contact_email": "felix.rautenberg@marlowe-inst.example",
+ "subject": "Ion channels project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0013-m01",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.rautenberg@marlowe-inst.example",
+   "sent_at": "2025-12-22T13:41:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Rautenberg,\n\nI hope this finds you well. I'm reaching out because Marlowe Institute of Biochemistry is doing interesting work in GPCR pharmacology, and MICRO-TAG® Reagents may fit some of the ion channels questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk539605f9e0e6219427f7e4972d87db452c517c306ee439c0"
+  },
+  {
+   "id": "th_0013-m02",
+   "thread_id": "th_0013",
+   "from": "felix.rautenberg@marlowe-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-29T09:12:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on ion channels where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest wishes,\nFelix\n\nOn 2025-12-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Rautenberg,\n> \n> I hope this finds you well. I'm reaching out because Marlowe Institute of Biochemistry is doing interesting work in GPCR pharmacology, and MICRO-TAG® Reagents may fit some of the ion channels questions your team is working on.",
+   "graph_id": "AAMk9bfc4302a8060af60b98e3d80a9b1a1db9c81406404e437c"
+  },
+  {
+   "id": "th_0013-m03",
+   "thread_id": "th_0013",
+   "from": "felix.rautenberg@marlowe-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-01T11:10:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with ion channels in primary cells?\n\nKind regards,\nFelix Rautenberg",
+   "graph_id": "AAMk791115d728d3610a170117d87549ab9d53342efa12985680"
+  },
+  {
+   "id": "th_0013-m04",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.rautenberg@marlowe-inst.example",
+   "sent_at": "2026-01-02T11:01:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Rautenberg,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk6f9becdeb0dcd00c4bc448fc8fba1a43ff86c92e6e429514"
+  },
+  {
+   "id": "th_0013-m05",
+   "thread_id": "th_0013",
+   "from": "felix.rautenberg@marlowe-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T07:41:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nFelix Rautenberg\nDirector, Translational Research | Marlowe Institute of Biochemistry",
+   "graph_id": "AAMk0fa5d9aef97f2c6bb364487dd5853ecbdfed963617a818d6"
+  },
+  {
+   "id": "th_0013-m06",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.rautenberg@marlowe-inst.example",
+   "sent_at": "2026-01-08T14:31:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Felix,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk80edff45de7ec9ed3f089c7433ed9f25fdcbfd4237d37fad"
+  },
+  {
+   "id": "th_0013-m07",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.rautenberg@marlowe-inst.example",
+   "sent_at": "2026-01-13T11:31:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Thanks Felix. Would Wednesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk7661018698344b19cd4d068df4986281619bb46096acd6d7"
+  },
+  {
+   "id": "th_0013-m08",
+   "thread_id": "th_0013",
+   "from": "felix.rautenberg@marlowe-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T11:34:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nBest wishes,\nFelix",
+   "graph_id": "AAMkcdae40337afd08a335fce5763204cf22107062fe81285caf"
+  },
+  {
+   "id": "th_0013-m09",
+   "thread_id": "th_0013",
+   "from": "felix.rautenberg@marlowe-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T08:24:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Adding my colleague who runs the GPCR pharmacology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the ion channels project.\n\nRegards,\nFelix Rautenberg\nDirector, Translational Research | Marlowe Institute of Biochemistry\n\nOn 2026-01-15, Felix Rautenberg <felix.rautenberg@marlowe-inst.example> wrote:\n> Could we move it by an hour? Something came up on our side.\n> \n> Best wishes,",
+   "graph_id": "AAMk5d9f489415718124d04b8aff6f91bc77e6e348926a4d67eb"
+  },
+  {
+   "id": "th_0013-m10",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.rautenberg@marlowe-inst.example",
+   "sent_at": "2026-01-22T10:56:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Rautenberg,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar",
+   "graph_id": "AAMk70d19b41c223b28dc0de40c681b528489160cf7a9ab6d3f6"
+  },
+  {
+   "id": "th_0013-m11",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.rautenberg@marlowe-inst.example",
+   "sent_at": "2026-01-26T11:22:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Felix,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMkbe3d3deeacc7a4d44996ca296675bfb8e3d4f3aa313b10b7",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0013-m12",
+   "thread_id": "th_0013",
+   "from": "felix.rautenberg@marlowe-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-02T09:14:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nFelix Rautenberg",
+   "graph_id": "AAMkfa0c18ff28b58e9bf0c3754c634e4797cedb51001eb20cde",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0013-m13",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.rautenberg@marlowe-inst.example",
+   "sent_at": "2026-02-04T11:33:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Rautenberg,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-02-02, Felix Rautenberg <felix.rautenberg@marlowe-inst.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Kind regards,",
+   "graph_id": "AAMk26c6e2e76d53aa1369e62b24e8ac031903cb46ee630e44da",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0013-m14",
+   "thread_id": "th_0013",
+   "from": "felix.rautenberg@marlowe-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T09:21:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nKind regards,\nFelix Rautenberg",
+   "graph_id": "AAMk072c107877705e78ce9c0d0c23b12890f6fa4281f90d40ec"
+  },
+  {
+   "id": "th_0013-m15",
+   "thread_id": "th_0013",
+   "from": "felix.rautenberg@marlowe-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-16T09:06:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nThanks,\nFelix\n\nFelix Rautenberg\nDirector, Translational Research\nMarlowe Institute of Biochemistry",
+   "graph_id": "AAMk508cfa26cc3288330e216797744a97b2a085bd4f1da6c802",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0013-m16",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "felix.rautenberg@marlowe-inst.example",
+   "sent_at": "2026-02-19T16:00:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Felix,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk151ba111e6ce21e3127f26933a390524bc4a5a890165f01e"
+  }
+ ]
+}

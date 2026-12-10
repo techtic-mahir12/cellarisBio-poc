@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0048",
+ "contact_email": "benedict.maddox@birchcombe.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0048-m01",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.maddox@birchcombe.example",
+   "sent_at": "2026-01-05T04:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Benedict,\n\nWe help screening groups working on orphan receptor deorphanisation. Would a short call about the OTI platform be useful?\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0048-m02",
+   "thread_id": "th_0048",
+   "from": "benedict.maddox@birchcombe.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-08T08:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nBest,\nBenedict Maddox\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0048-m03",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.maddox@birchcombe.example",
+   "sent_at": "2026-01-09T08:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Dear Benedict,\n\nUnderstood; let me share a worked example from a similar group.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0048-m04",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.maddox@birchcombe.example",
+   "sent_at": "2026-01-15T13:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Benedict,\n\nI have put the full project plan and costs in the attached document.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0048-m05",
+   "thread_id": "th_0048",
+   "from": "benedict.maddox@birchcombe.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-20T13:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThank you for the effort, but we have chosen a competitor for this work.\n\n> I have put the full project plan and costs in the attached document.\n\nBenedict Maddox\nSenior Scientist, Birchcombe Biologics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0048-m06",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "benedict.maddox@birchcombe.example",
+   "sent_at": "2026-01-21T16:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Benedict,\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

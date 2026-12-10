@@ -1,0 +1,103 @@
+{
+ "thread_id": "th_0088",
+ "contact_email": "selin_kowalski@elton-cro.example",
+ "subject": "MICRO-TAG® Services for epigenetic regulation",
+ "messages": [
+  {
+   "id": "th_0088-m01",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "selin_kowalski@elton-cro.example",
+   "sent_at": "2026-10-19T16:05:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for epigenetic regulation",
+   "body": "Dear Dr. Kowalski,\n\nI came across your group's work on epigenetic regulation at Elton Discovery Partners and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMke435d011084d3e3940e72b15f068bf134c42d7cfebb2913e"
+  },
+  {
+   "id": "th_0088-m02",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "selin_kowalski@elton-cro.example",
+   "sent_at": "2026-10-20T14:45:36",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Selin,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk426502e1c983b0e7588e5820b58214fb6d2ac17d5f693d4d"
+  },
+  {
+   "id": "th_0088-m03",
+   "thread_id": "th_0088",
+   "from": "selin_kowalski@elton-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T14:05:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nRegards,\nSelin Kowalski\nChief Scientific Officer | Elton Discovery Partners\n\nOn 2026-10-20, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Selin,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMkf74d304a214d22d59ae6b90007018a1612d15c78869cc180"
+  },
+  {
+   "id": "th_0088-m04",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "selin_kowalski@elton-cro.example",
+   "sent_at": "2026-10-30T13:27:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Thanks Selin. Would Thursday morning work for a 30-minute call?\n\nBest regards,\nElmar\n\nOn 2026-10-27, Selin Kowalski <selin_kowalski@elton-cro.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk223c1a51439324b4e8fc5a1efa668c734c0b144b0cbbd308"
+  },
+  {
+   "id": "th_0088-m05",
+   "thread_id": "th_0088",
+   "from": "selin_kowalski@elton-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T09:03:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Thanks, accepted. Talk then.\n\nBest wishes,\nSelin",
+   "graph_id": "AAMkf131c438a07616322d167067095ec7c338ea3ab767a57ad3"
+  },
+  {
+   "id": "th_0088-m06",
+   "thread_id": "th_0088",
+   "from": "selin_kowalski@elton-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T09:23:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Adding my colleague who runs the epigenetic regulation projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nKind regards,\nSelin Kowalski\n\nOn 2026-11-02, Selin Kowalski <selin_kowalski@elton-cro.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Best wishes,",
+   "graph_id": "AAMk32d4faf7b7b8c126e25fa0fc0def478d346bccdc681af86d"
+  },
+  {
+   "id": "th_0088-m07",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "selin_kowalski@elton-cro.example",
+   "sent_at": "2026-11-06T15:47:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Selin,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMk4cfb1cdddf7134130eda363ed57cbd24e7e3f9f059de2f6d"
+  },
+  {
+   "id": "th_0088-m08",
+   "thread_id": "th_0088",
+   "from": "selin_kowalski@elton-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T12:47:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Elmar,\n\nThis is interesting, but our priorities shifted. Let's revisit in Q1.\n\nThanks,\nSelin\n\nSelin Kowalski\nChief Scientific Officer\nElton Discovery Partners",
+   "graph_id": "AAMk174b152310091ae8e200456f83cc3febfad387b378235df0"
+  }
+ ]
+}

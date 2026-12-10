@@ -1,0 +1,117 @@
+{
+ "thread_id": "th_0093",
+ "contact_email": "fiona.uzoma@hawksworth.example",
+ "subject": "Membrane screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0093-m01",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.uzoma@hawksworth.example",
+   "sent_at": "2025-10-15T13:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Fiona,\n\nWe assist groups involved in membrane transporter assays screening. Would you find a brief discussion about your contract service beneficial?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0093-m02",
+   "thread_id": "th_0093",
+   "from": "fiona.uzoma@hawksworth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-18T16:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Elmar,\n\nWe are currently reviewing solutions for our work with membrane transporter assays and wish to learn more about your contract service.\n\nFiona Uzoma\nProcurement Manager, Hawksworth Discovery Labs\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0093-m03",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.uzoma@hawksworth.example",
+   "sent_at": "2025-10-20T17:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Fiona -\n\nI've attached our CDA for your signature. Once it is signed by both parties, we can discuss the target thoroughly.\n\n> We are evaluating options for the membrane transporter assays work and would like to understand your contract service.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0093-m04",
+   "thread_id": "th_0093",
+   "from": "fiona.uzoma@hawksworth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-25T23:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe have sent back the signed agreement. Eager to proceed with the subsequent steps.\n\nBest,\nFiona Uzoma\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0093-m05",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.uzoma@hawksworth.example",
+   "sent_at": "2025-10-27T05:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Fiona,\n\nPlease find the proposal attached, including timelines and pricing for your consideration.\n\n> We have returned the signed agreement.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0093-m06",
+   "thread_id": "th_0093",
+   "from": "fiona.uzoma@hawksworth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-31T06:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Elmar -\n\nWe can only handle half the compounds this year. Could you modify the offer?\n\n> Attached is the proposal with timelines and pricing for your review.\n\nBest,\nFiona Uzoma"
+  },
+  {
+   "id": "th_0093-m07",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.uzoma@hawksworth.example",
+   "sent_at": "2025-11-08T09:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Fiona,\n\nI will look into our options for adjusting the terms and get back to you tomorrow.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0093-m08",
+   "thread_id": "th_0093",
+   "from": "fiona.uzoma@hawksworth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-09T12:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Elmar,\n\nWe appreciate the scope but would require a discount for bulk and a postponed start date.\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nRegards,\nFiona\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0093-m09",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.uzoma@hawksworth.example",
+   "sent_at": "2025-11-10T14:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Fiona -\n\nJust a quick follow-up in case my previous message was missed.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0093-m10",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.uzoma@hawksworth.example",
+   "sent_at": "2025-11-12T15:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Fiona,\n\nJust a quick follow-up in case my previous message was missed.\n\nThanks,\nElmar"
+  }
+ ]
+}

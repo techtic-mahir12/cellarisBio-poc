@@ -1,0 +1,8 @@
+# Dashboard (S11 + extra panels)
+stages: [Leads, Qualify, Sign CDA, Proposal, Negotiate, Win, Lose, Silent, Old clients]
+funnel_stages: [Leads, Qualify, Sign CDA, Proposal, Negotiate, Win]
+open_stages_excluded_from_forecast: [Win, Lose, Old clients]
+delivery_campaign_kinds: [sequence, blast]
+prospecting_top_n: 10
+tasks_limit: 50
+chatbot_leads_limit: 50

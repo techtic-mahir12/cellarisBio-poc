@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0107",
+ "contact_email": "ivor.ellingham@quietwater.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0107-m01",
+   "thread_id": "th_0107",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivor.ellingham@quietwater.example",
+   "sent_at": "2026-01-28T07:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Ivor,\n\nI'm reaching out because your work on fragment-based lead discovery looks like a good fit for your OTI technology.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0107-m02",
+   "thread_id": "th_0107",
+   "from": "ivor.ellingham@quietwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-06T12:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nBest,\nIvor Ellingham"
+  },
+  {
+   "id": "th_0107-m03",
+   "thread_id": "th_0107",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivor.ellingham@quietwater.example",
+   "sent_at": "2026-02-07T16:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Ivor -\n\nUnderstood; let me share a worked example from a similar group.\n\nThanks,\nElmar"
+  }
+ ]
+}

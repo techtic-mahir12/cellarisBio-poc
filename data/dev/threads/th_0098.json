@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0098",
+ "contact_email": "gabrielle.montrose@nightshade.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0098-m01",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.montrose@nightshade.example",
+   "sent_at": "2025-09-29T11:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nI lead outreach for CellarisBio and thought OTI could be relevant to Nightshade Pharmaceuticals.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0098-m02",
+   "thread_id": "th_0098",
+   "from": "gabrielle.montrose@nightshade.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-01T15:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar -\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> I lead outreach for CellarisBio and thought OTI could be relevant to Nightshade Pharmaceuticals.\n\nBest,\nGabrielle Montrose\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0098-m03",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.montrose@nightshade.example",
+   "sent_at": "2025-10-02T18:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Gabrielle,\n\nJust checking whether OTI is of interest for the work at Nightshade Pharmaceuticals.\n\nBest,\nElmar"
+  }
+ ]
+}

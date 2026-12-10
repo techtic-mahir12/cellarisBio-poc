@@ -1,0 +1,121 @@
+{
+ "thread_id": "th_0062",
+ "contact_email": "leila_venkataraman@garston-ri.example",
+ "subject": "OTI for RNA therapeutics",
+ "messages": [
+  {
+   "id": "th_0062-m01",
+   "thread_id": "th_0062",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila_venkataraman@garston-ri.example",
+   "sent_at": "2026-10-05T16:22:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for RNA therapeutics",
+   "body": "Dear Dr. Venkataraman,\n\nI hope this finds you well. I'm reaching out because Garston Cancer Research Centre is doing interesting work in RNA therapeutics, and OTI may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka9cb1db49627830fe8c7f15ba16742b6ccf2cf9af3c476ad"
+  },
+  {
+   "id": "th_0062-m02",
+   "thread_id": "th_0062",
+   "from": "leila_venkataraman@garston-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-06T11:44:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for RNA therapeutics",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nBest,\nLeila",
+   "graph_id": "AAMk60e05bb00c94ad9b188de6c56ed9a1d94fb4be6e860d76b1"
+  },
+  {
+   "id": "th_0062-m03",
+   "thread_id": "th_0062",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila_venkataraman@garston-ri.example",
+   "sent_at": "2026-10-14T11:50:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for RNA therapeutics",
+   "body": "Hi Leila,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar",
+   "graph_id": "AAMkb668cb0dedcbba50a5318d7fae58dadde258e34116be00fe"
+  },
+  {
+   "id": "th_0062-m04",
+   "thread_id": "th_0062",
+   "from": "leila_venkataraman@garston-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T15:07:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for RNA therapeutics",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nKind regards,\nLeila Venkataraman",
+   "graph_id": "AAMk34a69bbfc3c3d0395f845c270cc64f67cd8a504a046e493c"
+  },
+  {
+   "id": "th_0062-m05",
+   "thread_id": "th_0062",
+   "from": "leila_venkataraman@garston-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T07:52:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for RNA therapeutics",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nRegards,\nLeila Venkataraman\nGroup Leader | Garston Cancer Research Centre\n\nOn 2026-10-16, Leila Venkataraman <leila_venkataraman@garston-ri.example> wrote:\n> Could we move it by an hour? Something came up on our side.\n> \n> Kind regards,",
+   "graph_id": "AAMk2a829e7d57bdb3fb6273f9ab077ea4b4da96945716299591"
+  },
+  {
+   "id": "th_0062-m06",
+   "thread_id": "th_0062",
+   "from": "elmar@cellarisbio.example",
+   "to": "leila_venkataraman@garston-ri.example",
+   "sent_at": "2026-10-26T14:36:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for RNA therapeutics",
+   "body": "Dear Dr. Venkataraman,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd731bda8a28c575518b8d409c8032ae5a8f8cecef204dc43",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0062-m07",
+   "thread_id": "th_0062",
+   "from": "leila_venkataraman@garston-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T10:42:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for RNA therapeutics",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nLeila Venkataraman",
+   "graph_id": "AAMk7dc7c2424eddc94f0bc631244185b47df8c5e1b021fe7c0c"
+  },
+  {
+   "id": "th_0062-m08",
+   "thread_id": "th_0062",
+   "from": "leila_venkataraman@garston-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T14:13:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for RNA therapeutics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nLeila\n\nOn 2026-10-30, Leila Venkataraman <leila_venkataraman@garston-ri.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Kind regards,",
+   "graph_id": "AAMk7779ddf49d7d3edfb3807a77bc3ccd209e53f08dbfa3cde9",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0062-m09",
+   "thread_id": "th_0062",
+   "from": "leila_venkataraman@garston-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T08:23:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for RNA therapeutics",
+   "body": "Hi Elmar,\n\nThank you for your time. After internal discussion we have decided to go with another provider for this project.\n\nBest wishes,\nLeila",
+   "graph_id": "AAMk7896d0c2da12ec165afc851719cd6585f489c4e45e90a06f"
+  }
+ ]
+}

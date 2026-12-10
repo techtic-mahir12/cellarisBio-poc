@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0038",
+ "contact_email": "leona.calloway@inverlea.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0038-m01",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "leona.calloway@inverlea.example",
+   "sent_at": "2025-12-12T07:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Leona,\n\nI'd like to introduce CellarisBio, as we specialize in creating tools tailored for teams such as yours at Inverlea Research Centre.\n\nWarm regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0038-m02",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "leona.calloway@inverlea.example",
+   "sent_at": "2025-12-19T08:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Leona,\n\nI wanted to pass along another piece of information on the OTI platform that might be useful.\n\nThanks a lot,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0038-m03",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "leona.calloway@inverlea.example",
+   "sent_at": "2025-12-20T12:43:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Leona,\n\nJust sending a quick reminder in case my previous message was missed.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI wanted to pass along another piece of information on the OTI platform that might be useful.\n\nBest wishes,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

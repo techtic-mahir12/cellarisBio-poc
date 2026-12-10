@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0083",
+ "contact_email": "beatrix.montrose@underwood.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0083-m01",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.montrose@underwood.example",
+   "sent_at": "2024-07-11T00:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Beatrix,\n\nLet me briefly introduce myself. At CellarisBio, we develop tools suitable for teams at companies like Underwood Therapeutics.\n\nRegards,\nElmar"
+  },
+  {
+   "id": "th_0083-m02",
+   "thread_id": "th_0083",
+   "from": "beatrix.montrose@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-13T02:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nPerfect timing. Our group has set aside funding for choosing a platform by the summer, so please provide more information.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Underwood Therapeutics.\n\nAppreciate it,\nBeatrix\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m03",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.montrose@underwood.example",
+   "sent_at": "2024-07-21T08:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Beatrix,\n\nAttached is the proposal for our MICRO-TAG® service that addresses the compounds you mentioned.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nGreat timing. The team has budget to decide on a platform by the summer; please send over the information.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m04",
+   "thread_id": "th_0083",
+   "from": "beatrix.montrose@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-30T12:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nWould it be possible to revise the payment terms? Our finance department prefers net 60.\n\nBeatrix Montrose\nChief Scientific Officer, Underwood Therapeutics"
+  },
+  {
+   "id": "th_0083-m05",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.montrose@underwood.example",
+   "sent_at": "2024-08-06T12:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Beatrix,\n\nI will look into our options regarding the terms and get back to you by tomorrow.\n\n> Could you adjust the terms on payment? Our finance team wants net 60.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m06",
+   "thread_id": "th_0083",
+   "from": "beatrix.montrose@underwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-11T16:41:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar -\n\nGreat news: we've received approval and will be moving forward. Purchase Order PO-75623 will be sent today.\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nThanks,\nBeatrix\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0083-m07",
+   "thread_id": "th_0083",
+   "from": "elmar@cellarisbio.example",
+   "to": "beatrix.montrose@underwood.example",
+   "sent_at": "2024-08-13T20:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Beatrix,\n\nThanks. We'll confirm the start date and forward the onboarding information shortly.\n\nRegards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

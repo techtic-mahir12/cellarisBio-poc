@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0084",
+ "contact_email": "isabelf@dorking-univ.example",
+ "subject": "MICRO-TAG® Services for chemical biology",
+ "messages": [
+  {
+   "id": "th_0084-m01",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "isabelf@dorking-univ.example",
+   "sent_at": "2026-10-19T14:30:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for chemical biology",
+   "body": "Dear Dr. Ferreira,\n\nI hope this finds you well. I'm reaching out because Dorking Institute of Biochemistry is doing interesting work in chemical biology, and MICRO-TAG® Services may fit some of the cytokine receptors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk19c7021059f8133e52a143c7e92676c0b54f8da8fad52640"
+  },
+  {
+   "id": "th_0084-m02",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "isabelf@dorking-univ.example",
+   "sent_at": "2026-10-22T12:12:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for chemical biology",
+   "body": "Hi Isabel,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk1dd7cdf3c8ff6a4c7ff2a442f488fb1fea60b3ab421138a1"
+  },
+  {
+   "id": "th_0084-m03",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "isabelf@dorking-univ.example",
+   "sent_at": "2026-10-30T13:50:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for chemical biology",
+   "body": "Dear Dr. Ferreira,\n\nI wanted to check whether my earlier message reached you. If chemical biology is not a priority right now, no problem at all.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka4adc71b57dd06f8065ebd7e714e4a75b8335048e84cd755"
+  }
+ ]
+}

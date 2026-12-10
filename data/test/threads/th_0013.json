@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0013",
+ "contact_email": "gareth.maddox@ravenscar.example",
+ "subject": "Membrane screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0013-m01",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.maddox@ravenscar.example",
+   "sent_at": "2026-01-20T22:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Gareth -\n\nWould it make sense to compare notes on membrane transporter assays? MICRO-TAG® Services has been used for similar questions.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0013-m02",
+   "thread_id": "th_0013",
+   "from": "gareth.maddox@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-29T04:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Dear Elmar,\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\nThanks,\nGareth\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0013-m03",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.maddox@ravenscar.example",
+   "sent_at": "2026-01-31T09:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hi Gareth -\n\nThanks for the context. I'll send a summary of how MICRO-TAG® Services handles this and a few references.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0013-m04",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.maddox@ravenscar.example",
+   "sent_at": "2026-02-08T09:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Dear Gareth,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThanks for the context. I'll send a summary of how MICRO-TAG® Services handles this and a few references.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0013-m05",
+   "thread_id": "th_0013",
+   "from": "gareth.maddox@ravenscar.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-15T12:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThank you for the effort, but we have chosen a competitor for this work.\n\nRegards,\nGareth\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0013-m06",
+   "thread_id": "th_0013",
+   "from": "elmar@cellarisbio.example",
+   "to": "gareth.maddox@ravenscar.example",
+   "sent_at": "2026-02-17T12:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane screening and CellarisBio",
+   "body": "Hello Gareth,\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

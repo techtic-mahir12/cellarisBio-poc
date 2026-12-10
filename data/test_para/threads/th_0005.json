@@ -1,0 +1,18 @@
+{
+ "thread_id": "th_0005",
+ "contact_email": "dalia.jocelyn-marsh@hartsease.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0005-m01",
+   "thread_id": "th_0005",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.jocelyn-marsh@hartsease.example",
+   "sent_at": "2026-01-03T10:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Dalia,\n\nI came across your recent work on kinase inhibitor profiling and thought that OTI technology might benefit your team at Hartsease Discovery Labs.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

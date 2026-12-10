@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0101",
+ "contact_email": "alexander.xanthos@briarwood.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0101-m01",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.xanthos@briarwood.example",
+   "sent_at": "2026-01-09T16:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Alexander,\n\nI recently came across your publication on fragment-based lead discovery, and it piqued my interest. Your contract service might be beneficial to your team at Briarwood Biosciences Department.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m02",
+   "thread_id": "th_0101",
+   "from": "alexander.xanthos@briarwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T17:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Elmar,\n\nGreat timing. Our group is aiming to make a platform decision by summer, and we've secured funding for it. Could you please provide more information?\n\nThanks,\nAlexander\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m03",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.xanthos@briarwood.example",
+   "sent_at": "2026-01-17T19:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Alexander,\n\nGot it; I'll provide a case study from a comparable team.\n\n> Good timing.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0101-m04",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.xanthos@briarwood.example",
+   "sent_at": "2026-01-19T21:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Alexander,\n\nAttached is our standard confidentiality agreement for you to look over.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

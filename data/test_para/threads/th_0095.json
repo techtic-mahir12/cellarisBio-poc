@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0095",
+ "contact_email": "xavier.quantrill@dunmere.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0095-m01",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.quantrill@dunmere.example",
+   "sent_at": "2025-12-11T12:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Xavier,\n\nWe assist teams involved in antibody-drug target validation screening. Would you be open to having a brief call about your OTI technology?\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0095-m02",
+   "thread_id": "th_0095",
+   "from": "xavier.quantrill@dunmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-18T16:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nI appreciate your message. We are scheduling a screen in the upcoming quarter and are looking for an improved readout. Could you provide more information on your OTI technology?\n\nXavier Quantrill\nChief Scientific Officer, Dunmere Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0095-m03",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.quantrill@dunmere.example",
+   "sent_at": "2025-12-22T21:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Xavier,\n\nI'd be glad to clarify: your OTI technology enables direct activity readouts. I can send you a brief presentation.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0095-m04",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.quantrill@dunmere.example",
+   "sent_at": "2026-01-01T02:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Xavier,\n\nI've forwarded the CDA to your legal team via e-signature; please inform me if it doesn’t reach you.\n\n> Happy to explain: your OTI technology lets you read out activity directly.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0095-m05",
+   "thread_id": "th_0095",
+   "from": "xavier.quantrill@dunmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T07:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\n> I have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nXavier Quantrill\nChief Scientific Officer, Dunmere Institute of Molecular Science"
+  },
+  {
+   "id": "th_0095-m06",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.quantrill@dunmere.example",
+   "sent_at": "2026-01-14T09:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Xavier -\n\nAs agreed, I am sending you the commercial proposal for the project, inclusive of scope and fees.\n\nWarm regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0095-m07",
+   "thread_id": "th_0095",
+   "from": "xavier.quantrill@dunmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T11:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar -\n\nWe haven't made a decision yet; we might move forward if the grant is approved.\n\nRegards,\nXavier Quantrill\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

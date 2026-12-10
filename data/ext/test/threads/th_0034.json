@@ -1,0 +1,238 @@
+{
+ "thread_id": "th_0034",
+ "contact_email": "nora.takahashi@fairhaven-tx.example",
+ "subject": "CellarisBio x Fairhaven Genomics",
+ "messages": [
+  {
+   "id": "th_0034-m01",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-08-19T08:15:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Fairhaven Genomics",
+   "body": "Dear Dr. Takahashi,\n\nI came across your group's work on single-cell proteomics at Fairhaven Genomics and wanted to reach out. At CellarisBio we support teams working on E3 ligases with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkc6184d78a01722fe12c9c53a34eac2302111e0970f24f867"
+  },
+  {
+   "id": "th_0034-m02",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-21T07:44:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for single-cell proteomics work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nBest,\nNora\n\nOn 2026-08-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Takahashi,\n> \n> I came across your group's work on single-cell proteomics at Fairhaven Genomics and wanted to reach out. At CellarisBio we support teams working on E3 ligases with OTI, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk3759691abc2fbcb4d9ac3965964a9138a9bc3336fa3c3946"
+  },
+  {
+   "id": "th_0034-m03",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-24T15:28:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nThanks,\nNora\n\nNora Takahashi\nStaff Scientist\nFairhaven Genomics",
+   "graph_id": "AAMke65c216a827735b3ff43e6590e0a6f9530cad414ced23c41"
+  },
+  {
+   "id": "th_0034-m04",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-08-25T07:49:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Hi Nora,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMk4cfd64a0bea35958f0aa6dea9a885f45447b974faf524f86"
+  },
+  {
+   "id": "th_0034-m05",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-08-27T16:56:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Thanks Nora. Would Monday morning work for a 30-minute call?\n\nBest,\nElmar",
+   "graph_id": "AAMk6a9e7484735579268721f7629e356a1ae66fbcb359e2b57d"
+  },
+  {
+   "id": "th_0034-m06",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-28T09:51:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nKind regards,\nNora Takahashi\n\nOn 2026-08-27, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Nora. Would Monday morning work for a 30-minute call?\n> \n> Best,",
+   "graph_id": "AAMkbfb6aa496924aa8384ddaa7ad60cae8a9d3e2ceba055be67"
+  },
+  {
+   "id": "th_0034-m07",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-08-31T13:35:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Hi Nora,\n\nGreat - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-08-28, Nora Takahashi <nora.takahashi@fairhaven-tx.example> wrote:\n> Monday works. I'll bring my postdoc along as well.\n> \n> Kind regards,",
+   "graph_id": "AAMkea6690ddc01971cb16c3c6edd7eaf4cbab4fa871cb7cc093"
+  },
+  {
+   "id": "th_0034-m08",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-04T15:08:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nBest wishes,\nNora\n\nOn 2026-08-31, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Nora,\n> \n> Great - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk9f97feec9d3adf2e57982af993bd4f8a05123bf2065cc1e3"
+  },
+  {
+   "id": "th_0034-m09",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-09-08T16:28:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Thanks Nora. Would Tuesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkce608e29ae7d50057ea684aac97a0f6a6460de95986a650a"
+  },
+  {
+   "id": "th_0034-m10",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T08:40:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Friday works. I'll bring my postdoc along as well.\n\nKind regards,\nNora Takahashi",
+   "graph_id": "AAMk0cb785b53c260c65aaa9c24136ec19eaf50d44118dc88680"
+  },
+  {
+   "id": "th_0034-m11",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-09-18T12:32:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Hi Nora,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMkddf71356a100c99726873cd0a694e813496bd2596a9c76ef",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m12",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T09:41:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nNora Takahashi\n\nOn 2026-09-18, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Nora,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk308044c38951435a2919091cd5c5841fbb5a5b36d8a71cc3",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m13",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-09-21T15:07:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Dear Dr. Takahashi,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkdf4a0767566de04469bd1f4ce7c03944e47e18a608cdd48a",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m14",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-23T07:23:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nKind regards,\nNora Takahashi\n\nOn 2026-09-21, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Takahashi,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk2ce5938c74193696397d533aef4c55804a48dccddfdbc2d5"
+  },
+  {
+   "id": "th_0034-m15",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T10:34:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nRegards,\nNora Takahashi\nStaff Scientist | Fairhaven Genomics",
+   "graph_id": "AAMke335bd7c025f01cf050385d339388e2075c7979597144451"
+  },
+  {
+   "id": "th_0034-m16",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-10-01T08:32:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Dear Dr. Takahashi,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest,\nElmar",
+   "graph_id": "AAMk8cee13b3a452c99f5f3ef213fdd811194d0364760da1725f",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m17",
+   "thread_id": "th_0034",
+   "from": "nora.takahashi@fairhaven-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-02T16:45:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nBest,\nNora",
+   "graph_id": "AAMk03a76442a1b444d7922b5781f9eb98dc5f8ee01d11963e27",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0034-m18",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "nora.takahashi@fairhaven-tx.example",
+   "sent_at": "2026-10-04T04:49:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fairhaven Genomics",
+   "body": "Hi Nora,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nBest regards,\nElmar",
+   "graph_id": "AAMke984d8189568fdd89836524a103dac5c671b6e8b497f80ea"
+  }
+ ]
+}

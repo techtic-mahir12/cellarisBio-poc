@@ -1,0 +1,211 @@
+{
+ "thread_id": "th_0032",
+ "contact_email": "ethan_kuhn@ironwoodbio.example",
+ "subject": "Epigenetic readers project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0032-m01",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan_kuhn@ironwoodbio.example",
+   "sent_at": "2026-08-13T10:20:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Dear Dr. Kuhn,\n\nI came across your group's work on T-cell immunology at Ironwood Therapeutics and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk9fb5d3813458338566f3693189add4a27439bd8412536f91"
+  },
+  {
+   "id": "th_0032-m02",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-14T16:48:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on epigenetic readers this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nKind regards,\nEthan Kuhn",
+   "graph_id": "AAMk86665cbcbf21d9ee40503bdd96ff3eac80a79e0ae4f49a25"
+  },
+  {
+   "id": "th_0032-m03",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-20T07:18:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest wishes,\nEthan",
+   "graph_id": "AAMkfcca871f1fd1d0530b6a15f089335e718b799697e2bf1786"
+  },
+  {
+   "id": "th_0032-m04",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan_kuhn@ironwoodbio.example",
+   "sent_at": "2026-08-21T11:39:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Hi Ethan,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-08-20, Ethan Kuhn <ethan_kuhn@ironwoodbio.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Best wishes,",
+   "graph_id": "AAMk9bdc7eef9053af7f3efd4929ff8e9595e23eadb48e59a394"
+  },
+  {
+   "id": "th_0032-m05",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-24T11:53:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "One more question - do you have experience with epigenetic readers in primary cells?\n\nThanks,\nEthan\n\nEthan Kuhn\nPrincipal Scientist\nIronwood Therapeutics\n\nOn 2026-08-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ethan,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMkbce1b5d4eb7af2ee6eb44eb271458d784ac8b3b7ab80b6f3"
+  },
+  {
+   "id": "th_0032-m06",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan_kuhn@ironwoodbio.example",
+   "sent_at": "2026-08-28T11:01:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Hi Ethan,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMkc500b0eea289cf16c1712618fa2b0a804e5bb9c1a4e6e8f7"
+  },
+  {
+   "id": "th_0032-m07",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan_kuhn@ironwoodbio.example",
+   "sent_at": "2026-08-31T09:21:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Thanks Ethan. Would Thursday morning work for a 30-minute call?\n\nBest regards,\nElmar\n\nOn 2026-08-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ethan,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk30260e26e2e0118a3e68e7670f9df96507d3774cc80862f5"
+  },
+  {
+   "id": "th_0032-m08",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-31T10:09:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nRegards,\nEthan Kuhn\nPrincipal Scientist | Ironwood Therapeutics\n\nOn 2026-08-31, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Ethan. Would Thursday morning work for a 30-minute call?\n> \n> Best regards,",
+   "graph_id": "AAMk75a34d715b8b5d6b6da2fe975a93b6f403c4d2ec08417edc"
+  },
+  {
+   "id": "th_0032-m09",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-02T11:19:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nBest,\nEthan\n\nOn 2026-08-31, Ethan Kuhn <ethan_kuhn@ironwoodbio.example> wrote:\n> Monday works. I'll bring my postdoc along as well.\n> \n> Regards,",
+   "graph_id": "AAMk27c0e89f9a751a6af06cac86a369b56ad37edcbd15e9231f"
+  },
+  {
+   "id": "th_0032-m10",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan_kuhn@ironwoodbio.example",
+   "sent_at": "2026-09-07T09:07:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Dear Dr. Kuhn,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar\n\nOn 2026-09-02, Ethan Kuhn <ethan_kuhn@ironwoodbio.example> wrote:\n> Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n> \n> Best,",
+   "graph_id": "AAMkf76dd92da5f4e8218b74800cad870142556c7990a7907612",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0032-m11",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-11T15:53:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest,\nEthan",
+   "graph_id": "AAMka57c56bd1ed6918de7ffe48e9093db10375b9398fe9eb0dc"
+  },
+  {
+   "id": "th_0032-m12",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-17T07:25:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nEthan Kuhn\n\nOn 2026-09-11, Ethan Kuhn <ethan_kuhn@ironwoodbio.example> wrote:\n> We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n> \n> Best,",
+   "graph_id": "AAMk2a9ef26c95064252b2fc647bb61592137e8fa13161ea1aed",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0032-m13",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan_kuhn@ironwoodbio.example",
+   "sent_at": "2026-09-22T14:35:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Hi Ethan,\n\nThank you for the detailed discussion. Attached is our proposal for the epigenetic readers project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk5165c529a1d516703f7b2cf50f62de740a59591a9c166403",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0032-m14",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T09:52:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nEthan",
+   "graph_id": "AAMka28de75157585a21fd2ba003eeb25d03a33499792e2e5e0c"
+  },
+  {
+   "id": "th_0032-m15",
+   "thread_id": "th_0032",
+   "from": "ethan_kuhn@ironwoodbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T15:52:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n\nRegards,\nEthan Kuhn\nPrincipal Scientist | Ironwood Therapeutics\n\nOn 2026-09-28, Ethan Kuhn <ethan_kuhn@ironwoodbio.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMke2abb1b100cee1f50b6f3b4350a87b98d6e896bb04990ccc",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0032-m16",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan_kuhn@ironwoodbio.example",
+   "sent_at": "2026-10-07T06:42:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Services",
+   "body": "Hi Ethan,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nBest,\nElmar\n\nOn 2026-10-05, Ethan Kuhn <ethan_kuhn@ironwoodbio.example> wrote:\n> We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n> \n> Regards,",
+   "graph_id": "AAMka2b0a912301f22c2975de69778376143a014e70888dae818"
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "thread_id": "th_0042",
+ "contact_email": "marcus.wolff@larchmontpharma.example",
+ "subject": "Ion channels project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0042-m01",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-09-14T15:50:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Marcus,\n\nI'm Elmar from CellarisBio. Your recent work on neurodegeneration caught my attention, especially the ion channels angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka0ee590e8cdb2c5084dfea16daa62969e8347b1dfa956fb6"
+  },
+  {
+   "id": "th_0042-m02",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-09-22T07:00:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Wolff,\n\nI wanted to check whether my earlier message reached you. If neurodegeneration is not a priority right now, no problem at all.\n\nBest regards,\nElmar\n\nOn 2026-09-14, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marcus,\n> \n> I'm Elmar from CellarisBio. Your recent work on neurodegeneration caught my attention, especially the ion channels angle. We work with MICRO-TAG® Reagents on exactly this kind of question.",
+   "graph_id": "AAMkcfd549687b8b5cb5cff8d0982d18f44bf8a913d07400cc43"
+  },
+  {
+   "id": "th_0042-m03",
+   "thread_id": "th_0042",
+   "from": "marcus.wolff@larchmontpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-29T13:03:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on ion channels this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nRegards,\nMarcus Wolff\nProfessor | Larchmont Pharmaceuticals\n\nOn 2026-09-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Wolff,\n> \n> I wanted to check whether my earlier message reached you. If neurodegeneration is not a priority right now, no problem at all.",
+   "graph_id": "AAMk160ee481c06de58f588040f240ff267387fbfe2c4dcf349d"
+  },
+  {
+   "id": "th_0042-m04",
+   "thread_id": "th_0042",
+   "from": "marcus.wolff@larchmontpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-06T16:46:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nMarcus\n\nOn 2026-09-29, Marcus Wolff <marcus.wolff@larchmontpharma.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on ion channels this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMk5a527a9cd774ac32cd375ee3eee601b2ebc10d561e8b6299"
+  },
+  {
+   "id": "th_0042-m05",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-10-09T14:04:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Marcus,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-06, Marcus Wolff <marcus.wolff@larchmontpharma.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best,",
+   "graph_id": "AAMk24259656a501084cd83b6e294769badd41102ee30957556c"
+  },
+  {
+   "id": "th_0042-m06",
+   "thread_id": "th_0042",
+   "from": "marcus.wolff@larchmontpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T11:54:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with ion channels in primary cells?\n\nThanks,\nMarcus\n\nMarcus Wolff\nProfessor\nLarchmont Pharmaceuticals",
+   "graph_id": "AAMka43f7f25f7567a586b89500803d8ae7fe2cd00bb1973d842"
+  },
+  {
+   "id": "th_0042-m07",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-10-12T14:14:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Wolff,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2b3fbfc944c64d48189888b7218dd9586acd856c513d4241"
+  },
+  {
+   "id": "th_0042-m08",
+   "thread_id": "th_0042",
+   "from": "marcus.wolff@larchmontpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T14:46:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nMarcus\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Wolff,\n> \n> Yes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk26f127ab73ff8f48ff822d16b56e75e6d87d8450dd4a67ed"
+  },
+  {
+   "id": "th_0042-m09",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-10-22T08:57:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Wolff,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar\n\nOn 2026-10-16, Marcus Wolff <marcus.wolff@larchmontpharma.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMk75d21d8b130dd332a5b8cf356b0c77d621694a2007b26a2a"
+  },
+  {
+   "id": "th_0042-m10",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-10-26T11:21:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Marcus,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Wolff,\n> \n> Yes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkf90b4b35defd56f2b50edd460b4cd5536a8068a9f94c8954",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0042-m11",
+   "thread_id": "th_0042",
+   "from": "marcus.wolff@larchmontpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T16:39:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nRegards,\nMarcus Wolff\nProfessor | Larchmont Pharmaceuticals",
+   "graph_id": "AAMk8d03a169b860e400cccb8b39e1a74a8eb5ca99c4aad6ad95",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0042-m12",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-10-30T11:14:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Marcus,\n\nThank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar",
+   "graph_id": "AAMk5f37558b59f16c393b80df0f74b789beceee0b1a18f63446",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0042-m13",
+   "thread_id": "th_0042",
+   "from": "marcus.wolff@larchmontpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T09:14:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest wishes,\nMarcus\n\nOn 2026-10-30, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marcus,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for MICRO-TAG® Reagents.",
+   "graph_id": "AAMk54eba71eddebb3241e0dce4fa987046688fa7bdb19f49641"
+  },
+  {
+   "id": "th_0042-m14",
+   "thread_id": "th_0042",
+   "from": "marcus.wolff@larchmontpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T12:39:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nBest,\nMarcus",
+   "graph_id": "AAMk11ced79c330860623331e3c012953f5988eccff705da89d3"
+  },
+  {
+   "id": "th_0042-m15",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-11-09T12:08:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Marcus,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk9716edac6426ace240a41d48e56e70affe048d71d937bc52",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0042-m16",
+   "thread_id": "th_0042",
+   "from": "marcus.wolff@larchmontpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T07:26:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nRegards,\nMarcus Wolff\nProfessor | Larchmont Pharmaceuticals\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marcus,\n> \n> Thanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.",
+   "graph_id": "AAMk61e19322311ad163dbe41ae9fe4de0c145fbe5a97db9f637"
+  },
+  {
+   "id": "th_0042-m17",
+   "thread_id": "th_0042",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.wolff@larchmontpharma.example",
+   "sent_at": "2026-11-16T07:25:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Marcus,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk745a8447117580fe1facc69b4fc4df45979e6360b65df1f7",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

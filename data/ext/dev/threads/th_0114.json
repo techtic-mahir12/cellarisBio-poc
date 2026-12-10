@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0114",
+ "contact_email": "gabriel.andersson@northcliff-research.example",
+ "subject": "E3 ligases project - OTI",
+ "messages": [
+  {
+   "id": "th_0114-m01",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.andersson@northcliff-research.example",
+   "sent_at": "2026-11-08T23:45:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - OTI",
+   "body": "Hi Gabriel,\n\nI'm Elmar from CellarisBio. Your recent work on antibody engineering caught my attention, especially the E3 ligases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkff35a201609c9d9871c9bc7bf3a0aeb1a88c369fad7858aa"
+  },
+  {
+   "id": "th_0114-m02",
+   "thread_id": "th_0114",
+   "from": "gabriel.andersson@northcliff-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T10:59:10",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: E3 ligases project - OTI",
+   "body": "I'm away at a conference this week and will reply when I'm back. This is an automated message.",
+   "graph_id": "AAMk84a97e415e56334725fb2304a0fc07f186c81df183292998"
+  },
+  {
+   "id": "th_0114-m03",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.andersson@northcliff-research.example",
+   "sent_at": "2026-11-16T16:26:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Dear Gabriel Andersson,\n\nI wanted to check whether my earlier message reached you. If antibody engineering is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkc64a5c07dd2998ca3cb95bd530e0b8818b41c166edf3d688"
+  },
+  {
+   "id": "th_0114-m04",
+   "thread_id": "th_0114",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.andersson@northcliff-research.example",
+   "sent_at": "2026-11-23T08:54:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Gabriel,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk824a2f8ae8945ebc4a3c5c05a29a5502779a6433dadfc0b8"
+  }
+ ]
+}

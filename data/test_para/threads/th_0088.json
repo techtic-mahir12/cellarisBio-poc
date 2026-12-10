@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0088",
+ "contact_email": "cormac.bannerman@eskmouth.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0088-m01",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.bannerman@eskmouth.example",
+   "sent_at": "2026-01-17T21:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Cormac,\n\nI'm responsible for outreach at CellarisBio and believe our contract service could be of interest to Eskmouth Life Sciences.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m02",
+   "thread_id": "th_0088",
+   "from": "cormac.bannerman@eskmouth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T23:48:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis is perfect timing. We are currently involved in a GPCR signalling project in neurons and have allocated budget for new tools.\n\nCormac Bannerman\nPostdoctoral Fellow, Eskmouth Life Sciences"
+  },
+  {
+   "id": "th_0088-m03",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.bannerman@eskmouth.example",
+   "sent_at": "2026-01-20T05:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Cormac,\n\nGlad to provide more details: our contract service allows for direct activity readouts. I can send over a brief presentation.\n\nAppreciate it,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m04",
+   "thread_id": "th_0088",
+   "from": "cormac.bannerman@eskmouth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T10:48:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nCould you forward your standard confidentiality agreement? We need it before we can discuss sequence data.\n\nThank you,\nCormac\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

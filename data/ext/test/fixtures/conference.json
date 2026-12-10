@@ -1,0 +1,345 @@
+{
+ "event": {
+  "id": "conf_1",
+  "name": "European Target Discovery Summit 2026",
+  "date": "2026-10-07",
+  "campaign_id": "conf_1",
+  "city": "Basel",
+  "start": "2026-10-07",
+  "end": "2026-10-09"
+ },
+ "csv_rows": [
+  {
+   "row_id": "4af252bf2c",
+   "name": "Adrian Achterberg",
+   "email": "achterberg@marlowe-univ.example",
+   "affiliation": "University of Marlowe",
+   "research_topic": "Asked about antibody engineering",
+   "kind": "badge_scan",
+   "title": "Senior Scientist",
+   "scanned_at": "2026-10-08T08:40:00"
+  },
+  {
+   "row_id": "42a871058f",
+   "name": "Oliver Pereira",
+   "email": "opereira@woodhall-med.example",
+   "affiliation": "Woodhall Institute for Molecular Medicine",
+   "research_topic": "Asked about kinase signalling",
+   "kind": "badge_scan",
+   "title": "Postdoctoral Fellow",
+   "scanned_at": "2026-10-07T14:54:00"
+  },
+  {
+   "row_id": "f408e7b3b3",
+   "name": "Elif Eriksson",
+   "email": "eeriksson@hawthorne-ri.example",
+   "affiliation": "Hawthorne University Medical Center",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Research Associate",
+   "scanned_at": "2026-10-09T12:55:00"
+  },
+  {
+   "row_id": "9e9ee0cf0f",
+   "name": "Erik Vanderberg",
+   "email": "erik.vanderberg@cedarline-cro.example",
+   "affiliation": "Cedarline Discovery Partners",
+   "research_topic": "Asked about cell therapy",
+   "kind": "badge_scan",
+   "title": "Group Leader",
+   "scanned_at": "2026-10-08T15:48:00"
+  },
+  {
+   "row_id": "49446efa6d",
+   "name": "Margarethe Pohl",
+   "email": "margarethep@brightwater-med.example",
+   "affiliation": "Brightwater University Medical Center",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Group Leader",
+   "scanned_at": "2026-10-09T08:58:00"
+  },
+  {
+   "row_id": "99e33295b1",
+   "name": "Anouk Hansen",
+   "email": "anouk.hansen@falkirk-univ.example",
+   "affiliation": "University of Falkirk",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Staff Scientist",
+   "scanned_at": "2026-10-07T08:13:00"
+  },
+  {
+   "row_id": "8d84fefeb8",
+   "name": "Johanna Johansson",
+   "email": "jjohansson@lowell-inst.example",
+   "affiliation": "Lowell University Medical Center",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-07T15:20:00"
+  },
+  {
+   "row_id": "b4439a58ce",
+   "name": "Benedikt Chen",
+   "email": "benedikt.chen@oakhurst-biosci.example",
+   "affiliation": "Oakhurst Biosciences",
+   "research_topic": "Interested in MICRO-TAG® Services",
+   "kind": "badge_scan",
+   "title": "Professor",
+   "scanned_at": "2026-10-09T10:50:00"
+  },
+  {
+   "row_id": "8d050da6a1",
+   "name": "Lars Sato",
+   "email": "lsato@ellsworthbio.example",
+   "affiliation": "Ellsworth Bio",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Professor",
+   "scanned_at": "2026-10-07T14:10:00"
+  },
+  {
+   "row_id": "ae930e9076",
+   "name": "Margarethe Bianchi",
+   "email": "margarethe_bianchi@haldenpharma.example",
+   "affiliation": "Halden Pharma",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Associate Professor",
+   "scanned_at": "2026-10-07T11:10:00"
+  },
+  {
+   "row_id": "f3ae98c0bd",
+   "name": "Frederik Achterberg",
+   "email": "frederik.achterberg@prestwick-univ.example",
+   "affiliation": "University of Prestwick",
+   "research_topic": "Interested in OTI",
+   "kind": "badge_scan",
+   "title": "Research Associate",
+   "scanned_at": "2026-10-08T11:14:00"
+  },
+  {
+   "row_id": "b46dbf4125",
+   "name": "Priya Keller",
+   "email": "pkeller@wexford-ls.example",
+   "affiliation": "Wexford Pharma",
+   "research_topic": "Interested in MICRO-TAG® Reagents",
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-07T11:19:00"
+  },
+  {
+   "row_id": "fb45d514c2",
+   "name": "Andreas Winkler",
+   "email": "andreas.winkler@keswick-med.example",
+   "affiliation": "University of Keswick",
+   "research_topic": "Interested in OTI",
+   "kind": "badge_scan",
+   "title": "Research Associate",
+   "scanned_at": "2026-10-07T08:41:00"
+  },
+  {
+   "row_id": "75a026d5b7",
+   "name": "Ingrid Hansen",
+   "email": "ingrid.hansen@uxbridge-univ.example",
+   "affiliation": "Uxbridge Cancer Research Centre",
+   "research_topic": "Interested in OTI",
+   "kind": "badge_scan",
+   "title": "Principal Scientist",
+   "scanned_at": "2026-10-08T16:49:00"
+  },
+  {
+   "row_id": "e6963a13f3",
+   "name": "Sara Koch",
+   "email": "sara.koch@gladstone-univ.example",
+   "affiliation": "University of Gladstone",
+   "research_topic": "Follow up after summit",
+   "kind": "badge_scan",
+   "title": "Director of Biology",
+   "scanned_at": "2026-10-07T10:26:00"
+  },
+  {
+   "row_id": "57605bf1dd",
+   "name": "Anouk Kraus",
+   "email": "anouk.kraus@juniperbio.example",
+   "affiliation": "Juniper Therapeutics",
+   "research_topic": "Asked about chemical biology",
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-07T13:32:00"
+  },
+  {
+   "row_id": "a8e55281a0",
+   "name": "Anouk Yilmaz",
+   "email": "ayilmaz@alderwick-inst.example",
+   "affiliation": "Alderwick Cancer Research Centre",
+   "research_topic": "Follow up after summit",
+   "kind": "badge_scan",
+   "title": "Group Leader",
+   "scanned_at": "2026-10-08T11:47:00"
+  },
+  {
+   "row_id": "3bad634525",
+   "name": "Laura Vanderberg",
+   "email": "laura.vanderberg@birchfield-med.example",
+   "affiliation": "Birchfield University Medical Center",
+   "research_topic": "Asked about single-cell proteomics",
+   "kind": "badge_scan",
+   "title": "Scientist",
+   "scanned_at": "2026-10-07T14:43:00"
+  },
+  {
+   "row_id": "609f0a9f24",
+   "name": "Oliver Jung",
+   "email": "ojung@sheffieldvalebio.example",
+   "affiliation": "Sheffield Vale Therapeutics",
+   "research_topic": "Interested in OTI",
+   "kind": "badge_scan",
+   "title": "VP Research",
+   "scanned_at": "2026-10-08T11:55:00"
+  },
+  {
+   "row_id": "83969ad137",
+   "name": "Sebastian Dvorak",
+   "email": "sebastian.dvorak@ivybridge-med.example",
+   "affiliation": "Ivybridge Institute for Molecular Medicine",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "Principal Investigator",
+   "scanned_at": "2026-10-09T15:26:00"
+  },
+  {
+   "row_id": "634dabe769",
+   "name": "Moritz Zimmermann",
+   "email": "moritz_zimmermann@lindenhof-tx.example",
+   "affiliation": "Lindenhof Biosciences",
+   "research_topic": "Follow up after summit",
+   "kind": "badge_scan",
+   "title": "Professor",
+   "scanned_at": "2026-10-09T13:38:00"
+  },
+  {
+   "row_id": "ffa0d8e762",
+   "name": "Simone Richter",
+   "email": "simone.richter@kendalbio.example",
+   "affiliation": "Kendal Biosciences",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "VP Discovery Biology",
+   "scanned_at": "2026-10-08T16:28:00"
+  },
+  {
+   "row_id": "aa4212e257",
+   "name": "Amara Castellanos",
+   "email": "acastellanos@fairhaven-tx.example",
+   "affiliation": "Fairhaven Genomics",
+   "research_topic": null,
+   "kind": "badge_scan",
+   "title": "VP Research",
+   "scanned_at": "2026-10-07T17:40:00"
+  },
+  {
+   "row_id": "b271633943",
+   "name": "Marek Peters",
+   "email": "mpeters@selby-med.example",
+   "affiliation": "University of Selby",
+   "research_topic": "Interested in MICRO-TAG® Reagents",
+   "kind": "badge_scan",
+   "title": "VP Discovery Biology",
+   "scanned_at": "2026-10-07T08:48:00"
+  },
+  {
+   "row_id": "d254be12be",
+   "name": "Liesel Mendes",
+   "email": "liesel.mendes@redfern-inst.example",
+   "affiliation": "Redfern Institute for Molecular Medicine",
+   "research_topic": "Follow up after summit",
+   "kind": "badge_scan",
+   "title": "Principal Investigator",
+   "scanned_at": "2026-10-09T17:50:00"
+  }
+ ],
+ "images": [
+  {
+   "file": "images/031edeebe7a9990c.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/15560177518b7275.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/1626d474c4449a50.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/2416f31ef0610e46.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/2d7d0e3e7cbef050.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/41d0586a9d23fdc5.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/476fac38e61efbf1.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/4ee87a581961e51a.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/53637eefa5fe64c4.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/53c9518029df61a5.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/7f588578b313e4dd.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/86d697bad0fefe65.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/a3eb6a5a6efe33ff.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/b8c4627688c59552.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/c8d39d8636e2c9d1.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/d965ba3430a54673.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/e966e0c9bcc74232.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/f85df56be001e745.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/fb1ab215d3b9c7ef.jpg",
+   "kind": null
+  },
+  {
+   "file": "images/fca899cba8bbeef8.jpg",
+   "kind": null
+  }
+ ]
+}

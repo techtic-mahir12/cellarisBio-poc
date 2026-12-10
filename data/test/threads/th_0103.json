@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0103",
+ "contact_email": "katherine.nakamura-reyes@ivybridge.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0103-m01",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.nakamura-reyes@ivybridge.example",
+   "sent_at": "2026-01-04T15:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Katherine,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Ivybridge Research Centre.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0103-m02",
+   "thread_id": "th_0103",
+   "from": "katherine.nakamura-reyes@ivybridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-10T20:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\nRegards,\nKatherine"
+  },
+  {
+   "id": "th_0103-m03",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.nakamura-reyes@ivybridge.example",
+   "sent_at": "2026-01-14T23:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Katherine,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\n> Good timing.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0103-m04",
+   "thread_id": "th_0103",
+   "from": "katherine.nakamura-reyes@ivybridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-20T04:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\n> Attached is our CDA for signature.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\nThanks,\nKatherine\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0103-m05",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.nakamura-reyes@ivybridge.example",
+   "sent_at": "2026-01-28T05:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Katherine,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0103-m06",
+   "thread_id": "th_0103",
+   "from": "katherine.nakamura-reyes@ivybridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T11:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\n> As discussed, here is the commercial offer for the project, with scope and fees.\n\nRegards,\nKatherine\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0103-m07",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.nakamura-reyes@ivybridge.example",
+   "sent_at": "2026-02-07T14:01:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Katherine -\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0103-m08",
+   "thread_id": "th_0103",
+   "from": "katherine.nakamura-reyes@ivybridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-11T16:01:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\n> I can offer a 10% volume discount and a start date in April.\n\nBest,\nKatherine Nakamura-Reyes"
+  }
+ ]
+}

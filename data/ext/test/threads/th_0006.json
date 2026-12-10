@@ -1,0 +1,178 @@
+{
+ "thread_id": "th_0006",
+ "contact_email": "christoph.achterberg@fenwick-research.example",
+ "subject": "MICRO-TAG® Reagents for GPCR pharmacology",
+ "messages": [
+  {
+   "id": "th_0006-m01",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.achterberg@fenwick-research.example",
+   "sent_at": "2025-03-25T07:20:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Dear Dr. Achterberg,\n\nI came across your group's work on GPCR pharmacology at Fenwick Discovery Partners and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2955f6f1b9f453ecd10152dffb52e6d57de78e8200f39c94"
+  },
+  {
+   "id": "th_0006-m02",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.achterberg@fenwick-research.example",
+   "sent_at": "2025-03-27T10:01:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Hi Christoph,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkc50165932daef08d5c5b4186c7032292ca503a76c6c5176b"
+  },
+  {
+   "id": "th_0006-m03",
+   "thread_id": "th_0006",
+   "from": "christoph.achterberg@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-03-28T16:55:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for GPCR pharmacology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nRegards,\nChristoph Achterberg\nStaff Scientist | Fenwick Discovery Partners",
+   "graph_id": "AAMk330618e7d6d08764cf6139faa8f56a63f257de518f318c49"
+  },
+  {
+   "id": "th_0006-m04",
+   "thread_id": "th_0006",
+   "from": "christoph.achterberg@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-04-01T16:43:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Adding my colleague who runs the GPCR pharmacology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the membrane transporters project.\n\nThanks,\nChristoph\n\nChristoph Achterberg\nStaff Scientist\nFenwick Discovery Partners\n\nOn 2025-03-28, Christoph Achterberg <christoph.achterberg@fenwick-research.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for GPCR pharmacology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMk8960fabde3ea5c42f7751388d5f127aa20ac8d90c0deaf1b"
+  },
+  {
+   "id": "th_0006-m05",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.achterberg@fenwick-research.example",
+   "sent_at": "2025-04-04T12:23:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Hi Christoph,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMk18f170aaea450613ca9e8e67bd2749ed23c8e7e7123c5425"
+  },
+  {
+   "id": "th_0006-m06",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.achterberg@fenwick-research.example",
+   "sent_at": "2025-04-11T14:51:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Dear Dr. Achterberg,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-04-04, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Christoph,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk3531564a4da2071eb7461ee7b7eba1b7de56fccc7764cf78",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0006-m07",
+   "thread_id": "th_0006",
+   "from": "christoph.achterberg@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-04-14T14:30:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nChristoph",
+   "graph_id": "AAMkbee271f3b69ab8bf967146d70925c4c0431a01e43a250469",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0006-m08",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.achterberg@fenwick-research.example",
+   "sent_at": "2025-04-21T16:16:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Hi Christoph,\n\nThank you for the detailed discussion. Attached is our proposal for the membrane transporters project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar",
+   "graph_id": "AAMk7c05d11bb44f9845f4a44d7d60e3ad350741c743e270a096",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0006-m09",
+   "thread_id": "th_0006",
+   "from": "christoph.achterberg@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-04-27T22:06:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nRegards,\nChristoph Achterberg\nStaff Scientist | Fenwick Discovery Partners\n\nOn 2025-04-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Christoph,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the membrane transporters project, including scope, timeline and the quote for MICRO-TAG® Reagents.",
+   "graph_id": "AAMkb72ceb70b731909c71a8e6c8afc5869d905228a2ae1e4ad0"
+  },
+  {
+   "id": "th_0006-m10",
+   "thread_id": "th_0006",
+   "from": "christoph.achterberg@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-04-28T12:14:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nBest,\nChristoph",
+   "graph_id": "AAMkc5a35d599da4e6190af571d8be56172385b794dc748454b6"
+  },
+  {
+   "id": "th_0006-m11",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.achterberg@fenwick-research.example",
+   "sent_at": "2025-05-02T15:56:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Dear Dr. Achterberg,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-04-28, Christoph Achterberg <christoph.achterberg@fenwick-research.example> wrote:\n> Our procurement team asks whether the payment terms could be split across two invoices.\n> \n> Best,",
+   "graph_id": "AAMka2fd78782c817e06e78cbc81ce7fb5e0b7f7ad16386c75ba",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0006-m12",
+   "thread_id": "th_0006",
+   "from": "christoph.achterberg@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-05T13:44:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nThanks,\nChristoph\n\nChristoph Achterberg\nStaff Scientist\nFenwick Discovery Partners\n\nOn 2025-05-02, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Achterberg,\n> \n> We can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.",
+   "graph_id": "AAMk1d55edaed0759e0a5f6281d428b1b4366e9aa019d5c34db2",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0006-m13",
+   "thread_id": "th_0006",
+   "from": "elmar@cellarisbio.example",
+   "to": "christoph.achterberg@fenwick-research.example",
+   "sent_at": "2025-05-07T03:13:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for GPCR pharmacology",
+   "body": "Dear Dr. Achterberg,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-05-05, Christoph Achterberg <christoph.achterberg@fenwick-research.example> wrote:\n> Elmar, good news - we'd like to go ahead. Our PO is attached.\n> \n> Thanks,",
+   "graph_id": "AAMke8520d2ee486b778f3222b8024d33fa5cd0fc4221141abe1"
+  }
+ ]
+}

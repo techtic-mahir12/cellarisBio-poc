@@ -1,0 +1,214 @@
+{
+ "thread_id": "th_0044",
+ "contact_email": "marek.osei@haldenpharma.example",
+ "subject": "Ion channels project - OTI",
+ "messages": [
+  {
+   "id": "th_0044-m01",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.osei@haldenpharma.example",
+   "sent_at": "2026-09-13T23:56:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - OTI",
+   "body": "Hi Marek,\n\nI'm Elmar from CellarisBio. Your recent work on cell therapy caught my attention, especially the ion channels angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk1eb3c7e59f1950babedec7e31e36eab02c4367c85f28108c"
+  },
+  {
+   "id": "th_0044-m02",
+   "thread_id": "th_0044",
+   "from": "marek.osei@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T08:31:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for cell therapy work next year and are comparing approaches. A call next week would be good - Monday afternoon works.\n\nBest wishes,\nMarek\n\nOn 2026-09-13, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> I'm Elmar from CellarisBio. Your recent work on cell therapy caught my attention, especially the ion channels angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMkc5ae0fa3e8278c76bcbaa7c1a696f4a1dad82516923c7c41"
+  },
+  {
+   "id": "th_0044-m03",
+   "thread_id": "th_0044",
+   "from": "marek.osei@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T12:53:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nMarek Osei",
+   "graph_id": "AAMkb8806770a3db5856db042698b6f9451ffcf9bf5405626b44"
+  },
+  {
+   "id": "th_0044-m04",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.osei@haldenpharma.example",
+   "sent_at": "2026-09-15T09:33:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Marek,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar",
+   "graph_id": "AAMk06c8fc2e8383d4db836a8e7ba52ee1fca744ca7111b5911e"
+  },
+  {
+   "id": "th_0044-m05",
+   "thread_id": "th_0044",
+   "from": "marek.osei@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-17T07:33:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nThanks,\nMarek\n\nMarek Osei\nScientist\nHalden Pharma",
+   "graph_id": "AAMk3d2143f8e4c7ef265f64d5a9731b0724d87a27aa3ddedb0c"
+  },
+  {
+   "id": "th_0044-m06",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.osei@haldenpharma.example",
+   "sent_at": "2026-09-22T12:54:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Marek,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-09-17, Marek Osei <marek.osei@haldenpharma.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Thanks,",
+   "graph_id": "AAMkf03f9eb68030b16a3e4b99a8803cdef34c24966ca26aa7e7"
+  },
+  {
+   "id": "th_0044-m07",
+   "thread_id": "th_0044",
+   "from": "marek.osei@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T12:18:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nMarek",
+   "graph_id": "AAMk32a1e8b142381225f13e5d44dfb191ca215d2fc84b7e0997"
+  },
+  {
+   "id": "th_0044-m08",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.osei@haldenpharma.example",
+   "sent_at": "2026-09-30T10:23:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Marek,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-09-28, Marek Osei <marek.osei@haldenpharma.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Best,",
+   "graph_id": "AAMk4d634513fc6802cae09b69b14bd9aba80de8fe7c22c3db27"
+  },
+  {
+   "id": "th_0044-m09",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.osei@haldenpharma.example",
+   "sent_at": "2026-10-02T15:42:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Marek,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-09-30, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk0a07329bbccecd8f72d1b17036dbba2c5a54da8e6d52ecef",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0044-m10",
+   "thread_id": "th_0044",
+   "from": "marek.osei@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T11:39:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nRegards,\nMarek Osei\nScientist | Halden Pharma\n\nOn 2026-10-02, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk4dd38b94fd4c212d916e9c8723af74c9326a0a182b6b90b5",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0044-m11",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.osei@haldenpharma.example",
+   "sent_at": "2026-10-07T14:22:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Marek,\n\nThank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for OTI.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk55c36c93e1b6d34b3cd8c7bb9ae2a996aae573b857c2e035",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0044-m12",
+   "thread_id": "th_0044",
+   "from": "marek.osei@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T12:14:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nMarek",
+   "graph_id": "AAMkd1cb9fcf4b074c54347ad10a9a516756f91a25771c2b53ea"
+  },
+  {
+   "id": "th_0044-m13",
+   "thread_id": "th_0044",
+   "from": "marek.osei@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T07:58:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nRegards,\nMarek Osei\nScientist | Halden Pharma\n\nOn 2026-10-12, Marek Osei <marek.osei@haldenpharma.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best,",
+   "graph_id": "AAMk97dd1509718dace159ebc6642d0f8f9ca0eedddddc8227b7"
+  },
+  {
+   "id": "th_0044-m14",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.osei@haldenpharma.example",
+   "sent_at": "2026-10-19T16:21:27",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Marek,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest,\nElmar",
+   "graph_id": "AAMkb6bb2ab733af21939c98756514fd8937c9c98e755dc37ec6",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0044-m15",
+   "thread_id": "th_0044",
+   "from": "marek.osei@haldenpharma.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T13:19:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of January.\n\nBest,\nMarek\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Marek,\n> \n> Splitting the invoice is fine on our side. I've updated the terms.",
+   "graph_id": "AAMkd0a0a8520ecc5b793cd938e86a6ba07ea4bbe802b027f2bf"
+  },
+  {
+   "id": "th_0044-m16",
+   "thread_id": "th_0044",
+   "from": "elmar@cellarisbio.example",
+   "to": "marek.osei@haldenpharma.example",
+   "sent_at": "2026-10-29T14:51:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Marek,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest regards,\nElmar\n\nOn 2026-10-23, Marek Osei <marek.osei@haldenpharma.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of January.\n> \n> Best,",
+   "graph_id": "AAMk4370adf28f6e4f7f37fae4f546ef2889acf14adffd6fe95b",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

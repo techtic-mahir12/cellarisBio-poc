@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0033",
+ "contact_email": "marcus.aldous@clearwater.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0033-m01",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.aldous@clearwater.example",
+   "sent_at": "2026-01-10T05:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Marcus,\n\nWould it make sense to compare notes on allosteric modulator discovery? OTI has been used for similar questions.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0033-m02",
+   "thread_id": "th_0033",
+   "from": "marcus.aldous@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T08:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> Would it make sense to compare notes on allosteric modulator discovery? OTI has been used for similar questions.\n\nThanks,\nMarcus"
+  },
+  {
+   "id": "th_0033-m03",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.aldous@clearwater.example",
+   "sent_at": "2026-01-20T11:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Marcus,\n\nGreat, I will put together a short note on how we would approach your project.\n\n> Good timing.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0033-m04",
+   "thread_id": "th_0033",
+   "from": "marcus.aldous@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T12:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nWe might need a CDA at some point, but I have not raised it with legal yet.\n\nMarcus Aldous\nPrincipal Investigator, Clearwater Biologics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0096",
+ "contact_email": "viktor.petrovic@ivybridge.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0096-m01",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.petrovic@ivybridge.example",
+   "sent_at": "2026-01-18T07:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Viktor,\n\nI manage outreach initiatives at CellarisBio and thought Ivybridge University Laboratory might find your OTI technology applicable.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m02",
+   "thread_id": "th_0096",
+   "from": "viktor.petrovic@ivybridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-27T07:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYour timing is excellent. We have initiated a nuclear receptor pharmacology project and have allocated funds for acquiring new tools.\n\n> I lead outreach for CellarisBio and thought your OTI technology could be relevant to Ivybridge University Laboratory.\n\nViktor Petrovic\nSenior Scientist, Ivybridge University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m03",
+   "thread_id": "th_0096",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.petrovic@ivybridge.example",
+   "sent_at": "2026-02-04T13:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Viktor,\n\nGot it; I'll provide a relevant case study from another similar research group.\n\n> This is timely.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0096-m04",
+   "thread_id": "th_0096",
+   "from": "viktor.petrovic@ivybridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T16:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur office needs a signed NDA in place first. Can you send yours?\n\n> Understood; let me share a worked example from a similar group.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nUnderstood; let me share a worked example from a similar group.\n\nBest,\nViktor Petrovic"
+  }
+ ]
+}

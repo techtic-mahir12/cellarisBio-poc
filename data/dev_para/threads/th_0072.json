@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0072",
+ "contact_email": "jonathan.sandoval@northgate.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0072-m01",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.sandoval@northgate.example",
+   "sent_at": "2026-01-22T23:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nLet me give you a brief overview: CellarisBio creates tools designed for teams at institutions like yours, Northgate Institute of Molecular Science.\n\nWarm regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0072-m02",
+   "thread_id": "th_0072",
+   "from": "jonathan.sandoval@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T00:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar -\n\nThis message is well-timed. We're working on a project involving antibody-drug target validation and we have allocated some budget for new tools.\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m03",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.sandoval@northgate.example",
+   "sent_at": "2026-01-31T00:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Jonathan,\n\nAppreciate the details. I'll forward a brief on how OTI is used for this and include some references.\n\n> This is timely.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m04",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.sandoval@northgate.example",
+   "sent_at": "2026-02-08T05:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Jonathan,\n\nI have forwarded the necessary documents to enable open discussions about the project.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m05",
+   "thread_id": "th_0072",
+   "from": "jonathan.sandoval@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-11T08:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nThe CDA is completed and attached; when you have the chance, please provide your signature.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nJonathan Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m06",
+   "thread_id": "th_0072",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.sandoval@northgate.example",
+   "sent_at": "2026-02-15T13:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Jonathan,\n\nAttached you will find the OTI quote for the compounds you outlined.\n\n> The CDA is signed and attached; please countersign when you can.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0072-m07",
+   "thread_id": "th_0072",
+   "from": "jonathan.sandoval@northgate.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-17T14:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe're currently in the process of waiting for budget approval, so our decision on proceeding is still pending.\n\n> I have attached a quote for OTI covering the compounds you described.\n\nBest,\nJonathan Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

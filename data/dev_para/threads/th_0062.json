@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0062",
+ "contact_email": "jonathan.yoshimura@rushmere.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0062-m01",
+   "thread_id": "th_0062",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.yoshimura@rushmere.example",
+   "sent_at": "2025-11-02T19:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Jonathan,\n\nI wanted to contact you because your research on microbiome metabolite sensing might be well-suited for the MICRO-TAG® reagent kits.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0062-m02",
+   "thread_id": "th_0062",
+   "from": "jonathan.yoshimura@rushmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-04T21:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThat's intriguing. Could you provide more details on how the MICRO-TAG® reagent kits would match our project needs?\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI wanted to contact you because your research on microbiome metabolite sensing might be well-suited for the MICRO-TAG® reagent kits.\n\nJonathan Yoshimura\nProfessor, Rushmere Pharmaceuticals\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0062-m03",
+   "thread_id": "th_0062",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.yoshimura@rushmere.example",
+   "sent_at": "2025-11-07T02:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Jonathan,\n\nAttached is the comprehensive project plan and the associated costs.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nThat's intriguing. Could you provide more details on how the MICRO-TAG® reagent kits would match our project needs?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0062-m04",
+   "thread_id": "th_0062",
+   "from": "jonathan.yoshimura@rushmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-09T08:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThis year, we can only proceed with half of the compounds. Is it possible to adjust the offer accordingly?\n\nThanks,\nJonathan\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0062-m05",
+   "thread_id": "th_0062",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.yoshimura@rushmere.example",
+   "sent_at": "2025-11-10T13:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hey Jonathan,\n\nI'll review the terms and see what adjustments we can make. I'll get back to you by tomorrow.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0062-m06",
+   "thread_id": "th_0062",
+   "from": "jonathan.yoshimura@rushmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-12T17:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe team has given their approval. Please send the necessary documents so we can begin.\n\nJonathan Yoshimura\nProfessor, Rushmere Pharmaceuticals\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0062-m07",
+   "thread_id": "th_0062",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.yoshimura@rushmere.example",
+   "sent_at": "2025-11-13T18:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Jonathan,\n\nThanks for letting us know. We'll finalize the start date and provide you with the onboarding information shortly.\n\n> The team has the green light.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0117",
+ "contact_email": "magnus.galloway@bluecliff.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0117-m01",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.galloway@bluecliff.example",
+   "sent_at": "2025-12-19T19:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Magnus -\n\nYour recent publication on fragment-based lead discovery caught my eye; your MICRO-TAG® service offering may help your team at Bluecliff Preclinical Partners.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m02",
+   "thread_id": "th_0117",
+   "from": "magnus.galloway@bluecliff.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-24T23:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThis is timely. We have a project on fragment-based lead discovery and some budget set aside for new tools.\n\nMagnus Galloway\nGraduate Student, Bluecliff Preclinical Partners\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m03",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.galloway@bluecliff.example",
+   "sent_at": "2025-12-31T00:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Magnus,\n\nThanks for the context. I'll send a summary of how your MICRO-TAG® service offering handles this and a few references.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m04",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.galloway@bluecliff.example",
+   "sent_at": "2026-01-09T02:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Magnus,\n\nPlease find our standard confidentiality agreement attached for your review.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0117-m05",
+   "thread_id": "th_0117",
+   "from": "magnus.galloway@bluecliff.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T05:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\nThanks,\nMagnus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m06",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "magnus.galloway@bluecliff.example",
+   "sent_at": "2026-01-18T08:37:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Magnus -\n\nAttached is the proposal with timelines and pricing for your review.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0117-m07",
+   "thread_id": "th_0117",
+   "from": "magnus.galloway@bluecliff.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-27T14:37:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nGot the document. We will read it through this week.\n\n> Attached is the proposal with timelines and pricing for your review.\n\nThanks,\nMagnus\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

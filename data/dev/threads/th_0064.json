@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0064",
+ "contact_email": "warren.maddox@fernhaven.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0064-m01",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.maddox@fernhaven.example",
+   "sent_at": "2026-01-02T03:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Warren,\n\nWe help screening groups working on phenotypic screening of cardiac cells. Would a short call about MICRO-TAG® Reagents be useful?\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0064-m02",
+   "thread_id": "th_0064",
+   "from": "warren.maddox@fernhaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-09T04:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Elmar,\n\nInteresting. Could you explain how MICRO-TAG® Reagents would fit a project like ours?\n\nWarren Maddox\nPrincipal Investigator, Fernhaven Bio"
+  },
+  {
+   "id": "th_0064-m03",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.maddox@fernhaven.example",
+   "sent_at": "2026-01-12T08:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Warren,\n\nThanks for the context. I'll send a summary of how MICRO-TAG® Reagents handles this and a few references.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m04",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.maddox@fernhaven.example",
+   "sent_at": "2026-01-21T10:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Warren,\n\nI've sent over the paperwork that lets us talk openly about the project.\n\n> Thanks for the context.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0064-m05",
+   "thread_id": "th_0064",
+   "from": "warren.maddox@fernhaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T11:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nRegards,\nWarren"
+  },
+  {
+   "id": "th_0064-m06",
+   "thread_id": "th_0064",
+   "from": "elmar@cellarisbio.example",
+   "to": "warren.maddox@fernhaven.example",
+   "sent_at": "2026-01-27T14:26:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Warren,\n\nAttached is the proposal with timelines and pricing for your review.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0064-m07",
+   "thread_id": "th_0064",
+   "from": "warren.maddox@fernhaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-28T15:26:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGot the document. We will read it through this week.\n\nWarren Maddox\nPrincipal Investigator, Fernhaven Bio"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0100",
+ "contact_email": "una.prescott@clearwater.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0100-m01",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.prescott@clearwater.example",
+   "sent_at": "2026-01-06T18:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Una -\n\nI lead outreach for CellarisBio and thought the OTI platform could be relevant to Clearwater Biologics.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0100-m02",
+   "thread_id": "th_0100",
+   "from": "una.prescott@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T22:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nThanks for getting in touch. We are planning a screen next quarter and need a better readout; please tell me more about the OTI platform.\n\n> I lead outreach for CellarisBio and thought the OTI platform could be relevant to Clearwater Biologics.\n\nRegards,\nUna\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0100-m03",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.prescott@clearwater.example",
+   "sent_at": "2026-01-21T01:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Una,\n\nGreat, I will put together a short note on how we would approach your project.\n\n> Thanks for getting in touch.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0100-m04",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.prescott@clearwater.example",
+   "sent_at": "2026-01-29T03:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Una,\n\nPlease find our standard confidentiality agreement attached for your review.\n\n> Great, I will put together a short note on how we would approach your project.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0100-m05",
+   "thread_id": "th_0100",
+   "from": "una.prescott@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T05:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\n> Please find our standard confidentiality agreement attached for your review.\n\nThanks,\nUna"
+  },
+  {
+   "id": "th_0100-m06",
+   "thread_id": "th_0100",
+   "from": "elmar@cellarisbio.example",
+   "to": "una.prescott@clearwater.example",
+   "sent_at": "2026-02-08T09:11:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Una,\n\nAttached is the proposal with timelines and pricing for your review.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0100-m07",
+   "thread_id": "th_0100",
+   "from": "una.prescott@clearwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T15:11:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGot the document. We will read it through this week.\n\nThanks,\nUna\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

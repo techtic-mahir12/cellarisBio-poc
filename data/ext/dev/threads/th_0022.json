@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0022",
+ "contact_email": "rahul.kaur@thirsk-med.example",
+ "subject": "E3 ligases project - OTI",
+ "messages": [
+  {
+   "id": "th_0022-m01",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "rahul.kaur@thirsk-med.example",
+   "sent_at": "2026-07-07T14:48:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - OTI",
+   "body": "Dear Dr. Kaur,\n\nI hope this finds you well. I'm reaching out because Thirsk Institute for Molecular Medicine is doing interesting work in single-cell proteomics, and OTI may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkf16d1c9bf2bd1fd729db519495e988e3a0759a5f4b0ea70f"
+  },
+  {
+   "id": "th_0022-m02",
+   "thread_id": "th_0022",
+   "from": "rahul.kaur@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-08T16:04:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for single-cell proteomics work next year and are comparing approaches. A call next week would be good - Monday afternoon works.\n\nBest,\nRahul\n\nOn 2026-07-07, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Kaur,\n> \n> I hope this finds you well. I'm reaching out because Thirsk Institute for Molecular Medicine is doing interesting work in single-cell proteomics, and OTI may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMk8e4dcf9e1a4782ca1d9774727752f7447a5e84fa31797609"
+  },
+  {
+   "id": "th_0022-m03",
+   "thread_id": "th_0022",
+   "from": "rahul.kaur@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-15T09:02:58",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nBest,\nRahul",
+   "graph_id": "AAMk35b05f719f598edad049da6e7faf5ff45bc80cf416334283"
+  },
+  {
+   "id": "th_0022-m04",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "rahul.kaur@thirsk-med.example",
+   "sent_at": "2026-07-20T16:01:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Rahul,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk89ec3737711d94b5b2f03a00599e38dec9124afb4ed6d57e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0022-m05",
+   "thread_id": "th_0022",
+   "from": "rahul.kaur@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-22T11:25:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nThanks,\nRahul\n\nRahul Kaur\nProfessor\nThirsk Institute for Molecular Medicine\n\nOn 2026-07-20, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rahul,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk5f997cd28b48dfff97ac4e6c7f3aa724329531a42817acd4"
+  },
+  {
+   "id": "th_0022-m06",
+   "thread_id": "th_0022",
+   "from": "rahul.kaur@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-24T11:44:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nRahul",
+   "graph_id": "AAMk27d575d236a4a884944e8a33699537f9dda4197213361c7c",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0022-m07",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "rahul.kaur@thirsk-med.example",
+   "sent_at": "2026-07-28T15:01:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Rahul,\n\nThank you for the detailed discussion. Attached is our proposal for the E3 ligases project, including scope, timeline and the quote for OTI.\n\nBest regards,\nElmar\n\nOn 2026-07-24, Rahul Kaur <rahul.kaur@thirsk-med.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best,",
+   "graph_id": "AAMke70275c8b14877bba66d015ce0ba33f876a129b46d58f263",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0022-m08",
+   "thread_id": "th_0022",
+   "from": "rahul.kaur@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-03T12:27:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nRahul\n\nOn 2026-07-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rahul,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the E3 ligases project, including scope, timeline and the quote for OTI.",
+   "graph_id": "AAMkd5e88005abcfd358b55beae54245c04e2fc96448da0fff39"
+  },
+  {
+   "id": "th_0022-m09",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "rahul.kaur@thirsk-med.example",
+   "sent_at": "2026-08-21T13:01:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Rahul,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar",
+   "graph_id": "AAMk2e99ee7ff237fedf3ab2d5363c0293c41d742df45156090d"
+  },
+  {
+   "id": "th_0022-m10",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "rahul.kaur@thirsk-med.example",
+   "sent_at": "2026-09-14T09:22:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - OTI",
+   "body": "Hi Rahul,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar\n\nOn 2026-08-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rahul,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMk17b8f34f16a5054f820984302ed0b0265871f70198bd7fc9"
+  }
+ ]
+}

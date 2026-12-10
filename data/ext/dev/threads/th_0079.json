@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0079",
+ "contact_email": "kchen@windermere-tx.example",
+ "subject": "CellarisBio x Windermere Genomics",
+ "messages": [
+  {
+   "id": "th_0079-m01",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "kchen@windermere-tx.example",
+   "sent_at": "2026-10-16T04:17:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Windermere Genomics",
+   "body": "Hi Kenji,\n\nI'm Elmar from CellarisBio. Your recent work on stem cell differentiation caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkc4071d93dfab1c40a4d034ab4893bb7f96c31b58e41ed150"
+  },
+  {
+   "id": "th_0079-m02",
+   "thread_id": "th_0079",
+   "from": "kchen@windermere-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T10:09:36",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: CellarisBio x Windermere Genomics",
+   "body": "Automatic reply: I am currently travelling and will respond to your email after my return. Kind regards",
+   "graph_id": "AAMk81841ffa4aeef7f534d9e5c9870358e073f6ba0b03f72580"
+  },
+  {
+   "id": "th_0079-m03",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "kchen@windermere-tx.example",
+   "sent_at": "2026-10-23T14:04:14",
+   "direction": "outbound",
+   "automated": true,
+   "subject": "RE: CellarisBio x Windermere Genomics",
+   "body": "Hi Kenji,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar\n\nOn 2026-10-16, Kenji Chen <kchen@windermere-tx.example> wrote:\n> Automatic reply: I am currently travelling and will respond to your email after my return. Kind regards",
+   "graph_id": "AAMk16e336e088db64385f1814e27b71aa75e8253b27cd01cd0a"
+  },
+  {
+   "id": "th_0079-m04",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "kchen@windermere-tx.example",
+   "sent_at": "2026-10-28T10:56:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Windermere Genomics",
+   "body": "Hi Kenji,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-23, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Kenji,\n> \n> A quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMke6ba1b3917ee4f62331fe00528051c1451e164e141cd3117"
+  }
+ ]
+}

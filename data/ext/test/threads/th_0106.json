@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0106",
+ "contact_email": "rmorales@glenrock-inst.example",
+ "subject": "MICRO-TAG® Services for epigenetic regulation",
+ "messages": [
+  {
+   "id": "th_0106-m01",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "rmorales@glenrock-inst.example",
+   "sent_at": "2026-11-02T15:25:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for epigenetic regulation",
+   "body": "Dear Dr. Morales,\n\nI came across your group's work on epigenetic regulation at Glenrock University Medical Center and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMka0db7544c7f7c4babaa3fa8455cbb5de12e4b7709794c285"
+  },
+  {
+   "id": "th_0106-m02",
+   "thread_id": "th_0106",
+   "from": "elmar@cellarisbio.example",
+   "to": "rmorales@glenrock-inst.example",
+   "sent_at": "2026-11-05T09:35:53",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for epigenetic regulation",
+   "body": "Hi Rosa,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar\n\nOn 2026-11-02, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Morales,\n> \n> I came across your group's work on epigenetic regulation at Glenrock University Medical Center and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk2082aaf0414b7252827196778f83129bee6a9da8bbce4967"
+  }
+ ]
+}

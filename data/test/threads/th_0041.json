@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0041",
+ "contact_email": "helena.lindqvist@redwillow.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0041-m01",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.lindqvist@redwillow.example",
+   "sent_at": "2025-12-17T12:46:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Helena,\n\nWe help screening groups working on kinase selectivity panels. Would a short call about OTI be useful?\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0041-m02",
+   "thread_id": "th_0041",
+   "from": "helena.lindqvist@redwillow.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-26T18:46:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nThanks,\nHelena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0041-m03",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.lindqvist@redwillow.example",
+   "sent_at": "2025-12-30T23:46:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Helena -\n\nHappy to explain: OTI lets you read out activity directly. I can share a short deck.\n\n> We are weighing a couple of approaches for the next phase of our programme.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0041-m04",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.lindqvist@redwillow.example",
+   "sent_at": "2026-01-03T04:46:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Helena,\n\nI've sent over the paperwork that lets us talk openly about the project.\n\n> Happy to explain: OTI lets you read out activity directly.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0041-m05",
+   "thread_id": "th_0041",
+   "from": "helena.lindqvist@redwillow.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-09T08:46:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nHelena Lindqvist\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0041-m06",
+   "thread_id": "th_0041",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.lindqvist@redwillow.example",
+   "sent_at": "2026-01-18T09:46:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Helena,\n\nAs discussed, here is the commercial offer for the project, with scope and fees.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0041-m07",
+   "thread_id": "th_0041",
+   "from": "helena.lindqvist@redwillow.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-24T15:46:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nReceived the quote, thank you. Passing it to our procurement team.\n\nRegards,\nHelena"
+  }
+ ]
+}

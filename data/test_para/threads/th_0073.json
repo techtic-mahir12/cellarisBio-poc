@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0073",
+ "contact_email": "quentin.pemberton@kinloch.example",
+ "subject": "Ion screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0073-m01",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.pemberton@kinloch.example",
+   "sent_at": "2025-09-24T20:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hello Quentin,\n\nWe specialize in supporting teams involved in ion channel screening. Would you be interested in having a quick discussion about your reagents?\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0073-m02",
+   "thread_id": "th_0073",
+   "from": "quentin.pemberton@kinloch.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-30T23:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Elmar,\n\nWe're considering a few strategies for the next stage of our project and are interested in your perspective.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe specialize in supporting teams involved in ion channel screening. Would you be interested in having a quick discussion about your reagents?\n\nQuentin Pemberton\nPrincipal Investigator, Kinloch Biosciences Department"
+  },
+  {
+   "id": "th_0073-m03",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.pemberton@kinloch.example",
+   "sent_at": "2025-10-09T05:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Quentin -\n\nFantastic, I'll draft a brief overview of our proposed approach for your initiative.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0073-m04",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.pemberton@kinloch.example",
+   "sent_at": "2025-10-14T06:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Quentin,\n\nI've dispatched the CDA to your legal department via e-signature. Please inform me if it's not received.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0073-m05",
+   "thread_id": "th_0073",
+   "from": "quentin.pemberton@kinloch.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-18T12:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur legal team has given the green light to the CDA, and it is currently being signed on our end.\n\nRegards,\nQuentin\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0073-m06",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.pemberton@kinloch.example",
+   "sent_at": "2025-10-23T12:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Quentin,\n\nPlease find the proposal attached, complete with timelines and pricing for your consideration.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0073-m07",
+   "thread_id": "th_0073",
+   "from": "quentin.pemberton@kinloch.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-25T16:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThanks for sharing the proposal; we'll review it within our team and get back to you.\n\n> Attached is the proposal with timelines and pricing for your review.\n\nThanks,\nQuentin\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0073-m08",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.pemberton@kinloch.example",
+   "sent_at": "2025-10-26T18:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Hi Quentin -\n\nJust a quick note to ensure my previous email hasn't been overlooked.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0073-m09",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "quentin.pemberton@kinloch.example",
+   "sent_at": "2025-10-27T18:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion screening and CellarisBio",
+   "body": "Quentin,\n\nI'm checking in to see if you might be interested in discussing your reagents at Kinloch Biosciences Department.\n\n> A brief reminder in case my earlier message got buried.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

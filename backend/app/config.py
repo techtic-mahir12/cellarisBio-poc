@@ -20,8 +20,10 @@ class Settings(BaseSettings):
     app_env: Literal["local", "staging", "production"] = "local"
     database_url: str = ""
     cors_origins: list[str] = ["http://localhost:5173"]
-    anthropic_api_key: str = ""
-    llm_model: str = "claude-sonnet-5-5"
+    openai_api_key: str = ""
+    llm_model: str = "gpt-4o"
+    llm_mode: str = "auto"  # auto | openai | offline | stub
+    outbox_dir: str = "runtime/outbox"
 
     @model_validator(mode="after")
     def _check_database_url(self) -> "Settings":

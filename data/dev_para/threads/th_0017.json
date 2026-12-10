@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0017",
+ "contact_email": "anselm.valdespino@redwillow.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0017-m01",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.valdespino@redwillow.example",
+   "sent_at": "2026-02-02T16:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Anselm,\n\nAllow me to briefly introduce CellarisBio; we specialize in creating tools designed for research teams such as yours at Redwillow University Laboratory.\n\nWarm regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m02",
+   "thread_id": "th_0017",
+   "from": "anselm.valdespino@redwillow.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-06T16:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are currently considering several strategies for the upcoming stage of our program. We are eager to know what your suggestion would be.\n\nBest,\nAnselm\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m03",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.valdespino@redwillow.example",
+   "sent_at": "2026-02-07T21:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Anselm,\n\nSounds good, I’ll compile a brief overview of our proposed approach for your initiative.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0017-m04",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "anselm.valdespino@redwillow.example",
+   "sent_at": "2026-02-08T23:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Anselm,\n\nI've forwarded the NDA, allowing us to discuss the project in detail.\n\nKind regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

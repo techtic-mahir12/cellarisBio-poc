@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0116",
+ "contact_email": "frederik.lange@goring-biosci.example",
+ "subject": "MICRO-TAG® Reagents for membrane protein biology",
+ "messages": [
+  {
+   "id": "th_0116-m01",
+   "thread_id": "th_0116",
+   "from": "elmar@cellarisbio.example",
+   "to": "frederik.lange@goring-biosci.example",
+   "sent_at": "2026-11-10T11:21:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Hi Frederik,\n\nI'm Elmar from CellarisBio. Your recent work on membrane protein biology caught my attention, especially the ion channels angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb90953aa295d3c82707585522b02c56d2320faf6fb990945"
+  },
+  {
+   "id": "th_0116-m02",
+   "thread_id": "th_0116",
+   "from": "frederik.lange@goring-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T14:00:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on ion channels this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nRegards,\nFrederik Lange\nResearch Associate | Goring Bio",
+   "graph_id": "AAMkcd417e2e654e54dfdfdacb247e5ab5798ff8f1876020cedf"
+  }
+ ]
+}

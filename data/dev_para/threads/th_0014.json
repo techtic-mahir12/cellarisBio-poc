@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0014",
+ "contact_email": "viktor.stanhope@emberlyn.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0014-m01",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.stanhope@emberlyn.example",
+   "sent_at": "2026-01-25T07:15:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Viktor,\n\nI wanted to connect because I believe your research in nuclear receptor pharmacology could benefit from using MICRO-TAG® Reagents.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0014-m02",
+   "thread_id": "th_0014",
+   "from": "viktor.stanhope@emberlyn.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-31T08:15:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nAppreciate your message. We are setting up a screening for the next quarter and need improved readouts. Could you provide more details about MICRO-TAG® Reagents?\n\n> I'm reaching out because your work on nuclear receptor pharmacology looks like a good fit for MICRO-TAG® Reagents.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI'm reaching out because your work on nuclear receptor pharmacology looks like a good fit for MICRO-TAG® Reagents.\n\nBest,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0014-m03",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.stanhope@emberlyn.example",
+   "sent_at": "2026-02-09T08:15:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Viktor,\n\nGot it; I’ll provide an example from a similar team’s project.\n\n> Thanks for getting in touch.\n\nCheers,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0014-m04",
+   "thread_id": "th_0014",
+   "from": "viktor.stanhope@emberlyn.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T11:15:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe require a signed NDA before proceeding. Could you send yours over?\n\nBest,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

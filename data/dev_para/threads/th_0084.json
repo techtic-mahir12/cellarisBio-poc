@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0084",
+ "contact_email": "marcus.dovercourt@peatmoss.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0084-m01",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.dovercourt@peatmoss.example",
+   "sent_at": "2026-01-09T10:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Marcus -\n\nI found your recent paper on microbiome metabolite sensing intriguing; your team at Peatmoss Life Sciences might benefit from our contract service.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m02",
+   "thread_id": "th_0084",
+   "from": "marcus.dovercourt@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T10:17:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Elmar,\n\nYou've emailed me regarding an issue we're actively facing. Could you describe how a pilot would be executed?\n\n> Your recent publication on microbiome metabolite sensing caught my eye; your contract service may help your team at Peatmoss Life Sciences.\n\nBest,\nMarcus Dovercourt"
+  },
+  {
+   "id": "th_0084-m03",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.dovercourt@peatmoss.example",
+   "sent_at": "2026-01-23T10:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Marcus,\n\nHappy to outline it: with your contract service, you can directly interpret activity. I'd be glad to send over a brief presentation.\n\n> Your message landed on a live problem for us.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m04",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.dovercourt@peatmoss.example",
+   "sent_at": "2026-01-30T10:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Marcus -\n\nI've forwarded the documents required for us to discuss the project freely.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m05",
+   "thread_id": "th_0084",
+   "from": "marcus.dovercourt@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-03T11:17:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe CDA is filled out and a copy is attached; please add your signature when you get a moment.\n\n> I've sent over the paperwork that lets us talk openly about the project.\n\nBest,\nMarcus Dovercourt\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m06",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "marcus.dovercourt@peatmoss.example",
+   "sent_at": "2026-02-07T11:17:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Marcus,\n\nAttached is our proposal for the microbiome metabolite sensing project, which includes the scope and a quotation.\n\n> The CDA is signed and attached; please countersign when you can.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m07",
+   "thread_id": "th_0084",
+   "from": "marcus.dovercourt@peatmoss.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-13T16:17:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Elmar,\n\nWe are currently waiting to see if we receive budget approval, so our next steps are not determined yet.\n\n> Please find attached our proposal for the microbiome metabolite sensing work, including scope and a quote.\n\nRegards,\nMarcus"
+  }
+ ]
+}

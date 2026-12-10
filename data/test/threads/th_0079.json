@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0079",
+ "contact_email": "kieran.winterbourne@gorsemere.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0079-m01",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.winterbourne@gorsemere.example",
+   "sent_at": "2026-01-15T10:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Kieran,\n\nI'm reaching out because your work on orphan receptor deorphanisation looks like a good fit for the MICRO-TAG® reagent kits.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0079-m02",
+   "thread_id": "th_0079",
+   "from": "kieran.winterbourne@gorsemere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-17T11:20:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis is timely. We have a project on orphan receptor deorphanisation and some budget set aside for new tools.\n\nBest,\nKieran Winterbourne"
+  },
+  {
+   "id": "th_0079-m03",
+   "thread_id": "th_0079",
+   "from": "elmar@cellarisbio.example",
+   "to": "kieran.winterbourne@gorsemere.example",
+   "sent_at": "2026-01-24T11:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Kieran -\n\nHappy to explain: the MICRO-TAG® reagent kits lets you read out activity directly. I can share a short deck.\n\n> This is timely.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0079-m04",
+   "thread_id": "th_0079",
+   "from": "kieran.winterbourne@gorsemere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T16:20:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Elmar,\n\nCDA is probably something we will want eventually, but not yet.\n\nRegards,\nKieran\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

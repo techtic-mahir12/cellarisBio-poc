@@ -1,0 +1,190 @@
+{
+ "thread_id": "th_0035",
+ "contact_email": "andreas.montgomery@kenwood-ls.example",
+ "subject": "Kinases project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0035-m01",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.montgomery@kenwood-ls.example",
+   "sent_at": "2026-08-24T09:28:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Montgomery,\n\nI hope this finds you well. I'm reaching out because Kenwood Pharma is doing interesting work in chemical biology, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk84fbc27905205ceb5b854042815a9f3a3bb4eaf1d04970f4"
+  },
+  {
+   "id": "th_0035-m02",
+   "thread_id": "th_0035",
+   "from": "andreas.montgomery@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-31T08:34:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on kinases this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nKind regards,\nAndreas Montgomery",
+   "graph_id": "AAMk1e80178e4a9cbe7baa964b0fdf68fabfeaa96834ed75c901"
+  },
+  {
+   "id": "th_0035-m03",
+   "thread_id": "th_0035",
+   "from": "andreas.montgomery@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-08T11:06:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nAndreas",
+   "graph_id": "AAMk9600f03f75c9c6773aaef8d4b87da180f1da15c2656498f2"
+  },
+  {
+   "id": "th_0035-m04",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.montgomery@kenwood-ls.example",
+   "sent_at": "2026-09-14T11:43:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Montgomery,\n\nYes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2026-09-08, Andreas Montgomery <andreas.montgomery@kenwood-ls.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMk5dccc6e19e441c5dd0c00a0be4c413ad137b0e01cd81db12"
+  },
+  {
+   "id": "th_0035-m05",
+   "thread_id": "th_0035",
+   "from": "andreas.montgomery@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T15:18:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Kinases project - MICRO-TAG® Reagents",
+   "body": "Adding my colleague who runs the chemical biology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the kinases project.\n\nThanks,\nAndreas\n\nAndreas Montgomery\nPrincipal Scientist\nKenwood Pharma",
+   "graph_id": "AAMk0352e32b5fdcbc864734271d9d01831f7633347c3a9f8110"
+  },
+  {
+   "id": "th_0035-m06",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.montgomery@kenwood-ls.example",
+   "sent_at": "2026-09-29T07:28:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Montgomery,\n\nYes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2026-09-21, Andreas Montgomery <andreas.montgomery@kenwood-ls.example> wrote:\n> Adding my colleague who runs the chemical biology projects day to day.\n> \n> ---------- Forwarded message ---------",
+   "graph_id": "AAMk63c8e6061de526695d37f1dbc54ad69429eea0306606f14f"
+  },
+  {
+   "id": "th_0035-m07",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.montgomery@kenwood-ls.example",
+   "sent_at": "2026-10-06T09:54:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Hi Andreas,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk6bed7aff7d0b758d120369cc6b330e017418a14179589550",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0035-m08",
+   "thread_id": "th_0035",
+   "from": "andreas.montgomery@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T09:13:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nAndreas\n\nAndreas Montgomery\nPrincipal Scientist\nKenwood Pharma\n\nOn 2026-10-06, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Andreas,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMkee22d6cd51511985d09188d656e959e830f9f20db4593ca7",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0035-m09",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.montgomery@kenwood-ls.example",
+   "sent_at": "2026-10-16T09:19:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Montgomery,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk12d45a4b4fcbc0e45ee6ebe22015c64129ca0b9a915be5f1",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0035-m10",
+   "thread_id": "th_0035",
+   "from": "andreas.montgomery@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T08:48:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nRegards,\nAndreas Montgomery\nPrincipal Scientist | Kenwood Pharma",
+   "graph_id": "AAMk1820b06cc67eacb16aa273376a4a688772a42748b37a14b8"
+  },
+  {
+   "id": "th_0035-m11",
+   "thread_id": "th_0035",
+   "from": "andreas.montgomery@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T13:51:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of May.\n\nBest wishes,\nAndreas",
+   "graph_id": "AAMk58f95cc2361be6c14ebc2f885111a732600973713dab8e87"
+  },
+  {
+   "id": "th_0035-m12",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.montgomery@kenwood-ls.example",
+   "sent_at": "2026-11-03T09:10:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Montgomery,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest,\nElmar\n\nOn 2026-10-28, Andreas Montgomery <andreas.montgomery@kenwood-ls.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of May.\n> \n> Best wishes,",
+   "graph_id": "AAMk31b8e5bcc900e072af39ca9899aca710475441c04b936e0c",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0035-m13",
+   "thread_id": "th_0035",
+   "from": "andreas.montgomery@kenwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-05T15:55:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nBest,\nAndreas",
+   "graph_id": "AAMk816912d3ce729191e1594aff88dbd1beb589ae403cff6852"
+  },
+  {
+   "id": "th_0035-m14",
+   "thread_id": "th_0035",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.montgomery@kenwood-ls.example",
+   "sent_at": "2026-11-09T13:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Montgomery,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest,\nElmar\n\nOn 2026-11-05, Andreas Montgomery <andreas.montgomery@kenwood-ls.example> wrote:\n> Our procurement team asks whether the payment terms could be split across two invoices.\n> \n> Best,",
+   "graph_id": "AAMk1c40ae9aa7350f65476d400f954b829b2e35a8fbd7e8c176",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

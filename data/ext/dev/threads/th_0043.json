@@ -1,0 +1,148 @@
+{
+ "thread_id": "th_0043",
+ "contact_email": "lina.castillo@harrowgate-tx.example",
+ "subject": "OTI for antibody engineering",
+ "messages": [
+  {
+   "id": "th_0043-m01",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "lina.castillo@harrowgate-tx.example",
+   "sent_at": "2026-09-16T09:08:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for antibody engineering",
+   "body": "Dear Dr. Castillo,\n\nI hope this finds you well. I'm reaching out because Harrowgate Biosciences is doing interesting work in antibody engineering, and OTI may fit some of the ion channels questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd23e4b7ff9c2f98c9b129fe1d5f71d74fde3027f7a0317f4"
+  },
+  {
+   "id": "th_0043-m02",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "lina.castillo@harrowgate-tx.example",
+   "sent_at": "2026-09-22T15:08:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Dear Dr. Castillo,\n\nI wanted to check whether my earlier message reached you. If antibody engineering is not a priority right now, no problem at all.\n\nBest,\nElmar",
+   "graph_id": "AAMk591b48b1c46394a3c14b02e8cf241f71422fda2d731cf8d5"
+  },
+  {
+   "id": "th_0043-m03",
+   "thread_id": "th_0043",
+   "from": "lina.castillo@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-27T21:43:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on ion channels where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nThanks,\nLina\n\nLina Castillo\nSenior Scientist\nHarrowgate Biosciences\n\nOn 2026-09-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Castillo,\n> \n> I wanted to check whether my earlier message reached you. If antibody engineering is not a priority right now, no problem at all.",
+   "graph_id": "AAMk7b633f76158d6bb1b6f909efdad62bf85cc81cd6470fa48b"
+  },
+  {
+   "id": "th_0043-m04",
+   "thread_id": "th_0043",
+   "from": "lina.castillo@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T08:48:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest,\nLina",
+   "graph_id": "AAMke2b02cc54739d6d832b1a23eb559028307ea4749c8f3ded7"
+  },
+  {
+   "id": "th_0043-m05",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "lina.castillo@harrowgate-tx.example",
+   "sent_at": "2026-10-04T15:03:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Lina,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMke3f92b0a3dae55d447e5e0bbf95749ea4aad459b43c85fa6"
+  },
+  {
+   "id": "th_0043-m06",
+   "thread_id": "th_0043",
+   "from": "lina.castillo@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T08:57:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nThanks,\nLina\n\nLina Castillo\nSenior Scientist\nHarrowgate Biosciences",
+   "graph_id": "AAMkd424e95a249646e286f377dcb94b818e49aeb8f37a88a51e"
+  },
+  {
+   "id": "th_0043-m07",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "lina.castillo@harrowgate-tx.example",
+   "sent_at": "2026-10-07T15:47:23",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Hi Lina,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk2d109f9ca0540e8fa9da84899d1db27f16296fc0e3f3b15f",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0043-m08",
+   "thread_id": "th_0043",
+   "from": "lina.castillo@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T12:28:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nRegards,\nLina Castillo\nSenior Scientist | Harrowgate Biosciences\n\nOn 2026-10-07, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Lina,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMkf801f5d90152f4c4afa08749cdace0cd0dda4b7a1e92f64e"
+  },
+  {
+   "id": "th_0043-m09",
+   "thread_id": "th_0043",
+   "from": "lina.castillo@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T10:05:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nLina Castillo\n\nOn 2026-10-12, Lina Castillo <lina.castillo@harrowgate-tx.example> wrote:\n> Thanks - the CDA is with our legal department for signature now.\n> \n> Regards,",
+   "graph_id": "AAMkb719e142dff9ef450e7717f3362b3d895a8fd6c2a77e96dd",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0043-m10",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "lina.castillo@harrowgate-tx.example",
+   "sent_at": "2026-10-22T16:01:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Dear Dr. Castillo,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar\n\nOn 2026-10-15, Lina Castillo <lina.castillo@harrowgate-tx.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Kind regards,",
+   "graph_id": "AAMke6556f7bee283b13c55d4e9148b46fe02e6d2471b014e434",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0043-m11",
+   "thread_id": "th_0043",
+   "from": "lina.castillo@harrowgate-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T14:13:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for antibody engineering",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nThanks,\nLina\n\nLina Castillo\nSenior Scientist\nHarrowgate Biosciences\n\nOn 2026-10-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Castillo,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMka2d8926275236c2c37483ee78afa241d2b81cf5628a13187"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0001",
+ "contact_email": "katherine.lockhart@kelpie.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0001-m01",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.lockhart@kelpie.example",
+   "sent_at": "2024-09-06T01:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Katherine,\n\nWould it make sense to compare notes on antibody-drug target validation? your reagents has been used for similar questions.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0001-m02",
+   "thread_id": "th_0001",
+   "from": "katherine.lockhart@kelpie.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-15T07:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\nKatherine Lockhart\nProfessor, Kelpie Research Centre"
+  },
+  {
+   "id": "th_0001-m03",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.lockhart@kelpie.example",
+   "sent_at": "2024-09-22T07:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Katherine,\n\nI have put the full project plan and costs in the attached document.\n\n> Good timing.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0001-m04",
+   "thread_id": "th_0001",
+   "from": "katherine.lockhart@kelpie.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-23T11:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\nBest,\nKatherine Lockhart"
+  },
+  {
+   "id": "th_0001-m05",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.lockhart@kelpie.example",
+   "sent_at": "2024-09-28T12:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Katherine,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0001-m06",
+   "thread_id": "th_0001",
+   "from": "katherine.lockhart@kelpie.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-01T15:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe team has the green light. Send over the paperwork and we will start.\n\nBest,\nKatherine Lockhart\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0001-m07",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.lockhart@kelpie.example",
+   "sent_at": "2024-10-02T16:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Katherine,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\nKind regards,\nElmar"
+  }
+ ]
+}

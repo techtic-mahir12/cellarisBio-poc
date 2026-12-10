@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0026",
+ "contact_email": "margarethel@dorking-cro.example",
+ "subject": "MICRO-TAG® Reagents for antibody engineering",
+ "messages": [
+  {
+   "id": "th_0026-m01",
+   "thread_id": "th_0026",
+   "from": "elmar@cellarisbio.example",
+   "to": "margarethel@dorking-cro.example",
+   "sent_at": "2026-07-13T10:34:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for antibody engineering",
+   "body": "Dear Margarethe Lange,\n\nI hope this finds you well. I'm reaching out because Dorking Preclinical CRO is doing interesting work in antibody engineering, and MICRO-TAG® Reagents may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf8ec2d18d7c3447750a8cc645403e638b5e7ce5a53e665f6"
+  },
+  {
+   "id": "th_0026-m02",
+   "thread_id": "th_0026",
+   "from": "margarethel@dorking-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-16T12:33:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for antibody engineering work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nKind regards,\nMargarethe Lange\n\nOn 2026-07-13, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Margarethe Lange,\n> \n> I hope this finds you well. I'm reaching out because Dorking Preclinical CRO is doing interesting work in antibody engineering, and MICRO-TAG® Reagents may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMk526a8e04552fbccc17ae23ab3857f5d8aed3aec3425541a9"
+  },
+  {
+   "id": "th_0026-m03",
+   "thread_id": "th_0026",
+   "from": "elmar@cellarisbio.example",
+   "to": "margarethel@dorking-cro.example",
+   "sent_at": "2026-08-05T14:19:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Hi Margarethe,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-07-16, Margarethe Lange <margarethel@dorking-cro.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for antibody engineering work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.",
+   "graph_id": "AAMk55aaec0d0cdff9780b100f2cc13bed299bb8860d009e0dd4"
+  }
+ ]
+}

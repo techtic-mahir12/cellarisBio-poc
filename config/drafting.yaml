@@ -1,0 +1,81 @@
+# M6 drafting (SYNTHETIC POC values). Voices are in voices.yaml (built by scripts/build_voices.py).
+history_messages: 4            # last N thread messages given to the model
+knowledge_chunks: 2            # approved knowledge passages given to the model and the checker
+require_citation_when_thread: true
+default_voice: elmar
+
+# Deal type -> product name as it may appear in a draft. Any other type's product name is a grounding error.
+products:
+  OTI:
+    name: "OTI"
+    patterns: ['\bOTI\b']
+  MT_REAGENTS:
+    name: "MICRO-TAG® Reagents"
+    patterns: ['MICRO-TAG\s*(?:®|\(R\))?\s*Reagents?\b']
+  MT_SERVICES:
+    name: "MICRO-TAG® Services"
+    patterns: ['MICRO-TAG\s*(?:®|\(R\))?\s*Services?\b']
+generic_product: "our technology"
+
+stage_groups:
+  early: [Leads]
+  active: [Qualify, Sign CDA, Proposal, Negotiate]
+  reactivation: [Silent, Old clients, Win, Lose]
+
+tier3_stages: [Qualify, Sign CDA, Proposal, Negotiate, Win, Old clients]
+
+# Words that may be capitalised in a draft without being in the contact record, thread or knowledge.
+allowed_words: [i, i'm, i'd, i've, i'll, dr, prof, mr, ms, mrs, elmar, cellarisbio, alexa, amanda, team,
+  outlook, zoom, linkedin, monday, tuesday, wednesday, thursday, friday, saturday, sunday, january,
+  february, march, april, may, june, july, august, september, october, november, december, hi, hello,
+  dear, thanks, thank, best, kind, warm, regards, cheers, sincerely, re, fwd]
+
+# Offline (rules) template text. Placeholders: {product} {focus_clause} {topic_clause} {title_clause}
+# {event_clause}. Greeting and sign-off come from the voice's style card.
+templates:
+  subject:
+    webinar: "Following up on our webinar"
+    poster: "Following up on your poster"
+    qa: "Your question during our webinar"
+    none: "{product}: next steps"
+  trigger_line:
+    elmar:
+      webinar: "Thank you for joining our webinar{topic_clause}."
+      poster: "I enjoyed seeing your poster{title_clause}{event_clause}."
+      qa: "Thank you for your question during our webinar{topic_clause}."
+      none: "I am writing because {product} may be relevant to your work{focus_clause}."
+    corporate:
+      webinar: "Thank you for attending our webinar{topic_clause}."
+      poster: "Thank you for presenting your poster{title_clause}{event_clause}."
+      qa: "Thank you for the question you raised during our webinar{topic_clause}."
+      none: "We are writing because {product} may be relevant to your research{focus_clause}."
+  thread_line:
+    elmar: "Following up on your last message."
+    corporate: "We are following up on your last message."
+  group_line:
+    elmar:
+      early: "If it is useful, I can share how {product} fits your work{focus_clause}. Would a short call next week suit you?"
+      active: "To keep things moving on {product}, could you let me know the best next step on your side?"
+      reactivation: "It has been a while, and I would be glad to pick up where we left off on {product}. Is now a good moment to talk?"
+    corporate:
+      early: "We would be glad to share how {product} supports your research{focus_clause}. Would a short call next week suit you?"
+      active: "To keep things moving on {product}, could you let us know the best next step on your side?"
+      reactivation: "It has been a while, and we would be glad to resume our conversation on {product}. Is now a good moment to talk?"
+
+llm:
+  style_rules: >-
+    Scientifically accurate. Make no claims about data the thread does not show. Do not invent papers,
+    names, dates, products or results. Use only facts from the input. One clear ask per email. Keep the
+    length within the voice profile's range. Product names must match the deal type.
+  schema_hint: '{"subject": str, "body": str, "cited_message_ids": [message ids from the thread], "facts_used": [str]}'
+
+style:
+  tone_lexicon:
+    warm: [thank, thanks, glad, happy, pleasure, great, appreciate, delighted, welcome]
+    formal: [regards, sincerely, kindly, please, dear, hereby]
+    direct: [could, would, suggest, propose, next, call, week]
+    scientific: [assay, data, protocol, sample, cell, results, workflow, sensitivity, panel, study]
+  stopwords: [the, a, an, and, or, of, to, in, for, on, with, at, by, is, are, be, this, that, it, we, you,
+    i, your, our, my, as, if, so, can, will, would, could, have, has, from, about]
+  max_phrases: 5
+  max_tone_words: 8

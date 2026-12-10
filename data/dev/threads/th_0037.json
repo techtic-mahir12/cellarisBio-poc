@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0037",
+ "contact_email": "rosalind.oyelaran@rosehaven.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0037-m01",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.oyelaran@rosehaven.example",
+   "sent_at": "2026-01-10T19:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Rosalind,\n\nWould it make sense to compare notes on orphan receptor deorphanisation? your contract service has been used for similar questions.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0037-m02",
+   "thread_id": "th_0037",
+   "from": "rosalind.oyelaran@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T22:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\nRosalind Oyelaran\nResearch Associate, Rosehaven Institute of Molecular Science\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m03",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.oyelaran@rosehaven.example",
+   "sent_at": "2026-01-19T04:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Rosalind -\n\nUnderstood; let me share a worked example from a similar group.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nYes, we have a need here. We run about 40 compounds a month and our current readout is limited.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m04",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.oyelaran@rosehaven.example",
+   "sent_at": "2026-01-26T07:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Rosalind,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0037-m05",
+   "thread_id": "th_0037",
+   "from": "rosalind.oyelaran@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-02T08:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe CDA is signed and attached; please countersign when you can.\n\nRegards,\nRosalind\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m06",
+   "thread_id": "th_0037",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.oyelaran@rosehaven.example",
+   "sent_at": "2026-02-03T13:52:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Rosalind -\n\nPlease find attached our proposal for the orphan receptor deorphanisation work, including scope and a quote.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0037-m07",
+   "thread_id": "th_0037",
+   "from": "rosalind.oyelaran@rosehaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T14:52:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThanks for the proposal; we will review it internally and come back to you.\n\n> Please find attached our proposal for the orphan receptor deorphanisation work, including scope and a quote.\n\nRosalind Oyelaran\nResearch Associate, Rosehaven Institute of Molecular Science"
+  }
+ ]
+}

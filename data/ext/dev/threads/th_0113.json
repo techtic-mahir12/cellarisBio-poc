@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0113",
+ "contact_email": "freya.ostrowski@eastgate-ri.example",
+ "subject": "CellarisBio x Eastgate Cancer Research Centre",
+ "messages": [
+  {
+   "id": "th_0113-m01",
+   "thread_id": "th_0113",
+   "from": "elmar@cellarisbio.example",
+   "to": "freya.ostrowski@eastgate-ri.example",
+   "sent_at": "2026-11-04T11:18:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Eastgate Cancer Research Centre",
+   "body": "Dear Dr. Ostrowski,\n\nI came across your group's work on antibody engineering at Eastgate Cancer Research Centre and wanted to reach out. At CellarisBio we support teams working on GPCRs with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMkb29dc8666dbea834decf96e6957e3db473eafa3b105f02fc"
+  },
+  {
+   "id": "th_0113-m02",
+   "thread_id": "th_0113",
+   "from": "freya.ostrowski@eastgate-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T12:22:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Eastgate Cancer Research Centre",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nBest,\nFreya\n\nOn 2026-11-04, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Ostrowski,\n> \n> I came across your group's work on antibody engineering at Eastgate Cancer Research Centre and wanted to reach out. At CellarisBio we support teams working on GPCRs with OTI, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMkb7bdd26c5fd10fd677a5d7efeeb9865f6dff7b64b2cb4752"
+  }
+ ]
+}

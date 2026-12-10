@@ -1,0 +1,214 @@
+{
+ "thread_id": "th_0010",
+ "contact_email": "samuel.bergmann@ludlowbio.example",
+ "subject": "MICRO-TAG® Reagents for membrane protein biology",
+ "messages": [
+  {
+   "id": "th_0010-m01",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "samuel.bergmann@ludlowbio.example",
+   "sent_at": "2025-07-25T13:54:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Hi Samuel,\n\nI'm Elmar from CellarisBio. Your recent work on membrane protein biology caught my attention, especially the epigenetic readers angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk35a430e3da2b0de98ade09ae1e5ebec925678e8250865129"
+  },
+  {
+   "id": "th_0010-m02",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-28T14:51:44",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for membrane protein biology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nBest wishes,\nSamuel",
+   "graph_id": "AAMk6634a61ac8064d5e5efc201d2c9c0bd1a28b53d6ccc12ddd"
+  },
+  {
+   "id": "th_0010-m03",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-04T11:34:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "One more question - do you have experience with epigenetic readers in primary cells?\n\nThanks,\nSamuel\n\nSamuel Bergmann\nGroup Leader\nLudlow Genomics\n\nOn 2025-07-28, Samuel Bergmann <samuel.bergmann@ludlowbio.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for membrane protein biology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMk18833f6d1c313f5aa4aa38474350c3d486b1304826ab3143"
+  },
+  {
+   "id": "th_0010-m04",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "samuel.bergmann@ludlowbio.example",
+   "sent_at": "2025-08-08T09:35:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Hi Samuel,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2025-08-04, Samuel Bergmann <samuel.bergmann@ludlowbio.example> wrote:\n> One more question - do you have experience with epigenetic readers in primary cells?\n> \n> Thanks,",
+   "graph_id": "AAMk59a472ea1d25d66e4a90bf5767feb5ef96f6ef66dbf210e9"
+  },
+  {
+   "id": "th_0010-m05",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-13T14:24:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Adding my colleague who runs the membrane protein biology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the epigenetic readers project.\n\nBest,\nSamuel",
+   "graph_id": "AAMk0e8f7a785d503f0aff77cac1019e22519671f77f1230bc03"
+  },
+  {
+   "id": "th_0010-m06",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "samuel.bergmann@ludlowbio.example",
+   "sent_at": "2025-08-18T08:01:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Hi Samuel,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk41963b1cc56eacea9edd14af79caf97ffe63ff43b382e2d2"
+  },
+  {
+   "id": "th_0010-m07",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-20T07:51:46",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nRegards,\nSamuel Bergmann\nGroup Leader | Ludlow Genomics",
+   "graph_id": "AAMkfb9ad32229fdb720b939dbfca633927ae31b45c22be95334"
+  },
+  {
+   "id": "th_0010-m08",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "samuel.bergmann@ludlowbio.example",
+   "sent_at": "2025-08-25T13:41:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Hi Samuel,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk0c05863272dfbd2d6ba34362cf6adea7615fbf792b9089e6",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m09",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-29T10:03:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nRegards,\nSamuel Bergmann\nGroup Leader | Ludlow Genomics",
+   "graph_id": "AAMk251a41ea25d9e95b8457e7fdcd7b95a4fc6eb4506142701b"
+  },
+  {
+   "id": "th_0010-m10",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-01T07:23:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nSamuel Bergmann\n\nOn 2025-08-29, Samuel Bergmann <samuel.bergmann@ludlowbio.example> wrote:\n> We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n> \n> Regards,",
+   "graph_id": "AAMk7d0b35d00ac7c339f4290d5cffbd9ecbb5b29b6caf2abfcd",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m11",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "samuel.bergmann@ludlowbio.example",
+   "sent_at": "2025-09-02T09:01:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Hi Samuel,\n\nThank you for the detailed discussion. Attached is our proposal for the epigenetic readers project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest regards,\nElmar\n\nOn 2025-09-01, Samuel Bergmann <samuel.bergmann@ludlowbio.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Kind regards,",
+   "graph_id": "AAMk2d79ac91b380e7d6ddd3a92ed03fe8c003951694f49f634d",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m12",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-08T08:08:16",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nSamuel\n\nOn 2025-09-02, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Samuel,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the epigenetic readers project, including scope, timeline and the quote for MICRO-TAG® Reagents.",
+   "graph_id": "AAMk290bc55511e83714399fd660bbc1903437322c085be018b5"
+  },
+  {
+   "id": "th_0010-m13",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-16T15:12:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nRegards,\nSamuel Bergmann\nGroup Leader | Ludlow Genomics\n\nOn 2025-09-08, Samuel Bergmann <samuel.bergmann@ludlowbio.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Best wishes,",
+   "graph_id": "AAMk2e8dbcc63838410e45ebb96e5e5ce9004c67ee15988f053f"
+  },
+  {
+   "id": "th_0010-m14",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "samuel.bergmann@ludlowbio.example",
+   "sent_at": "2025-09-22T16:06:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Dear Dr. Bergmann,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest,\nElmar",
+   "graph_id": "AAMkc1937c56605976bfadcb84636bb20802571756f23cb02b5c",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m15",
+   "thread_id": "th_0010",
+   "from": "samuel.bergmann@ludlowbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-24T09:39:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n\nKind regards,\nSamuel Bergmann\n\nOn 2025-09-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Bergmann,\n> \n> We can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.",
+   "graph_id": "AAMk23f1d9e6a6e749d3433202497e00b0261ec6a48f6d97caf4",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m16",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "samuel.bergmann@ludlowbio.example",
+   "sent_at": "2025-09-28T06:24:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for membrane protein biology",
+   "body": "Dear Dr. Bergmann,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest,\nElmar",
+   "graph_id": "AAMk61b1219bf50626858041772478c44673a3a8646705d71deb"
+  }
+ ]
+}

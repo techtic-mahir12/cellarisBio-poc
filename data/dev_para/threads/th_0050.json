@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0050",
+ "contact_email": "janessa.gladstone@sagebrook.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0050-m01",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-11T23:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Janessa,\n\nI wanted to take a moment to introduce CellarisBio. We create tools that assist teams like yours at Sagebrook Preclinical Partners.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m02",
+   "thread_id": "th_0050",
+   "from": "janessa.gladstone@sagebrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-14T23:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nGreat timing on your message. My team has funds allocated for deciding on a new platform by the summer. Could you please provide more information?\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Sagebrook Preclinical Partners.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nQuick introduction: CellarisBio builds tools for teams like yours at Sagebrook Preclinical Partners.\n\nBest,\nJanessa\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m03",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-21T00:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Janessa,\n\nGot it. I'll send over an example based on another group with similar needs.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m04",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-25T03:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Janessa,\n\nI've attached our CDA for you to sign. Once completed, we can explore the target more thoroughly.\n\n> Understood; let me share a worked example from a similar group.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m05",
+   "thread_id": "th_0050",
+   "from": "janessa.gladstone@sagebrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-26T09:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur legal team has given the green light on the CDA, and it's currently being signed on our end.\n\nBest,\nJanessa Gladstone"
+  },
+  {
+   "id": "th_0050-m06",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-28T12:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Janessa,\n\nI am sending over the OTI quote for the compounds you mentioned.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m07",
+   "thread_id": "th_0050",
+   "from": "janessa.gladstone@sagebrook.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-29T13:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe appreciate the proposal; it will undergo internal review, and we will follow up with you.\n\nJanessa Gladstone\nProcurement Manager, Sagebrook Preclinical Partners\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m08",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "janessa.gladstone@sagebrook.example",
+   "sent_at": "2025-10-31T15:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Janessa,\n\nI wanted to follow up and see if OTI might be suitable for your current projects at Sagebrook Preclinical Partners.\n\n> Thanks for the proposal; we will review it internally and come back to you.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

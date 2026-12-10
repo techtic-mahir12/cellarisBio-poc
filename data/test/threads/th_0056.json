@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0056",
+ "contact_email": "ximena.hargreave@quillon.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0056-m01",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.hargreave@quillon.example",
+   "sent_at": "2025-12-31T16:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Ximena -\n\nWe help screening groups working on nuclear receptor pharmacology. Would a short call about the MICRO-TAG® reagent kits be useful?\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m02",
+   "thread_id": "th_0056",
+   "from": "ximena.hargreave@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-07T22:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Elmar,\n\nInteresting. Could you explain how the MICRO-TAG® reagent kits would fit a project like ours?\n\nXimena Hargreave\nHead of Discovery, Quillon Life Sciences"
+  },
+  {
+   "id": "th_0056-m03",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.hargreave@quillon.example",
+   "sent_at": "2026-01-14T22:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Ximena,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\n> Interesting.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0056-m04",
+   "thread_id": "th_0056",
+   "from": "ximena.hargreave@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T00:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nRegards,\nXimena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m05",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.hargreave@quillon.example",
+   "sent_at": "2026-01-31T04:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Ximena,\n\nI have attached a quote for the MICRO-TAG® reagent kits covering the compounds you described.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m06",
+   "thread_id": "th_0056",
+   "from": "ximena.hargreave@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-07T04:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar -\n\nOur funding body caps spend per item well below this. What can you do?\n\nRegards,\nXimena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m07",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.hargreave@quillon.example",
+   "sent_at": "2026-02-09T07:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Ximena,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0056-m08",
+   "thread_id": "th_0056",
+   "from": "ximena.hargreave@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-13T12:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar -\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\n> I can offer a 10% volume discount and a start date in April.\n\nRegards,\nXimena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

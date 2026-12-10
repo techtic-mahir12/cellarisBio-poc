@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0088",
+ "contact_email": "mateo_neumann@marbury-ri.example",
+ "subject": "CellarisBio x University of Marbury",
+ "messages": [
+  {
+   "id": "th_0088-m01",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "mateo_neumann@marbury-ri.example",
+   "sent_at": "2026-10-20T16:20:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x University of Marbury",
+   "body": "Dear Mateo Neumann,\n\nI came across your group's work on single-cell proteomics at University of Marbury and wanted to reach out. At CellarisBio we support teams working on kinases with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk25afcdc8ba12443028b609b5b77ddadc4ef9b77c246a87b6"
+  },
+  {
+   "id": "th_0088-m02",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "mateo_neumann@marbury-ri.example",
+   "sent_at": "2026-10-26T11:26:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Marbury",
+   "body": "Dear Mateo Neumann,\n\nI wanted to check whether my earlier message reached you. If single-cell proteomics is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkfaebeba95e9147b0df40118117841822aecc150062d76d7a"
+  },
+  {
+   "id": "th_0088-m03",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "mateo_neumann@marbury-ri.example",
+   "sent_at": "2026-11-02T14:12:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Marbury",
+   "body": "Dear Mateo Neumann,\n\nI wanted to check whether my earlier message reached you. If single-cell proteomics is not a priority right now, no problem at all.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk2bf62f1bbc166463e7323b62566cdefde72237b2a8500dfb"
+  }
+ ]
+}

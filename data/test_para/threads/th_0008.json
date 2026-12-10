@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0008",
+ "contact_email": "philippa.mercado@pennywhistle.example",
+ "subject": "Orphan screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0008-m01",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.mercado@pennywhistle.example",
+   "sent_at": "2026-01-25T11:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Philippa,\n\nI recently read your article on orphan receptor deorphanisation and thought that our MICRO-TAG® Services might be of benefit to your team at Pennywhistle Institute of Molecular Science.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0008-m02",
+   "thread_id": "th_0008",
+   "from": "philippa.mercado@pennywhistle.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-29T14:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are currently considering various possibilities for our work on orphan receptor deorphanisation and we'd appreciate more details about MICRO-TAG® Services.\n\n> Your recent publication on orphan receptor deorphanisation caught my eye; MICRO-TAG® Services may help your team at Pennywhistle Institute of Molecular Science.\n\nBest,\nPhilippa\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0008-m03",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.mercado@pennywhistle.example",
+   "sent_at": "2026-01-30T18:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Philippa,\n\nThat's great. I'll draft a brief summary on how we can tackle your project.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe are reviewing solutions for our orphan receptor deorphanisation project and are interested in learning about MICRO-TAG® Services.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0008-m04",
+   "thread_id": "th_0008",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.mercado@pennywhistle.example",
+   "sent_at": "2026-02-01T23:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Orphan screening and CellarisBio",
+   "body": "Hello Philippa,\n\nI've sent the CDA to your legal representative using e-signature. Kindly inform me if it does not reach you.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

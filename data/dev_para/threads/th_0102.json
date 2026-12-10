@@ -1,0 +1,62 @@
+{
+ "thread_id": "th_0102",
+ "contact_email": "xavier.dunmore@daleview.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0102-m01",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.dunmore@daleview.example",
+   "sent_at": "2026-01-05T08:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Xavier,\n\nWe assist teams involved in antibody-drug target validation. Could a brief discussion about OTI be beneficial for you?\n\nRegards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0102-m02",
+   "thread_id": "th_0102",
+   "from": "xavier.dunmore@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T12:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar -\n\nThis is perfect timing. We're currently working on a project focused on antibody-drug target validation and have reserved budget for acquiring new tools.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe assist teams in antibody-drug target validation. Could a brief discussion about OTI be beneficial?\n\nThanks,\nXavier\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0102-m03",
+   "thread_id": "th_0102",
+   "from": "xavier.dunmore@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-20T14:54:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar -\n\nAutomatic reply: I am currently out of the office and will have limited email access until next week.\n\nBest regards,\nXavier\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0102-m04",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "xavier.dunmore@daleview.example",
+   "sent_at": "2026-01-21T14:54:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Xavier,\n\nGot it. I'll provide an example from a group with a similar focus.\n\nCheers,\nElmar"
+  },
+  {
+   "id": "th_0102-m05",
+   "thread_id": "th_0102",
+   "from": "xavier.dunmore@daleview.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T14:54:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nPlease send your standard confidentiality agreement; we cannot share sequence data without one.\n\n> Understood; let me share a worked example from a similar group.\n\nXavier Dunmore\nResearch Associate, Daleview Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

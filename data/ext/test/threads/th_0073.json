@@ -1,0 +1,124 @@
+{
+ "thread_id": "th_0073",
+ "contact_email": "gabriel.engel@juniperbio.example",
+ "subject": "MICRO-TAG® Reagents for tumour microenvironment",
+ "messages": [
+  {
+   "id": "th_0073-m01",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.engel@juniperbio.example",
+   "sent_at": "2026-10-08T09:42:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Dear Dr. Engel,\n\nI hope this finds you well. I'm reaching out because Juniper Therapeutics is doing interesting work in tumour microenvironment, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk5a3d71dc91bb9b21abb94dca99b4a8545a1fc80d66525746"
+  },
+  {
+   "id": "th_0073-m02",
+   "thread_id": "th_0073",
+   "from": "gabriel.engel@juniperbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T16:21:46",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nKind regards,\nGabriel Engel\n\nOn 2026-10-08, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Engel,\n> \n> I hope this finds you well. I'm reaching out because Juniper Therapeutics is doing interesting work in tumour microenvironment, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.",
+   "graph_id": "AAMk0754a27d45c1c0b2317564d273937d5d4e6672dbb9b18c3e"
+  },
+  {
+   "id": "th_0073-m03",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.engel@juniperbio.example",
+   "sent_at": "2026-10-23T13:16:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Hi Gabriel,\n\nGreat - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk9f37712dc0d0003faab21742d568d0a7072952475e6caae7"
+  },
+  {
+   "id": "th_0073-m04",
+   "thread_id": "th_0073",
+   "from": "gabriel.engel@juniperbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T14:27:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Thanks, accepted. Talk then.\n\nBest,\nGabriel\n\nOn 2026-10-23, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Gabriel,\n> \n> Great - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMkb322ab051278c22738a29767be2bf39ab110aad826234f2a"
+  },
+  {
+   "id": "th_0073-m05",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.engel@juniperbio.example",
+   "sent_at": "2026-10-27T15:47:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Hi Gabriel,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkbbe42578049b9393b71e1a6223e635c904d5a4add09fd23d",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0073-m06",
+   "thread_id": "th_0073",
+   "from": "gabriel.engel@juniperbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T12:37:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nKind regards,\nGabriel Engel",
+   "graph_id": "AAMk88f1bca1a4fc286f4406555da774758ff7cf51365cc4dcc0",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0073-m07",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.engel@juniperbio.example",
+   "sent_at": "2026-11-02T13:29:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Hi Gabriel,\n\nThank you for the detailed discussion. Attached is our proposal for the kinases project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar",
+   "graph_id": "AAMk796694772ac9c1cf2e7bde3001028204f1120a8764892b6a",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0073-m08",
+   "thread_id": "th_0073",
+   "from": "gabriel.engel@juniperbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T15:06:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nBest wishes,\nGabriel\n\nOn 2026-11-02, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Gabriel,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the kinases project, including scope, timeline and the quote for MICRO-TAG® Reagents.",
+   "graph_id": "AAMk564ae1debba73e1c6e4459e5af8c1f827b6741c236815279"
+  },
+  {
+   "id": "th_0073-m09",
+   "thread_id": "th_0073",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabriel.engel@juniperbio.example",
+   "sent_at": "2026-11-06T16:45:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for tumour microenvironment",
+   "body": "Hi Gabriel,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk3bd69d7cd7b0b1be7b6cc776010891a6c2eeafbcafb482b4"
+  }
+ ]
+}

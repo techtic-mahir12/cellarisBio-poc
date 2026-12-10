@@ -1,0 +1,124 @@
+{
+ "thread_id": "th_0109",
+ "contact_email": "ravi.mendes@meridian-ri.example",
+ "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0109-m01",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.mendes@meridian-ri.example",
+   "sent_at": "2026-10-30T09:28:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Ravi,\n\nI'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the epigenetic readers angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk10e970ce5e1049ff1e7620d4018a27043b68f5e4a5c698ee"
+  },
+  {
+   "id": "th_0109-m02",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.mendes@meridian-ri.example",
+   "sent_at": "2026-11-04T08:50:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Mendes,\n\nI wanted to check whether my earlier message reached you. If single-cell proteomics is not a priority right now, no problem at all.\n\nBest regards,\nElmar\n\nOn 2026-10-30, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ravi,\n> \n> I'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the epigenetic readers angle. We work with MICRO-TAG® Reagents on exactly this kind of question.",
+   "graph_id": "AAMk55fda5480c85b3815d0200edb4510b2134408762bdbfc686"
+  },
+  {
+   "id": "th_0109-m03",
+   "thread_id": "th_0109",
+   "from": "ravi.mendes@meridian-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T14:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for single-cell proteomics work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.\n\nThanks,\nRavi\n\nRavi Mendes\nPrincipal Investigator\nMeridian Institute for Molecular Medicine",
+   "graph_id": "AAMk7c63a5c7ab165a9e305b658536cd9629fe718ac4aae53e44"
+  },
+  {
+   "id": "th_0109-m04",
+   "thread_id": "th_0109",
+   "from": "ravi.mendes@meridian-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T13:53:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest wishes,\nRavi",
+   "graph_id": "AAMkc543631f7cb927b0388995dfac8c6db2e99cb0943a77a41b"
+  },
+  {
+   "id": "th_0109-m05",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.mendes@meridian-ri.example",
+   "sent_at": "2026-11-13T10:37:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Ravi,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-11-12, Ravi Mendes <ravi.mendes@meridian-ri.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Best wishes,",
+   "graph_id": "AAMk8c179aa10d903493181ff1661b8b7aaf1446712116bd566b",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0109-m06",
+   "thread_id": "th_0109",
+   "from": "ravi.mendes@meridian-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T15:06:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nBest wishes,\nRavi",
+   "graph_id": "AAMk70dac4a43e9cc36abcce92f1f3a55ad455bc264fb859f1c4"
+  },
+  {
+   "id": "th_0109-m07",
+   "thread_id": "th_0109",
+   "from": "ravi.mendes@meridian-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-19T12:19:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nRavi\n\nRavi Mendes\nPrincipal Investigator\nMeridian Institute for Molecular Medicine",
+   "graph_id": "AAMke9a3bd730e3af6309d6ad6551fd35012edb61bf2b5c7281d",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0109-m08",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "ravi.mendes@meridian-ri.example",
+   "sent_at": "2026-11-23T11:30:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Mendes,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar\n\nOn 2026-11-19, Ravi Mendes <ravi.mendes@meridian-ri.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Thanks,",
+   "graph_id": "AAMk8d7ad636bf5ac37cdec946a022ad1f30e7f9cb8613331259",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0109-m09",
+   "thread_id": "th_0109",
+   "from": "ravi.mendes@meridian-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-27T09:08:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nBest,\nRavi\n\nOn 2026-11-23, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Mendes,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk12364e0566650b0714537d46b12b9916f0212f63301de310"
+  }
+ ]
+}

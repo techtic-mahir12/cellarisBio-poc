@@ -1,0 +1,1457 @@
+{
+ "W1": [
+  {
+   "email_norm": "aiden.holloway@vervain.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "aiden.holloway@yewdale.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "aiden.ingram@elmstead.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "aiden.kilbride@cresthaven.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "aiden.uzoma@zinnia.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "alexander.dunmore@kinloch.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "alexander.jessop@saltmarsh.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "anselm.falconer@orchardlea.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "anselm.thackeray@silverfen.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "anselm.vanterpool@hawksworth.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "beatrix.prescott@ironvale.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "beatrix.prescott@ironvale.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "beatrix.prescott@ironvale.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "beatrix.prescott@ironvale.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "benedict.bellweather@dovedale.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "benedict.brandvold@kinloch.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "benedict.fairbourne@fernbank.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "benedict.maddox@birchcombe.example",
+   "type": "enrol",
+   "key": "OTI|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "brigid.drummond@nettlebed.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "brigid.gladstone@fallowfield.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "brigid.mercado@heatherlea.example",
+   "type": "enrol",
+   "key": "OTI|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "brigid.sandoval@kittiwake.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "caspar.chadwick@tidewell.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "christopher.castellan@pollenby.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "christopher.elphick@parkgate.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "christopher.isaksen@hollowbrook.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "christopher.isaksen@hollowbrook.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "christopher.isaksen@hollowbrook.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "christopher.isaksen@hollowbrook.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "christopher.juniper@dunhollow.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "christopher.juniper@dunhollow.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "christopher.juniper@dunhollow.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "christopher.juniper@dunhollow.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "christopher.yoshimura@dunmere.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "cormac.calloway@thornfield.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "cormac.iverson@northgate.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "dalia.trevino@ottermere.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "dalia.upshaw@inverlea.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "dalia.upshaw@inverlea.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "dalia.upshaw@inverlea.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "dalia.upshaw@inverlea.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "delia.oyelaran@meadowsweet.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "emeric.oldfield@vinecroft.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "emeric.ostrander@bramblewick.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "emeric.ziegler@quillon.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "evander.nakamura-reyes@bluecliff.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "fiona.ashby@sagebrook.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "fiona.bannerman@inverlea.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "fiona.nakamura-reyes@alderbrook.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "fiona.nakamura-reyes@alderbrook.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "fiona.nakamura-reyes@alderbrook.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "fiona.nakamura-reyes@alderbrook.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "fiona.uzoma@hawksworth.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "fiona.valdespino@dewmoor.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "freya.hartwell@ironvale.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "freya.nightingale@clearwater.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "gabrielle.ellingham@millbrook.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "gabrielle.ellingham@whinmoor.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "gabrielle.juniper@halden.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "gabrielle.montrose@nightshade.example",
+   "type": "enrol",
+   "key": "OTI|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "gabrielle.oldfield@oakhurst.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "gabrielle.rosecrans@quillon.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "gareth.kestrel@wheatley.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "gareth.kowalczyk@dovedale.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "gideon.juniper@lochwood.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "gideon.kilbride@kinloch.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "gideon.oldfield@ironvale.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "hana.embers@northgate.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "hana.jessop@heatherlea.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "hana.vasquez@marrowfield.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "hana.ziegler@juniperline.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "helena.ashgrove@gorsemere.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "ignatius.abernathy@aspenvale.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "ignatius.ellingham@underwood.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "ivor.blackwood@pollenby.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "ivor.mercado@lavender.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "janessa.gladstone@sagebrook.example",
+   "type": "enrol",
+   "key": "OTI|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "janessa.vasquez@upperton.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "jocelyn.bannerman@mossvale.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "jonathan.bannerman@yarrowmere.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "jonathan.embers@zinnia.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "jonathan.prescott@parkgate.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "kieran.holloway@vinecroft.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "kieran.ostrander@heatherlea.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "konrad.keswick@pennywhistle.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|amanda|instantly|webinar_noshow"
+  },
+  {
+   "email_norm": "konrad.quillfeather@silverfen.example",
+   "type": "enrol",
+   "key": "OTI|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "leona.ashby@ashmoor.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "lucinda.dellacroix@foxglove.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "lucinda.garrity@ullswater.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "magnus.brandvold@willowmere.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "magnus.winterbourne@teaselmere.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "magnus.winterbourne@zenithale.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "marcus.embers@eldergrove.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "marcus.lindqvist@emberlyn.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "margaret.trevino@glenmora.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "margaret.trevino@glenmora.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "margaret.trevino@glenmora.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "margaret.trevino@glenmora.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "nadia.drummond@kestrelhill.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "nadia.valdespino@yewdale.example",
+   "type": "enrol",
+   "key": "OTI|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "neve.ingram@birchcombe.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "neve.oldfield@briarwood.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "octavia.brandvold@redwillow.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "octavia.jocelyn-marsh@northgate.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "octavia.montrose@lowemoor.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "octavia.uzoma@ivorygate.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "otis.embers@brackenridge.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "otis.lindqvist@greenholme.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "philippa.abernathy@velvetleaf.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "philippa.ashgrove@yewdale.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "philippa.garrity@willowmere.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "philippa.jarvinen@upperton.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "philippa.lockhart@ottermere.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "philippa.nightingale@lindenfold.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "philippa.valdespino@bluecliff.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "philippa.ziegler@glenmora.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "philippa.ziegler@glenmora.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "philippa.ziegler@glenmora.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "philippa.ziegler@glenmora.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "priya.brandvold@violetbank.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "priya.kestrel@larkspur.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "quentin.forsythe@thistledown.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "rosalind.dunmore@marrowfield.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "rosalind.falconer@orchardlea.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "rosalind.fenwick@zeal.example",
+   "type": "enrol",
+   "key": "OTI|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "sabine.falconer@eldergrove.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "sabine.hartwell@dunmere.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "sabine.pemberton@ardmore.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "sebastian.castellan@zeal.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "sebastian.castellan@zeal.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "sebastian.castellan@zeal.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "sebastian.castellan@zeal.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "sebastian.stanhope@oldmoor.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "sebastian.underhill@vervain.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "sebastian.underhill@vervain.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "sebastian.underhill@vervain.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "sebastian.underhill@vervain.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "silas.bellweather@corvane.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "silas.fenwick@quillon.example",
+   "type": "enrol",
+   "key": "OTI|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "tamsin.dunmore@whinmoor.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "tamsin.forsythe@kingsmere.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "tamsin.hargreave@thistledown.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "tamsin.winterbourne@jadeport.example",
+   "type": "enrol",
+   "key": "OTI|T2|Lose|alexa|apollo|nurture"
+  },
+  {
+   "email_norm": "tamsin.zeller@lavender.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "theodora.sutherland@fernbank.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "tobias.ashgrove@glenhollow.example",
+   "type": "enrol",
+   "key": "OTI|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "ulrich.ziegler@knollcrest.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "una.dunmore@elmstead.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "una.valdespino@edgewater.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "vera.dovercourt@dunmere.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "vera.oldfield@fernbank.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "viktor.ashby@ottermere.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "viktor.drummond@willowmere.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "warren.bannerman@ullswater.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "warren.bannerman@ullswater.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "warren.bannerman@ullswater.example",
+   "type": "linkedin_task",
+   "key": "linkedin"
+  },
+  {
+   "email_norm": "warren.bannerman@ullswater.example",
+   "type": "task",
+   "key": "follow_up"
+  },
+  {
+   "email_norm": "warren.haverford@hollowbrook.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "warren.holloway@quietwater.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "wilhelmina.holloway@mossvale.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "wilhelmina.oyelaran@glenmora.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "wilhelmina.yeoman@greenholme.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "xavier.chadwick@nightshade.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "xavier.dellacroix@inverlea.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "xavier.iverson@ironvale.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "xavier.montrose@ironvale.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "xavier.northcott@edgewater.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|intro"
+  },
+  {
+   "email_norm": "xavier.ostrander@cresthaven.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "ximena.inglis@stonebridge.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "yara.bannerman@pinecrest.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|engaged"
+  },
+  {
+   "email_norm": "yara.northcott@eldergrove.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "yusuf.oyelaran@dovedale.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Silent|alexa|apollo|reactivation"
+  },
+  {
+   "email_norm": "yusuf.sandoval@juniperline.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|amanda|instantly|intro"
+  },
+  {
+   "email_norm": "yusuf.yoshimura@glenhollow.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|reply_followup"
+  },
+  {
+   "email_norm": "zelda.radcliffe@jessamine.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|webinar_noshow"
+  }
+ ],
+ "W2": [
+  {
+   "email_norm": "benedict.brandvold@kinloch.example",
+   "type": "enrol",
+   "key": "ses_followup|ses_1|apollo"
+  },
+  {
+   "email_norm": "gabrielle.ellingham@millbrook.example",
+   "type": "enrol",
+   "key": "ses_followup|ses_1|apollo"
+  },
+  {
+   "email_norm": "philippa.ziegler@glenmora.example",
+   "type": "enrol",
+   "key": "ses_followup|ses_1|apollo"
+  }
+ ],
+ "W3": [
+  {
+   "email_norm": "aiden.kilbride@cresthaven.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "anselm.montrose@rushmere.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "beatrix.drummond@saltmarsh.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "brigid.abernathy@mossvale.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "caspar.chadwick@tidewell.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "caspar.chadwick@tidewell.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "caspar.chadwick@tidewell.example",
+   "type": "task",
+   "key": "qa_follow_up"
+  },
+  {
+   "email_norm": "christopher.blackwood@aspenvale.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "christopher.blackwood@aspenvale.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "christopher.blackwood@aspenvale.example",
+   "type": "task",
+   "key": "qa_follow_up"
+  },
+  {
+   "email_norm": "christopher.dovercourt@ottermere.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "christopher.elphick@parkgate.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "emeric.ostrander@bramblewick.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "fiona.bannerman@inverlea.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "freya.castellan@inverlea.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "freya.nightingale@clearwater.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "freya.nightingale@clearwater.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "freya.nightingale@clearwater.example",
+   "type": "task",
+   "key": "qa_follow_up"
+  },
+  {
+   "email_norm": "gideon.prescott@halden.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "gideon.prescott@halden.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "gideon.prescott@halden.example",
+   "type": "task",
+   "key": "qa_follow_up"
+  },
+  {
+   "email_norm": "hana.jessop@heatherlea.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "hana.valdespino@millbrook.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "hana.ziegler@juniperline.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "helena.sutherland@eskmouth.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "helena.zeller@emberlyn.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "helena.zeller@emberlyn.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "helena.zeller@emberlyn.example",
+   "type": "task",
+   "key": "qa_follow_up"
+  },
+  {
+   "email_norm": "janessa.calloway@hawksworth.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "konrad.keswick@pennywhistle.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T1|Leads|amanda|instantly|webinar_noshow"
+  },
+  {
+   "email_norm": "konrad.prescott@silverfen.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "leona.lombardi@fernhaven.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "magnus.castellan@ullswater.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "nadia.kestrel@hartsease.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "nadia.nightingale@sagebrook.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "nadia.northcott@corvane.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "neve.whitlock@ravenscar.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "neve.yoshimura@glimmerton.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "otis.jarvinen@zinnia.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "otis.kestrel@ivybridge.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "otis.lindqvist@greenholme.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "otis.lindqvist@greenholme.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "otis.lindqvist@greenholme.example",
+   "type": "task",
+   "key": "qa_follow_up"
+  },
+  {
+   "email_norm": "otis.yoshimura@dovedale.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "priya.keswick@stonebridge.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "quentin.forsythe@thistledown.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "rosalind.galloway@jadeport.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "tobias.kestrel@cresthaven.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "vera.dovercourt@oldmoor.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "viktor.nakamura-reyes@elmstead.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "warren.dunmore@larkspur.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "wilhelmina.lombardi@pennywhistle.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "xavier.falconer@redwillow.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "xavier.jocelyn-marsh@hazelmere.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "xavier.jocelyn-marsh@hazelmere.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "xavier.jocelyn-marsh@hazelmere.example",
+   "type": "task",
+   "key": "qa_follow_up"
+  },
+  {
+   "email_norm": "xavier.ostrander@cresthaven.example",
+   "type": "enrol",
+   "key": "OTI|T1|Leads|alexa|apollo|webinar_noshow"
+  },
+  {
+   "email_norm": "ximena.yeoman@eskmouth.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "ximena.yeoman@eskmouth.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|webinar_attended"
+  },
+  {
+   "email_norm": "ximena.yeoman@eskmouth.example",
+   "type": "task",
+   "key": "qa_follow_up"
+  },
+  {
+   "email_norm": "zelda.radcliffe@jessamine.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T1|Leads|alexa|apollo|webinar_noshow"
+  }
+ ],
+ "W4": [
+  {
+   "email_norm": "delia.jocelyn-marsh@fallowfield.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "evander.nakamura-reyes@bluecliff.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "freya.crispin@quarrystone.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "gideon.kilbride@kinloch.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "gideon.oldfield@ironvale.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "ignatius.abernathy@aspenvale.example",
+   "type": "enrol",
+   "key": "MT_SERVICES|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "konrad.zeller@vinecroft.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "margaret.winterbourne@stonebridge.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "nadia.vasquez@glenhollow.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "neve.oldfield@briarwood.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "quentin.montrose@northgate.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "rosalind.fairbourne@quietwater.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "rosalind.garrity@jadeport.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "sabine.embers@vervain.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "tamsin.fairbourne@knollcrest.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "tamsin.tennyson@ullswater.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "una.fairbourne@whinmoor.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "warren.yarrowby@silverfen.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  },
+  {
+   "email_norm": "wilhelmina.kowalczyk@yarrowdale.example",
+   "type": "draft",
+   "key": "elmar"
+  },
+  {
+   "email_norm": "ximena.valdespino@quietwater.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|conference"
+  }
+ ],
+ "W5": [
+  {
+   "email_norm": "anselm.castellan@tidewell.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "anselm.castellan@tidewell.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "anselm.castellan@tidewell.example",
+   "type": "task",
+   "key": "escalation"
+  },
+  {
+   "email_norm": "evander.yarrowby@greywell.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "evander.yarrowby@greywell.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "gabrielle.vanterpool@yellowstone.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "gabrielle.vanterpool@yellowstone.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "gabrielle.vanterpool@yellowstone.example",
+   "type": "task",
+   "key": "escalation"
+  },
+  {
+   "email_norm": "leona.isaksen@rosehaven.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "leona.isaksen@rosehaven.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "nadia.drummond@kestrelhill.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "nadia.drummond@kestrelhill.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "nadia.drummond@kestrelhill.example",
+   "type": "task",
+   "key": "escalation"
+  },
+  {
+   "email_norm": "neve.ingram@birchcombe.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "neve.ingram@birchcombe.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "philippa.abernathy@velvetleaf.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "philippa.abernathy@velvetleaf.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "philippa.ashgrove@yewdale.example",
+   "type": "enrol",
+   "key": "MT_REAGENTS|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "philippa.ashgrove@yewdale.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "philippa.ashgrove@yewdale.example",
+   "type": "task",
+   "key": "escalation"
+  },
+  {
+   "email_norm": "theodora.rasmussen@nettlebed.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "theodora.rasmussen@nettlebed.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "viktor.ashby@ottermere.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "viktor.ashby@ottermere.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "yusuf.whitlock@yellowstone.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "yusuf.whitlock@yellowstone.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "yusuf.whitlock@yellowstone.example",
+   "type": "task",
+   "key": "escalation"
+  },
+  {
+   "email_norm": "zelda.inglis@redwillow.example",
+   "type": "enrol",
+   "key": "OTI|T2|Leads|alexa|apollo|chatbot_lead"
+  },
+  {
+   "email_norm": "zelda.inglis@redwillow.example",
+   "type": "task",
+   "key": "chatbot_followup"
+  },
+  {
+   "email_norm": "zelda.inglis@redwillow.example",
+   "type": "task",
+   "key": "escalation"
+  }
+ ]
+}

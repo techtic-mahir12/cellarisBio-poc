@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0052",
+ "contact_email": "caspar.sutherland@foxglove.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0052-m01",
+   "thread_id": "th_0052",
+   "from": "elmar@cellarisbio.example",
+   "to": "caspar.sutherland@foxglove.example",
+   "sent_at": "2026-01-05T13:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Dear Caspar,\n\nWe help screening groups working on fragment-based lead discovery. Would a short call about your contract service be useful?\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0052-m02",
+   "thread_id": "th_0052",
+   "from": "caspar.sutherland@foxglove.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-13T17:25:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nInteresting. Could you explain how your contract service would fit a project like ours?\n\nThanks,\nCaspar"
+  },
+  {
+   "id": "th_0052-m03",
+   "thread_id": "th_0052",
+   "from": "elmar@cellarisbio.example",
+   "to": "caspar.sutherland@foxglove.example",
+   "sent_at": "2026-01-20T22:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Caspar,\n\nI have put the full project plan and costs in the attached document.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0052-m04",
+   "thread_id": "th_0052",
+   "from": "caspar.sutherland@foxglove.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-24T04:25:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\n> I have put the full project plan and costs in the attached document.\n\nBest,\nCaspar Sutherland"
+  },
+  {
+   "id": "th_0052-m05",
+   "thread_id": "th_0052",
+   "from": "elmar@cellarisbio.example",
+   "to": "caspar.sutherland@foxglove.example",
+   "sent_at": "2026-01-29T05:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Caspar,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\n> Could you adjust the terms on payment? Our finance team wants net 60.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0052-m06",
+   "thread_id": "th_0052",
+   "from": "caspar.sutherland@foxglove.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-02T08:25:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGood news: approval came through and we are proceeding. PO PO-44423 follows today.\n\nBest,\nCaspar Sutherland\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0052-m07",
+   "thread_id": "th_0052",
+   "from": "elmar@cellarisbio.example",
+   "to": "caspar.sutherland@foxglove.example",
+   "sent_at": "2026-02-04T08:25:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Caspar,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\n> Good news: approval came through and we are proceeding.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

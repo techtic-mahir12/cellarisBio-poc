@@ -1,0 +1,226 @@
+{
+ "thread_id": "th_0050",
+ "contact_email": "kai.richter@zennorbio.example",
+ "subject": "CellarisBio x Zennor Bio",
+ "messages": [
+  {
+   "id": "th_0050-m01",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-09-21T12:48:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Zennor Bio",
+   "body": "Hi Kai,\n\nI'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd788f514067726e851f3b3c9ac6d2cf67ae7372d5cefad54"
+  },
+  {
+   "id": "th_0050-m02",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-09-24T16:37:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Hi Kai,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar\n\nOn 2026-09-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Kai,\n> \n> I'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Reagents on exactly this kind of question.",
+   "graph_id": "AAMk614d3414e13de636e5ab4f693feeed4668a75452df2ff74c"
+  },
+  {
+   "id": "th_0050-m03",
+   "thread_id": "th_0050",
+   "from": "kai.richter@zennorbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-01T09:26:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for single-cell proteomics work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.\n\nBest wishes,\nKai",
+   "graph_id": "AAMk89287e8ff438a4a130cfbddb8a246504b0c02b978dd9e119"
+  },
+  {
+   "id": "th_0050-m04",
+   "thread_id": "th_0050",
+   "from": "kai.richter@zennorbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T07:05:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nBest wishes,\nKai",
+   "graph_id": "AAMk166695e5a72823103e449156365db1eb5187d2920f9534c8"
+  },
+  {
+   "id": "th_0050-m05",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-10-05T16:28:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Dear Dr. Richter,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf7bf7be2258b72f09116a6e21e10ca923e0595a5a1abf056"
+  },
+  {
+   "id": "th_0050-m06",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-10-12T10:59:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Hi Kai,\n\nGreat - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar",
+   "graph_id": "AAMke684f5e20f31e317939e4f80571703a53018fde1646b5d41"
+  },
+  {
+   "id": "th_0050-m07",
+   "thread_id": "th_0050",
+   "from": "kai.richter@zennorbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T14:38:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Tuesday works. I'll bring my postdoc along as well.\n\nBest wishes,\nKai\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Kai,\n> \n> Great - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk12fbf5cce5479c8bcee0eab29e0dc445fec1a24146c69d1b"
+  },
+  {
+   "id": "th_0050-m08",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-10-20T12:40:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Hi Kai,\n\nGreat - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.\n\nBest,\nElmar",
+   "graph_id": "AAMkaea7117ef6eb3aace7998ddc29390cdbb997857da3dc8a04"
+  },
+  {
+   "id": "th_0050-m09",
+   "thread_id": "th_0050",
+   "from": "kai.richter@zennorbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T09:37:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Thanks, accepted. Talk then.\n\nRegards,\nKai Richter\nAssociate Professor | Zennor Bio\n\nOn 2026-10-20, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Kai,\n> \n> Great - I've sent an invite for Friday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk1835421fcee9f030953e057911c865a412a9e4790fb88fab"
+  },
+  {
+   "id": "th_0050-m10",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-10-28T13:41:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Hi Kai,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMk46302729804c62fece3508afe8a83f4ec95be9b65e4c365e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0050-m11",
+   "thread_id": "th_0050",
+   "from": "kai.richter@zennorbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T09:12:54",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nKai\n\nKai Richter\nAssociate Professor\nZennor Bio\n\nOn 2026-10-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Kai,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk7d3d5b349f82320eb6f920d052b53efaf64466c641fdb3a7",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0050-m12",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-11-06T07:33:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Dear Dr. Richter,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk02e8c6493707941f8be423a10a7ec9dc60c39aea5c7bb512",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0050-m13",
+   "thread_id": "th_0050",
+   "from": "kai.richter@zennorbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T10:01:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nThanks,\nKai\n\nKai Richter\nAssociate Professor\nZennor Bio\n\nOn 2026-11-06, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Richter,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMkbed7e09ab043323a619de7a7dedfaaf9624bf5a1cb2fc88a"
+  },
+  {
+   "id": "th_0050-m14",
+   "thread_id": "th_0050",
+   "from": "kai.richter@zennorbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T16:14:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nThanks,\nKai\n\nKai Richter\nAssociate Professor\nZennor Bio\n\nOn 2026-11-09, Kai Richter <kai.richter@zennorbio.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Thanks,",
+   "graph_id": "AAMkbc074972071c7c1a539a3f95125c977482261daa66e14637"
+  },
+  {
+   "id": "th_0050-m15",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-11-16T16:46:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Hi Kai,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest regards,\nElmar\n\nOn 2026-11-12, Kai Richter <kai.richter@zennorbio.example> wrote:\n> Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n> \n> Thanks,",
+   "graph_id": "AAMk9ead0927e20bb4ba2f04248b4435e8694d63c385c1e911a8",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0050-m16",
+   "thread_id": "th_0050",
+   "from": "kai.richter@zennorbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-19T12:06:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of June.\n\nThanks,\nKai\n\nKai Richter\nAssociate Professor\nZennor Bio",
+   "graph_id": "AAMk83ef764d18e459372e8de05b9377d1dd9a3079c00bd8b82e"
+  },
+  {
+   "id": "th_0050-m17",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "kai.richter@zennorbio.example",
+   "sent_at": "2026-11-23T10:45:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Zennor Bio",
+   "body": "Dear Dr. Richter,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk1e90894d203901c9628398772d53a5cfc2720a3349267ef8",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

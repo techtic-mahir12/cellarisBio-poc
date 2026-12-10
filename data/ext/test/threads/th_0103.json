@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0103",
+ "contact_email": "holm@lowell-inst.example",
+ "subject": "MICRO-TAG® Reagents for inflammation biology",
+ "messages": [
+  {
+   "id": "th_0103-m01",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "holm@lowell-inst.example",
+   "sent_at": "2026-10-30T16:58:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for inflammation biology",
+   "body": "Dear Ethan Holm,\n\nI hope this finds you well. I'm reaching out because Lowell University Medical Center is doing interesting work in inflammation biology, and MICRO-TAG® Reagents may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk208f86fcdcf094bf7c9b16ecb99ae41cee68426089751330"
+  },
+  {
+   "id": "th_0103-m02",
+   "thread_id": "th_0103",
+   "from": "holm@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T11:21:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nThanks,\nEthan\n\nEthan Holm\nScientist\nLowell University Medical Center\n\nOn 2026-10-30, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Ethan Holm,\n> \n> I hope this finds you well. I'm reaching out because Lowell University Medical Center is doing interesting work in inflammation biology, and MICRO-TAG® Reagents may fit some of the membrane transporters questions your team is working on.",
+   "graph_id": "AAMk8804e4cbcf206a71d74f0de0a543d965609b2fc8c85b37e8"
+  },
+  {
+   "id": "th_0103-m03",
+   "thread_id": "th_0103",
+   "from": "holm@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-09T13:56:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nEthan Holm",
+   "graph_id": "AAMk8fa5a5a48cd792881cce47fe6f6ff67d51ec676f33e37edd"
+  },
+  {
+   "id": "th_0103-m04",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "holm@lowell-inst.example",
+   "sent_at": "2026-11-16T08:05:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ethan,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMk1aea2021a784dcb555909075949def4110b33f90f6d7ec1c"
+  },
+  {
+   "id": "th_0103-m05",
+   "thread_id": "th_0103",
+   "from": "holm@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T12:43:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Adding my colleague who runs the inflammation biology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the membrane transporters project.\n\nBest,\nEthan",
+   "graph_id": "AAMkdaba8c8062af5ec931dc42ae1a02d62bfa7162c07922011c"
+  },
+  {
+   "id": "th_0103-m06",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "holm@lowell-inst.example",
+   "sent_at": "2026-11-18T13:14:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for inflammation biology",
+   "body": "Hi Ethan,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-11-16, Ethan Holm <holm@lowell-inst.example> wrote:\n> Adding my colleague who runs the inflammation biology projects day to day.\n> \n> ---------- Forwarded message ---------",
+   "graph_id": "AAMk4f42b59afa82c84e1774933f40d51253a20ac4132eb615a3"
+  }
+ ]
+}

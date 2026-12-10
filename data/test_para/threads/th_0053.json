@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0053",
+ "contact_email": "christopher.jessop@ardmore.example",
+ "subject": "Protease screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0053-m01",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "christopher.jessop@ardmore.example",
+   "sent_at": "2025-10-25T04:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Christopher,\n\nAs the head of outreach for CellarisBio, I believe the OTI platform might be a great fit for Ardmore Bio.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0053-m02",
+   "thread_id": "th_0053",
+   "from": "christopher.jessop@ardmore.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-30T05:53:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe are considering several strategies for our program's next stage. I would like to know what you propose.\n\nThanks,\nChristopher\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0053-m03",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "christopher.jessop@ardmore.example",
+   "sent_at": "2025-11-04T08:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hello Christopher,\n\nAttached is our proposal for your protease substrate mapping project, which outlines the scope and includes a cost estimate.\n\n> We are weighing a couple of approaches for the next phase of our programme.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0053-m04",
+   "thread_id": "th_0053",
+   "from": "christopher.jessop@ardmore.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-11T09:53:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThe provided timeline doesn't align with our needs; would it be possible to initiate in the second quarter?\n\nBest,\nChristopher Jessop\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0053-m05",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "christopher.jessop@ardmore.example",
+   "sent_at": "2025-11-20T14:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Christopher,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\n> The timing does not work for us as written; could you start in the second quarter instead?.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0053-m06",
+   "thread_id": "th_0053",
+   "from": "christopher.jessop@ardmore.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-27T14:53:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe've received approval. Please send the necessary documents so we can proceed.\n\nChristopher Jessop\nPostdoctoral Fellow, Ardmore Bio"
+  },
+  {
+   "id": "th_0053-m07",
+   "thread_id": "th_0053",
+   "from": "elmar@cellarisbio.example",
+   "to": "christopher.jessop@ardmore.example",
+   "sent_at": "2025-11-28T17:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Protease screening and CellarisBio",
+   "body": "Hi Christopher -\n\nGreat to hear; I'll organize the project team and forward the timeline to you.\n\nThanks,\nElmar"
+  }
+ ]
+}

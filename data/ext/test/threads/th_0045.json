@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0045",
+ "contact_email": "mmendes@amberley-med.example",
+ "subject": "Transcription factors project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0045-m01",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "mmendes@amberley-med.example",
+   "sent_at": "2026-09-14T10:28:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Transcription factors project - MICRO-TAG® Services",
+   "body": "Dear Dr. Mendes,\n\nI hope this finds you well. I'm reaching out because Amberley Cancer Research Centre is doing interesting work in inflammation biology, and MICRO-TAG® Services may fit some of the transcription factors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk15be5a0ae7bc23b1edeefc9e3fcf8dac66262cc99530e23e"
+  },
+  {
+   "id": "th_0045-m02",
+   "thread_id": "th_0045",
+   "from": "mmendes@amberley-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T14:00:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nBest wishes,\nMateo\n\nOn 2026-09-14, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Mendes,\n> \n> I hope this finds you well. I'm reaching out because Amberley Cancer Research Centre is doing interesting work in inflammation biology, and MICRO-TAG® Services may fit some of the transcription factors questions your team is working on.",
+   "graph_id": "AAMkbc521678e03add6d7140e43d7ac9fe94d352f428d99dc8b8"
+  },
+  {
+   "id": "th_0045-m03",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "mmendes@amberley-med.example",
+   "sent_at": "2026-09-21T11:59:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hi Mateo,\n\nGreat - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMke4abc61a9c5386948bf20854fc8869ab404279b15ab00eef"
+  },
+  {
+   "id": "th_0045-m04",
+   "thread_id": "th_0045",
+   "from": "mmendes@amberley-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-22T09:44:31",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Thanks, accepted. Talk then.\n\nBest wishes,\nMateo\n\nOn 2026-09-21, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Mateo,\n> \n> Great - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMk27e29fbdfc105e26f4f86908dc566305c52a605c786f2b98"
+  },
+  {
+   "id": "th_0045-m05",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "mmendes@amberley-med.example",
+   "sent_at": "2026-10-12T12:47:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hi Mateo,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk9342874fd64d2a1814bbaf1046001e98d44bab97f71a5805"
+  },
+  {
+   "id": "th_0045-m06",
+   "thread_id": "th_0045",
+   "from": "elmar@cellarisbio.example",
+   "to": "mmendes@amberley-med.example",
+   "sent_at": "2026-10-29T12:59:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hi Mateo,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Mateo,\n> \n> A quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk26280156a0d11b03bbded5bbd389be43cd3d851d24241ee3"
+  }
+ ]
+}

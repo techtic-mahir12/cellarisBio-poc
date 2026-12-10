@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0112",
+ "contact_email": "ximena.upshaw@yarrowmere.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0112-m01",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.upshaw@yarrowmere.example",
+   "sent_at": "2025-09-18T05:38:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Ximena,\n\nWe collaborate with screening teams focusing on antibody-drug target validation. Would a brief call about OTI be beneficial?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m02",
+   "thread_id": "th_0112",
+   "from": "ximena.upshaw@yarrowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-20T06:38:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour timing is great. The team needs to choose a platform by summer and has funding; please send more information.\n\nXimena Upshaw\nLab Manager, Yarrowmere University Laboratory"
+  },
+  {
+   "id": "th_0112-m03",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.upshaw@yarrowmere.example",
+   "sent_at": "2025-09-29T10:38:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Ximena,\n\nI’m pleased to inform you that OTI allows direct activity read-out. I can forward a concise presentation.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m04",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.upshaw@yarrowmere.example",
+   "sent_at": "2025-09-30T13:38:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Ximena,\n\nYou’ll find a quote attached for OTI that includes the compounds discussed.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0112-m05",
+   "thread_id": "th_0112",
+   "from": "ximena.upshaw@yarrowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-06T14:38:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nRegrettably, our budget has been redirected, so we must decline.\n\nXimena Upshaw\nLab Manager, Yarrowmere University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m06",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.upshaw@yarrowmere.example",
+   "sent_at": "2025-10-08T18:38:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Ximena,\n\nThank you for the update; I’ll keep in touch in case there are changes.\n\n> Unfortunately the budget was reallocated and we have to decline.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0043",
+ "contact_email": "vera.upshaw@inverlea.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0043-m01",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.upshaw@inverlea.example",
+   "sent_at": "2026-01-13T01:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Vera,\n\nI read your latest paper on kinase inhibitor profiling with great interest. I think the OTI technology could be beneficial for your group at Inverlea Research Centre.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0043-m02",
+   "thread_id": "th_0043",
+   "from": "vera.upshaw@inverlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-17T04:35:00",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar -\n\nI am currently out of the office and will respond when I'm back on the 14th.\n\n> Your recent publication on kinase inhibitor profiling caught my eye; your OTI technology may help your team at Inverlea Research Centre.\n\nThank you,\nVera\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0043-m03",
+   "thread_id": "th_0043",
+   "from": "vera.upshaw@inverlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T09:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nYour email addresses an ongoing issue for us. Can you explain how a pilot would be implemented?\n\nRegards,\nVera Upshaw"
+  },
+  {
+   "id": "th_0043-m04",
+   "thread_id": "th_0043",
+   "from": "elmar@cellarisbio.example",
+   "to": "vera.upshaw@inverlea.example",
+   "sent_at": "2026-01-24T10:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Vera -\n\nThank you for sharing that information. I'll put together a brief overview of how the OTI technology can tackle this and include a few references.\n\nThank you,\nElmar"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0050",
+ "contact_email": "zelda.petrovic@silverfen.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0050-m01",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "zelda.petrovic@silverfen.example",
+   "sent_at": "2025-08-20T23:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Zelda,\n\nI wanted to get in touch as your research on antibody-drug target validation seems like it could benefit from MICRO-TAG® Reagents.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0050-m02",
+   "thread_id": "th_0050",
+   "from": "zelda.petrovic@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-27T04:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThat sounds intriguing. Can you describe how MICRO-TAG® Reagents might work with a project like ours?\n\n> I'm reaching out because your work on antibody-drug target validation looks like a good fit for MICRO-TAG® Reagents.\n\nZelda Petrovic\nDirector of Screening, Silverfen Life Sciences"
+  },
+  {
+   "id": "th_0050-m03",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "zelda.petrovic@silverfen.example",
+   "sent_at": "2025-08-29T09:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Zelda,\n\nI've attached the complete project plan along with the cost details.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m04",
+   "thread_id": "th_0050",
+   "from": "zelda.petrovic@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-06T13:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nUnfortunately, our funding limitations set a lower spending cap per item. What options are available?\n\nZelda Petrovic\nDirector of Screening, Silverfen Life Sciences"
+  },
+  {
+   "id": "th_0050-m05",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "zelda.petrovic@silverfen.example",
+   "sent_at": "2025-09-09T14:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Zelda -\n\nI can provide a 10% discount for bulk orders and we can begin in April. Will that be acceptable?\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m06",
+   "thread_id": "th_0050",
+   "from": "zelda.petrovic@silverfen.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-14T17:07:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe approval has been granted on our end. Please send the documentation so we can proceed.\n\nThanks,\nZelda\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0050-m07",
+   "thread_id": "th_0050",
+   "from": "elmar@cellarisbio.example",
+   "to": "zelda.petrovic@silverfen.example",
+   "sent_at": "2025-09-15T20:07:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Zelda,\n\nThis is great news; I will organize the project team and provide you with a timeline.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

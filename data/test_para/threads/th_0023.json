@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0023",
+ "contact_email": "ivor.garrity@yarrowmere.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0023-m01",
+   "thread_id": "th_0023",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivor.garrity@yarrowmere.example",
+   "sent_at": "2025-11-02T22:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Ivor,\n\nI'm heading outreach at CellarisBio, and I feel your reagents might be a suitable fit for Yarrowmere University Laboratory.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0023-m02",
+   "thread_id": "th_0023",
+   "from": "ivor.garrity@yarrowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-10T00:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are evaluating some options for the next step of our initiative. Interested in hearing your proposal.\n\n> I lead outreach for CellarisBio and thought your reagents could be relevant to Yarrowmere University Laboratory.\n\nRegards,\nIvor"
+  },
+  {
+   "id": "th_0023-m03",
+   "thread_id": "th_0023",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivor.garrity@yarrowmere.example",
+   "sent_at": "2025-11-15T04:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Ivor,\n\nAttached is a quote for the reagents you discussed, including the specified compounds.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0023-m04",
+   "thread_id": "th_0023",
+   "from": "ivor.garrity@yarrowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-20T10:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe quoted price exceeds our budget. Can you offer any discount for purchasing a larger quantity?\n\n> I have attached a quote for your reagents covering the compounds you described.\n\nIvor Garrity\nResearch Associate, Yarrowmere University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0023-m05",
+   "thread_id": "th_0023",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivor.garrity@yarrowmere.example",
+   "sent_at": "2025-11-26T14:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Ivor,\n\nI'll investigate what flexibility we can offer on the terms and get back to you by tomorrow.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0023-m06",
+   "thread_id": "th_0023",
+   "from": "ivor.garrity@yarrowmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-11-28T16:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nConsider this email as confirmation of our acceptance; you will find the signed agreement attached here.\n\nIvor Garrity\nResearch Associate, Yarrowmere University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0023-m07",
+   "thread_id": "th_0023",
+   "from": "elmar@cellarisbio.example",
+   "to": "ivor.garrity@yarrowmere.example",
+   "sent_at": "2025-11-30T21:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Ivor,\n\nAppreciate it. We will confirm the start date and send you the onboarding information soon.\n\nThanks,\nElmar"
+  }
+ ]
+}

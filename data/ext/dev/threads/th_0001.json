@@ -1,0 +1,238 @@
+{
+ "thread_id": "th_0001",
+ "contact_email": "ktakahashi@thirsk-med.example",
+ "subject": "Ion channels project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0001-m01",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktakahashi@thirsk-med.example",
+   "sent_at": "2024-05-16T12:52:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - MICRO-TAG® Services",
+   "body": "Dear Katherine Takahashi,\n\nI hope this finds you well. I'm reaching out because Thirsk Institute for Molecular Medicine is doing interesting work in GPCR pharmacology, and MICRO-TAG® Services may fit some of the ion channels questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMka99fb0d102ddeb2949d7da73284011d1ec73b38f585c9673"
+  },
+  {
+   "id": "th_0001-m02",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-05-24T09:01:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on ion channels where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nKind regards,\nKatherine Takahashi\n\nOn 2024-05-16, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Katherine Takahashi,\n> \n> I hope this finds you well. I'm reaching out because Thirsk Institute for Molecular Medicine is doing interesting work in GPCR pharmacology, and MICRO-TAG® Services may fit some of the ion channels questions your team is working on.",
+   "graph_id": "AAMk5570b14fc8ffff1c250f689871a6e62512fe3a1a042b5150"
+  },
+  {
+   "id": "th_0001-m03",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktakahashi@thirsk-med.example",
+   "sent_at": "2024-05-29T14:30:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Thanks Katherine. Would Friday morning work for a 30-minute call?\n\nBest,\nElmar\n\nOn 2024-05-24, Katherine Takahashi <ktakahashi@thirsk-med.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on ion channels where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMkd2ac2a593b1265cf87bfbbe17b76f946c3a5e1b7bd41bfbe"
+  },
+  {
+   "id": "th_0001-m04",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-05T16:54:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Wednesday works. I'll bring my postdoc along as well.\n\nKind regards,\nKatherine Takahashi",
+   "graph_id": "AAMka2c7802e611f895e6d6e5681e363ee9af7d3e1bd07dbaa4a"
+  },
+  {
+   "id": "th_0001-m05",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-13T07:20:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nKatherine\n\nOn 2024-06-05, Katherine Takahashi <ktakahashi@thirsk-med.example> wrote:\n> Wednesday works. I'll bring my postdoc along as well.\n> \n> Kind regards,",
+   "graph_id": "AAMk4cd8f58fadd13e29cce78d7a5eb09ac45e3092f6b1018775"
+  },
+  {
+   "id": "th_0001-m06",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktakahashi@thirsk-med.example",
+   "sent_at": "2024-06-17T10:39:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Hi Katherine,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2024-06-13, Katherine Takahashi <ktakahashi@thirsk-med.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMkdf3aaa52b11d43d60b9600c11b916220b67982af3220e9b0"
+  },
+  {
+   "id": "th_0001-m07",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-21T14:30:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "One more question - do you have experience with ion channels in primary cells?\n\nRegards,\nKatherine Takahashi\nPostdoctoral Fellow | Thirsk Institute for Molecular Medicine",
+   "graph_id": "AAMk0fe58880acc7d3313128010c608f76ec70bb50d610e21de6"
+  },
+  {
+   "id": "th_0001-m08",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktakahashi@thirsk-med.example",
+   "sent_at": "2024-06-25T07:16:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Dear Katherine Takahashi,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk6cdb24bb6edcfd944bcc13e30ba49407af44f2237954277e"
+  },
+  {
+   "id": "th_0001-m09",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-06-28T11:57:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nThanks,\nKatherine\n\nKatherine Takahashi\nPostdoctoral Fellow\nThirsk Institute for Molecular Medicine",
+   "graph_id": "AAMkf1f583b35862787cc49f283bd2dbe30b1f3a5f13cccac1cc"
+  },
+  {
+   "id": "th_0001-m10",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktakahashi@thirsk-med.example",
+   "sent_at": "2024-07-03T15:21:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Dear Katherine Takahashi,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar\n\nOn 2024-06-28, Katherine Takahashi <ktakahashi@thirsk-med.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Thanks,",
+   "graph_id": "AAMk25c750c4b49cd1b83eb2e95f8ed0871d2b7b2c7799f6c8d1",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0001-m11",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-10T07:17:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nRegards,\nKatherine Takahashi\nPostdoctoral Fellow | Thirsk Institute for Molecular Medicine\n\nOn 2024-07-03, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Katherine Takahashi,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk2b8ac9db7e000a0374d2d5e00d0b85db98422b09b50377cf"
+  },
+  {
+   "id": "th_0001-m12",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-16T11:26:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nKatherine",
+   "graph_id": "AAMk41744a329ecae2ae2e845f8c03c583a4240993fe12d70eb0",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0001-m13",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktakahashi@thirsk-med.example",
+   "sent_at": "2024-07-21T21:33:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Hi Katherine,\n\nThank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for MICRO-TAG® Services.\n\nBest,\nElmar",
+   "graph_id": "AAMk3b3d6b655bb5f84859cae4405eb9bee9c7f608d3e10007af",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0001-m14",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-22T11:11:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest,\nKatherine",
+   "graph_id": "AAMk0e17901b50349384dde9d0b5595e3226a6363950e6323a05"
+  },
+  {
+   "id": "th_0001-m15",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-07-24T07:28:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of January.\n\nThanks,\nKatherine\n\nKatherine Takahashi\nPostdoctoral Fellow\nThirsk Institute for Molecular Medicine",
+   "graph_id": "AAMk7a27c5e02e71c1f6be2293f09841b4ca4d18416537bbdda1"
+  },
+  {
+   "id": "th_0001-m16",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktakahashi@thirsk-med.example",
+   "sent_at": "2024-07-31T15:03:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Hi Katherine,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2024-07-24, Katherine Takahashi <ktakahashi@thirsk-med.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of January.\n> \n> Thanks,",
+   "graph_id": "AAMkca745ec743cd1ec94536226b4de2b48af4b5a2c8490e7196",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0001-m17",
+   "thread_id": "th_0001",
+   "from": "ktakahashi@thirsk-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-05T12:37:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nBest,\nKatherine",
+   "graph_id": "AAMk5955badbb97a81f3dfb669871f01bd1f9c45a85807707dac",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0001-m18",
+   "thread_id": "th_0001",
+   "from": "elmar@cellarisbio.example",
+   "to": "ktakahashi@thirsk-med.example",
+   "sent_at": "2024-08-10T22:10:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Services",
+   "body": "Dear Katherine Takahashi,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk0389ca7a02f20875162a4c4d17c2d262b4fda2adc72d896e"
+  }
+ ]
+}

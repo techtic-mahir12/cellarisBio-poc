@@ -1,0 +1,124 @@
+{
+ "thread_id": "th_0069",
+ "contact_email": "alina.rossi@moorgate-biosci.example",
+ "subject": "CellarisBio x Moorgate Therapeutics",
+ "messages": [
+  {
+   "id": "th_0069-m01",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "alina.rossi@moorgate-biosci.example",
+   "sent_at": "2026-10-09T16:34:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Moorgate Therapeutics",
+   "body": "Dear Alina Rossi,\n\nI hope this finds you well. I'm reaching out because Moorgate Therapeutics is doing interesting work in T-cell immunology, and OTI may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk50cfdfdb51e2ac46dff5b53577d8e9c5d46b80e2ccbe4a48"
+  },
+  {
+   "id": "th_0069-m02",
+   "thread_id": "th_0069",
+   "from": "alina.rossi@moorgate-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T15:16:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for T-cell immunology work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nKind regards,\nAlina Rossi",
+   "graph_id": "AAMk9c108d57cb40f9c8411dc8c923105426dbec5321dcef5eec"
+  },
+  {
+   "id": "th_0069-m03",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "alina.rossi@moorgate-biosci.example",
+   "sent_at": "2026-10-16T15:14:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Thanks Alina. Would Tuesday morning work for a 30-minute call?\n\nBest,\nElmar\n\nOn 2026-10-12, Alina Rossi <alina.rossi@moorgate-biosci.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for T-cell immunology work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.",
+   "graph_id": "AAMkb59b8ddaf0346acb807dcc281b6a29a24ea4b4623fe14d26"
+  },
+  {
+   "id": "th_0069-m04",
+   "thread_id": "th_0069",
+   "from": "alina.rossi@moorgate-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T11:22:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Thanks, accepted. Talk then.\n\nBest,\nAlina",
+   "graph_id": "AAMk78b2925af5a3e58b871f348f7aa93d006463a99b49ad3dc3"
+  },
+  {
+   "id": "th_0069-m05",
+   "thread_id": "th_0069",
+   "from": "alina.rossi@moorgate-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T08:20:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nRegards,\nAlina Rossi\nPostdoctoral Fellow | Moorgate Therapeutics\n\nOn 2026-10-23, Alina Rossi <alina.rossi@moorgate-biosci.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Best,",
+   "graph_id": "AAMkae3b01932c7d1d897e85c19f7da0044d7540d1590f8d45ca"
+  },
+  {
+   "id": "th_0069-m06",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "alina.rossi@moorgate-biosci.example",
+   "sent_at": "2026-10-26T14:30:21",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Hi Alina,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk95e3fd2d7d632a0fd193d8d82cee6e137834ca2e73ccad87",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0069-m07",
+   "thread_id": "th_0069",
+   "from": "alina.rossi@moorgate-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T15:55:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nBest wishes,\nAlina\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Alina,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk8f1ce966493e362df0109308e70c3cf065b2574873c76dd3"
+  },
+  {
+   "id": "th_0069-m08",
+   "thread_id": "th_0069",
+   "from": "alina.rossi@moorgate-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T07:34:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nAlina\n\nAlina Rossi\nPostdoctoral Fellow\nMoorgate Therapeutics",
+   "graph_id": "AAMka103ad762502f55ca0585ba9e04fe3002166c5f26af67452",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0069-m09",
+   "thread_id": "th_0069",
+   "from": "elmar@cellarisbio.example",
+   "to": "alina.rossi@moorgate-biosci.example",
+   "sent_at": "2026-11-10T09:58:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Moorgate Therapeutics",
+   "body": "Dear Alina Rossi,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar",
+   "graph_id": "AAMk0f8a7670fa2e16162250859250f6ebb439c05c6c0b656aaa",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "thread_id": "th_0009",
+ "contact_email": "katherine.schneider@starling-biosci.example",
+ "subject": "Ion channels project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0009-m01",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.schneider@starling-biosci.example",
+   "sent_at": "2025-07-14T14:11:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Katherine,\n\nI'm Elmar from CellarisBio. Your recent work on chemical biology caught my attention, especially the ion channels angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkf7f30201a7c59f5f1a6b885b4fd6cdf95d7d93b69cd71b3a"
+  },
+  {
+   "id": "th_0009-m02",
+   "thread_id": "th_0009",
+   "from": "katherine.schneider@starling-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-18T12:38:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for chemical biology work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nRegards,\nKatherine Schneider\nHead of Discovery | Starling Therapeutics\n\nOn 2025-07-14, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Katherine,\n> \n> I'm Elmar from CellarisBio. Your recent work on chemical biology caught my attention, especially the ion channels angle. We work with MICRO-TAG® Reagents on exactly this kind of question.",
+   "graph_id": "AAMk9c2ffca6b977adbdb64db4954c07be8d789690cc870627b1"
+  },
+  {
+   "id": "th_0009-m03",
+   "thread_id": "th_0009",
+   "from": "katherine.schneider@starling-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-23T08:27:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nKatherine Schneider",
+   "graph_id": "AAMkc79073732fa96c732bba4cbc2a2af79a8cc8baa386325ed8"
+  },
+  {
+   "id": "th_0009-m04",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.schneider@starling-biosci.example",
+   "sent_at": "2025-07-28T10:36:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Schneider,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk1d1f882eda1c19f2e4c87c77f2938e6e7594d2318fe89d56"
+  },
+  {
+   "id": "th_0009-m05",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.schneider@starling-biosci.example",
+   "sent_at": "2025-07-30T11:33:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Katherine,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-07-28, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Schneider,\n> \n> Yes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk5bdeb96c66fdaa69670001678de9c6534ecc7818adefcb38",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0009-m06",
+   "thread_id": "th_0009",
+   "from": "katherine.schneider@starling-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-01T15:06:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nKatherine Schneider\n\nOn 2025-07-30, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Katherine,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk96d3d3a511e3d560a815c01fe94c68f504ab4120e5f24345",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0009-m07",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.schneider@starling-biosci.example",
+   "sent_at": "2025-08-04T09:09:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Katherine,\n\nThank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk915581e811885faf0f38594a5dc77cdaac933c720fb96bc8",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0009-m08",
+   "thread_id": "th_0009",
+   "from": "katherine.schneider@starling-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-05T16:22:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nKind regards,\nKatherine Schneider",
+   "graph_id": "AAMk613ea2f1f7430ec086d5b3ea8f326ab92bcde8fcd8fd1287"
+  },
+  {
+   "id": "th_0009-m09",
+   "thread_id": "th_0009",
+   "from": "katherine.schneider@starling-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-13T12:53:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nKind regards,\nKatherine Schneider\n\nOn 2025-08-05, Katherine Schneider <katherine.schneider@starling-biosci.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Kind regards,",
+   "graph_id": "AAMk83b4d69ebe295319b8c0b6bc1b4ef3c07458f7eafbc6a1a5",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0009-m10",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.schneider@starling-biosci.example",
+   "sent_at": "2025-08-17T03:59:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Schneider,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk77aec30ad56734f25e3b9872a537b25646f31352f05cbe73"
+  }
+ ]
+}

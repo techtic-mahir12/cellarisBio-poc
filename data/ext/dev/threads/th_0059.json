@@ -1,0 +1,118 @@
+{
+ "thread_id": "th_0059",
+ "contact_email": "anouk.vogel@epsom-inst.example",
+ "subject": "CellarisBio x University of Epsom",
+ "messages": [
+  {
+   "id": "th_0059-m01",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "anouk.vogel@epsom-inst.example",
+   "sent_at": "2026-10-02T10:26:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x University of Epsom",
+   "body": "Dear Dr. Vogel,\n\nI hope this finds you well. I'm reaching out because University of Epsom is doing interesting work in RNA therapeutics, and MICRO-TAG® Services may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk7370ce4087fd01cca62e2ffaebbb99f83d3786ddf673c0a1"
+  },
+  {
+   "id": "th_0059-m02",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "anouk.vogel@epsom-inst.example",
+   "sent_at": "2026-10-05T16:19:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Dear Dr. Vogel,\n\nI wanted to check whether my earlier message reached you. If RNA therapeutics is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-10-02, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Vogel,\n> \n> I hope this finds you well. I'm reaching out because University of Epsom is doing interesting work in RNA therapeutics, and MICRO-TAG® Services may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMk62a30cf66c2a91d3f824e13ba5cde553c6004d703810ce31"
+  },
+  {
+   "id": "th_0059-m03",
+   "thread_id": "th_0059",
+   "from": "anouk.vogel@epsom-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-11T18:09:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nRegards,\nAnouk Vogel\nStaff Scientist | University of Epsom",
+   "graph_id": "AAMk4164dcdfa206bc753af83113b0616368c0b478bdd1cc47bf"
+  },
+  {
+   "id": "th_0059-m04",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "anouk.vogel@epsom-inst.example",
+   "sent_at": "2026-10-12T07:50:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Thanks Anouk. Would Wednesday morning work for a 30-minute call?\n\nBest,\nElmar\n\nOn 2026-10-11, Anouk Vogel <anouk.vogel@epsom-inst.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on E3 ligases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk3144b5c024784adb477cde82f768c4776ab62370025fe3d1"
+  },
+  {
+   "id": "th_0059-m05",
+   "thread_id": "th_0059",
+   "from": "anouk.vogel@epsom-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T10:49:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Thanks, accepted. Talk then.\n\nBest wishes,\nAnouk\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Anouk. Would Wednesday morning work for a 30-minute call?\n> \n> Best,",
+   "graph_id": "AAMk32c3f84f6d6cfc8542025a7452b3967bc7409d382f502293"
+  },
+  {
+   "id": "th_0059-m06",
+   "thread_id": "th_0059",
+   "from": "anouk.vogel@epsom-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T07:05:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x University of Epsom",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nAnouk",
+   "graph_id": "AAMk8f73ea50cb3f83118c73998c473dbc0c040a1d6a32e77f56"
+  },
+  {
+   "id": "th_0059-m07",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "anouk.vogel@epsom-inst.example",
+   "sent_at": "2026-10-22T14:28:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Hi Anouk,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar\n\nOn 2026-10-20, Anouk Vogel <anouk.vogel@epsom-inst.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best,",
+   "graph_id": "AAMk45e50e47337acc0d9bd007d2c49a3efb50e3489e3cfbe6dc"
+  },
+  {
+   "id": "th_0059-m08",
+   "thread_id": "th_0059",
+   "from": "elmar@cellarisbio.example",
+   "to": "anouk.vogel@epsom-inst.example",
+   "sent_at": "2026-10-28T12:36:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Dear Dr. Vogel,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar\n\nOn 2026-10-22, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Anouk,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk885abacb860a9bc91b701f3717bf563f4679c60b89150c56",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0059-m09",
+   "thread_id": "th_0059",
+   "from": "anouk.vogel@epsom-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-04T12:48:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nThanks,\nAnouk\n\nAnouk Vogel\nStaff Scientist\nUniversity of Epsom\n\nOn 2026-10-28, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Vogel,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk337682690a1aa13b16a223561814158e0b5515db068c0a71"
+  }
+ ]
+}

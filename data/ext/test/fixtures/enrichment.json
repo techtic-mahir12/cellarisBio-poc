@@ -1,0 +1,2588 @@
+{
+ "_note": "Stand-in for an enrichment provider: fixed lookup table.",
+ "organizations": [
+  {
+   "name": "Wexford Pharma",
+   "domain": "wexford-ls.example",
+   "type": "pharma",
+   "country": "DE"
+  },
+  {
+   "name": "Redfern Institute for Molecular Medicine",
+   "domain": "redfern-inst.example",
+   "type": "academic",
+   "country": "DE"
+  },
+  {
+   "name": "Uxbridge Cancer Research Centre",
+   "domain": "uxbridge-univ.example",
+   "type": "academic",
+   "country": "NL"
+  },
+  {
+   "name": "Lowell University Medical Center",
+   "domain": "lowell-inst.example",
+   "type": "academic",
+   "country": "DE"
+  },
+  {
+   "name": "Thirsk Preclinical CRO",
+   "domain": "thirsk-cro.example",
+   "type": "cro",
+   "country": "SE"
+  },
+  {
+   "name": "Ilford Life Sciences",
+   "domain": "ilfordpharma.example",
+   "type": "pharma",
+   "country": "SG"
+  },
+  {
+   "name": "University of Cromer",
+   "domain": "cromer-inst.example",
+   "type": "academic",
+   "country": "CH"
+  },
+  {
+   "name": "Coldstream Pharma",
+   "domain": "coldstream-ls.example",
+   "type": "pharma",
+   "country": "SG"
+  },
+  {
+   "name": "Hawthorne University Medical Center",
+   "domain": "hawthorne-ri.example",
+   "type": "academic",
+   "country": "NL"
+  },
+  {
+   "name": "University of Gladstone",
+   "domain": "gladstone-univ.example",
+   "type": "academic",
+   "country": "UK"
+  },
+  {
+   "name": "Saltmarsh Research Services",
+   "domain": "saltmarsh-cro.example",
+   "type": "cro",
+   "country": "SE"
+  },
+  {
+   "name": "Birchfield University Medical Center",
+   "domain": "birchfield-med.example",
+   "type": "academic",
+   "country": "US"
+  },
+  {
+   "name": "Foxglove Institute of Biochemistry",
+   "domain": "foxglove-ri.example",
+   "type": "academic",
+   "country": "CH"
+  },
+  {
+   "name": "University of Ashgrove",
+   "domain": "ashgrove-univ.example",
+   "type": "academic",
+   "country": "BE"
+  },
+  {
+   "name": "Kestrel Institute of Biochemistry",
+   "domain": "kestrel-univ.example",
+   "type": "academic",
+   "country": "UK"
+  },
+  {
+   "name": "Glenrock University Medical Center",
+   "domain": "glenrock-inst.example",
+   "type": "academic",
+   "country": "FR"
+  },
+  {
+   "name": "Valebrook Therapeutics",
+   "domain": "valebrook-biosci.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Amberley Cancer Research Centre",
+   "domain": "amberley-med.example",
+   "type": "academic",
+   "country": "SE"
+  },
+  {
+   "name": "Ironwood Therapeutics",
+   "domain": "ironwoodbio.example",
+   "type": "biotech",
+   "country": "BE"
+  },
+  {
+   "name": "Pinecrest Pharma",
+   "domain": "pinecrest-ls.example",
+   "type": "pharma",
+   "country": "JP"
+  },
+  {
+   "name": "Eastgate Cancer Research Centre",
+   "domain": "eastgate-inst.example",
+   "type": "academic",
+   "country": "CH"
+  },
+  {
+   "name": "Starling Therapeutics",
+   "domain": "starling-biosci.example",
+   "type": "biotech",
+   "country": "NL"
+  },
+  {
+   "name": "Inverness Institute for Molecular Medicine",
+   "domain": "inverness-med.example",
+   "type": "academic",
+   "country": "SG"
+  },
+  {
+   "name": "University of Holloway",
+   "domain": "holloway-inst.example",
+   "type": "academic",
+   "country": "IE"
+  },
+  {
+   "name": "Blackwood Biosciences",
+   "domain": "blackwood-tx.example",
+   "type": "biotech",
+   "country": "DK"
+  },
+  {
+   "name": "Quarry Hill Biologics",
+   "domain": "quarryhill-biosci.example",
+   "type": "biotech",
+   "country": "JP"
+  },
+  {
+   "name": "Whitby Biologics",
+   "domain": "whitbybio.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Malvern Therapeutics",
+   "domain": "malvern-biosci.example",
+   "type": "biotech",
+   "country": "CH"
+  },
+  {
+   "name": "Brookhaven Research Services",
+   "domain": "brookhaven-research.example",
+   "type": "cro",
+   "country": "JP"
+  },
+  {
+   "name": "Goring Preclinical CRO",
+   "domain": "goring-cro.example",
+   "type": "cro",
+   "country": "UK"
+  },
+  {
+   "name": "Fenwick Discovery Partners",
+   "domain": "fenwick-research.example",
+   "type": "cro",
+   "country": "NL"
+  },
+  {
+   "name": "Epsom Discovery Partners",
+   "domain": "epsom-cro.example",
+   "type": "cro",
+   "country": "US"
+  },
+  {
+   "name": "Elton Discovery Partners",
+   "domain": "elton-cro.example",
+   "type": "cro",
+   "country": "IE"
+  },
+  {
+   "name": "Ventnor Biologics",
+   "domain": "ventnor-tx.example",
+   "type": "biotech",
+   "country": "FR"
+  },
+  {
+   "name": "Dalton University Medical Center",
+   "domain": "dalton-inst.example",
+   "type": "academic",
+   "country": "AT"
+  },
+  {
+   "name": "Norton Institute of Biochemistry",
+   "domain": "norton-med.example",
+   "type": "academic",
+   "country": "AT"
+  },
+  {
+   "name": "University of Marlowe",
+   "domain": "marlowe-univ.example",
+   "type": "academic",
+   "country": "JP"
+  },
+  {
+   "name": "Tidewell Institute of Biochemistry",
+   "domain": "tidewell-ri.example",
+   "type": "academic",
+   "country": "DE"
+  },
+  {
+   "name": "Orchard Vale University Medical Center",
+   "domain": "orchardvale-ri.example",
+   "type": "academic",
+   "country": "CH"
+  },
+  {
+   "name": "Penrith Bio",
+   "domain": "penrith-tx.example",
+   "type": "biotech",
+   "country": "UK"
+  },
+  {
+   "name": "Carrick Therapeutics",
+   "domain": "carrick-biosci.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Netherby Bio",
+   "domain": "netherbybio.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Fairhaven Genomics",
+   "domain": "fairhaven-tx.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Sheffield Vale Therapeutics",
+   "domain": "sheffieldvalebio.example",
+   "type": "biotech",
+   "country": "IE"
+  },
+  {
+   "name": "Verwood Pharmaceuticals",
+   "domain": "verwood-ls.example",
+   "type": "pharma",
+   "country": "SG"
+  },
+  {
+   "name": "Marlow Institute of Biochemistry",
+   "domain": "marlow-ri.example",
+   "type": "academic",
+   "country": "NL"
+  },
+  {
+   "name": "Moorgate Therapeutics",
+   "domain": "moorgate-tx.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Ulverston Pharmaceuticals",
+   "domain": "ulverston-ls.example",
+   "type": "pharma",
+   "country": "US"
+  },
+  {
+   "name": "Tamworth Cancer Research Centre",
+   "domain": "tamworth-med.example",
+   "type": "academic",
+   "country": "IE"
+  },
+  {
+   "name": "Harrowgate Genomics",
+   "domain": "harrowgatebio.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Zephyr Life Sciences",
+   "domain": "zephyrpharma.example",
+   "type": "pharma",
+   "country": "US"
+  },
+  {
+   "name": "Whitmore Therapeutics",
+   "domain": "whitmorebio.example",
+   "type": "biotech",
+   "country": "FR"
+  },
+  {
+   "name": "Alderwick Cancer Research Centre",
+   "domain": "alderwick-inst.example",
+   "type": "academic",
+   "country": "US"
+  },
+  {
+   "name": "University of Alnwick",
+   "domain": "alnwick-ri.example",
+   "type": "academic",
+   "country": "SE"
+  },
+  {
+   "name": "University of Bramley",
+   "domain": "bramley-ri.example",
+   "type": "academic",
+   "country": "DK"
+  },
+  {
+   "name": "University of Prestwick",
+   "domain": "prestwick-univ.example",
+   "type": "academic",
+   "country": "FR"
+  },
+  {
+   "name": "Upland Pharmaceuticals",
+   "domain": "upland-ls.example",
+   "type": "pharma",
+   "country": "US"
+  },
+  {
+   "name": "Rosedale Biosciences",
+   "domain": "rosedale-biosci.example",
+   "type": "biotech",
+   "country": "AT"
+  },
+  {
+   "name": "Frome Life Sciences",
+   "domain": "frome-ls.example",
+   "type": "pharma",
+   "country": "CH"
+  },
+  {
+   "name": "University of Keswick",
+   "domain": "keswick-med.example",
+   "type": "academic",
+   "country": "US"
+  },
+  {
+   "name": "Garston Discovery Partners",
+   "domain": "garston-research.example",
+   "type": "cro",
+   "country": "DK"
+  },
+  {
+   "name": "Stonebridge Institute of Biochemistry",
+   "domain": "stonebridge-inst.example",
+   "type": "academic",
+   "country": "SG"
+  },
+  {
+   "name": "Oldcastle Biologics",
+   "domain": "oldcastle-biosci.example",
+   "type": "biotech",
+   "country": "UK"
+  },
+  {
+   "name": "University of Falkirk",
+   "domain": "falkirk-univ.example",
+   "type": "academic",
+   "country": "DK"
+  },
+  {
+   "name": "University of Yarrow",
+   "domain": "yarrow-univ.example",
+   "type": "academic",
+   "country": "DK"
+  },
+  {
+   "name": "Windermere Bio",
+   "domain": "windermerebio.example",
+   "type": "biotech",
+   "country": "IE"
+  },
+  {
+   "name": "Hollins University Medical Center",
+   "domain": "hollins-inst.example",
+   "type": "academic",
+   "country": "US"
+  },
+  {
+   "name": "Clearwater Institute for Molecular Medicine",
+   "domain": "clearwater-ri.example",
+   "type": "academic",
+   "country": "SG"
+  },
+  {
+   "name": "Ravensworth Life Sciences",
+   "domain": "ravensworthpharma.example",
+   "type": "pharma",
+   "country": "US"
+  },
+  {
+   "name": "Marbury Pharmaceuticals",
+   "domain": "marburypharma.example",
+   "type": "pharma",
+   "country": "DE"
+  },
+  {
+   "name": "Evergreen Genomics",
+   "domain": "evergreenbio.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Thornfield Cancer Research Centre",
+   "domain": "thornfield-ri.example",
+   "type": "academic",
+   "country": "CH"
+  },
+  {
+   "name": "Lakemont Institute for Molecular Medicine",
+   "domain": "lakemont-univ.example",
+   "type": "academic",
+   "country": "DK"
+  },
+  {
+   "name": "Farley Therapeutics",
+   "domain": "farley-tx.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Ludlow Genomics",
+   "domain": "ludlowbio.example",
+   "type": "biotech",
+   "country": "DE"
+  },
+  {
+   "name": "Bellmont Genomics",
+   "domain": "bellmontbio.example",
+   "type": "biotech",
+   "country": "NL"
+  },
+  {
+   "name": "Kirkwall Institute of Biochemistry",
+   "domain": "kirkwall-univ.example",
+   "type": "academic",
+   "country": "BE"
+  },
+  {
+   "name": "Northcliff Biologics",
+   "domain": "northcliff-biosci.example",
+   "type": "biotech",
+   "country": "BE"
+  },
+  {
+   "name": "University of Buxton",
+   "domain": "buxton-univ.example",
+   "type": "academic",
+   "country": "DK"
+  },
+  {
+   "name": "Elmstead Institute of Biochemistry",
+   "domain": "elmstead-med.example",
+   "type": "academic",
+   "country": "US"
+  },
+  {
+   "name": "Newhall University Medical Center",
+   "domain": "newhall-ri.example",
+   "type": "academic",
+   "country": "AT"
+  },
+  {
+   "name": "Juniper Therapeutics",
+   "domain": "juniperbio.example",
+   "type": "biotech",
+   "country": "UK"
+  },
+  {
+   "name": "Larchmont Bio",
+   "domain": "larchmont-biosci.example",
+   "type": "biotech",
+   "country": "AT"
+  },
+  {
+   "name": "University of Driftwood",
+   "domain": "driftwood-univ.example",
+   "type": "academic",
+   "country": "UK"
+  },
+  {
+   "name": "Aldermoor University Medical Center",
+   "domain": "aldermoor-univ.example",
+   "type": "academic",
+   "country": "BE"
+  },
+  {
+   "name": "Kendal Biosciences",
+   "domain": "kendalbio.example",
+   "type": "biotech",
+   "country": "SG"
+  },
+  {
+   "name": "Dorking Preclinical CRO",
+   "domain": "dorking-cro.example",
+   "type": "cro",
+   "country": "AT"
+  },
+  {
+   "name": "Woodhall Institute for Molecular Medicine",
+   "domain": "woodhall-med.example",
+   "type": "academic",
+   "country": "FR"
+  },
+  {
+   "name": "Yeovil Biologics",
+   "domain": "yeovil-biosci.example",
+   "type": "biotech",
+   "country": "UK"
+  },
+  {
+   "name": "University of Rookwood",
+   "domain": "rookwood-ri.example",
+   "type": "academic",
+   "country": "FR"
+  },
+  {
+   "name": "University of Kingsfold",
+   "domain": "kingsfold-ri.example",
+   "type": "academic",
+   "country": "SG"
+  },
+  {
+   "name": "University of Selby",
+   "domain": "selby-med.example",
+   "type": "academic",
+   "country": "UK"
+  },
+  {
+   "name": "Hexham Genomics",
+   "domain": "hexhambio.example",
+   "type": "biotech",
+   "country": "UK"
+  },
+  {
+   "name": "Halden Pharma",
+   "domain": "haldenpharma.example",
+   "type": "pharma",
+   "country": "DK"
+  },
+  {
+   "name": "Lindenhof Biosciences",
+   "domain": "lindenhof-tx.example",
+   "type": "biotech",
+   "country": "AT"
+  },
+  {
+   "name": "Ellsworth Bio",
+   "domain": "ellsworthbio.example",
+   "type": "biotech",
+   "country": "FR"
+  },
+  {
+   "name": "Jesmond Biologics",
+   "domain": "jesmond-tx.example",
+   "type": "biotech",
+   "country": "IE"
+  },
+  {
+   "name": "Brightwater University Medical Center",
+   "domain": "brightwater-med.example",
+   "type": "academic",
+   "country": "UK"
+  },
+  {
+   "name": "Oakhurst Biosciences",
+   "domain": "oakhurst-biosci.example",
+   "type": "biotech",
+   "country": "FR"
+  },
+  {
+   "name": "Ivybridge Institute for Molecular Medicine",
+   "domain": "ivybridge-med.example",
+   "type": "academic",
+   "country": "US"
+  },
+  {
+   "name": "Kenwood Pharma",
+   "domain": "kenwood-ls.example",
+   "type": "pharma",
+   "country": "FR"
+  },
+  {
+   "name": "Silverbirch Institute for Molecular Medicine",
+   "domain": "silverbirch-inst.example",
+   "type": "academic",
+   "country": "DE"
+  },
+  {
+   "name": "Corvane Biologics",
+   "domain": "corvanebio.example",
+   "type": "biotech",
+   "country": "US"
+  },
+  {
+   "name": "Cedarline Discovery Partners",
+   "domain": "cedarline-cro.example",
+   "type": "cro",
+   "country": "UK"
+  },
+  {
+   "name": "Zennor Institute for Molecular Medicine",
+   "domain": "zennor-univ.example",
+   "type": "academic",
+   "country": "UK"
+  },
+  {
+   "name": "Hendon Biosciences",
+   "domain": "hendonbio.example",
+   "type": "biotech",
+   "country": "BE"
+  },
+  {
+   "name": "University of Sunhaven",
+   "domain": "sunhaven-inst.example",
+   "type": "academic",
+   "country": "US"
+  },
+  {
+   "name": "Greystone Biosciences",
+   "domain": "greystone-biosci.example",
+   "type": "biotech",
+   "country": "CH"
+  }
+ ],
+ "domain_aliases": {
+  "lowell-mail.example": "lowell-inst.example",
+  "cromer-mail.example": "cromer-inst.example",
+  "saltmarsh-mail.example": "saltmarsh-cro.example",
+  "amberley-mail.example": "amberley-med.example",
+  "holloway-mail.example": "holloway-inst.example",
+  "marlow-mail.example": "marlow-ri.example",
+  "keswick-mail.example": "keswick-med.example",
+  "garston-mail.example": "garston-research.example",
+  "farley-mail.example": "farley-tx.example",
+  "northcliff-mail.example": "northcliff-biosci.example",
+  "elmstead-mail.example": "elmstead-med.example",
+  "newhall-mail.example": "newhall-ri.example",
+  "dorking-mail.example": "dorking-cro.example",
+  "halden-mail.example": "haldenpharma.example",
+  "lindenhof-mail.example": "lindenhof-tx.example",
+  "silverbirch-mail.example": "silverbirch-inst.example",
+  "sunhaven-mail.example": "sunhaven-inst.example"
+ },
+ "by_email": {
+  "aabebe@sunhaven-inst.example": {
+   "title": "Principal Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "GPCRs",
+   "org_domain": "sunhaven-inst.example"
+  },
+  "aandersson@windermerebio.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase signalling",
+   "target_class": "cytokine receptors",
+   "org_domain": "windermerebio.example"
+  },
+  "acastellanos@fairhaven-tx.example": {
+   "title": "VP Research",
+   "research_focus": "inflammation biology",
+   "target_class": "GPCRs",
+   "org_domain": "fairhaven-tx.example"
+  },
+  "achterberg@marlowe-univ.example": {
+   "title": "Senior Scientist",
+   "research_focus": "antibody engineering",
+   "target_class": "cytokine receptors",
+   "org_domain": "marlowe-univ.example"
+  },
+  "adrian.schulz@evergreenbio.example": {
+   "title": "Senior Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "transcription factors",
+   "org_domain": "evergreenbio.example"
+  },
+  "aduval@northcliff-biosci.example": {
+   "title": "Head of Protein Sciences",
+   "research_focus": "stem cell differentiation",
+   "target_class": "epigenetic readers",
+   "org_domain": "northcliff-biosci.example"
+  },
+  "aisha.becker@verwood-ls.example": {
+   "title": "Staff Scientist",
+   "research_focus": "cell therapy",
+   "target_class": "GPCRs",
+   "org_domain": "verwood-ls.example"
+  },
+  "aisha.johansson@tamworth-med.example": {
+   "title": "Principal Investigator",
+   "research_focus": "antibody engineering",
+   "target_class": "transcription factors",
+   "org_domain": "tamworth-med.example"
+  },
+  "akaur@ellsworthbio.example": {
+   "title": "Marketing Associate",
+   "research_focus": "targeted protein degradation",
+   "target_class": "membrane transporters",
+   "org_domain": "ellsworthbio.example"
+  },
+  "akuhn@orchardvale-ri.example": {
+   "title": "Staff Scientist",
+   "research_focus": "targeted protein degradation",
+   "target_class": "transcription factors",
+   "org_domain": "orchardvale-ri.example"
+  },
+  "alina.andersson@windermerebio.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase signalling",
+   "target_class": "cytokine receptors",
+   "org_domain": "windermerebio.example"
+  },
+  "alina.fischer@zephyrpharma.example": {
+   "title": "Head of Discovery",
+   "research_focus": "single-cell proteomics",
+   "target_class": "GPCRs",
+   "org_domain": "zephyrpharma.example"
+  },
+  "alina.roth@woodhall-med.example": {
+   "title": "Staff Scientist",
+   "research_focus": "stem cell differentiation",
+   "target_class": "kinases",
+   "org_domain": "woodhall-med.example"
+  },
+  "amara.rautenberg@moorgate-tx.example": {
+   "title": "Research Associate",
+   "research_focus": "single-cell proteomics",
+   "target_class": "transcription factors",
+   "org_domain": "moorgate-tx.example"
+  },
+  "amara.weber@kirkwall-univ.example": {
+   "title": "Principal Investigator",
+   "research_focus": "antibody engineering",
+   "target_class": "membrane transporters",
+   "org_domain": "kirkwall-univ.example"
+  },
+  "amarab@zennor-univ.example": {
+   "title": "Research Associate",
+   "research_focus": "stem cell differentiation",
+   "target_class": "membrane transporters",
+   "org_domain": "zennor-univ.example"
+  },
+  "amelia.wagner@falkirk-univ.example": {
+   "title": "VP Discovery Biology",
+   "research_focus": "antibody engineering",
+   "target_class": "membrane transporters",
+   "org_domain": "falkirk-univ.example"
+  },
+  "amelia_popescu@brookhaven-research.example": {
+   "title": "Staff Scientist",
+   "research_focus": "RNA therapeutics",
+   "target_class": "epigenetic readers",
+   "org_domain": "brookhaven-research.example"
+  },
+  "amelia_seidel@aldermoor-univ.example": {
+   "title": "Principal Investigator",
+   "research_focus": "T-cell immunology",
+   "target_class": "GPCRs",
+   "org_domain": "aldermoor-univ.example"
+  },
+  "anakamura@silverbirch-inst.example": {
+   "title": "Senior Scientist",
+   "research_focus": "neurodegeneration",
+   "target_class": "membrane transporters",
+   "org_domain": "silverbirch-inst.example"
+  },
+  "anakamura@whitbybio.example": {
+   "title": "Research Associate",
+   "research_focus": "tumour microenvironment",
+   "target_class": "membrane transporters",
+   "org_domain": "whitbybio.example"
+  },
+  "andreas.lindgren@silverbirch-inst.example": {
+   "title": "Office Administrator",
+   "research_focus": "cell therapy",
+   "target_class": "ion channels",
+   "org_domain": "silverbirch-inst.example"
+  },
+  "andreas.montgomery@kenwood-ls.example": {
+   "title": "Principal Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "kinases",
+   "org_domain": "kenwood-ls.example"
+  },
+  "andreas.winkler@keswick-med.example": {
+   "title": "Research Associate",
+   "research_focus": "neurodegeneration",
+   "target_class": "epigenetic readers",
+   "org_domain": "keswick-med.example"
+  },
+  "anna.osei@uxbridge-univ.example": {
+   "title": "Associate Professor",
+   "research_focus": "RNA therapeutics",
+   "target_class": "membrane transporters",
+   "org_domain": "uxbridge-univ.example"
+  },
+  "anna.yilmaz@thornfield-ri.example": {
+   "title": "Office Administrator",
+   "research_focus": "cell therapy",
+   "target_class": "cytokine receptors",
+   "org_domain": "thornfield-ri.example"
+  },
+  "annao@marburypharma.example": {
+   "title": "Associate Professor",
+   "research_focus": "RNA therapeutics",
+   "target_class": "membrane transporters",
+   "org_domain": "marburypharma.example"
+  },
+  "anouk.hansen@falkirk-univ.example": {
+   "title": "Staff Scientist",
+   "research_focus": "tumour microenvironment",
+   "target_class": "ion channels",
+   "org_domain": "falkirk-univ.example"
+  },
+  "anouk.johansson@glenrock-inst.example": {
+   "title": "Principal Scientist",
+   "research_focus": "membrane protein biology",
+   "target_class": "transcription factors",
+   "org_domain": "glenrock-inst.example"
+  },
+  "anouk.kraus@bramley-ri.example": {
+   "title": "Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "kinases",
+   "org_domain": "bramley-ri.example"
+  },
+  "anouk.kraus@juniperbio.example": {
+   "title": "Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "kinases",
+   "org_domain": "juniperbio.example"
+  },
+  "anouk.vogt@buxton-univ.example": {
+   "title": "Office Administrator",
+   "research_focus": "antibody engineering",
+   "target_class": "epigenetic readers",
+   "org_domain": "buxton-univ.example"
+  },
+  "anoukh@harrowgatebio.example": {
+   "title": "Principal Investigator",
+   "research_focus": "stem cell differentiation",
+   "target_class": "ion channels",
+   "org_domain": "harrowgatebio.example"
+  },
+  "aosei@ashgrove-univ.example": {
+   "title": "Associate Professor",
+   "research_focus": "chemical biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "ashgrove-univ.example"
+  },
+  "aricci@ventnor-tx.example": {
+   "title": "Professor",
+   "research_focus": "single-cell proteomics",
+   "target_class": "cytokine receptors",
+   "org_domain": "ventnor-tx.example"
+  },
+  "arjun.becker@redfern-inst.example": {
+   "title": "Director, Translational Research",
+   "research_focus": "kinase signalling",
+   "target_class": "cytokine receptors",
+   "org_domain": "redfern-inst.example"
+  },
+  "awojciechowski@wexford-ls.example": {
+   "title": "Staff Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "ion channels",
+   "org_domain": "wexford-ls.example"
+  },
+  "ayilmaz@alderwick-inst.example": {
+   "title": "Group Leader",
+   "research_focus": "single-cell proteomics",
+   "target_class": "ion channels",
+   "org_domain": "alderwick-inst.example"
+  },
+  "beatriz.brandt@dorking-cro.example": {
+   "title": "Graduate Student",
+   "research_focus": "epigenetic regulation",
+   "target_class": "epigenetic readers",
+   "org_domain": "dorking-cro.example"
+  },
+  "benedikt.chen@oakhurst-biosci.example": {
+   "title": "Professor",
+   "research_focus": "membrane protein biology",
+   "target_class": "epigenetic readers",
+   "org_domain": "oakhurst-biosci.example"
+  },
+  "brandt@hexhambio.example": {
+   "title": "Staff Scientist",
+   "research_focus": "targeted protein degradation",
+   "target_class": "E3 ligases",
+   "org_domain": "hexhambio.example"
+  },
+  "busch@harrowgatebio.example": {
+   "title": "Professor",
+   "research_focus": "targeted protein degradation",
+   "target_class": "ion channels",
+   "org_domain": "harrowgatebio.example"
+  },
+  "busch@ravensworthpharma.example": {
+   "title": "Research Associate",
+   "research_focus": "RNA therapeutics",
+   "target_class": "GPCRs",
+   "org_domain": "ravensworthpharma.example"
+  },
+  "carmen.marchetti@quarryhill-biosci.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "T-cell immunology",
+   "target_class": "membrane transporters",
+   "org_domain": "quarryhill-biosci.example"
+  },
+  "ccosta@foxglove-ri.example": {
+   "title": "Professor",
+   "research_focus": "single-cell proteomics",
+   "target_class": "transcription factors",
+   "org_domain": "foxglove-ri.example"
+  },
+  "cengel@yarrow-univ.example": {
+   "title": "Principal Scientist",
+   "research_focus": "epigenetic regulation",
+   "target_class": "epigenetic readers",
+   "org_domain": "yarrow-univ.example"
+  },
+  "charlotte.hartmann@orchardvale-ri.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "chemical biology",
+   "target_class": "GPCRs",
+   "org_domain": "orchardvale-ri.example"
+  },
+  "charlotte.santos@hawthorne-ri.example": {
+   "title": "Principal Investigator",
+   "research_focus": "targeted protein degradation",
+   "target_class": "membrane transporters",
+   "org_domain": "hawthorne-ri.example"
+  },
+  "charlottel@ventnor-tx.example": {
+   "title": "Scientist",
+   "research_focus": "structural biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "ventnor-tx.example"
+  },
+  "chloe.jung@holloway-inst.example": {
+   "title": "VP Research",
+   "research_focus": "kinase signalling",
+   "target_class": "cytokine receptors",
+   "org_domain": "holloway-inst.example"
+  },
+  "chloe.schulz@evergreenbio.example": {
+   "title": "Research Associate",
+   "research_focus": "structural biology",
+   "target_class": "E3 ligases",
+   "org_domain": "evergreenbio.example"
+  },
+  "christoph.achterberg@fenwick-research.example": {
+   "title": "Principal Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "membrane transporters",
+   "org_domain": "fenwick-research.example"
+  },
+  "christoph.wagner@farley-tx.example": {
+   "title": "Associate Professor",
+   "research_focus": "structural biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "farley-tx.example"
+  },
+  "clara.eriksson@fenwick-research.example": {
+   "title": "Head of Protein Sciences",
+   "research_focus": "antibody engineering",
+   "target_class": "cytokine receptors",
+   "org_domain": "fenwick-research.example"
+  },
+  "cnovak@greystone-biosci.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "T-cell immunology",
+   "target_class": "transcription factors",
+   "org_domain": "greystone-biosci.example"
+  },
+  "ctakahashi@hexhambio.example": {
+   "title": "Research Associate",
+   "research_focus": "T-cell immunology",
+   "target_class": "transcription factors",
+   "org_domain": "hexhambio.example"
+  },
+  "cwinkler@marburypharma.example": {
+   "title": "Professor",
+   "research_focus": "single-cell proteomics",
+   "target_class": "cytokine receptors",
+   "org_domain": "marburypharma.example"
+  },
+  "daniel.pters@yarrow-univ.example": {
+   "title": "Group Leader",
+   "research_focus": "T-cell immunology",
+   "target_class": "GPCRs",
+   "org_domain": "yarrow-univ.example"
+  },
+  "dmitri.adeyemi@aldermoor-univ.example": {
+   "title": "VP Research",
+   "research_focus": "chemical biology",
+   "target_class": "membrane transporters",
+   "org_domain": "aldermoor-univ.example"
+  },
+  "dmitrik@fenwick-research.example": {
+   "title": "Principal Scientist",
+   "research_focus": "membrane protein biology",
+   "target_class": "E3 ligases",
+   "org_domain": "fenwick-research.example"
+  },
+  "dmitriw@starling-biosci.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "antibody engineering",
+   "target_class": "epigenetic readers",
+   "org_domain": "starling-biosci.example"
+  },
+  "dpeters@yarrow-univ.example": {
+   "title": "Group Leader",
+   "research_focus": "T-cell immunology",
+   "target_class": "GPCRs",
+   "org_domain": "yarrow-univ.example"
+  },
+  "dsvensson@blackwood-tx.example": {
+   "title": "Principal Scientist",
+   "research_focus": "RNA therapeutics",
+   "target_class": "ion channels",
+   "org_domain": "blackwood-tx.example"
+  },
+  "eeriksson@hawthorne-ri.example": {
+   "title": "Research Associate",
+   "research_focus": "RNA therapeutics",
+   "target_class": "transcription factors",
+   "org_domain": "hawthorne-ri.example"
+  },
+  "efontaine@amberley-med.example": {
+   "title": "Director of Biology",
+   "research_focus": "chemical biology",
+   "target_class": "ion channels",
+   "org_domain": "amberley-med.example"
+  },
+  "ejohansson@garston-research.example": {
+   "title": "Staff Scientist",
+   "research_focus": "neurodegeneration",
+   "target_class": "GPCRs",
+   "org_domain": "garston-research.example"
+  },
+  "ekimura@lowell-inst.example": {
+   "title": "Principal Investigator",
+   "research_focus": "kinase signalling",
+   "target_class": "membrane transporters",
+   "org_domain": "lowell-inst.example"
+  },
+  "elena.bergmann@greystone-biosci.example": {
+   "title": "Associate Professor",
+   "research_focus": "stem cell differentiation",
+   "target_class": "GPCRs",
+   "org_domain": "greystone-biosci.example"
+  },
+  "elena.lindgren@malvern-biosci.example": {
+   "title": "Marketing Associate",
+   "research_focus": "cell therapy",
+   "target_class": "membrane transporters",
+   "org_domain": "malvern-biosci.example"
+  },
+  "elena.osei@zennor-univ.example": {
+   "title": "Research Associate",
+   "research_focus": "T-cell immunology",
+   "target_class": "GPCRs",
+   "org_domain": "zennor-univ.example"
+  },
+  "elena.pohl@newhall-ri.example": {
+   "title": "Senior Scientist",
+   "research_focus": "single-cell proteomics",
+   "target_class": "cytokine receptors",
+   "org_domain": "newhall-ri.example"
+  },
+  "elena_banerjee@upland-ls.example": {
+   "title": "Principal Scientist",
+   "research_focus": "kinase signalling",
+   "target_class": "transcription factors",
+   "org_domain": "upland-ls.example"
+  },
+  "elena_haas@ellsworthbio.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "tumour microenvironment",
+   "target_class": "transcription factors",
+   "org_domain": "ellsworthbio.example"
+  },
+  "elif.rautenberg@wexford-ls.example": {
+   "title": "Director of Biology",
+   "research_focus": "tumour microenvironment",
+   "target_class": "GPCRs",
+   "org_domain": "wexford-ls.example"
+  },
+  "elif.vogel@blackwood-tx.example": {
+   "title": "Scientist",
+   "research_focus": "tumour microenvironment",
+   "target_class": "GPCRs",
+   "org_domain": "blackwood-tx.example"
+  },
+  "ella.beck@penrith-tx.example": {
+   "title": "Head of Protein Sciences",
+   "research_focus": "cell therapy",
+   "target_class": "kinases",
+   "org_domain": "penrith-tx.example"
+  },
+  "ella.moreno@starling-biosci.example": {
+   "title": "Scientist",
+   "research_focus": "kinase signalling",
+   "target_class": "membrane transporters",
+   "org_domain": "starling-biosci.example"
+  },
+  "emma.haas@dalton-inst.example": {
+   "title": "Senior Scientist",
+   "research_focus": "kinase signalling",
+   "target_class": "epigenetic readers",
+   "org_domain": "dalton-inst.example"
+  },
+  "emma_lindqvist@ivybridge-med.example": {
+   "title": "Research Associate",
+   "research_focus": "epigenetic regulation",
+   "target_class": "ion channels",
+   "org_domain": "ivybridge-med.example"
+  },
+  "erik.johansson@garston-research.example": {
+   "title": "Staff Scientist",
+   "research_focus": "neurodegeneration",
+   "target_class": "GPCRs",
+   "org_domain": "garston-research.example"
+  },
+  "erik.takahashi@zennor-univ.example": {
+   "title": "Director of Biology",
+   "research_focus": "stem cell differentiation",
+   "target_class": "GPCRs",
+   "org_domain": "zennor-univ.example"
+  },
+  "erik.vanderberg@cedarline-cro.example": {
+   "title": "Group Leader",
+   "research_focus": "cell therapy",
+   "target_class": "epigenetic readers",
+   "org_domain": "cedarline-cro.example"
+  },
+  "etan.hartmann@bramley-ri.example": {
+   "title": "Director, Translational Research",
+   "research_focus": "targeted protein degradation",
+   "target_class": "transcription factors",
+   "org_domain": "bramley-ri.example"
+  },
+  "ethan.kowalski@prestwick-univ.example": {
+   "title": "Principal Scientist",
+   "research_focus": "structural biology",
+   "target_class": "membrane transporters",
+   "org_domain": "prestwick-univ.example"
+  },
+  "ethan.nilsson@dorking-cro.example": {
+   "title": "Research Associate",
+   "research_focus": "membrane protein biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "dorking-cro.example"
+  },
+  "ethan.schreiber@tamworth-med.example": {
+   "title": "Associate Professor",
+   "research_focus": "tumour microenvironment",
+   "target_class": "epigenetic readers",
+   "org_domain": "tamworth-med.example"
+  },
+  "ethan_kuhn@ironwoodbio.example": {
+   "title": "Principal Scientist",
+   "research_focus": "T-cell immunology",
+   "target_class": "epigenetic readers",
+   "org_domain": "ironwoodbio.example"
+  },
+  "fatima.svensson@inverness-med.example": {
+   "title": "Director, Translational Research",
+   "research_focus": "targeted protein degradation",
+   "target_class": "GPCRs",
+   "org_domain": "inverness-med.example"
+  },
+  "fbecker@kirkwall-univ.example": {
+   "title": "Head of Discovery",
+   "research_focus": "inflammation biology",
+   "target_class": "ion channels",
+   "org_domain": "kirkwall-univ.example"
+  },
+  "fduval@buxton-univ.example": {
+   "title": "Head of Discovery",
+   "research_focus": "chemical biology",
+   "target_class": "epigenetic readers",
+   "org_domain": "buxton-univ.example"
+  },
+  "felix.bianchi@falkirk-univ.example": {
+   "title": "Principal Scientist",
+   "research_focus": "epigenetic regulation",
+   "target_class": "transcription factors",
+   "org_domain": "falkirk-univ.example"
+  },
+  "felix.mendes@kingsfold-ri.example": {
+   "title": "Senior Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "membrane transporters",
+   "org_domain": "kingsfold-ri.example"
+  },
+  "fferreira@harrowgatebio.example": {
+   "title": "VP Discovery Biology",
+   "research_focus": "inflammation biology",
+   "target_class": "membrane transporters",
+   "org_domain": "harrowgatebio.example"
+  },
+  "fferreira@marlow-ri.example": {
+   "title": "Staff Scientist",
+   "research_focus": "neurodegeneration",
+   "target_class": "membrane transporters",
+   "org_domain": "marlow-ri.example"
+  },
+  "fivanova@oakhurst-biosci.example": {
+   "title": "Scientist",
+   "research_focus": "RNA therapeutics",
+   "target_class": "GPCRs",
+   "org_domain": "oakhurst-biosci.example"
+  },
+  "florian.ferreira@stonebridge-inst.example": {
+   "title": "Principal Scientist",
+   "research_focus": "kinase signalling",
+   "target_class": "E3 ligases",
+   "org_domain": "stonebridge-inst.example"
+  },
+  "florian.weber@rosedale-biosci.example": {
+   "title": "VP Research",
+   "research_focus": "RNA therapeutics",
+   "target_class": "transcription factors",
+   "org_domain": "rosedale-biosci.example"
+  },
+  "frederik.achterberg@prestwick-univ.example": {
+   "title": "Research Associate",
+   "research_focus": "neurodegeneration",
+   "target_class": "cytokine receptors",
+   "org_domain": "prestwick-univ.example"
+  },
+  "frederik.becker@elton-cro.example": {
+   "title": "Head of Discovery",
+   "research_focus": "inflammation biology",
+   "target_class": "ion channels",
+   "org_domain": "elton-cro.example"
+  },
+  "frederik.haas@kingsfold-ri.example": {
+   "title": "Senior Scientist",
+   "research_focus": "stem cell differentiation",
+   "target_class": "cytokine receptors",
+   "org_domain": "kingsfold-ri.example"
+  },
+  "frederik.keller@pinecrest-ls.example": {
+   "title": "Senior Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "membrane transporters",
+   "org_domain": "pinecrest-ls.example"
+  },
+  "frederik.kowalski@lowell-inst.example": {
+   "title": "Professor",
+   "research_focus": "neurodegeneration",
+   "target_class": "ion channels",
+   "org_domain": "lowell-inst.example"
+  },
+  "freya.moreno@epsom-cro.example": {
+   "title": "Staff Scientist",
+   "research_focus": "targeted protein degradation",
+   "target_class": "membrane transporters",
+   "org_domain": "epsom-cro.example"
+  },
+  "gabriel.engel@juniperbio.example": {
+   "title": "Professor",
+   "research_focus": "tumour microenvironment",
+   "target_class": "kinases",
+   "org_domain": "juniperbio.example"
+  },
+  "gabriel.kraus@yeovil-biosci.example": {
+   "title": "Director, Translational Research",
+   "research_focus": "epigenetic regulation",
+   "target_class": "transcription factors",
+   "org_domain": "yeovil-biosci.example"
+  },
+  "gabriel.lindgren@yeovil-biosci.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "chemical biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "yeovil-biosci.example"
+  },
+  "gabriel.pereira@norton-med.example": {
+   "title": "Scientist",
+   "research_focus": "targeted protein degradation",
+   "target_class": "GPCRs",
+   "org_domain": "norton-med.example"
+  },
+  "gandersson@corvanebio.example": {
+   "title": "Research Associate",
+   "research_focus": "T-cell immunology",
+   "target_class": "kinases",
+   "org_domain": "corvanebio.example"
+  },
+  "grace_sommer@northcliff-biosci.example": {
+   "title": "Director of Biology",
+   "research_focus": "kinase signalling",
+   "target_class": "cytokine receptors",
+   "org_domain": "northcliff-biosci.example"
+  },
+  "graceh@marlow-ri.example": {
+   "title": "Principal Investigator",
+   "research_focus": "cell therapy",
+   "target_class": "E3 ligases",
+   "org_domain": "marlow-ri.example"
+  },
+  "gustavo_fischer@ilfordpharma.example": {
+   "title": "Professor",
+   "research_focus": "single-cell proteomics",
+   "target_class": "cytokine receptors",
+   "org_domain": "ilfordpharma.example"
+  },
+  "hana.gallo@alnwick-ri.example": {
+   "title": "Senior Scientist",
+   "research_focus": "stem cell differentiation",
+   "target_class": "cytokine receptors",
+   "org_domain": "alnwick-ri.example"
+  },
+  "hana_adeyemi@jesmond-tx.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "tumour microenvironment",
+   "target_class": "transcription factors",
+   "org_domain": "jesmond-tx.example"
+  },
+  "hartmann@bramley-ri.example": {
+   "title": "Director, Translational Research",
+   "research_focus": "targeted protein degradation",
+   "target_class": "transcription factors",
+   "org_domain": "bramley-ri.example"
+  },
+  "hdvorak@kendalbio.example": {
+   "title": "VP Research",
+   "research_focus": "tumour microenvironment",
+   "target_class": "E3 ligases",
+   "org_domain": "kendalbio.example"
+  },
+  "helena.morales@jesmond-tx.example": {
+   "title": "Principal Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "transcription factors",
+   "org_domain": "jesmond-tx.example"
+  },
+  "helena.tanaka@kirkwall-univ.example": {
+   "title": "Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "GPCRs",
+   "org_domain": "kirkwall-univ.example"
+  },
+  "henrik.keller@glenrock-inst.example": {
+   "title": "Associate Professor",
+   "research_focus": "antibody engineering",
+   "target_class": "ion channels",
+   "org_domain": "glenrock-inst.example"
+  },
+  "hhaas@lowell-inst.example": {
+   "title": "Professor",
+   "research_focus": "inflammation biology",
+   "target_class": "kinases",
+   "org_domain": "lowell-inst.example"
+  },
+  "hhahn@starling-biosci.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "targeted protein degradation",
+   "target_class": "cytokine receptors",
+   "org_domain": "starling-biosci.example"
+  },
+  "hmarchetti@kingsfold-ri.example": {
+   "title": "Professor",
+   "research_focus": "chemical biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "kingsfold-ri.example"
+  },
+  "holm@lowell-inst.example": {
+   "title": "Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "membrane transporters",
+   "org_domain": "lowell-inst.example"
+  },
+  "hugo.nakamura@newhall-ri.example": {
+   "title": "Staff Scientist",
+   "research_focus": "targeted protein degradation",
+   "target_class": "E3 ligases",
+   "org_domain": "newhall-ri.example"
+  },
+  "hwagner@prestwick-univ.example": {
+   "title": "Group Leader",
+   "research_focus": "tumour microenvironment",
+   "target_class": "epigenetic readers",
+   "org_domain": "prestwick-univ.example"
+  },
+  "ikaur@zephyrpharma.example": {
+   "title": "Scientist",
+   "research_focus": "targeted protein degradation",
+   "target_class": "GPCRs",
+   "org_domain": "zephyrpharma.example"
+  },
+  "ines.banerjee@kenwood-ls.example": {
+   "title": "Professor",
+   "research_focus": "kinase signalling",
+   "target_class": "GPCRs",
+   "org_domain": "kenwood-ls.example"
+  },
+  "ines.brennan@woodhall-med.example": {
+   "title": "Senior Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "woodhall-med.example"
+  },
+  "ines.varga@valebrook-biosci.example": {
+   "title": "IT Manager",
+   "research_focus": "stem cell differentiation",
+   "target_class": "ion channels",
+   "org_domain": "valebrook-biosci.example"
+  },
+  "ines_keller@upland-ls.example": {
+   "title": "Scientist",
+   "research_focus": "membrane protein biology",
+   "target_class": "transcription factors",
+   "org_domain": "upland-ls.example"
+  },
+  "ingrid.hansen@uxbridge-univ.example": {
+   "title": "Principal Scientist",
+   "research_focus": "RNA therapeutics",
+   "target_class": "epigenetic readers",
+   "org_domain": "uxbridge-univ.example"
+  },
+  "ingrid.seidel@elton-cro.example": {
+   "title": "Staff Scientist",
+   "research_focus": "antibody engineering",
+   "target_class": "transcription factors",
+   "org_domain": "elton-cro.example"
+  },
+  "ingrid.silva@norton-med.example": {
+   "title": "Head of Discovery",
+   "research_focus": "antibody engineering",
+   "target_class": "cytokine receptors",
+   "org_domain": "norton-med.example"
+  },
+  "isabel.keller@dalton-inst.example": {
+   "title": "Research Associate",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "transcription factors",
+   "org_domain": "dalton-inst.example"
+  },
+  "isabel.keller@prestwick-univ.example": {
+   "title": "Staff Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "ion channels",
+   "org_domain": "prestwick-univ.example"
+  },
+  "isabel.silva@ulverston-ls.example": {
+   "title": "Office Administrator",
+   "research_focus": "antibody engineering",
+   "target_class": "membrane transporters",
+   "org_domain": "ulverston-ls.example"
+  },
+  "isabel_adeyemi@cedarline-cro.example": {
+   "title": "Group Leader",
+   "research_focus": "chemical biology",
+   "target_class": "GPCRs",
+   "org_domain": "cedarline-cro.example"
+  },
+  "ivanova@elton-cro.example": {
+   "title": "Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "membrane transporters",
+   "org_domain": "elton-cro.example"
+  },
+  "jakob.fontaine@ironwoodbio.example": {
+   "title": "Staff Scientist",
+   "research_focus": "membrane protein biology",
+   "target_class": "E3 ligases",
+   "org_domain": "ironwoodbio.example"
+  },
+  "jakob.koch@inverness-med.example": {
+   "title": "Director, Translational Research",
+   "research_focus": "single-cell proteomics",
+   "target_class": "E3 ligases",
+   "org_domain": "inverness-med.example"
+  },
+  "jfontaie@ironwoodbio.example": {
+   "title": "Staff Scientist",
+   "research_focus": "membrane protein biology",
+   "target_class": "E3 ligases",
+   "org_domain": "ironwoodbio.example"
+  },
+  "jhahn@hexhambio.example": {
+   "title": "Associate Professor",
+   "research_focus": "T-cell immunology",
+   "target_class": "transcription factors",
+   "org_domain": "hexhambio.example"
+  },
+  "jjohansson@bellmontbio.example": {
+   "title": "Scientist",
+   "research_focus": "antibody engineering",
+   "target_class": "E3 ligases",
+   "org_domain": "bellmontbio.example"
+  },
+  "jjohansson@lowell-inst.example": {
+   "title": "Scientist",
+   "research_focus": "tumour microenvironment",
+   "target_class": "membrane transporters",
+   "org_domain": "lowell-inst.example"
+  },
+  "johanna.jung@elmstead-med.example": {
+   "title": "Group Leader",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "E3 ligases",
+   "org_domain": "elmstead-med.example"
+  },
+  "jonas.eriksson@moorgate-tx.example": {
+   "title": "Group Leader",
+   "research_focus": "kinase signalling",
+   "target_class": "GPCRs",
+   "org_domain": "moorgate-tx.example"
+  },
+  "jonas.horvath@kirkwall-univ.example": {
+   "title": "Principal Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "kinases",
+   "org_domain": "kirkwall-univ.example"
+  },
+  "kai.abebe@hollins-inst.example": {
+   "title": "Associate Professor",
+   "research_focus": "membrane protein biology",
+   "target_class": "membrane transporters",
+   "org_domain": "hollins-inst.example"
+  },
+  "kai.lindgren@keswick-med.example": {
+   "title": "Office Administrator",
+   "research_focus": "RNA therapeutics",
+   "target_class": "GPCRs",
+   "org_domain": "keswick-med.example"
+  },
+  "kai.montgomerry@silverbirch-inst.example": {
+   "title": "Senior Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "transcription factors",
+   "org_domain": "silverbirch-inst.example"
+  },
+  "kai.santos@woodhall-med.example": {
+   "title": "IT Manager",
+   "research_focus": "tumour microenvironment",
+   "target_class": "epigenetic readers",
+   "org_domain": "woodhall-med.example"
+  },
+  "karthik.andersson@kirkwall-univ.example": {
+   "title": "Procurement Specialist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "epigenetic readers",
+   "org_domain": "kirkwall-univ.example"
+  },
+  "karthik.yilmaz@ventnor-tx.example": {
+   "title": "Research Associate",
+   "research_focus": "stem cell differentiation",
+   "target_class": "membrane transporters",
+   "org_domain": "ventnor-tx.example"
+  },
+  "katherine.montgomery@valebrook-biosci.example": {
+   "title": "Principal Scientist",
+   "research_focus": "tumour microenvironment",
+   "target_class": "GPCRs",
+   "org_domain": "valebrook-biosci.example"
+  },
+  "katherine.schneider@starling-biosci.example": {
+   "title": "Head of Discovery",
+   "research_focus": "chemical biology",
+   "target_class": "ion channels",
+   "org_domain": "starling-biosci.example"
+  },
+  "katherine.wolff@dorking-cro.example": {
+   "title": "Associate Professor",
+   "research_focus": "stem cell differentiation",
+   "target_class": "ion channels",
+   "org_domain": "dorking-cro.example"
+  },
+  "katherineh@zephyrpharma.example": {
+   "title": "Staff Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "E3 ligases",
+   "org_domain": "zephyrpharma.example"
+  },
+  "kenji.fitzgerald@ravensworthpharma.example": {
+   "title": "Senior Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "transcription factors",
+   "org_domain": "ravensworthpharma.example"
+  },
+  "kenji.kowalski@brookhaven-research.example": {
+   "title": "Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "transcription factors",
+   "org_domain": "brookhaven-research.example"
+  },
+  "kenji.neumann@haldenpharma.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase signalling",
+   "target_class": "ion channels",
+   "org_domain": "haldenpharma.example"
+  },
+  "keriksson@coldstream-ls.example": {
+   "title": "Staff Scientist",
+   "research_focus": "epigenetic regulation",
+   "target_class": "kinases",
+   "org_domain": "coldstream-ls.example"
+  },
+  "kimura@marlow-ri.example": {
+   "title": "Staff Scientist",
+   "research_focus": "antibody engineering",
+   "target_class": "GPCRs",
+   "org_domain": "marlow-ri.example"
+  },
+  "kmontgomery@silverbirch-inst.example": {
+   "title": "Senior Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "transcription factors",
+   "org_domain": "silverbirch-inst.example"
+  },
+  "kmonttgomery@valebrook-biosci.example": {
+   "title": "Principal Scientist",
+   "research_focus": "tumour microenvironment",
+   "target_class": "GPCRs",
+   "org_domain": "valebrook-biosci.example"
+  },
+  "kschneider@starling-biosci.example": {
+   "title": "Head of Discovery",
+   "research_focus": "chemical biology",
+   "target_class": "ion channels",
+   "org_domain": "starling-biosci.example"
+  },
+  "kweber@marlowe-univ.example": {
+   "title": "Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "ion channels",
+   "org_domain": "marlowe-univ.example"
+  },
+  "kwolff@dorking-cro.example": {
+   "title": "Associate Professor",
+   "research_focus": "stem cell differentiation",
+   "target_class": "ion channels",
+   "org_domain": "dorking-cro.example"
+  },
+  "lalbrecht@clearwater-ri.example": {
+   "title": "IT Manager",
+   "research_focus": "antibody engineering",
+   "target_class": "membrane transporters",
+   "org_domain": "clearwater-ri.example"
+  },
+  "laura.becker@orchardvale-ri.example": {
+   "title": "Group Leader",
+   "research_focus": "T-cell immunology",
+   "target_class": "ion channels",
+   "org_domain": "orchardvale-ri.example"
+  },
+  "laura.vanderberg@birchfield-med.example": {
+   "title": "Scientist",
+   "research_focus": "single-cell proteomics",
+   "target_class": "membrane transporters",
+   "org_domain": "birchfield-med.example"
+  },
+  "leila.ivanova@newhall-ri.example": {
+   "title": "Professor",
+   "research_focus": "structural biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "newhall-ri.example"
+  },
+  "leila.varga@frome-ls.example": {
+   "title": "Group Leader",
+   "research_focus": "cell therapy",
+   "target_class": "membrane transporters",
+   "org_domain": "frome-ls.example"
+  },
+  "leila_szabo@hexhambio.example": {
+   "title": "Research Associate",
+   "research_focus": "neurodegeneration",
+   "target_class": "kinases",
+   "org_domain": "hexhambio.example"
+  },
+  "leilab@bellmontbio.example": {
+   "title": "Group Leader",
+   "research_focus": "tumour microenvironment",
+   "target_class": "membrane transporters",
+   "org_domain": "bellmontbio.example"
+  },
+  "leonie.novak@larchmont-biosci.example": {
+   "title": "Group Leader",
+   "research_focus": "structural biology",
+   "target_class": "GPCRs",
+   "org_domain": "larchmont-biosci.example"
+  },
+  "liesel.lindqvist@holloway-inst.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "membrane protein biology",
+   "target_class": "transcription factors",
+   "org_domain": "holloway-inst.example"
+  },
+  "liesel.mendes@redfern-inst.example": {
+   "title": "Principal Investigator",
+   "research_focus": "T-cell immunology",
+   "target_class": "cytokine receptors",
+   "org_domain": "redfern-inst.example"
+  },
+  "lina.sato@foxglove-ri.example": {
+   "title": "Associate Professor",
+   "research_focus": "tumour microenvironment",
+   "target_class": "ion channels",
+   "org_domain": "foxglove-ri.example"
+  },
+  "lina_hansen@marlowe-univ.example": {
+   "title": "Director, Translational Research",
+   "research_focus": "antibody engineering",
+   "target_class": "epigenetic readers",
+   "org_domain": "marlowe-univ.example"
+  },
+  "lindgren@alnwick-ri.example": {
+   "title": "Head of Discovery",
+   "research_focus": "inflammation biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "alnwick-ri.example"
+  },
+  "lindqvist@redfern-inst.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "membrane protein biology",
+   "target_class": "transcription factors",
+   "org_domain": "redfern-inst.example"
+  },
+  "liyer@farley-tx.example": {
+   "title": "Associate Professor",
+   "research_focus": "chemical biology",
+   "target_class": "transcription factors",
+   "org_domain": "farley-tx.example"
+  },
+  "lkrause@evergreenbio.example": {
+   "title": "Principal Investigator",
+   "research_focus": "structural biology",
+   "target_class": "GPCRs",
+   "org_domain": "evergreenbio.example"
+  },
+  "lrahman@ludlowbio.example": {
+   "title": "Group Leader",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "E3 ligases",
+   "org_domain": "ludlowbio.example"
+  },
+  "lramos@carrick-biosci.example": {
+   "title": "Research Associate",
+   "research_focus": "epigenetic regulation",
+   "target_class": "membrane transporters",
+   "org_domain": "carrick-biosci.example"
+  },
+  "lsato@ellsworthbio.example": {
+   "title": "Professor",
+   "research_focus": "epigenetic regulation",
+   "target_class": "cytokine receptors",
+   "org_domain": "ellsworthbio.example"
+  },
+  "lucia.graf@bellmontbio.example": {
+   "title": "Procurement Specialist",
+   "research_focus": "stem cell differentiation",
+   "target_class": "cytokine receptors",
+   "org_domain": "bellmontbio.example"
+  },
+  "lucia.hoffmann@falkirk-univ.example": {
+   "title": "Scientist",
+   "research_focus": "epigenetic regulation",
+   "target_class": "cytokine receptors",
+   "org_domain": "falkirk-univ.example"
+  },
+  "lukas.mensah@marburypharma.example": {
+   "title": "Staff Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "transcription factors",
+   "org_domain": "marburypharma.example"
+  },
+  "marchetti@lindenhof-tx.example": {
+   "title": "Research Associate",
+   "research_focus": "structural biology",
+   "target_class": "E3 ligases",
+   "org_domain": "lindenhof-tx.example"
+  },
+  "marek.neumann@starling-biosci.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "stem cell differentiation",
+   "target_class": "E3 ligases",
+   "org_domain": "starling-biosci.example"
+  },
+  "marek.osei@haldenpharma.example": {
+   "title": "Scientist",
+   "research_focus": "cell therapy",
+   "target_class": "ion channels",
+   "org_domain": "haldenpharma.example"
+  },
+  "margarethe_bianchi@haldenpharma.example": {
+   "title": "Associate Professor",
+   "research_focus": "antibody engineering",
+   "target_class": "membrane transporters",
+   "org_domain": "haldenpharma.example"
+  },
+  "margarethel@dorking-cro.example": {
+   "title": "Research Associate",
+   "research_focus": "antibody engineering",
+   "target_class": "E3 ligases",
+   "org_domain": "dorking-cro.example"
+  },
+  "margarethep@brightwater-med.example": {
+   "title": "Group Leader",
+   "research_focus": "chemical biology",
+   "target_class": "E3 ligases",
+   "org_domain": "brightwater-med.example"
+  },
+  "mateo.costa@frome-ls.example": {
+   "title": "Scientist",
+   "research_focus": "epigenetic regulation",
+   "target_class": "epigenetic readers",
+   "org_domain": "frome-ls.example"
+  },
+  "mateo.ivanova@tamworth-med.example": {
+   "title": "Director of Biology",
+   "research_focus": "epigenetic regulation",
+   "target_class": "transcription factors",
+   "org_domain": "tamworth-med.example"
+  },
+  "maya.zimmermann@kirkwall-univ.example": {
+   "title": "Professor",
+   "research_focus": "cell therapy",
+   "target_class": "cytokine receptors",
+   "org_domain": "kirkwall-univ.example"
+  },
+  "mayas@windermerebio.example": {
+   "title": "Staff Scientist",
+   "research_focus": "neurodegeneration",
+   "target_class": "GPCRs",
+   "org_domain": "windermerebio.example"
+  },
+  "mlindqvist@farley-tx.example": {
+   "title": "Professor",
+   "research_focus": "inflammation biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "farley-tx.example"
+  },
+  "mmarchetti@corvanebio.example": {
+   "title": "Office Administrator",
+   "research_focus": "kinase signalling",
+   "target_class": "kinases",
+   "org_domain": "corvanebio.example"
+  },
+  "mmendes@amberley-med.example": {
+   "title": "Principal Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "transcription factors",
+   "org_domain": "amberley-med.example"
+  },
+  "mneumann@zephyrpharma.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "stem cell differentiation",
+   "target_class": "E3 ligases",
+   "org_domain": "zephyrpharma.example"
+  },
+  "mohammed.engel@keswick-med.example": {
+   "title": "Group Leader",
+   "research_focus": "RNA therapeutics",
+   "target_class": "kinases",
+   "org_domain": "keswick-med.example"
+  },
+  "mohammedl@yeovil-biosci.example": {
+   "title": "Staff Scientist",
+   "research_focus": "cell therapy",
+   "target_class": "membrane transporters",
+   "org_domain": "yeovil-biosci.example"
+  },
+  "moritz_sato@evergreenbio.example": {
+   "title": "Principal Investigator",
+   "research_focus": "T-cell immunology",
+   "target_class": "ion channels",
+   "org_domain": "evergreenbio.example"
+  },
+  "moritz_zimmermann@lindenhof-tx.example": {
+   "title": "Professor",
+   "research_focus": "single-cell proteomics",
+   "target_class": "cytokine receptors",
+   "org_domain": "lindenhof-tx.example"
+  },
+  "mpeters@selby-med.example": {
+   "title": "VP Discovery Biology",
+   "research_focus": "targeted protein degradation",
+   "target_class": "epigenetic readers",
+   "org_domain": "selby-med.example"
+  },
+  "mricci@quarryhill-biosci.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "inflammation biology",
+   "target_class": "membrane transporters",
+   "org_domain": "quarryhill-biosci.example"
+  },
+  "mvanderberg@garston-research.example": {
+   "title": "Scientist",
+   "research_focus": "tumour microenvironment",
+   "target_class": "membrane transporters",
+   "org_domain": "garston-research.example"
+  },
+  "mwojciechowski@yarrow-univ.example": {
+   "title": "Group Leader",
+   "research_focus": "epigenetic regulation",
+   "target_class": "kinases",
+   "org_domain": "yarrow-univ.example"
+  },
+  "nadia.ferreira@marburypharma.example": {
+   "title": "Marketing Associate",
+   "research_focus": "kinase signalling",
+   "target_class": "cytokine receptors",
+   "org_domain": "marburypharma.example"
+  },
+  "natarajan@kenwood-ls.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "T-cell immunology",
+   "target_class": "epigenetic readers",
+   "org_domain": "kenwood-ls.example"
+  },
+  "nathaniel.beck@hawthorne-ri.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "antibody engineering",
+   "target_class": "cytokine receptors",
+   "org_domain": "hawthorne-ri.example"
+  },
+  "nathaniel.szabo@marlow-ri.example": {
+   "title": "Head of Protein Sciences",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "kinases",
+   "org_domain": "marlow-ri.example"
+  },
+  "nathaniela@malvern-biosci.example": {
+   "title": "Director of Biology",
+   "research_focus": "epigenetic regulation",
+   "target_class": "membrane transporters",
+   "org_domain": "malvern-biosci.example"
+  },
+  "nathanieln@ellsworthbio.example": {
+   "title": "Director of Biology",
+   "research_focus": "tumour microenvironment",
+   "target_class": "GPCRs",
+   "org_domain": "ellsworthbio.example"
+  },
+  "niklas.lange@lakemont-univ.example": {
+   "title": "Senior Scientist",
+   "research_focus": "stem cell differentiation",
+   "target_class": "E3 ligases",
+   "org_domain": "lakemont-univ.example"
+  },
+  "niklas_rahman@pinecrest-ls.example": {
+   "title": "Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "kinases",
+   "org_domain": "pinecrest-ls.example"
+  },
+  "nora.dubois@haldenpharma.example": {
+   "title": "Principal Scientist",
+   "research_focus": "membrane protein biology",
+   "target_class": "epigenetic readers",
+   "org_domain": "haldenpharma.example"
+  },
+  "nora.takahashi@fairhaven-tx.example": {
+   "title": "Staff Scientist",
+   "research_focus": "single-cell proteomics",
+   "target_class": "E3 ligases",
+   "org_domain": "fairhaven-tx.example"
+  },
+  "npereira@dorking-cro.example": {
+   "title": "Scientist",
+   "research_focus": "T-cell immunology",
+   "target_class": "cytokine receptors",
+   "org_domain": "dorking-cro.example"
+  },
+  "nsato@brookhaven-research.example": {
+   "title": "Staff Scientist",
+   "research_focus": "structural biology",
+   "target_class": "E3 ligases",
+   "org_domain": "brookhaven-research.example"
+  },
+  "ojung@sheffieldvalebio.example": {
+   "title": "VP Research",
+   "research_focus": "single-cell proteomics",
+   "target_class": "cytokine receptors",
+   "org_domain": "sheffieldvalebio.example"
+  },
+  "oliver.gallo@buxton-univ.example": {
+   "title": "Senior Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "transcription factors",
+   "org_domain": "buxton-univ.example"
+  },
+  "oliver.larsen@selby-med.example": {
+   "title": "Associate Professor",
+   "research_focus": "single-cell proteomics",
+   "target_class": "kinases",
+   "org_domain": "selby-med.example"
+  },
+  "olivia.vanderberg@zennor-univ.example": {
+   "title": "Principal Investigator",
+   "research_focus": "RNA therapeutics",
+   "target_class": "cytokine receptors",
+   "org_domain": "zennor-univ.example"
+  },
+  "oliviae@gladstone-univ.example": {
+   "title": "Staff Scientist",
+   "research_focus": "RNA therapeutics",
+   "target_class": "ion channels",
+   "org_domain": "gladstone-univ.example"
+  },
+  "omar.johansson@oakhurst-biosci.example": {
+   "title": "Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "membrane transporters",
+   "org_domain": "oakhurst-biosci.example"
+  },
+  "omar.ostrowski@thirsk-cro.example": {
+   "title": "Scientist",
+   "research_focus": "kinase signalling",
+   "target_class": "kinases",
+   "org_domain": "thirsk-cro.example"
+  },
+  "omar.schneider@zephyrpharma.example": {
+   "title": "Associate Professor",
+   "research_focus": "RNA therapeutics",
+   "target_class": "cytokine receptors",
+   "org_domain": "zephyrpharma.example"
+  },
+  "omar.schumacher@ravensworthpharma.example": {
+   "title": "Research Associate",
+   "research_focus": "membrane protein biology",
+   "target_class": "GPCRs",
+   "org_domain": "ravensworthpharma.example"
+  },
+  "opereira@woodhall-med.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase signalling",
+   "target_class": "kinases",
+   "org_domain": "woodhall-med.example"
+  },
+  "ovanderberg@zennor-univ.example": {
+   "title": "Principal Investigator",
+   "research_focus": "RNA therapeutics",
+   "target_class": "cytokine receptors",
+   "org_domain": "zennor-univ.example"
+  },
+  "owolff@carrick-biosci.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "membrane protein biology",
+   "target_class": "epigenetic readers",
+   "org_domain": "carrick-biosci.example"
+  },
+  "paolo.lindqvist@garston-research.example": {
+   "title": "Director, Translational Research",
+   "research_focus": "single-cell proteomics",
+   "target_class": "transcription factors",
+   "org_domain": "garston-research.example"
+  },
+  "paolo.roth@holloway-inst.example": {
+   "title": "Group Leader",
+   "research_focus": "stem cell differentiation",
+   "target_class": "transcription factors",
+   "org_domain": "holloway-inst.example"
+  },
+  "paolo_wolff@cedarline-cro.example": {
+   "title": "Senior Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "cytokine receptors",
+   "org_domain": "cedarline-cro.example"
+  },
+  "philipp.fitzgerald@verwood-ls.example": {
+   "title": "Associate Professor",
+   "research_focus": "tumour microenvironment",
+   "target_class": "cytokine receptors",
+   "org_domain": "verwood-ls.example"
+  },
+  "philipp.pohl@hawthorne-ri.example": {
+   "title": "Research Associate",
+   "research_focus": "T-cell immunology",
+   "target_class": "transcription factors",
+   "org_domain": "hawthorne-ri.example"
+  },
+  "pieter.eriksson@prestwick-univ.example": {
+   "title": "Principal Investigator",
+   "research_focus": "tumour microenvironment",
+   "target_class": "E3 ligases",
+   "org_domain": "prestwick-univ.example"
+  },
+  "pkeller@wexford-ls.example": {
+   "title": "Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "epigenetic readers",
+   "org_domain": "wexford-ls.example"
+  },
+  "pokafor@epsom-cro.example": {
+   "title": "Principal Investigator",
+   "research_focus": "T-cell immunology",
+   "target_class": "epigenetic readers",
+   "org_domain": "epsom-cro.example"
+  },
+  "priya.banerjee@ilfordpharma.example": {
+   "title": "Graduate Student",
+   "research_focus": "epigenetic regulation",
+   "target_class": "epigenetic readers",
+   "org_domain": "ilfordpharma.example"
+  },
+  "priya.dubois@tidewell-ri.example": {
+   "title": "Group Leader",
+   "research_focus": "structural biology",
+   "target_class": "E3 ligases",
+   "org_domain": "tidewell-ri.example"
+  },
+  "priya.dvorak@ravensworthpharma.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase signalling",
+   "target_class": "kinases",
+   "org_domain": "ravensworthpharma.example"
+  },
+  "priya.frank@verwood-ls.example": {
+   "title": "Professor",
+   "research_focus": "antibody engineering",
+   "target_class": "E3 ligases",
+   "org_domain": "verwood-ls.example"
+  },
+  "priya.varga@thornfield-ri.example": {
+   "title": "Principal Investigator",
+   "research_focus": "cell therapy",
+   "target_class": "epigenetic readers",
+   "org_domain": "thornfield-ri.example"
+  },
+  "priya.zimmermann@malvern-biosci.example": {
+   "title": "Research Associate",
+   "research_focus": "chemical biology",
+   "target_class": "transcription factors",
+   "org_domain": "malvern-biosci.example"
+  },
+  "rafael.kovacs@goring-cro.example": {
+   "title": "Procurement Specialist",
+   "research_focus": "targeted protein degradation",
+   "target_class": "cytokine receptors",
+   "org_domain": "goring-cro.example"
+  },
+  "rafael.lindgren@moorgate-tx.example": {
+   "title": "Group Leader",
+   "research_focus": "kinase signalling",
+   "target_class": "membrane transporters",
+   "org_domain": "moorgate-tx.example"
+  },
+  "rahul.albrecht@elmstead-med.example": {
+   "title": "Graduate Student",
+   "research_focus": "epigenetic regulation",
+   "target_class": "transcription factors",
+   "org_domain": "elmstead-med.example"
+  },
+  "rahul.nakamura@corvanebio.example": {
+   "title": "IT Manager",
+   "research_focus": "kinase signalling",
+   "target_class": "cytokine receptors",
+   "org_domain": "corvanebio.example"
+  },
+  "rahul.ostrowski@garston-research.example": {
+   "title": "Research Associate",
+   "research_focus": "targeted protein degradation",
+   "target_class": "GPCRs",
+   "org_domain": "garston-research.example"
+  },
+  "ravi.fischer@moorgate-tx.example": {
+   "title": "Professor",
+   "research_focus": "antibody engineering",
+   "target_class": "E3 ligases",
+   "org_domain": "moorgate-tx.example"
+  },
+  "ravi.fontaine@wexford-ls.example": {
+   "title": "Staff Scientist",
+   "research_focus": "T-cell immunology",
+   "target_class": "E3 ligases",
+   "org_domain": "wexford-ls.example"
+  },
+  "ravi.kimura@frome-ls.example": {
+   "title": "Group Leader",
+   "research_focus": "inflammation biology",
+   "target_class": "membrane transporters",
+   "org_domain": "frome-ls.example"
+  },
+  "ravi.okafor@birchfield-med.example": {
+   "title": "Professor",
+   "research_focus": "single-cell proteomics",
+   "target_class": "kinases",
+   "org_domain": "birchfield-med.example"
+  },
+  "ravi.szabo@hawthorne-ri.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "RNA therapeutics",
+   "target_class": "cytokine receptors",
+   "org_domain": "hawthorne-ri.example"
+  },
+  "rmarchetti@ilfordpharma.example": {
+   "title": "VP Discovery Biology",
+   "research_focus": "RNA therapeutics",
+   "target_class": "kinases",
+   "org_domain": "ilfordpharma.example"
+  },
+  "rmarchetti@marburypharma.example": {
+   "title": "Head of Discovery",
+   "research_focus": "single-cell proteomics",
+   "target_class": "GPCRs",
+   "org_domain": "marburypharma.example"
+  },
+  "rmorales@glenrock-inst.example": {
+   "title": "Senior Scientist",
+   "research_focus": "epigenetic regulation",
+   "target_class": "transcription factors",
+   "org_domain": "glenrock-inst.example"
+  },
+  "rosa.lange@rosedale-biosci.example": {
+   "title": "Scientist",
+   "research_focus": "tumour microenvironment",
+   "target_class": "kinases",
+   "org_domain": "rosedale-biosci.example"
+  },
+  "rosa.marcchetti@ilfordpharma.example": {
+   "title": "VP Discovery Biology",
+   "research_focus": "RNA therapeutics",
+   "target_class": "kinases",
+   "org_domain": "ilfordpharma.example"
+  },
+  "rzimmermann@stonebridge-inst.example": {
+   "title": "Group Leader",
+   "research_focus": "single-cell proteomics",
+   "target_class": "membrane transporters",
+   "org_domain": "stonebridge-inst.example"
+  },
+  "samuel.bergmann@ludlowbio.example": {
+   "title": "Group Leader",
+   "research_focus": "membrane protein biology",
+   "target_class": "epigenetic readers",
+   "org_domain": "ludlowbio.example"
+  },
+  "samuel.lindgren@thornfield-ri.example": {
+   "title": "Principal Scientist",
+   "research_focus": "kinase signalling",
+   "target_class": "ion channels",
+   "org_domain": "thornfield-ri.example"
+  },
+  "sanjay.vogt@rookwood-ri.example": {
+   "title": "Group Leader",
+   "research_focus": "kinase signalling",
+   "target_class": "transcription factors",
+   "org_domain": "rookwood-ri.example"
+  },
+  "sara.koch@gladstone-univ.example": {
+   "title": "Director of Biology",
+   "research_focus": "T-cell immunology",
+   "target_class": "cytokine receptors",
+   "org_domain": "gladstone-univ.example"
+  },
+  "sara.petrov@holloway-inst.example": {
+   "title": "Staff Scientist",
+   "research_focus": "tumour microenvironment",
+   "target_class": "cytokine receptors",
+   "org_domain": "holloway-inst.example"
+  },
+  "sara.yilmaz@dalton-inst.example": {
+   "title": "Principal Investigator",
+   "research_focus": "stem cell differentiation",
+   "target_class": "epigenetic readers",
+   "org_domain": "dalton-inst.example"
+  },
+  "sara_busch@marlow-ri.example": {
+   "title": "Staff Scientist",
+   "research_focus": "stem cell differentiation",
+   "target_class": "GPCRs",
+   "org_domain": "marlow-ri.example"
+  },
+  "sato@fenwick-research.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "single-cell proteomics",
+   "target_class": "epigenetic readers",
+   "org_domain": "fenwick-research.example"
+  },
+  "scastellanos@corvanebio.example": {
+   "title": "Research Associate",
+   "research_focus": "chemical biology",
+   "target_class": "GPCRs",
+   "org_domain": "corvanebio.example"
+  },
+  "sebastian.dvorak@ivybridge-med.example": {
+   "title": "Principal Investigator",
+   "research_focus": "neurodegeneration",
+   "target_class": "kinases",
+   "org_domain": "ivybridge-med.example"
+  },
+  "sebastian.mendes@sheffieldvalebio.example": {
+   "title": "Associate Professor",
+   "research_focus": "T-cell immunology",
+   "target_class": "GPCRs",
+   "org_domain": "sheffieldvalebio.example"
+  },
+  "sebastian.ramos@hawthorne-ri.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "T-cell immunology",
+   "target_class": "epigenetic readers",
+   "org_domain": "hawthorne-ri.example"
+  },
+  "selin.koalski@elton-cro.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "epigenetic regulation",
+   "target_class": "GPCRs",
+   "org_domain": "elton-cro.example"
+  },
+  "selin.yilmaz@orchardvale-ri.example": {
+   "title": "Group Leader",
+   "research_focus": "RNA therapeutics",
+   "target_class": "ion channels",
+   "org_domain": "orchardvale-ri.example"
+  },
+  "selin_kowalski@elton-cro.example": {
+   "title": "Chief Scientific Officer",
+   "research_focus": "epigenetic regulation",
+   "target_class": "GPCRs",
+   "org_domain": "elton-cro.example"
+  },
+  "silva@zephyrpharma.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "targeted protein degradation",
+   "target_class": "ion channels",
+   "org_domain": "zephyrpharma.example"
+  },
+  "simone.kraus@jesmond-tx.example": {
+   "title": "Senior Scientist",
+   "research_focus": "RNA therapeutics",
+   "target_class": "membrane transporters",
+   "org_domain": "jesmond-tx.example"
+  },
+  "simone.richter@kendalbio.example": {
+   "title": "VP Discovery Biology",
+   "research_focus": "T-cell immunology",
+   "target_class": "kinases",
+   "org_domain": "kendalbio.example"
+  },
+  "smorales@coldstream-ls.example": {
+   "title": "Head of Protein Sciences",
+   "research_focus": "antibody engineering",
+   "target_class": "E3 ligases",
+   "org_domain": "coldstream-ls.example"
+  },
+  "smoretti@pinecrest-ls.example": {
+   "title": "Principal Scientist",
+   "research_focus": "kinase signalling",
+   "target_class": "cytokine receptors",
+   "org_domain": "pinecrest-ls.example"
+  },
+  "sophie.frank@marlowe-univ.example": {
+   "title": "Head of Protein Sciences",
+   "research_focus": "neurodegeneration",
+   "target_class": "GPCRs",
+   "org_domain": "marlowe-univ.example"
+  },
+  "sramos@juniperbio.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "cell therapy",
+   "target_class": "GPCRs",
+   "org_domain": "juniperbio.example"
+  },
+  "stefan.tanaka@coldstream-ls.example": {
+   "title": "Research Associate",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "kinases",
+   "org_domain": "coldstream-ls.example"
+  },
+  "stefan.vogel@oldcastle-biosci.example": {
+   "title": "Scientist",
+   "research_focus": "antibody engineering",
+   "target_class": "epigenetic readers",
+   "org_domain": "oldcastle-biosci.example"
+  },
+  "tabebe@larchmont-biosci.example": {
+   "title": "Senior Scientist",
+   "research_focus": "epigenetic regulation",
+   "target_class": "membrane transporters",
+   "org_domain": "larchmont-biosci.example"
+  },
+  "teresa.rahman@eastgate-inst.example": {
+   "title": "VP Discovery Biology",
+   "research_focus": "inflammation biology",
+   "target_class": "kinases",
+   "org_domain": "eastgate-inst.example"
+  },
+  "teresa.venkataraman@rosedale-biosci.example": {
+   "title": "VP Research",
+   "research_focus": "structural biology",
+   "target_class": "E3 ligases",
+   "org_domain": "rosedale-biosci.example"
+  },
+  "teresa_silva@cedarline-cro.example": {
+   "title": "Scientist",
+   "research_focus": "cell therapy",
+   "target_class": "kinases",
+   "org_domain": "cedarline-cro.example"
+  },
+  "teresak@kingsfold-ri.example": {
+   "title": "VP Discovery Biology",
+   "research_focus": "chemical biology",
+   "target_class": "E3 ligases",
+   "org_domain": "kingsfold-ri.example"
+  },
+  "theodore.rossi@newhall-ri.example": {
+   "title": "Associate Professor",
+   "research_focus": "tumour microenvironment",
+   "target_class": "cytokine receptors",
+   "org_domain": "newhall-ri.example"
+  },
+  "theodore.weber@kingsfold-ri.example": {
+   "title": "Staff Scientist",
+   "research_focus": "cell therapy",
+   "target_class": "epigenetic readers",
+   "org_domain": "kingsfold-ri.example"
+  },
+  "theodore_schneider@alnwick-ri.example": {
+   "title": "Principal Scientist",
+   "research_focus": "inflammation biology",
+   "target_class": "E3 ligases",
+   "org_domain": "alnwick-ri.example"
+  },
+  "theodore_silva@upland-ls.example": {
+   "title": "Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "epigenetic readers",
+   "org_domain": "upland-ls.example"
+  },
+  "tmontgomery@selby-med.example": {
+   "title": "Professor",
+   "research_focus": "neurodegeneration",
+   "target_class": "GPCRs",
+   "org_domain": "selby-med.example"
+  },
+  "tobias.kaur@bellmontbio.example": {
+   "title": "Procurement Specialist",
+   "research_focus": "cell therapy",
+   "target_class": "membrane transporters",
+   "org_domain": "bellmontbio.example"
+  },
+  "tobias.moreno@dalton-inst.example": {
+   "title": "Associate Professor",
+   "research_focus": "inflammation biology",
+   "target_class": "ion channels",
+   "org_domain": "dalton-inst.example"
+  },
+  "tomasz.popescu@alderwick-inst.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "tumour microenvironment",
+   "target_class": "cytokine receptors",
+   "org_domain": "alderwick-inst.example"
+  },
+  "tomasz.vogt@bramley-ri.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "transcription factors",
+   "org_domain": "bramley-ri.example"
+  },
+  "veronika.kuhn@ashgrove-univ.example": {
+   "title": "Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "GPCRs",
+   "org_domain": "ashgrove-univ.example"
+  },
+  "veronika.svensson@elton-cro.example": {
+   "title": "Principal Scientist",
+   "research_focus": "chemical biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "elton-cro.example"
+  },
+  "viktor.iyer@netherbybio.example": {
+   "title": "Group Leader",
+   "research_focus": "structural biology",
+   "target_class": "GPCRs",
+   "org_domain": "netherbybio.example"
+  },
+  "vincent.montgomey@corvanebio.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "neurodegeneration",
+   "target_class": "membrane transporters",
+   "org_domain": "corvanebio.example"
+  },
+  "vincent.morales@thirsk-cro.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "inflammation biology",
+   "target_class": "GPCRs",
+   "org_domain": "thirsk-cro.example"
+  },
+  "vincent_graf@windermerebio.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "chemical biology",
+   "target_class": "kinases",
+   "org_domain": "windermerebio.example"
+  },
+  "vkhn@ashgrove-univ.example": {
+   "title": "Scientist",
+   "research_focus": "GPCR pharmacology",
+   "target_class": "GPCRs",
+   "org_domain": "ashgrove-univ.example"
+  },
+  "vkoch@ellsworthbio.example": {
+   "title": "Principal Scientist",
+   "research_focus": "epigenetic regulation",
+   "target_class": "ion channels",
+   "org_domain": "ellsworthbio.example"
+  },
+  "vmontgomery@corvanebio.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "neurodegeneration",
+   "target_class": "membrane transporters",
+   "org_domain": "corvanebio.example"
+  },
+  "wmoreno@gladstone-univ.example": {
+   "title": "Scientist",
+   "research_focus": "neurodegeneration",
+   "target_class": "kinases",
+   "org_domain": "gladstone-univ.example"
+  },
+  "wschumacher@lakemont-univ.example": {
+   "title": "Graduate Student",
+   "research_focus": "chemical biology",
+   "target_class": "cytokine receptors",
+   "org_domain": "lakemont-univ.example"
+  },
+  "yilmaz@cedarline-cro.example": {
+   "title": "Group Leader",
+   "research_focus": "stem cell differentiation",
+   "target_class": "cytokine receptors",
+   "org_domain": "cedarline-cro.example"
+  },
+  "ykoalski@yarrow-univ.example": {
+   "title": "Marketing Associate",
+   "research_focus": "single-cell proteomics",
+   "target_class": "cytokine receptors",
+   "org_domain": "yarrow-univ.example"
+  },
+  "yuki.kowalski@yarrow-univ.example": {
+   "title": "Marketing Associate",
+   "research_focus": "single-cell proteomics",
+   "target_class": "cytokine receptors",
+   "org_domain": "yarrow-univ.example"
+  },
+  "zara.busch@hexhambio.example": {
+   "title": "Professor",
+   "research_focus": "RNA therapeutics",
+   "target_class": "transcription factors",
+   "org_domain": "hexhambio.example"
+  },
+  "zara.chen@kenwood-ls.example": {
+   "title": "Principal Investigator",
+   "research_focus": "antibody engineering",
+   "target_class": "transcription factors",
+   "org_domain": "kenwood-ls.example"
+  },
+  "zara.peters@ludlowbio.example": {
+   "title": "Postdoctoral Fellow",
+   "research_focus": "kinase signalling",
+   "target_class": "membrane transporters",
+   "org_domain": "ludlowbio.example"
+  }
+ }
+}

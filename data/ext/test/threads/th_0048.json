@@ -1,0 +1,136 @@
+{
+ "thread_id": "th_0048",
+ "contact_email": "katherine.montgomery@valebrook-biosci.example",
+ "subject": "CellarisBio x Valebrook Therapeutics",
+ "messages": [
+  {
+   "id": "th_0048-m01",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.montgomery@valebrook-biosci.example",
+   "sent_at": "2026-09-18T08:44:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Valebrook Therapeutics",
+   "body": "Hi Katherine,\n\nI'm Elmar from CellarisBio. Your recent work on tumour microenvironment caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb84a4d517d16d5c134a42f40660adee73c35a86c9526e202"
+  },
+  {
+   "id": "th_0048-m02",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.montgomery@valebrook-biosci.example",
+   "sent_at": "2026-09-23T10:55:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Valebrook Therapeutics",
+   "body": "Dear Dr. Montgomery,\n\nI wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.\n\nBest regards,\nElmar\n\nOn 2026-09-18, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Katherine,\n> \n> I'm Elmar from CellarisBio. Your recent work on tumour microenvironment caught my attention, especially the GPCRs angle. We work with MICRO-TAG® Reagents on exactly this kind of question.",
+   "graph_id": "AAMk395d8c6915ff71b4260cb6de9217fcd4fa3a589d062c09a6"
+  },
+  {
+   "id": "th_0048-m03",
+   "thread_id": "th_0048",
+   "from": "katherine.montgomery@valebrook-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T15:47:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Valebrook Therapeutics",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nBest wishes,\nKatherine\n\nOn 2026-09-23, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Montgomery,\n> \n> I wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.",
+   "graph_id": "AAMk93290eed9ca15ee1abb564b2abe282cd6e8e3709f48b8e44"
+  },
+  {
+   "id": "th_0048-m04",
+   "thread_id": "th_0048",
+   "from": "katherine.montgomery@valebrook-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-02T13:32:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Valebrook Therapeutics",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nKatherine",
+   "graph_id": "AAMk0d5b9d467b4841fb47ebf0981d06dbb859bc6639acdf6712"
+  },
+  {
+   "id": "th_0048-m05",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.montgomery@valebrook-biosci.example",
+   "sent_at": "2026-10-07T09:04:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Valebrook Therapeutics",
+   "body": "Hi Katherine,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk83c6218e0204443363502e7b2e9a0693d10c6aaea1317331"
+  },
+  {
+   "id": "th_0048-m06",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.montgomery@valebrook-biosci.example",
+   "sent_at": "2026-10-12T07:11:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Valebrook Therapeutics",
+   "body": "Hi Katherine,\n\nGreat - I've sent an invite for Tuesday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar\n\nOn 2026-10-07, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Katherine,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk7791088e7339c5abcc9bdb70758863b0080352251ed5a2c8"
+  },
+  {
+   "id": "th_0048-m07",
+   "thread_id": "th_0048",
+   "from": "katherine.montgomery@valebrook-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-13T07:02:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Valebrook Therapeutics",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nThanks,\nKatherine\n\nKatherine Montgomery\nPrincipal Scientist\nValebrook Therapeutics",
+   "graph_id": "AAMkb37300760b74239b0e04da9a7190c35885f7f76f1d3440e9"
+  },
+  {
+   "id": "th_0048-m08",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.montgomery@valebrook-biosci.example",
+   "sent_at": "2026-10-20T08:27:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Valebrook Therapeutics",
+   "body": "Dear Dr. Montgomery,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar\n\nOn 2026-10-13, Katherine Montgomery <katherine.montgomery@valebrook-biosci.example> wrote:\n> Could we move it by an hour? Something came up on our side.\n> \n> Thanks,",
+   "graph_id": "AAMk294776a2b591005c2909946adbba4f8d576a229af787c12e",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0048-m09",
+   "thread_id": "th_0048",
+   "from": "katherine.montgomery@valebrook-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T13:28:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Valebrook Therapeutics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nKatherine",
+   "graph_id": "AAMk1fd4df10ab03d4a36ea8932f1fe9009934397a33f8e959e5",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0048-m10",
+   "thread_id": "th_0048",
+   "from": "elmar@cellarisbio.example",
+   "to": "katherine.montgomery@valebrook-biosci.example",
+   "sent_at": "2026-10-28T14:19:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Valebrook Therapeutics",
+   "body": "Hi Katherine,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest regards,\nElmar\n\nOn 2026-10-23, Katherine Montgomery <katherine.montgomery@valebrook-biosci.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best,",
+   "graph_id": "AAMk34d1dab83a3ab262b79bcf9e489338bcae713b87bb1c1616",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

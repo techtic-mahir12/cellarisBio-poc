@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0109",
+ "contact_email": "sebastian.lombardi@umberlea.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0109-m01",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.lombardi@umberlea.example",
+   "sent_at": "2025-12-26T08:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Sebastian,\n\nI was impressed by your recent paper on discovering allosteric modulators, and I believe your team at Umberlea Discovery Labs could benefit from your contract service.\n\nKind regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0109-m02",
+   "thread_id": "th_0109",
+   "from": "sebastian.lombardi@umberlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-31T08:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar -\n\nPerfect timing. Our team plans to finalize a platform choice by the summer; please forward the information.\n\n> Your recent publication on allosteric modulator discovery caught my eye; your contract service may help your team at Umberlea Discovery Labs.\n\nSebastian Lombardi\nProcurement Manager, Umberlea Discovery Labs"
+  },
+  {
+   "id": "th_0109-m03",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.lombardi@umberlea.example",
+   "sent_at": "2026-01-03T11:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Sebastian -\n\nAppreciate the context you've provided. I'll prepare a summary on how your contract service can manage this, along with some references.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0109-m04",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.lombardi@umberlea.example",
+   "sent_at": "2026-01-05T11:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Sebastian,\n\nAttached is a quote for your contract service based on the compounds you mentioned.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0109-m05",
+   "thread_id": "th_0109",
+   "from": "sebastian.lombardi@umberlea.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-08T15:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar -\n\nWe've opted for another approach for this study, so we will not proceed with this.\n\nBest regards,\nSebastian Lombardi\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0109-m06",
+   "thread_id": "th_0109",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.lombardi@umberlea.example",
+   "sent_at": "2026-01-10T16:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Sebastian,\n\nGot it, and thank you for letting me know. Please consider us for any future initiatives.\n\nBest wishes,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

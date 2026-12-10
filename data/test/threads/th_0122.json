@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0122",
+ "contact_email": "helena.thackeray@vervain.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0122-m01",
+   "thread_id": "th_0122",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.thackeray@vervain.example",
+   "sent_at": "2025-09-24T12:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Helena,\n\nWould it make sense to compare notes on antibody-drug target validation? OTI has been used for similar questions.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0122-m02",
+   "thread_id": "th_0122",
+   "from": "helena.thackeray@vervain.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-27T16:56:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are evaluating options for the antibody-drug target validation work and would like to understand OTI.\n\n> Would it make sense to compare notes on antibody-drug target validation? OTI has been used for similar questions.\n\nHelena Thackeray\nSenior Scientist, Vervain University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0122-m03",
+   "thread_id": "th_0122",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.thackeray@vervain.example",
+   "sent_at": "2025-09-28T21:56:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Helena -\n\nA brief reminder in case my earlier message got buried.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe are evaluating options for the antibody-drug target validation work and would like to understand OTI.\n\nThanks,\nElmar"
+  }
+ ]
+}

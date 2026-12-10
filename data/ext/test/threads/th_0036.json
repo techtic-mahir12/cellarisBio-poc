@@ -1,0 +1,163 @@
+{
+ "thread_id": "th_0036",
+ "contact_email": "karthik.yilmaz@ventnor-tx.example",
+ "subject": "OTI for stem cell differentiation",
+ "messages": [
+  {
+   "id": "th_0036-m01",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.yilmaz@ventnor-tx.example",
+   "sent_at": "2026-08-31T08:09:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for stem cell differentiation",
+   "body": "Hi Karthik,\n\nI'm Elmar from CellarisBio. Your recent work on stem cell differentiation caught my attention, especially the membrane transporters angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk5eb15fee167bfc3919839c178c7cd126bd0241a2ed9ab908"
+  },
+  {
+   "id": "th_0036-m02",
+   "thread_id": "th_0036",
+   "from": "karthik.yilmaz@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-07T13:16:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on membrane transporters where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest wishes,\nKarthik\n\nOn 2026-08-31, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Karthik,\n> \n> I'm Elmar from CellarisBio. Your recent work on stem cell differentiation caught my attention, especially the membrane transporters angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMk06e2e3f2f7e9cfe2007c8335dc9ef54856306f349f389c33"
+  },
+  {
+   "id": "th_0036-m03",
+   "thread_id": "th_0036",
+   "from": "karthik.yilmaz@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-10T12:04:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nThanks,\nKarthik\n\nKarthik Yilmaz\nResearch Associate\nVentnor Biologics\n\nOn 2026-09-07, Karthik Yilmaz <karthik.yilmaz@ventnor-tx.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on membrane transporters where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk8ddb83fcebcdf558a1618f3003871ddecf325f07c92a904b"
+  },
+  {
+   "id": "th_0036-m04",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.yilmaz@ventnor-tx.example",
+   "sent_at": "2026-09-18T12:17:09",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Hi Karthik,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-09-10, Karthik Yilmaz <karthik.yilmaz@ventnor-tx.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Thanks,",
+   "graph_id": "AAMk0673c453890da5d2ca426f9550da744060f41f88c0e8cadc"
+  },
+  {
+   "id": "th_0036-m05",
+   "thread_id": "th_0036",
+   "from": "karthik.yilmaz@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-22T16:59:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nKarthik Yilmaz",
+   "graph_id": "AAMkb7fe95c70cecd99745c7f871862f1e062d05fa55520e38c8"
+  },
+  {
+   "id": "th_0036-m06",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.yilmaz@ventnor-tx.example",
+   "sent_at": "2026-09-28T10:13:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Hi Karthik,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk5c1a7d69268512a772c6bb6bd53174f59978c5cf8e4c7308"
+  },
+  {
+   "id": "th_0036-m07",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.yilmaz@ventnor-tx.example",
+   "sent_at": "2026-10-01T09:14:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Hi Karthik,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-09-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Karthik,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk997f2f767f782a2547047cf6a84c2f625acd8ce0cb3780f5",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0036-m08",
+   "thread_id": "th_0036",
+   "from": "karthik.yilmaz@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T10:47:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nKarthik\n\nKarthik Yilmaz\nResearch Associate\nVentnor Biologics\n\nOn 2026-10-01, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Karthik,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk6701c0f54b35fba5962f7f1b84194022d32a2416a34760e9",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0036-m09",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.yilmaz@ventnor-tx.example",
+   "sent_at": "2026-10-09T07:13:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Hi Karthik,\n\nThank you for the detailed discussion. Attached is our proposal for the membrane transporters project, including scope, timeline and the quote for OTI.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk6cede3b18e98e7fec1bd9411e38c5730f7fc03b7a517d54c",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0036-m10",
+   "thread_id": "th_0036",
+   "from": "karthik.yilmaz@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T07:04:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nThanks,\nKarthik\n\nKarthik Yilmaz\nResearch Associate\nVentnor Biologics",
+   "graph_id": "AAMk8785f0f08f16747d586b5b3708434416c2277c1fac9e6d84"
+  },
+  {
+   "id": "th_0036-m11",
+   "thread_id": "th_0036",
+   "from": "karthik.yilmaz@ventnor-tx.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T16:30:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of April.\n\nThanks,\nKarthik\n\nKarthik Yilmaz\nResearch Associate\nVentnor Biologics",
+   "graph_id": "AAMk8e1b1667bcffa7f3a403661ab3e348f625b8a2331a12d267"
+  },
+  {
+   "id": "th_0036-m12",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.yilmaz@ventnor-tx.example",
+   "sent_at": "2026-10-28T09:31:55",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for stem cell differentiation",
+   "body": "Hi Karthik,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest,\nElmar",
+   "graph_id": "AAMka492a46f94f9979a669629878223fe3bb45f059ffac807cf",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

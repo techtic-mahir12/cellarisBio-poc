@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0025",
+ "contact_email": "brigid.tennyson@brightwater.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0025-m01",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.tennyson@brightwater.example",
+   "sent_at": "2025-12-26T22:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Brigid,\n\nI wanted to give a brief introduction: CellarisBio develops tools designed for teams like yours at Brightwater Biologics.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0025-m02",
+   "thread_id": "th_0025",
+   "from": "brigid.tennyson@brightwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T01:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar -\n\nIndeed, we do have a requirement here. We process around 40 compounds every month, and our current readout capabilities are limited.\n\nBest,\nBrigid Tennyson\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0025-m03",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.tennyson@brightwater.example",
+   "sent_at": "2026-01-13T01:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Brigid -\n\nGot it; I’ll send you an example of a similar project.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0025-m04",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.tennyson@brightwater.example",
+   "sent_at": "2026-01-18T06:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Brigid,\n\nI have forwarded the CDA to your legal team via e-signature. Please inform me if it doesn't reach them.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0025-m05",
+   "thread_id": "th_0025",
+   "from": "brigid.tennyson@brightwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-25T11:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe CDA has been signed and the document is attached. Please sign it when you are able.\n\nBrigid Tennyson\nDirector of Screening, Brightwater Biologics"
+  },
+  {
+   "id": "th_0025-m06",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.tennyson@brightwater.example",
+   "sent_at": "2026-01-27T13:45:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Dear Brigid,\n\nPlease find attached our proposal, which includes pricing and timelines for your consideration.\n\n> The CDA is signed and attached; please countersign when you can.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0025-m07",
+   "thread_id": "th_0025",
+   "from": "brigid.tennyson@brightwater.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T17:45:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe appreciate receiving the proposal. We plan to examine it internally and will reach out to you afterward.\n\nBrigid Tennyson\nDirector of Screening, Brightwater Biologics"
+  }
+ ]
+}

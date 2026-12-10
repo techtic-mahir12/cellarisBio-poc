@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0085",
+ "contact_email": "viktor.nightingale@yewdale.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0085-m01",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.nightingale@yewdale.example",
+   "sent_at": "2026-02-02T22:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Viktor,\n\nWould exchanging information about allosteric modulator discovery be beneficial? We've utilized OTI for similar projects in the past.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0085-m02",
+   "thread_id": "th_0085",
+   "from": "viktor.nightingale@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T04:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nPerfect timing. Our group has funds for a platform choice by summer; please share the details.\n\n> Would it make sense to compare notes on allosteric modulator discovery? OTI has been used for similar questions.\n\nBest,\nViktor Nightingale\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0085-m03",
+   "thread_id": "th_0085",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.nightingale@yewdale.example",
+   "sent_at": "2026-02-09T07:24:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Viktor,\n\nI appreciate the update. I'll forward a brief on OTI's approach along with several relevant references.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0085-m04",
+   "thread_id": "th_0085",
+   "from": "viktor.nightingale@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-15T09:24:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nWe might need a CDA in the future, but it's not necessary at this point.\n\nBest,\nViktor Nightingale"
+  }
+ ]
+}

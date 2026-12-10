@@ -1,0 +1,106 @@
+{
+ "thread_id": "th_0054",
+ "contact_email": "vhartmann@aldermoor-cro.example",
+ "subject": "E3 ligases project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0054-m01",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "vhartmann@aldermoor-cro.example",
+   "sent_at": "2026-09-28T11:41:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Hartmann,\n\nI came across your group's work on single-cell proteomics at Aldermoor Preclinical CRO and wanted to reach out. At CellarisBio we support teams working on E3 ligases with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMkca0cddd7d753a0c0ac8d0b00e9c56192545aaac5051ac375"
+  },
+  {
+   "id": "th_0054-m02",
+   "thread_id": "th_0054",
+   "from": "vhartmann@aldermoor-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T11:43:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for single-cell proteomics work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nBest,\nVincent",
+   "graph_id": "AAMk81e3775009b9172189dd167d69454204dfe43a0c3476c81c"
+  },
+  {
+   "id": "th_0054-m03",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "vhartmann@aldermoor-cro.example",
+   "sent_at": "2026-10-08T11:56:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Thanks Vincent. Would Monday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkb7fcdda6ec841f0cb25600ce524ac1e263eb82261e734995"
+  },
+  {
+   "id": "th_0054-m04",
+   "thread_id": "th_0054",
+   "from": "vhartmann@aldermoor-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T15:46:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Monday works. I'll bring my postdoc along as well.\n\nKind regards,\nVincent Hartmann\n\nOn 2026-10-08, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Vincent. Would Monday morning work for a 30-minute call?\n> \n> Kind regards,",
+   "graph_id": "AAMkedc31cd221d7907bf7c91523d2a2686b9d96c4fbffedaa93"
+  },
+  {
+   "id": "th_0054-m05",
+   "thread_id": "th_0054",
+   "from": "vhartmann@aldermoor-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T10:44:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Adding my colleague who runs the single-cell proteomics projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the E3 ligases project.\n\nThanks,\nVincent\n\nVincent Hartmann\nStaff Scientist\nAldermoor Preclinical CRO",
+   "graph_id": "AAMk3950a99e080b9233094410827c2ea811365d33f2f530da55"
+  },
+  {
+   "id": "th_0054-m06",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "vhartmann@aldermoor-cro.example",
+   "sent_at": "2026-10-23T08:06:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Hartmann,\n\nYes, we have worked on E3 ligases in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk5892144cb3e36bfe1cfdb95e4dfa8292f25c2fab1decbcc5"
+  },
+  {
+   "id": "th_0054-m07",
+   "thread_id": "th_0054",
+   "from": "elmar@cellarisbio.example",
+   "to": "vhartmann@aldermoor-cro.example",
+   "sent_at": "2026-10-25T23:50:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "Hi Vincent,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMkb9cf5fe699ef4e6ca951ea9b6e80b6fe443a3ba38a4b5b46",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0054-m08",
+   "thread_id": "th_0054",
+   "from": "vhartmann@aldermoor-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T07:31:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Reagents",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest wishes,\nVincent\n\nOn 2026-10-25, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Vincent,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk19b0bbb76f8407666c2072d1f62c9b2614bd3e3450dcf4e3"
+  }
+ ]
+}

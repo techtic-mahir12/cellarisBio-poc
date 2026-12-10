@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0032",
+ "contact_email": "priya.ashgrove@zephyrhill.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0032-m01",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.ashgrove@zephyrhill.example",
+   "sent_at": "2025-12-17T12:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Priya,\n\nWe provide assistance to teams working on ligand-gated channel biophysics screening. Would a brief conversation about the MICRO-TAG® reagent kits be beneficial for you?\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0032-m02",
+   "thread_id": "th_0032",
+   "from": "priya.ashgrove@zephyrhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-23T14:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe're considering a few different strategies for advancing our programme. I am interested in learning about your approach.\n\nPriya Ashgrove\nResearch Associate, Zephyrhill University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0032-m03",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.ashgrove@zephyrhill.example",
+   "sent_at": "2025-12-27T20:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Priya,\n\nI've attached our CDA for you to sign. Once it's countersigned, we'll be able to discuss the target more thoroughly.\n\n> We are weighing a couple of approaches for the next phase of our programme.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0032-m04",
+   "thread_id": "th_0032",
+   "from": "priya.ashgrove@zephyrhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T23:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe legal team has cleared the CDA and it’s now in the process of being signed.\n\nRegards,\nPriya"
+  },
+  {
+   "id": "th_0032-m05",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.ashgrove@zephyrhill.example",
+   "sent_at": "2026-01-10T01:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Priya,\n\nHere is the commercial proposal for the project, including details on scope and pricing, as we discussed.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0032-m06",
+   "thread_id": "th_0032",
+   "from": "priya.ashgrove@zephyrhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-11T05:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThe current schedule doesn't align with our plans; could the project commence in the second quarter instead?\n\nThanks,\nPriya\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0032-m07",
+   "thread_id": "th_0032",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.ashgrove@zephyrhill.example",
+   "sent_at": "2026-01-16T07:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Priya,\n\nWe can divide the project into two stages to accommodate your financial constraints.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0032-m08",
+   "thread_id": "th_0032",
+   "from": "priya.ashgrove@zephyrhill.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-17T09:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur financial sponsor limits the expenditure for each item to a level much lower than this. Is there anything you can do about it?\n\nPriya Ashgrove\nResearch Associate, Zephyrhill University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

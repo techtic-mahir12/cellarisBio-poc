@@ -1,0 +1,109 @@
+{
+ "thread_id": "th_0060",
+ "contact_email": "paolo_wolff@cedarline-cro.example",
+ "subject": "CellarisBio x Cedarline Discovery Partners",
+ "messages": [
+  {
+   "id": "th_0060-m01",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "paolo_wolff@cedarline-cro.example",
+   "sent_at": "2026-09-28T07:29:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Cedarline Discovery Partners",
+   "body": "Hi Paolo,\n\nI'm Elmar from CellarisBio. Your recent work on GPCR pharmacology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb6f9495ea6a835dfed337c078f0bf50559fdeb4b15020455"
+  },
+  {
+   "id": "th_0060-m02",
+   "thread_id": "th_0060",
+   "from": "paolo_wolff@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-06T09:04:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest wishes,\nPaolo\n\nOn 2026-09-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Paolo,\n> \n> I'm Elmar from CellarisBio. Your recent work on GPCR pharmacology caught my attention, especially the cytokine receptors angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMk69a90b2b1e5e2ec09b5794a700ec2006b2e76d47b7aa4128"
+  },
+  {
+   "id": "th_0060-m03",
+   "thread_id": "th_0060",
+   "from": "paolo_wolff@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T10:21:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest wishes,\nPaolo\n\nOn 2026-10-06, Paolo Wolff <paolo_wolff@cedarline-cro.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on cytokine receptors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk635633871a8254e94c20deffec1665e76feffdbad381aed5"
+  },
+  {
+   "id": "th_0060-m04",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "paolo_wolff@cedarline-cro.example",
+   "sent_at": "2026-10-19T11:10:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Dear Dr. Wolff,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar\n\nOn 2026-10-14, Paolo Wolff <paolo_wolff@cedarline-cro.example> wrote:\n> Before we share our target details we'll need a CDA. Please send your template.\n> \n> Best wishes,",
+   "graph_id": "AAMk3af68a3930c8cbb30a310ea93bc1434bf1de0be551d86af2",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0060-m05",
+   "thread_id": "th_0060",
+   "from": "paolo_wolff@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T12:18:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nThanks,\nPaolo\n\nPaolo Wolff\nSenior Scientist\nCedarline Discovery Partners\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Wolff,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk213ffe487cea356d9bbce8c3520bcfbac3c665626ff50944"
+  },
+  {
+   "id": "th_0060-m06",
+   "thread_id": "th_0060",
+   "from": "paolo_wolff@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T09:27:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nPaolo",
+   "graph_id": "AAMkcf9b98dd20969cf2637cd4d354d3b724c5bb043960b967f9",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0060-m07",
+   "thread_id": "th_0060",
+   "from": "paolo_wolff@cedarline-cro.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T16:55:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nBest,\nPaolo\n\nOn 2026-10-21, Paolo Wolff <paolo_wolff@cedarline-cro.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best wishes,",
+   "graph_id": "AAMk68c3979cc73cb2e83ebe5d6ba4a36f5c328569dac0a9a9a3"
+  },
+  {
+   "id": "th_0060-m08",
+   "thread_id": "th_0060",
+   "from": "elmar@cellarisbio.example",
+   "to": "paolo_wolff@cedarline-cro.example",
+   "sent_at": "2026-11-02T13:46:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Cedarline Discovery Partners",
+   "body": "Hi Paolo,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-26, Paolo Wolff <paolo_wolff@cedarline-cro.example> wrote:\n> Dear Elmar,\n> \n> We've decided not to pursue this project. Thanks for the proposal and the helpful discussions.",
+   "graph_id": "AAMk832f2de27c9471141f9efff02f59243dce81e4c862d21b70"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "thread_id": "th_0012",
+ "contact_email": "clara.popescu@hawthorne-univ.example",
+ "subject": "CellarisBio x Hawthorne Institute of Biochemistry",
+ "messages": [
+  {
+   "id": "th_0012-m01",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.popescu@hawthorne-univ.example",
+   "sent_at": "2025-12-08T13:10:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Hi Clara,\n\nI'm Elmar from CellarisBio. Your recent work on chemical biology caught my attention, especially the kinases angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkebb1b935e0f14a5e6923c997a015a80ada30e9b7f4dbc28e"
+  },
+  {
+   "id": "th_0012-m02",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.popescu@hawthorne-univ.example",
+   "sent_at": "2025-12-15T10:31:49",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Hi Clara,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar\n\nOn 2025-12-08, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Clara,\n> \n> I'm Elmar from CellarisBio. Your recent work on chemical biology caught my attention, especially the kinases angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMkd1e93bd617780b84adccee24b6a00abe38fe5fe899eb3b20"
+  },
+  {
+   "id": "th_0012-m03",
+   "thread_id": "th_0012",
+   "from": "clara.popescu@hawthorne-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-18T08:13:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nKind regards,\nClara Popescu\n\nOn 2025-12-15, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Clara,\n> \n> A quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk37197e223f31991d072a41cf7f2cbffa5c574b4a4637eaf6"
+  },
+  {
+   "id": "th_0012-m04",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.popescu@hawthorne-univ.example",
+   "sent_at": "2025-12-22T13:01:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Thanks Clara. Would Wednesday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-12-18, Clara Popescu <clara.popescu@hawthorne-univ.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk611ead33ba7a05d7dca196f724a47c62adc06b49c579de82"
+  },
+  {
+   "id": "th_0012-m05",
+   "thread_id": "th_0012",
+   "from": "clara.popescu@hawthorne-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-30T08:53:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nRegards,\nClara Popescu\nPrincipal Scientist | Hawthorne Institute of Biochemistry\n\nOn 2025-12-22, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Clara. Would Wednesday morning work for a 30-minute call?\n> \n> Kind regards,",
+   "graph_id": "AAMk8bb6986e727465fc3ac540793f53ee4067b72ae0bdd2de83"
+  },
+  {
+   "id": "th_0012-m06",
+   "thread_id": "th_0012",
+   "from": "clara.popescu@hawthorne-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-02T11:49:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nBest wishes,\nClara",
+   "graph_id": "AAMk1d8ea06add2fdb3b78601888c70715801c2a68706d9d019c"
+  },
+  {
+   "id": "th_0012-m07",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.popescu@hawthorne-univ.example",
+   "sent_at": "2026-01-04T19:14:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Dear Dr. Popescu,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk1168ee5132814829fb6f7a541d8b8db52b283e91fafde40d",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m08",
+   "thread_id": "th_0012",
+   "from": "clara.popescu@hawthorne-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T09:01:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nRegards,\nClara Popescu\nPrincipal Scientist | Hawthorne Institute of Biochemistry\n\nOn 2026-01-04, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Popescu,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMkdc71f0c8f9af17f8c67ddc80be1c6702d39ffe1cb95cf01b"
+  },
+  {
+   "id": "th_0012-m09",
+   "thread_id": "th_0012",
+   "from": "clara.popescu@hawthorne-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-13T10:44:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nClara\n\nClara Popescu\nPrincipal Scientist\nHawthorne Institute of Biochemistry",
+   "graph_id": "AAMkd4481c4b039cadedda4eb377fbcc948e3fc93fb774393410",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m10",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.popescu@hawthorne-univ.example",
+   "sent_at": "2026-01-19T09:09:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Dear Dr. Popescu,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-01-13, Clara Popescu <clara.popescu@hawthorne-univ.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Thanks,",
+   "graph_id": "AAMke101bdec6fe590b2dc08641488162f99be52dc6030e985f4",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m11",
+   "thread_id": "th_0012",
+   "from": "clara.popescu@hawthorne-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-27T12:38:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest wishes,\nClara",
+   "graph_id": "AAMk5c91da0b3c373f29188d8ac7341f957843944f545fc75ec9"
+  },
+  {
+   "id": "th_0012-m12",
+   "thread_id": "th_0012",
+   "from": "clara.popescu@hawthorne-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-30T14:24:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nThanks,\nClara\n\nClara Popescu\nPrincipal Scientist\nHawthorne Institute of Biochemistry",
+   "graph_id": "AAMk366c321c16aef5bbf8774bb8a7f76e9371904ebd408856d2"
+  },
+  {
+   "id": "th_0012-m13",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.popescu@hawthorne-univ.example",
+   "sent_at": "2026-02-06T14:12:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Dear Dr. Popescu,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest,\nElmar\n\nOn 2026-01-30, Clara Popescu <clara.popescu@hawthorne-univ.example> wrote:\n> Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n> \n> Thanks,",
+   "graph_id": "AAMkdda1b021d8f1420a3be3f6c44e7a4c591ee88f97904eb931",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m14",
+   "thread_id": "th_0012",
+   "from": "clara.popescu@hawthorne-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-11T09:11:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest,\nClara",
+   "graph_id": "AAMk99ef02e029df2b632d97c9c266f9629f96934ff270dffb11",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0012-m15",
+   "thread_id": "th_0012",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.popescu@hawthorne-univ.example",
+   "sent_at": "2026-02-16T08:10:27",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Hawthorne Institute of Biochemistry",
+   "body": "Hi Clara,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nBest,\nElmar",
+   "graph_id": "AAMk690490a38dbfcf68f98d1e2c65835a973e2a8faf2a2a49b3"
+  }
+ ]
+}

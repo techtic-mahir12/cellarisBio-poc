@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0090",
+ "contact_email": "rzimmermann@stonebridge-inst.example",
+ "subject": "MICRO-TAG® Services for single-cell proteomics",
+ "messages": [
+  {
+   "id": "th_0090-m01",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "rzimmermann@stonebridge-inst.example",
+   "sent_at": "2026-10-20T15:15:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for single-cell proteomics",
+   "body": "Dear Dr. Zimmermann,\n\nI hope this finds you well. I'm reaching out because Stonebridge Institute of Biochemistry is doing interesting work in single-cell proteomics, and MICRO-TAG® Services may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkffece0452edf99d4b9fa0b2365951c432a56f45f50c74725"
+  },
+  {
+   "id": "th_0090-m02",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "rzimmermann@stonebridge-inst.example",
+   "sent_at": "2026-10-26T08:30:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Dear Dr. Zimmermann,\n\nI wanted to check whether my earlier message reached you. If single-cell proteomics is not a priority right now, no problem at all.\n\nBest,\nElmar",
+   "graph_id": "AAMkcdfb35e7ef04e91d7367b20c765308e36226cdb1a0cef4a1"
+  },
+  {
+   "id": "th_0090-m03",
+   "thread_id": "th_0090",
+   "from": "elmar@cellarisbio.example",
+   "to": "rzimmermann@stonebridge-inst.example",
+   "sent_at": "2026-10-30T07:05:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for single-cell proteomics",
+   "body": "Hi Rosa,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar",
+   "graph_id": "AAMk27f38865ac367109e4bfce35a7c4f5fb417f066784106a79"
+  }
+ ]
+}

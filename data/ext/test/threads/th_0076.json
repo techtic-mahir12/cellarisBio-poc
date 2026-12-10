@@ -1,0 +1,67 @@
+{
+ "thread_id": "th_0076",
+ "contact_email": "priya.frank@verwood-ls.example",
+ "subject": "MICRO-TAG® Reagents for antibody engineering",
+ "messages": [
+  {
+   "id": "th_0076-m01",
+   "thread_id": "th_0076",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.frank@verwood-ls.example",
+   "sent_at": "2026-10-12T08:16:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for antibody engineering",
+   "body": "Hi Priya,\n\nI'm Elmar from CellarisBio. Your recent work on antibody engineering caught my attention, especially the E3 ligases angle. We work with MICRO-TAG® Reagents on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd8286e0d95040cfe43b3a74e733ddd182e4ef5c9bd661a56"
+  },
+  {
+   "id": "th_0076-m02",
+   "thread_id": "th_0076",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.frank@verwood-ls.example",
+   "sent_at": "2026-10-16T08:14:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Hi Priya,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Priya,\n> \n> I'm Elmar from CellarisBio. Your recent work on antibody engineering caught my attention, especially the E3 ligases angle. We work with MICRO-TAG® Reagents on exactly this kind of question.",
+   "graph_id": "AAMkb0bdc57f444f068b9c6cd373c8ac8874193d6f9b48c2717a"
+  },
+  {
+   "id": "th_0076-m03",
+   "thread_id": "th_0076",
+   "from": "priya.frank@verwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T09:00:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for antibody engineering work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nKind regards,\nPriya Frank",
+   "graph_id": "AAMk916851d3e5532029341f10bcc155bddf936dee12ff9d0b7d"
+  },
+  {
+   "id": "th_0076-m04",
+   "thread_id": "th_0076",
+   "from": "priya.frank@verwood-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T10:10:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nBest,\nPriya\n\nOn 2026-10-23, Priya Frank <priya.frank@verwood-ls.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for antibody engineering work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.",
+   "graph_id": "AAMkd112718ef5d9149d2dca1dcf10ba2c29243cc8ecbe9d1ac3"
+  },
+  {
+   "id": "th_0076-m05",
+   "thread_id": "th_0076",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.frank@verwood-ls.example",
+   "sent_at": "2026-10-30T08:50:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for antibody engineering",
+   "body": "Hi Priya,\n\nThanks for letting me know, and good luck with the project. Feel free to reach out any time.\n\nBest,\nElmar",
+   "graph_id": "AAMk2cf8e35a5276c1f3720166b1bf412c1a812196d16a51c6b8"
+  }
+ ]
+}

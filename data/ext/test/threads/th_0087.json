@@ -1,0 +1,112 @@
+{
+ "thread_id": "th_0087",
+ "contact_email": "ines_keller@upland-ls.example",
+ "subject": "Transcription factors project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0087-m01",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines_keller@upland-ls.example",
+   "sent_at": "2026-10-19T10:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Transcription factors project - MICRO-TAG® Services",
+   "body": "Dear Ines Keller,\n\nI came across your group's work on membrane protein biology at Upland Pharmaceuticals and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk20fb623ce45ecace14bd5f73d0a90f65825a79f4bdae05d3"
+  },
+  {
+   "id": "th_0087-m02",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines_keller@upland-ls.example",
+   "sent_at": "2026-10-26T14:26:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hi Ines,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Ines Keller,\n> \n> I came across your group's work on membrane protein biology at Upland Pharmaceuticals and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk7d7a5664a6b778bd8a5dd331a6334adb02f4894cb06ef16f"
+  },
+  {
+   "id": "th_0087-m03",
+   "thread_id": "th_0087",
+   "from": "ines_keller@upland-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T15:47:10",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on transcription factors where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nRegards,\nInes Keller\nScientist | Upland Pharmaceuticals",
+   "graph_id": "AAMk6ad626c5b05924efa3a7fcfd382ebd8e2d0635c782bd1f07"
+  },
+  {
+   "id": "th_0087-m04",
+   "thread_id": "th_0087",
+   "from": "ines_keller@upland-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T11:46:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nKind regards,\nInes Keller",
+   "graph_id": "AAMk1175343429448266a8742346987a9ce35bc2c67de29390ec"
+  },
+  {
+   "id": "th_0087-m05",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines_keller@upland-ls.example",
+   "sent_at": "2026-11-03T16:01:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Hi Ines,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMkeac1edb1246c887c849a91ff8b861a8121334f81145c5e56"
+  },
+  {
+   "id": "th_0087-m06",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines_keller@upland-ls.example",
+   "sent_at": "2026-11-09T10:38:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Dear Ines Keller,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-03, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Ines,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk7af4e6dfd6da7ce17e89c6be7971be6ab461d226a9975d30",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0087-m07",
+   "thread_id": "th_0087",
+   "from": "ines_keller@upland-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T09:05:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nInes\n\nInes Keller\nScientist\nUpland Pharmaceuticals\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Ines Keller,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk1665838d76121094cb7cdb868df03f7b3df28b062fcb26da",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0087-m08",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "ines_keller@upland-ls.example",
+   "sent_at": "2026-11-20T13:44:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Services",
+   "body": "Dear Ines Keller,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk7b420dd0806eca436402b6d79786ecfde1d53497519f7d20",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  }
+ ]
+}

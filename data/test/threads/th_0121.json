@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0121",
+ "contact_email": "viktor.abernathy@brackenridge.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0121-m01",
+   "thread_id": "th_0121",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.abernathy@brackenridge.example",
+   "sent_at": "2025-12-21T10:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Viktor -\n\nI lead outreach for CellarisBio and thought MICRO-TAG® Reagents could be relevant to Brackenridge Therapeutics.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0121-m02",
+   "thread_id": "th_0121",
+   "from": "viktor.abernathy@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-26T15:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\nBest,\nViktor Abernathy"
+  },
+  {
+   "id": "th_0121-m03",
+   "thread_id": "th_0121",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.abernathy@brackenridge.example",
+   "sent_at": "2025-12-31T21:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Viktor,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\n> Your message landed on a live problem for us.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0121-m04",
+   "thread_id": "th_0121",
+   "from": "viktor.abernathy@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-03T01:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nLegal has approved the CDA and it is now under signature on our side.\n\nViktor Abernathy\nProfessor, Brackenridge Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0121-m05",
+   "thread_id": "th_0121",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.abernathy@brackenridge.example",
+   "sent_at": "2026-01-04T04:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Viktor -\n\nI have put the full project plan and costs in the attached document.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0121-m06",
+   "thread_id": "th_0121",
+   "from": "viktor.abernathy@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-12T09:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nRegards,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0121-m07",
+   "thread_id": "th_0121",
+   "from": "elmar@cellarisbio.example",
+   "to": "viktor.abernathy@brackenridge.example",
+   "sent_at": "2026-01-16T14:31:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Viktor,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0121-m08",
+   "thread_id": "th_0121",
+   "from": "viktor.abernathy@brackenridge.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T17:31:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe like the scope but would need a volume discount and a later start date.\n\nThanks,\nViktor\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

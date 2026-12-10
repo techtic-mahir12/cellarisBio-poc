@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0055",
+ "contact_email": "sebastian.dunmore@hazelmere.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0055-m01",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.dunmore@hazelmere.example",
+   "sent_at": "2024-08-18T14:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Sebastian -\n\nQuick introduction: CellarisBio builds tools for teams like yours at Hazelmere Research Centre.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0055-m02",
+   "thread_id": "th_0055",
+   "from": "sebastian.dunmore@hazelmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-08-24T14:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nInteresting. Could you explain how your MICRO-TAG® service offering would fit a project like ours?\n\nThanks,\nSebastian"
+  },
+  {
+   "id": "th_0055-m03",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.dunmore@hazelmere.example",
+   "sent_at": "2024-08-29T20:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Sebastian,\n\nPlease find attached our proposal for the microbiome metabolite sensing work, including scope and a quote.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0055-m04",
+   "thread_id": "th_0055",
+   "from": "sebastian.dunmore@hazelmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-04T02:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\nSebastian Dunmore\nDirector of Screening, Hazelmere Research Centre"
+  },
+  {
+   "id": "th_0055-m05",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.dunmore@hazelmere.example",
+   "sent_at": "2024-09-05T07:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Sebastian,\n\nWe can split the work into two phases to fit your budget.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0055-m06",
+   "thread_id": "th_0055",
+   "from": "sebastian.dunmore@hazelmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-09-10T09:35:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar -\n\nGood news: approval came through and we are proceeding. PO PO-93044 follows today.\n\nBest,\nSebastian Dunmore\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0055-m07",
+   "thread_id": "th_0055",
+   "from": "elmar@cellarisbio.example",
+   "to": "sebastian.dunmore@hazelmere.example",
+   "sent_at": "2024-09-12T13:35:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Sebastian,\n\nThank you. We will confirm the kick-off date and send onboarding details.\n\n> Good news: approval came through and we are proceeding.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

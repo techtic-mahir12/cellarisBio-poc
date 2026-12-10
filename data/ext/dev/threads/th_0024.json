@@ -1,0 +1,100 @@
+{
+ "thread_id": "th_0024",
+ "contact_email": "laura_neumann@saltmarsh-ri.example",
+ "subject": "MICRO-TAG® Reagents for RNA therapeutics",
+ "messages": [
+  {
+   "id": "th_0024-m01",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "laura_neumann@saltmarsh-ri.example",
+   "sent_at": "2026-07-20T12:53:44",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Laura Neumann,\n\nI hope this finds you well. I'm reaching out because Saltmarsh University Medical Center is doing interesting work in RNA therapeutics, and MICRO-TAG® Reagents may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkb91a63cb271f4ad0412772c799de3c88ac777c112c4134fe"
+  },
+  {
+   "id": "th_0024-m02",
+   "thread_id": "th_0024",
+   "from": "laura_neumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-21T10:28:32",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nBest wishes,\nLaura",
+   "graph_id": "AAMk6cbb1ae1732ff71b2369dd31954111efd57a33e9da6f1419"
+  },
+  {
+   "id": "th_0024-m03",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "laura_neumann@saltmarsh-ri.example",
+   "sent_at": "2026-07-28T12:37:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Hi Laura,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar",
+   "graph_id": "AAMk756c5cf616e5463d3d787cbfe80ad3ee14399f96d4701093",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0024-m04",
+   "thread_id": "th_0024",
+   "from": "laura_neumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-03T14:49:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nLaura\n\nOn 2026-07-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Laura,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk48ca814a8e4d8fd51972b64eb605fdd01bef4264753f4919",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0024-m05",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "laura_neumann@saltmarsh-ri.example",
+   "sent_at": "2026-08-07T08:14:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Laura Neumann,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-08-03, Laura Neumann <laura_neumann@saltmarsh-ri.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best wishes,",
+   "graph_id": "AAMk9fbaae5646255de8fc57fbeacc04ba832b014247482413dc",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0024-m06",
+   "thread_id": "th_0024",
+   "from": "laura_neumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-12T15:01:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nKind regards,\nLaura Neumann",
+   "graph_id": "AAMkba598061e45648b4eea8befa942c3b6134b9f1bd61963c0d"
+  },
+  {
+   "id": "th_0024-m07",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "laura_neumann@saltmarsh-ri.example",
+   "sent_at": "2026-08-28T15:06:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for RNA therapeutics",
+   "body": "Dear Laura Neumann,\n\nI wanted to check whether my earlier message reached you. If RNA therapeutics is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMka8676e87a1ef2210a9816455abe1bb023ecb0f01b0fce225"
+  }
+ ]
+}

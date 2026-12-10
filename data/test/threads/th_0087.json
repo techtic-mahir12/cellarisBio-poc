@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0087",
+ "contact_email": "priya.aldous@yewdale.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0087-m01",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.aldous@yewdale.example",
+   "sent_at": "2026-01-03T22:14:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Priya,\n\nWe help screening groups working on phenotypic screening of cardiac cells. Would a short call about your OTI technology be useful?\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0087-m02",
+   "thread_id": "th_0087",
+   "from": "priya.aldous@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-09T03:14:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Elmar,\n\nWe are evaluating options for the phenotypic screening of cardiac cells work and would like to understand your OTI technology.\n\nPriya Aldous\nResearch Scientist, Yewdale Biologics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0087-m03",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.aldous@yewdale.example",
+   "sent_at": "2026-01-12T09:14:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Priya,\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0087-m04",
+   "thread_id": "th_0087",
+   "from": "priya.aldous@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-21T12:14:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe have returned the signed agreement. Looking forward to the next step.\n\n> Attached is our CDA for signature.\n\nBest,\nPriya Aldous\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0087-m05",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.aldous@yewdale.example",
+   "sent_at": "2026-01-22T12:14:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Priya,\n\nI have put the full project plan and costs in the attached document.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0087-m06",
+   "thread_id": "th_0087",
+   "from": "priya.aldous@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-25T15:14:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Elmar,\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nPriya Aldous\nResearch Scientist, Yewdale Biologics"
+  },
+  {
+   "id": "th_0087-m07",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "priya.aldous@yewdale.example",
+   "sent_at": "2026-02-01T16:14:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Priya -\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\n> We can only commit to half the compounds this year.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe can only commit to half the compounds this year. Can the offer be reshaped?\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0087-m08",
+   "thread_id": "th_0087",
+   "from": "priya.aldous@yewdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T17:14:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Elmar,\n\nCould you adjust the terms on payment? Our finance team wants net 60.\n\nRegards,\nPriya\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

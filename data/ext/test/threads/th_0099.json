@@ -1,0 +1,91 @@
+{
+ "thread_id": "th_0099",
+ "contact_email": "sara.petrov@holloway-inst.example",
+ "subject": "OTI for tumour microenvironment",
+ "messages": [
+  {
+   "id": "th_0099-m01",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "sara.petrov@holloway-inst.example",
+   "sent_at": "2026-10-27T15:46:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for tumour microenvironment",
+   "body": "Dear Dr. Petrov,\n\nI hope this finds you well. I'm reaching out because University of Holloway is doing interesting work in tumour microenvironment, and OTI may fit some of the cytokine receptors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkf8737efa063b0666962adc484d852ddffd7af1aa5ae0d1ff"
+  },
+  {
+   "id": "th_0099-m02",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "sara.petrov@holloway-inst.example",
+   "sent_at": "2026-11-04T09:55:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hi Sara,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk1df47b42b98d9d1cf6cdf41c56bf83ba8612fdcaf6bb5417"
+  },
+  {
+   "id": "th_0099-m03",
+   "thread_id": "th_0099",
+   "from": "sara.petrov@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-06T11:54:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on cytokine receptors this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nKind regards,\nSara Petrov\n\nOn 2026-11-04, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Sara,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMkc6f0d4fe937497160799c00a72b7218c697a511b954faf0e"
+  },
+  {
+   "id": "th_0099-m04",
+   "thread_id": "th_0099",
+   "from": "sara.petrov@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T15:19:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "One more question - do you have experience with cytokine receptors in primary cells?\n\nBest,\nSara\n\nOn 2026-11-06, Sara Petrov <sara.petrov@holloway-inst.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on cytokine receptors this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?",
+   "graph_id": "AAMkdfda2206fc2813a83a944dc4fd7de6caddfbfd9291990b58"
+  },
+  {
+   "id": "th_0099-m05",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "sara.petrov@holloway-inst.example",
+   "sent_at": "2026-11-16T09:07:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hi Sara,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar",
+   "graph_id": "AAMkac4fef9d417779bbceb3f5a1713f3d82a652903a5a7fb387"
+  },
+  {
+   "id": "th_0099-m06",
+   "thread_id": "th_0099",
+   "from": "sara.petrov@holloway-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T14:20:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "One more question - do you have experience with cytokine receptors in primary cells?\n\nBest,\nSara",
+   "graph_id": "AAMk320fc103c71ea9875d28b48c5482b23c2cb348cb9c424e87"
+  },
+  {
+   "id": "th_0099-m07",
+   "thread_id": "th_0099",
+   "from": "elmar@cellarisbio.example",
+   "to": "sara.petrov@holloway-inst.example",
+   "sent_at": "2026-11-27T09:54:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for tumour microenvironment",
+   "body": "Hi Sara,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-23, Sara Petrov <sara.petrov@holloway-inst.example> wrote:\n> One more question - do you have experience with cytokine receptors in primary cells?\n> \n> Best,",
+   "graph_id": "AAMk8215ad5a6f8eac41e44adb37e1b2867bc26ed0b124028907"
+  }
+ ]
+}

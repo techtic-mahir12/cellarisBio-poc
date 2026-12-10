@@ -1,0 +1,103 @@
+{
+ "thread_id": "th_0068",
+ "contact_email": "clara.rahman@pemberton-med.example",
+ "subject": "Ion channels project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0068-m01",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.rahman@pemberton-med.example",
+   "sent_at": "2026-10-09T13:14:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Clara Rahman,\n\nI came across your group's work on neurodegeneration at Pemberton Cancer Research Centre and wanted to reach out. At CellarisBio we support teams working on ion channels with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk56cb0e8a2b7e02d80e9fb13d1ae43c17f23f04d13bf82433"
+  },
+  {
+   "id": "th_0068-m02",
+   "thread_id": "th_0068",
+   "from": "clara.rahman@pemberton-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T11:39:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on ion channels this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nKind regards,\nClara Rahman",
+   "graph_id": "AAMkae14abdde557b22f89bf0d907851e1eac453e72b6f0b9927"
+  },
+  {
+   "id": "th_0068-m03",
+   "thread_id": "th_0068",
+   "from": "clara.rahman@pemberton-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-22T09:34:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nClara",
+   "graph_id": "AAMk75f02b4237909abbc13a289295ebd719418863b07ef0dc83"
+  },
+  {
+   "id": "th_0068-m04",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.rahman@pemberton-med.example",
+   "sent_at": "2026-10-23T13:04:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Clara,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-10-22, Clara Rahman <clara.rahman@pemberton-med.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMk89fea61abfb7dbb783d455aaa55e65fc6deef8eb9d2da764"
+  },
+  {
+   "id": "th_0068-m05",
+   "thread_id": "th_0068",
+   "from": "clara.rahman@pemberton-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T11:17:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with ion channels in primary cells?\n\nThanks,\nClara\n\nClara Rahman\nPostdoctoral Fellow\nPemberton Cancer Research Centre",
+   "graph_id": "AAMk624d4e6c3abc42c826e9680f9403eed518c97f99a0069bfb"
+  },
+  {
+   "id": "th_0068-m06",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.rahman@pemberton-med.example",
+   "sent_at": "2026-11-02T12:43:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Hi Clara,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-28, Clara Rahman <clara.rahman@pemberton-med.example> wrote:\n> One more question - do you have experience with ion channels in primary cells?\n> \n> Thanks,",
+   "graph_id": "AAMk872c90a0890fda8f366c126654965d152f1b2bb5ad0c4c98"
+  },
+  {
+   "id": "th_0068-m07",
+   "thread_id": "th_0068",
+   "from": "clara.rahman@pemberton-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-05T08:44:11",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "If we go further I assume a CDA will be needed at some point. For now, could you share general information?\n\nBest,\nClara",
+   "graph_id": "AAMk09fcd819ca90b91c0aa773f9fa2a0c9818a355c175c6042f"
+  },
+  {
+   "id": "th_0068-m08",
+   "thread_id": "th_0068",
+   "from": "elmar@cellarisbio.example",
+   "to": "clara.rahman@pemberton-med.example",
+   "sent_at": "2026-11-11T09:01:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - MICRO-TAG® Reagents",
+   "body": "Dear Clara Rahman,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk2bb039ee1248b6d29925e95fe140d5312057460b7ce4ae5c"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "note": "SYNTHETIC mock 30-day sending metrics per domain",
+ "domains": [
+  {
+   "domain": "cellarisbio.example",
+   "sender": "elmar",
+   "sent_30d": 344,
+   "bounce_rate": 0.0163,
+   "complaint_rate": 0.0006
+  },
+  {
+   "domain": "cellaris-sci.example",
+   "sender": "alexa",
+   "sent_30d": 2570,
+   "bounce_rate": 0.014,
+   "complaint_rate": 0.0004
+  },
+  {
+   "domain": "cellarisbio-labs.example",
+   "sender": "alexa",
+   "sent_30d": 2824,
+   "bounce_rate": 0.0776,
+   "complaint_rate": 0.0042
+  },
+  {
+   "domain": "cellarisbio-research.example",
+   "sender": "amanda",
+   "sent_30d": 1860,
+   "bounce_rate": 0.0148,
+   "complaint_rate": 0.0004
+  },
+  {
+   "domain": "cellarisbio-bio.example",
+   "sender": "amanda",
+   "sent_30d": 2497,
+   "bounce_rate": 0.0114,
+   "complaint_rate": 0.0005
+  }
+ ]
+}

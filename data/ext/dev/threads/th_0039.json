@@ -1,0 +1,163 @@
+{
+ "thread_id": "th_0039",
+ "contact_email": "fatima.richter@marbury-ri.example",
+ "subject": "Kinases project - OTI",
+ "messages": [
+  {
+   "id": "th_0039-m01",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatima.richter@marbury-ri.example",
+   "sent_at": "2026-09-09T13:41:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinases project - OTI",
+   "body": "Hi Fatima,\n\nI'm Elmar from CellarisBio. Your recent work on GPCR pharmacology caught my attention, especially the kinases angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk8ffe74263ec92a0e8f7785bed7dbf08624e684434d92f24c"
+  },
+  {
+   "id": "th_0039-m02",
+   "thread_id": "th_0039",
+   "from": "fatima.richter@marbury-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T11:01:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest wishes,\nFatima",
+   "graph_id": "AAMk03692f9480117b7e4ecc4866428ba542ba7b13d6f255113a"
+  },
+  {
+   "id": "th_0039-m03",
+   "thread_id": "th_0039",
+   "from": "fatima.richter@marbury-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-14T14:07:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "One more question - do you have experience with kinases in primary cells?\n\nKind regards,\nFatima Richter",
+   "graph_id": "AAMk8e6cd25175cb13304d0201ca4b7e00e076b64d9d09fd59bf"
+  },
+  {
+   "id": "th_0039-m04",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatima.richter@marbury-ri.example",
+   "sent_at": "2026-09-15T11:56:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Fatima,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMke66f44e911722be8d4826f38e87d86aeba538277fb7922ce"
+  },
+  {
+   "id": "th_0039-m05",
+   "thread_id": "th_0039",
+   "from": "fatima.richter@marbury-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T13:35:38",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "One more question - do you have experience with kinases in primary cells?\n\nKind regards,\nFatima Richter\n\nOn 2026-09-15, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Fatima,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk05f293a3f302d0bfda0ad6c2480537cfa5e249289bcdb2f2"
+  },
+  {
+   "id": "th_0039-m06",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatima.richter@marbury-ri.example",
+   "sent_at": "2026-09-25T10:05:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Fatima,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar",
+   "graph_id": "AAMk011d39f461cb14213f1b07e7a5de113ca48190324f818bee"
+  },
+  {
+   "id": "th_0039-m07",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatima.richter@marbury-ri.example",
+   "sent_at": "2026-09-30T12:36:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Fatima,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka3a2cc2717f000037627bca0b95db4e97727bbea75caa7d0",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0039-m08",
+   "thread_id": "th_0039",
+   "from": "fatima.richter@marbury-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T07:22:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nFatima",
+   "graph_id": "AAMk63760a17ce1e9d639f1b182e2a6f10c1d08dad59e9a4f9fc",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0039-m09",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatima.richter@marbury-ri.example",
+   "sent_at": "2026-10-08T14:27:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Dear Fatima Richter,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar\n\nOn 2026-10-05, Fatima Richter <fatima.richter@marbury-ri.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best wishes,",
+   "graph_id": "AAMkaeb8575c2091ea12d8e3fba551cb060fccbc040b31b5379f",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0039-m10",
+   "thread_id": "th_0039",
+   "from": "fatima.richter@marbury-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T12:21:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nKind regards,\nFatima Richter",
+   "graph_id": "AAMkce757745b3a7d8605159ceda35c1387869a1ab6f47273643"
+  },
+  {
+   "id": "th_0039-m11",
+   "thread_id": "th_0039",
+   "from": "fatima.richter@marbury-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T10:43:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of March.\n\nKind regards,\nFatima Richter",
+   "graph_id": "AAMk1d3e3350337a300f61effd9fdccb6083437c631e2533a4f7"
+  },
+  {
+   "id": "th_0039-m12",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "fatima.richter@marbury-ri.example",
+   "sent_at": "2026-10-28T07:33:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Kinases project - OTI",
+   "body": "Hi Fatima,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest regards,\nElmar\n\nOn 2026-10-21, Fatima Richter <fatima.richter@marbury-ri.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of March.\n> \n> Kind regards,",
+   "graph_id": "AAMk2ead806635e15319fec0b7f4541e6625d7f3625556e480a0",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

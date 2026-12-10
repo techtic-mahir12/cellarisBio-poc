@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0117",
+ "contact_email": "olivia_roth@kendal-med.example",
+ "subject": "Gpcrs project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0117-m01",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "olivia_roth@kendal-med.example",
+   "sent_at": "2026-11-12T15:36:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - MICRO-TAG® Services",
+   "body": "Dear Dr. Roth,\n\nI came across your group's work on antibody engineering at Kendal Institute of Biochemistry and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMkd7957c226c83ae350268abc10a315b88f951e3f9643aa4fa"
+  },
+  {
+   "id": "th_0117-m02",
+   "thread_id": "th_0117",
+   "from": "olivia_roth@kendal-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T07:06:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest,\nOlivia",
+   "graph_id": "AAMk7c5f8c56c06aa2ac26a86960f9d5713f79442f3a1c5a9266"
+  },
+  {
+   "id": "th_0117-m03",
+   "thread_id": "th_0117",
+   "from": "olivia_roth@kendal-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-18T16:07:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Services",
+   "body": "Thanks Elmar. We're not ready yet - maybe we can pick this up again in Q2 when the new postdocs start.\n\nKind regards,\nOlivia Roth",
+   "graph_id": "AAMk6f615e33aa86c13106231b260e07263b31491d65523a7d7e"
+  }
+ ]
+}

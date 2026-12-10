@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0015",
+ "contact_email": "philippa.valdespino@bluecliff.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0015-m01",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.valdespino@bluecliff.example",
+   "sent_at": "2025-09-28T17:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Philippa,\n\nWe specialize in assisting screening teams focused on discovering allosteric modulators. Would you find it beneficial to have a brief conversation about our MICRO-TAG® Reagents?\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0015-m02",
+   "thread_id": "th_0015",
+   "from": "philippa.valdespino@bluecliff.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-04T17:55:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis sounds intriguing. Can you elaborate on how MICRO-TAG® Reagents might apply to a project like the one we're working on?\n\n> We help screening groups working on allosteric modulator discovery.\n\nThank you,\nPhilippa\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0015-m03",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.valdespino@bluecliff.example",
+   "sent_at": "2025-10-05T21:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Philippa,\n\nI wanted to touch base to see if the MICRO-TAG® Reagents could be of interest for your activities at Bluecliff Contract Sciences.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0015-m04",
+   "thread_id": "th_0015",
+   "from": "elmar@cellarisbio.example",
+   "to": "philippa.valdespino@bluecliff.example",
+   "sent_at": "2025-10-07T23:55:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Dear Philippa,\n\nI wanted to follow up and see if you find the MICRO-TAG® Reagents relevant for your initiatives at Bluecliff Contract Sciences.\n\n> Just checking whether MICRO-TAG® Reagents is of interest for the work at Bluecliff Contract Sciences.\n\nThank you,\nElmar"
+  }
+ ]
+}

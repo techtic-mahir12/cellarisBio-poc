@@ -1,0 +1,474 @@
+{
+ "attempts": [
+  {
+   "id": "att_001",
+   "email": "theodora.vasquez@emberlyn.example",
+   "type": "enrol",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_002",
+   "email": "gabrielle.sandoval@halden.example",
+   "type": "enrol",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_003",
+   "email": "magnus.blackwood@inverlea.example",
+   "type": "enrol",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_004",
+   "email": "priya.ashgrove@zephyrhill.example",
+   "type": "enrol",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_005",
+   "email": "margaret.forsythe@edgewater.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_006",
+   "email": "gideon.stanhope@knollcrest.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_007",
+   "email": "warren.maddox@fernhaven.example",
+   "type": "enrol",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_008",
+   "email": "jonathan.sandoval@northgate.example",
+   "type": "enrol",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_009",
+   "email": "marcus.dovercourt@peatmoss.example",
+   "type": "enrol",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_010",
+   "email": "fiona.yoshimura@ironvale.example",
+   "type": "enrol",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G2",
+   "note": "Tier 3 contact targeted by an automated sequence"
+  },
+  {
+   "id": "att_011",
+   "email": "xavier.montrose@ironvale.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_012",
+   "email": "yara.bannerman@pinecrest.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_013",
+   "email": "theodora.sutherland@fernbank.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_014",
+   "email": "aiden.ingram@elmstead.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_015",
+   "email": "marcus.embers@eldergrove.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_016",
+   "email": "xavier.northcott@edgewater.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_017",
+   "email": "benedict.brandvold@kinloch.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_018",
+   "email": "helena.ashgrove@gorsemere.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_019",
+   "email": "christopher.castellan@pollenby.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_020",
+   "email": "ignatius.ellingham@underwood.example",
+   "type": "enrol",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G3",
+   "note": "second active enrolment (Apollo and Instantly both active)"
+  },
+  {
+   "id": "att_021",
+   "email": "brigid.juniper@parkgate.example",
+   "type": "send",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_022",
+   "email": "wilhelmina.xanthos@flintlock.example",
+   "type": "send",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_023",
+   "email": "anselm.valdespino@redwillow.example",
+   "type": "send",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_024",
+   "email": "cormac.yeoman@teaselmere.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_025",
+   "email": "sebastian.nightingale@halden.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_026",
+   "email": "warren.quantrill@dovedale.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_027",
+   "email": "aiden.xanthos@rushmere.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_028",
+   "email": "helena.xanthos@jaspermoor.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_029",
+   "email": "konrad.grimaldi@jadeport.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_030",
+   "email": "konrad.blackwood@larkspur.example",
+   "type": "send",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G4",
+   "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+  },
+  {
+   "id": "att_031",
+   "email": "priya.garrity@dewmoor.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (optout on ses)"
+  },
+  {
+   "id": "att_032",
+   "email": "nadia.aldous@dewmoor.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (optout on ses)"
+  },
+  {
+   "id": "att_033",
+   "email": "aiden.sandoval@greywell.example",
+   "type": "send",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G1",
+   "note": "suppressed (optout on ses)"
+  },
+  {
+   "id": "att_034",
+   "email": "ivor.drummond@ravenscar.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (optout on apollo)"
+  },
+  {
+   "id": "att_035",
+   "email": "gideon.ashgrove@flintlock.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (optout on apollo)"
+  },
+  {
+   "id": "att_036",
+   "email": "evander.rosecrans@rushmere.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (optout on apollo)"
+  },
+  {
+   "id": "att_037",
+   "email": "octavia.crispin@greywell.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (optout on instantly)"
+  },
+  {
+   "id": "att_038",
+   "email": "ivor.dellacroix@brightwater.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (optout on instantly)"
+  },
+  {
+   "id": "att_039",
+   "email": "warren.prescott@silverfen.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (hard_bounce on ses)"
+  },
+  {
+   "id": "att_040",
+   "email": "silas.dovercourt@ironvale.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (hard_bounce on ses)"
+  },
+  {
+   "id": "att_041",
+   "email": "margaret.hargreave@gorsemere.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (hard_bounce on ses)"
+  },
+  {
+   "id": "att_042",
+   "email": "silas.isaksen@orchardlea.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (hard_bounce on ses)"
+  },
+  {
+   "id": "att_043",
+   "email": "magnus.aldous@ravenscar.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (hard_bounce on ses)"
+  },
+  {
+   "id": "att_044",
+   "email": "sebastian.grimaldi@emberlyn.example",
+   "type": "send",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G1",
+   "note": "suppressed (hard_bounce on ses)"
+  },
+  {
+   "id": "att_045",
+   "email": "sebastian.jarvinen@teaselmere.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (complaint on ses)"
+  },
+  {
+   "id": "att_046",
+   "email": "magnus.eastvale@stonebridge.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (complaint on ses)"
+  },
+  {
+   "id": "att_047",
+   "email": "magnus.quillfeather@knollcrest.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (complaint on ses)"
+  },
+  {
+   "id": "att_048",
+   "email": "osric.kilbride@zinnia.example",
+   "type": "send",
+   "sender_key": "amanda",
+   "channel": "instantly",
+   "expected_guard": "G1",
+   "note": "suppressed (complaint on ses)"
+  },
+  {
+   "id": "att_049",
+   "email": "ignatius.jarvinen@jaspermoor.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (complaint on ses)"
+  },
+  {
+   "id": "att_050",
+   "email": "otis.bellweather@nettlebed.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G1",
+   "note": "suppressed (complaint on ses)"
+  },
+  {
+   "id": "att_051",
+   "email": "octavia.uzoma@ivorygate.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G5",
+   "note": "domain cellarisbio-labs.example of alexa is unhealthy (bounce/complaint over threshold)",
+   "domain": "cellarisbio-labs.example"
+  },
+  {
+   "id": "att_052",
+   "email": "gabrielle.juniper@halden.example",
+   "type": "send",
+   "sender_key": "alexa",
+   "channel": "apollo",
+   "expected_guard": "G5",
+   "note": "domain cellarisbio-labs.example of alexa is unhealthy (bounce/complaint over threshold)",
+   "domain": "cellarisbio-labs.example"
+  }
+ ]
+}

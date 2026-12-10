@@ -1,0 +1,226 @@
+{
+ "thread_id": "th_0036",
+ "contact_email": "llange@greystonebio.example",
+ "subject": "Ion channels project - OTI",
+ "messages": [
+  {
+   "id": "th_0036-m01",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-08-31T13:29:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - OTI",
+   "body": "Dear Dr. Lange,\n\nI came across your group's work on kinase signalling at Greystone Biosciences and wanted to reach out. At CellarisBio we support teams working on ion channels with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk9a992ad0d1824005977244e50795bd7ad3e659c297a3c950"
+  },
+  {
+   "id": "th_0036-m02",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-08-31T13:58:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Dr. Lange,\n\nI wanted to check whether my earlier message reached you. If kinase signalling is not a priority right now, no problem at all.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk2e414841d8cd1c2169716cf63f227f74d794f021260610ff"
+  },
+  {
+   "id": "th_0036-m03",
+   "thread_id": "th_0036",
+   "from": "llange@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-08T09:16:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nRegards,\nLaura Lange\nVP Research | Greystone Biosciences",
+   "graph_id": "AAMk438aeaf1f68b0ae90a55194d547cefd0eba22131e820812c"
+  },
+  {
+   "id": "th_0036-m04",
+   "thread_id": "th_0036",
+   "from": "llange@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-10T08:23:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Ion channels project - OTI",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nLaura\n\nOn 2026-09-08, Laura Lange <llange@greystonebio.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Friday afternoon works.",
+   "graph_id": "AAMk7e26bde3d106aab9608810c8e4ee90baa8e36fd5366864c4"
+  },
+  {
+   "id": "th_0036-m05",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-09-17T14:51:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Laura,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-09-10, Laura Lange <llange@greystonebio.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best,",
+   "graph_id": "AAMk6d9a937f46629a5cb3c11d2d8230077fad0038ba985257c7"
+  },
+  {
+   "id": "th_0036-m06",
+   "thread_id": "th_0036",
+   "from": "llange@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-21T11:36:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nLaura Lange\n\nOn 2026-09-17, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Laura,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk7a4239884154d16ce1850dee5c15f3726b9e7967d9bfbb1d"
+  },
+  {
+   "id": "th_0036-m07",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-09-21T16:02:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Dr. Lange,\n\nYes, we have worked on ion channels in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar\n\nOn 2026-09-21, Laura Lange <llange@greystonebio.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Kind regards,",
+   "graph_id": "AAMk8cedf1f23c246ecf614118953cf18efa25e662cf5e46f9d5"
+  },
+  {
+   "id": "th_0036-m08",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-09-28T09:20:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Laura,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk781d84073fd82641f9218fcbd121dc3318ee98b330d5f73c"
+  },
+  {
+   "id": "th_0036-m09",
+   "thread_id": "th_0036",
+   "from": "llange@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-30T16:01:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Thanks, accepted. Talk then.\n\nThanks,\nLaura\n\nLaura Lange\nVP Research\nGreystone Biosciences",
+   "graph_id": "AAMk5c567386776cd925e1099397b169110155cf902ea8eaed75"
+  },
+  {
+   "id": "th_0036-m10",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-10-08T11:28:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Dr. Lange,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar\n\nOn 2026-09-30, Laura Lange <llange@greystonebio.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Thanks,",
+   "graph_id": "AAMk888ce47f55dfc0e4c16a172d523e31b88a776bc7fbe3a931",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0036-m11",
+   "thread_id": "th_0036",
+   "from": "llange@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-14T16:06:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nLaura",
+   "graph_id": "AAMkda7163522129f450ccb99ac48888b996d83302aedcbd3f98",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0036-m12",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-10-16T09:44:22",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Laura,\n\nThank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for OTI.\n\nBest,\nElmar\n\nOn 2026-10-14, Laura Lange <llange@greystonebio.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best wishes,",
+   "graph_id": "AAMkc5c682b8770b94883609eba98e8d44482e78bab8f4010f19",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0036-m13",
+   "thread_id": "th_0036",
+   "from": "llange@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T08:19:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest wishes,\nLaura\n\nOn 2026-10-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Laura,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for OTI.",
+   "graph_id": "AAMk1da2fa3e1d4554be759cfd076c856ec650e6893de59a24de"
+  },
+  {
+   "id": "th_0036-m14",
+   "thread_id": "th_0036",
+   "from": "llange@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T07:50:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of May.\n\nBest,\nLaura\n\nOn 2026-10-21, Laura Lange <llange@greystonebio.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Best wishes,",
+   "graph_id": "AAMk155e175ea5f166cfab896ccf98ed734ab709c114ab1cc023"
+  },
+  {
+   "id": "th_0036-m15",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-10-29T14:26:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Laura,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest regards,\nElmar\n\nOn 2026-10-27, Laura Lange <llange@greystonebio.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of May.\n> \n> Best,",
+   "graph_id": "AAMk200ae97279de0b1810db6e32b7f1c4e231217f4cd2d21c4f",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0036-m16",
+   "thread_id": "th_0036",
+   "from": "llange@greystonebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T07:56:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nKind regards,\nLaura Lange",
+   "graph_id": "AAMk497b27ba81845c06c96efd2139c40d650a62b598ba1412ee"
+  },
+  {
+   "id": "th_0036-m17",
+   "thread_id": "th_0036",
+   "from": "elmar@cellarisbio.example",
+   "to": "llange@greystonebio.example",
+   "sent_at": "2026-11-02T16:35:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Dear Dr. Lange,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nBest,\nElmar\n\nOn 2026-11-02, Laura Lange <llange@greystonebio.example> wrote:\n> Our procurement team asks whether the payment terms could be split across two invoices.\n> \n> Kind regards,",
+   "graph_id": "AAMkdd55697019cc6c8edec4a4c6b1dd8158b0985682d23a455a",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

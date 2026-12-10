@@ -1,0 +1,31 @@
+{
+ "thread_id": "th_0118",
+ "contact_email": "sosei@oldcastle-tx.example",
+ "subject": "Membrane transporters project - OTI",
+ "messages": [
+  {
+   "id": "th_0118-m01",
+   "thread_id": "th_0118",
+   "from": "elmar@cellarisbio.example",
+   "to": "sosei@oldcastle-tx.example",
+   "sent_at": "2026-11-16T12:10:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - OTI",
+   "body": "Dear Dr. Osei,\n\nI hope this finds you well. I'm reaching out because Oldcastle Genomics is doing interesting work in membrane protein biology, and OTI may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk0d1ae4646c98e28e210dcbd4a55cb5f246112890af53e39f"
+  },
+  {
+   "id": "th_0118-m02",
+   "thread_id": "th_0118",
+   "from": "elmar@cellarisbio.example",
+   "to": "sosei@oldcastle-tx.example",
+   "sent_at": "2026-11-16T12:54:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - OTI",
+   "body": "Hi Sebastian,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk11bf96369128cccd264a9a331d304b1273279a526701be88"
+  }
+ ]
+}

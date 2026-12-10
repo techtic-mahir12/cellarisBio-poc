@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0034",
+ "contact_email": "jocelyn.sandoval@teaselmere.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0034-m01",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.sandoval@teaselmere.example",
+   "sent_at": "2024-01-17T08:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Jocelyn,\n\nMy role at CellarisBio involves outreach, and I believe that the MICRO-TAG® reagent kits might be of interest to the Teaselmere University Laboratory.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m02",
+   "thread_id": "th_0034",
+   "from": "jocelyn.sandoval@teaselmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-01-26T12:33:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nAppreciate your message. We're planning a screen next quarter and require an enhanced readout option. Could you share more information about the MICRO-TAG® reagent kits?\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nMy role at CellarisBio involves outreach, and I believe that the MICRO-TAG® reagent kits might be of interest to the Teaselmere University Laboratory.\n\nJocelyn Sandoval\nStaff Scientist, Teaselmere University Laboratory"
+  },
+  {
+   "id": "th_0034-m03",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.sandoval@teaselmere.example",
+   "sent_at": "2024-01-29T18:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Jocelyn,\n\nAttached is our proposal outlining the nuclear receptor pharmacology work, complete with the scope and pricing.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m04",
+   "thread_id": "th_0034",
+   "from": "jocelyn.sandoval@teaselmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-02-04T00:33:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nThe quoted price exceeds our intended budget. Can we discuss any potential reductions on the fee for ordering a larger quantity?\n\nJocelyn Sandoval\nStaff Scientist, Teaselmere University Laboratory\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m05",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.sandoval@teaselmere.example",
+   "sent_at": "2024-02-13T05:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Jocelyn,\n\nI can provide you with a 10% discount for ordering in bulk and propose starting in April. Would this arrangement suit you?\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m06",
+   "thread_id": "th_0034",
+   "from": "jocelyn.sandoval@teaselmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-02-17T09:33:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar -\n\nWe are happy to accept the proposal. Our purchase order PO-66247 is attached.\n\n> I can offer a 10% volume discount and a start date in April.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\nBest,\nJocelyn Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0034-m07",
+   "thread_id": "th_0034",
+   "from": "elmar@cellarisbio.example",
+   "to": "jocelyn.sandoval@teaselmere.example",
+   "sent_at": "2024-02-18T11:33:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Jocelyn,\n\nThat's great to hear; I'll proceed by organizing the project team and will send over a timeline.\n\n> We are happy to accept the proposal.\n\nSincerely,\nElmar Hartmann"
+  }
+ ]
+}

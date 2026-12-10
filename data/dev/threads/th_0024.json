@@ -1,0 +1,18 @@
+{
+ "thread_id": "th_0024",
+ "contact_email": "jonathan.prescott@parkgate.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0024-m01",
+   "thread_id": "th_0024",
+   "from": "elmar@cellarisbio.example",
+   "to": "jonathan.prescott@parkgate.example",
+   "sent_at": "2025-11-28T13:49:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Jonathan -\n\nYour recent publication on phenotypic screening of cardiac cells caught my eye; OTI may help your team at Parkgate Research Centre.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

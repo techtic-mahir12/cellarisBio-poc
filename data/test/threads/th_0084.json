@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0084",
+ "contact_email": "dalia.nakamura-reyes@jovian.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0084-m01",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.nakamura-reyes@jovian.example",
+   "sent_at": "2024-02-10T02:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Dalia,\n\nWould it make sense to compare notes on antibody-drug target validation? your reagents has been used for similar questions.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m02",
+   "thread_id": "th_0084",
+   "from": "dalia.nakamura-reyes@jovian.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-02-12T02:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> Would it make sense to compare notes on antibody-drug target validation? your reagents has been used for similar questions.\n\nThanks,\nDalia"
+  },
+  {
+   "id": "th_0084-m03",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.nakamura-reyes@jovian.example",
+   "sent_at": "2024-02-20T05:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dalia,\n\nAttached is the proposal with timelines and pricing for your review.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m04",
+   "thread_id": "th_0084",
+   "from": "dalia.nakamura-reyes@jovian.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-02-24T08:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\nBest,\nDalia Nakamura-Reyes\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0084-m05",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.nakamura-reyes@jovian.example",
+   "sent_at": "2024-02-27T08:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dalia,\n\nWe can split the work into two phases to fit your budget.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0084-m06",
+   "thread_id": "th_0084",
+   "from": "dalia.nakamura-reyes@jovian.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-02-29T14:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nPlease treat this as our acceptance; the signed agreement is attached.\n\nDalia Nakamura-Reyes\nLab Manager, Jovian Research Centre"
+  },
+  {
+   "id": "th_0084-m07",
+   "thread_id": "th_0084",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.nakamura-reyes@jovian.example",
+   "sent_at": "2024-03-01T15:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Dalia,\n\nWonderful news; I will set up the project team and share a schedule.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

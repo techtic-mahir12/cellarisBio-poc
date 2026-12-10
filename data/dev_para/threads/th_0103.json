@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0103",
+ "contact_email": "ximena.jessop@yellowstone.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0103-m01",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.jessop@yellowstone.example",
+   "sent_at": "2025-12-13T13:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Ximena,\n\nWe assist research teams focusing on nuclear receptor pharmacology. Would you be interested in a brief call regarding OTI?\n\nRegards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0103-m02",
+   "thread_id": "th_0103",
+   "from": "ximena.jessop@yellowstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-21T17:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nThis is perfect timing. We currently have a project on nuclear receptor pharmacology with a budget allocated for acquiring new tools.\n\n> We help screening groups working on nuclear receptor pharmacology.\n\nRegards,\nXimena Jessop"
+  },
+  {
+   "id": "th_0103-m03",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.jessop@yellowstone.example",
+   "sent_at": "2025-12-29T19:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Ximena,\n\nThat's excellent to hear. I'll prepare a brief outline of how we might tackle your project.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0103-m04",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.jessop@yellowstone.example",
+   "sent_at": "2026-01-07T01:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Ximena,\n\nI've sent the CDA to your legal contact electronically. Please let me know if there are any issues receiving it.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0103-m05",
+   "thread_id": "th_0103",
+   "from": "ximena.jessop@yellowstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T07:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nOur legal team has given the go-ahead on the CDA, and it's currently being signed on our end.\n\n> I have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nBest,\nXimena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0103-m06",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.jessop@yellowstone.example",
+   "sent_at": "2026-01-17T13:50:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Ximena -\n\nAs we discussed, here is the commercial proposal for your project, including the scope and associated fees.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0103-m07",
+   "thread_id": "th_0103",
+   "from": "ximena.jessop@yellowstone.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T17:50:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nI appreciate receiving the proposal. We'll look it over internally and get back to you.\n\nXimena Jessop\nPostdoctoral Fellow, Yellowstone Discovery Labs\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

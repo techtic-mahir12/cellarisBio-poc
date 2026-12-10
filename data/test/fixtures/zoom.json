@@ -1,0 +1,908 @@
+{
+ "webinar": {
+  "id": "wbn_1",
+  "topic": "Webinar: mapping GPCR signalling with OTI",
+  "start_time": "2026-01-19T15:00:00",
+  "duration_min": 60,
+  "campaign_id": "web_1"
+ },
+ "registrants": [
+  {
+   "id": "zoo_00003",
+   "email": "anselm.brandvold@dovedale.example",
+   "first_name": "Anselm",
+   "last_name": "Brandvold",
+   "job_title": "VP Research",
+   "org": "Dovedale Research Centre",
+   "org_domain": "dovedale.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00009",
+   "email": "aiden.eastvale@dewmoor.example",
+   "first_name": "Aiden",
+   "last_name": "Eastvale",
+   "job_title": "Senior Scientist",
+   "org": "Dewmoor Preclinical Partners",
+   "org_domain": "dewmoor.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00051",
+   "email": "caspar.trevino@elmstead-group.example",
+   "first_name": "Caspar",
+   "last_name": "Trevino",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Elmstead Biosciences Department",
+   "org_domain": "elmstead.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00062",
+   "email": "marcus.upshaw@stonebridge.example",
+   "first_name": "Marcus",
+   "last_name": "Upshaw",
+   "job_title": "Director of Screening",
+   "org": "Stonebridge Contract Sciences",
+   "org_domain": "stonebridge.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00070",
+   "email": "freya.vasquez@dunhollow.example",
+   "first_name": "Freya",
+   "last_name": "Vasquez",
+   "job_title": "Lab Manager",
+   "org": "Dunhollow University Laboratory",
+   "org_domain": "dunhollow.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00096",
+   "email": "yara.eastvale@kittiwake.example",
+   "first_name": "Yara",
+   "last_name": "Eastvale",
+   "job_title": "Research Scientist",
+   "org": "Kittiwake Research Services",
+   "org_domain": "kittiwake.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00101",
+   "email": "caspar.brandvold@ashmoor.example",
+   "first_name": "Caspar",
+   "last_name": "Brandvold",
+   "job_title": "Director of Screening",
+   "org": "Ashmoor Research Centre",
+   "org_domain": "ashmoor.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00122",
+   "email": "theadora.chadwick@wheatley.example",
+   "first_name": "Theadora",
+   "last_name": "Chadwick",
+   "job_title": "Research Scientist",
+   "org": "Wheatley Research Services",
+   "org_domain": "wheatley.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00126",
+   "email": "quentin.underhill@fieldstone.example",
+   "first_name": "Quentin",
+   "last_name": "Underhill",
+   "job_title": "Research Associate",
+   "org": "Fieldstone Contract Sciences",
+   "org_domain": "fieldstone.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00129",
+   "email": "Margaret.embers@yarrowdale.example",
+   "first_name": "Margaret",
+   "last_name": "Embers",
+   "job_title": "Group Leader",
+   "org": "Yarrowdale Biosciences Department",
+   "org_domain": "yarrowdale.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00146",
+   "email": "katheryne.uzoma@birchcombe.example",
+   "first_name": "Katheryne",
+   "last_name": "Uzoma",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Birchcombe Life Sciences",
+   "org_domain": "birchcombe.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00160",
+   "email": "aiden.trevino@whinmoor.example",
+   "first_name": "Aiden",
+   "last_name": "Trevino",
+   "job_title": "Research Associate",
+   "org": "Whinmoor Preclinical Partners",
+   "org_domain": "whinmoor.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00164",
+   "email": "evander.drummond@bluecliff.example",
+   "first_name": "Evander",
+   "last_name": "Drummond",
+   "job_title": "Lab Manager",
+   "org": "Bluecliff Preclinical Partners",
+   "org_domain": "bluecliff.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00206",
+   "email": "rafael.embers@whinmoor.example",
+   "first_name": "Rafael",
+   "last_name": "Embers",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Whinmoor Preclinical Partners",
+   "org_domain": "whinmoor.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00218",
+   "email": "Konrad.ashby@ashmoor.example",
+   "first_name": "Konrad",
+   "last_name": "Ashby",
+   "job_title": "Graduate Student",
+   "org": "Ashmoor Research Centre",
+   "org_domain": "ashmoor.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00227",
+   "email": "evander.brandvold@yarrowdale.example",
+   "first_name": "Evander",
+   "last_name": "Brandvold",
+   "job_title": "Graduate Student",
+   "org": "Yarrowdale Biosciences Department",
+   "org_domain": "yarrowdale.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00239",
+   "email": "tobias.yeoman@ambergate.example",
+   "first_name": "Tobias",
+   "last_name": "Yeoman",
+   "job_title": "Staff Scientist",
+   "org": "Ambergate Institute of Molecular Science",
+   "org_domain": "ambergate.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00265",
+   "email": "ivor.drummond@stonebridge.example",
+   "first_name": "Ivor",
+   "last_name": "Drummond",
+   "job_title": "Principal Investigator",
+   "org": "Stonebridge Contract Sciences",
+   "org_domain": "stonebridge.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00291",
+   "email": "neve.ostrander@jessamine.example",
+   "first_name": "Neve",
+   "last_name": "Ostrander",
+   "job_title": "Principal Investigator",
+   "org": "Jessamine Research Centre",
+   "org_domain": "jessamine.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00296",
+   "email": "margaet.castellan@alderbrook.example",
+   "first_name": "Margaet",
+   "last_name": "Castellan",
+   "job_title": "Procurement Manager",
+   "org": "Alderbrook Bio",
+   "org_domain": "alderbrook.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00321",
+   "email": "octavia.kilbride@alderbrook.example",
+   "first_name": "Octavia",
+   "last_name": "Kilbride",
+   "job_title": "Research Scientist",
+   "org": "Alderbrook Bio",
+   "org_domain": "alderbrook.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00331",
+   "email": "octavia.crispin@yarrowdale.example",
+   "first_name": "Octavia",
+   "last_name": "Crispin",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Yarrowdale Biosciences Department",
+   "org_domain": "yarrowdale.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00358",
+   "email": "una.isaksen@violetbank.example",
+   "first_name": "Una",
+   "last_name": "Isaksen",
+   "job_title": "Staff Scientist",
+   "org": "Violetbank Bio",
+   "org_domain": "violetbank.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00368",
+   "email": "aiden.wexford@fernhaven.example",
+   "first_name": "Aiden",
+   "last_name": "Wexford",
+   "job_title": "Head of Discovery",
+   "org": "Fernhaven Therapeutics",
+   "org_domain": "fernhaven.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00394",
+   "email": "alexander.juniper@peatmoss.example",
+   "first_name": "Alexander",
+   "last_name": "Juniper",
+   "job_title": "Lab Manager",
+   "org": "Peatmoss Biologics",
+   "org_domain": "peatmoss.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00397",
+   "email": "delia.jessop+zoom@driftwood.example",
+   "first_name": "Delia",
+   "last_name": "Jessop",
+   "job_title": "Principal Investigator",
+   "org": "Driftwood Research Centre",
+   "org_domain": "driftwood.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00437",
+   "email": "emeric.stanhope@hollowbrook.example",
+   "first_name": "Emeric",
+   "last_name": "Stanhope",
+   "job_title": "Chief Scientific Officer",
+   "org": "Hollowbrook University Laboratory",
+   "org_domain": "hollowbrook.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00481",
+   "email": "ximena.oldfield@pinecrest.example",
+   "first_name": "Ximena",
+   "last_name": "Oldfield",
+   "job_title": "Principal Investigator",
+   "org": "Pinecrest Biologics",
+   "org_domain": "pinecrest.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00483",
+   "email": "HANA.VALDESPINO@NETTLEBED.EXAMPLE",
+   "first_name": "Hana",
+   "last_name": "Valdespino",
+   "job_title": "Head of Discovery",
+   "org": "Nettlebed Discovery Labs",
+   "org_domain": "nettlebed.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00502",
+   "email": "cormac.eastvale@gorsemere.example",
+   "first_name": "Cormac",
+   "last_name": "Eastvale",
+   "job_title": "Head of Discovery",
+   "org": "Gorsemere Research Centre",
+   "org_domain": "gorsemere.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00523",
+   "email": "katherine.hargreave@heatherlea.example",
+   "first_name": "Katherine",
+   "last_name": "Hargreave",
+   "job_title": "Professor",
+   "org": "Heatherlea Discovery Labs",
+   "org_domain": "heatherlea.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00532",
+   "email": "silas.abernathy@orchardlea.example",
+   "first_name": "Silas",
+   "last_name": "Abernathy",
+   "job_title": "Graduate Student",
+   "org": "Orchardlea Bio",
+   "org_domain": "orchardlea.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00551",
+   "email": "nadia.lockhart@cedarmoor.example",
+   "first_name": "Nadia",
+   "last_name": "Lockhart",
+   "job_title": "Research Scientist",
+   "org": "Cedarmoor Pharmaceuticals",
+   "org_domain": "cedarmoor.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00563",
+   "email": "leona.xanthos+zoom@dovedale.example",
+   "first_name": "Leona",
+   "last_name": "Xanthos",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Dovedale Research Centre",
+   "org_domain": "dovedale.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00566",
+   "email": "jonatan.zeller@fernhaven.example",
+   "first_name": "Jonatan",
+   "last_name": "Zeller",
+   "job_title": "Chief Scientific Officer",
+   "org": "Fernhaven Therapeutics",
+   "org_domain": "fernhaven.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00048",
+   "email": "benadict.elphick@cresthaven.example",
+   "first_name": "Benadict",
+   "last_name": "Elphick",
+   "job_title": "Staff Scientist",
+   "org": "Cresthaven Research Services",
+   "org_domain": "cresthaven.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00053",
+   "email": "otis.vanterpool@marrowfield.example",
+   "first_name": "Otis",
+   "last_name": "Vanterpool",
+   "job_title": "Chief Scientific Officer",
+   "org": "Marrowfield Therapeutics",
+   "org_domain": "marrowfield.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00109",
+   "email": "nadia.oyelaran@coldharbor.example",
+   "first_name": "Nadia",
+   "last_name": "Oyelaran",
+   "job_title": "Graduate Student",
+   "org": "Coldharbor Therapeutics",
+   "org_domain": "coldharbor.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00120",
+   "email": "beatrix.keswick@kestrelhill.example",
+   "first_name": "Beatrix",
+   "last_name": "Keswick",
+   "job_title": "Head of Discovery",
+   "org": "Kestrelhill Preclinical Partners",
+   "org_domain": "kestrelhill.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00163",
+   "email": "quentin.juniper@hartsease.example",
+   "first_name": "Quentin",
+   "last_name": "Juniper",
+   "job_title": "Senior Scientist",
+   "org": "Hartsease Discovery Labs",
+   "org_domain": "hartsease.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00193",
+   "email": "leona.zimmermann@ironwood.example",
+   "first_name": "Leona",
+   "last_name": "Zimmermann",
+   "job_title": "Professor",
+   "org": "Ironwood Bio",
+   "org_domain": "ironwood.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00210",
+   "email": "evander.ingram+zoom@yellowstone.example",
+   "first_name": "Evander",
+   "last_name": "Ingram",
+   "job_title": "Research Scientist",
+   "org": "Yellowstone University Laboratory",
+   "org_domain": "yellowstone.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00215",
+   "email": "zelda.bannerman@ironwood.example",
+   "first_name": "Zelda",
+   "last_name": "Bannerman",
+   "job_title": "Procurement Manager",
+   "org": "Ironwood Bio",
+   "org_domain": "ironwood.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00220",
+   "email": "magnus.mercado@orchardlea.example",
+   "first_name": "Magnus",
+   "last_name": "Mercado",
+   "job_title": "Staff Scientist",
+   "org": "Orchardlea Bio",
+   "org_domain": "orchardlea.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00229",
+   "email": "sebasian.isaksen@everdawn.example",
+   "first_name": "Sebasian",
+   "last_name": "Isaksen",
+   "job_title": "Director of Screening",
+   "org": "Everdawn Pharmaceuticals",
+   "org_domain": "everdawn.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00233",
+   "email": "gideon.nightingale@coldharbor.example",
+   "first_name": "Gideon",
+   "last_name": "Nightingale",
+   "job_title": "Research Associate",
+   "org": "Coldharbor Therapeutics",
+   "org_domain": "coldharbor.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00271",
+   "email": "nadia.ashby@marrowfield.example",
+   "first_name": "Nadia",
+   "last_name": "Ashby",
+   "job_title": "Director of Screening",
+   "org": "Marrowfield Therapeutics",
+   "org_domain": "marrowfield.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00303",
+   "email": "evander.kowalczyk@yellowstone.example",
+   "first_name": "Evander",
+   "last_name": "Kowalczyk",
+   "job_title": "Head of Discovery",
+   "org": "Yellowstone University Laboratory",
+   "org_domain": "yellowstone.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00316",
+   "email": "FREYA.ALDOUS@DUNMERE.EXAMPLE",
+   "first_name": "Freya",
+   "last_name": "Aldous",
+   "job_title": "Senior Scientist",
+   "org": "Dunmere Institute of Molecular Science",
+   "org_domain": "dunmere.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00364",
+   "email": "una.yarrowby@oatley.example",
+   "first_name": "Una",
+   "last_name": "Yarrowby",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Oatley Bio",
+   "org_domain": "oatley.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00369",
+   "email": "caspar.dovercourt@greenholme.example",
+   "first_name": "Caspar",
+   "last_name": "Dovercourt",
+   "job_title": "Research Associate",
+   "org": "Greenholme Institute of Molecular Science",
+   "org_domain": "greenholme.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00381",
+   "email": "ximena.valdespino@brightwater.example",
+   "first_name": "Ximena",
+   "last_name": "Valdespino",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Brightwater Biologics",
+   "org_domain": "brightwater.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00432",
+   "email": "margaret.yarrowby@flintlock.example",
+   "first_name": "Margaret",
+   "last_name": "Yarrowby",
+   "job_title": "Senior Scientist",
+   "org": "Flintlock Research Centre",
+   "org_domain": "flintlock.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00442",
+   "email": "emeric.aldous@brackenridge.example",
+   "first_name": "Emeric",
+   "last_name": "Aldous",
+   "job_title": "Postdoctoral Fellow",
+   "org": "Brackenridge Therapeutics",
+   "org_domain": "brackenridge.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00447",
+   "email": "marcus.lindqvist@yellowstone.example",
+   "first_name": "Marcus",
+   "last_name": "Lindqvist",
+   "job_title": "Procurement Manager",
+   "org": "Yellowstone University Laboratory",
+   "org_domain": "yellowstone.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00451",
+   "email": "nadia.trevino@yarrowmere.example",
+   "first_name": "Nadia",
+   "last_name": "Trevino",
+   "job_title": "Principal Investigator",
+   "org": "Yarrowmere University Laboratory",
+   "org_domain": "yarrowmere.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00466",
+   "email": "AIDEN.YOSHIMURA@UMBERLEA.EXAMPLE",
+   "first_name": "Aiden",
+   "last_name": "Yoshimura",
+   "job_title": "Research Associate",
+   "org": "Umberlea Discovery Labs",
+   "org_domain": "umberlea.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00508",
+   "email": "THEODORA.BLACKWOOD@GLENHOLLOW.EXAMPLE",
+   "first_name": "Theodora",
+   "last_name": "Blackwood",
+   "job_title": "Procurement Manager",
+   "org": "Glenhollow Bio",
+   "org_domain": "glenhollow.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00517",
+   "email": "helena.ostrander@oakhurst.example",
+   "first_name": "Helena",
+   "last_name": "Ostrander",
+   "job_title": "Director of Screening",
+   "org": "Oakhurst Pharmaceuticals",
+   "org_domain": "oakhurst.example",
+   "status": "approved"
+  },
+  {
+   "id": "zoo_00538",
+   "email": "katheryne.dovercourt@bramblewick.example",
+   "first_name": "Katheryne",
+   "last_name": "Dovercourt",
+   "job_title": "VP Research",
+   "org": "Bramblewick Biosciences Department",
+   "org_domain": "bramblewick.example",
+   "status": "approved"
+  }
+ ],
+ "participants": [
+  {
+   "registrant_id": "zoo_00003",
+   "email": "anselm.brandvold@dovedale.example",
+   "join_time": "2026-01-19T15:10:53",
+   "leave_time": "2026-01-19T16:07:53",
+   "duration_min": 57
+  },
+  {
+   "registrant_id": "zoo_00009",
+   "email": "aiden.eastvale@dewmoor.example",
+   "join_time": "2026-01-19T15:07:59",
+   "leave_time": "2026-01-19T16:05:59",
+   "duration_min": 58
+  },
+  {
+   "registrant_id": "zoo_00051",
+   "email": "caspar.trevino@elmstead-group.example",
+   "join_time": "2026-01-19T15:00:59",
+   "leave_time": "2026-01-19T15:37:59",
+   "duration_min": 37
+  },
+  {
+   "registrant_id": "zoo_00062",
+   "email": "marcus.upshaw@stonebridge.example",
+   "join_time": "2026-01-19T15:09:28",
+   "leave_time": "2026-01-19T15:22:28",
+   "duration_min": 13
+  },
+  {
+   "registrant_id": "zoo_00070",
+   "email": "freya.vasquez@dunhollow.example",
+   "join_time": "2026-01-19T15:03:43",
+   "leave_time": "2026-01-19T15:25:43",
+   "duration_min": 22
+  },
+  {
+   "registrant_id": "zoo_00096",
+   "email": "yara.eastvale@kittiwake.example",
+   "join_time": "2026-01-19T15:08:00",
+   "leave_time": "2026-01-19T15:35:00",
+   "duration_min": 27
+  },
+  {
+   "registrant_id": "zoo_00101",
+   "email": "caspar.brandvold@ashmoor.example",
+   "join_time": "2026-01-19T15:01:57",
+   "leave_time": "2026-01-19T15:18:57",
+   "duration_min": 17
+  },
+  {
+   "registrant_id": "zoo_00122",
+   "email": "theadora.chadwick@wheatley.example",
+   "join_time": "2026-01-19T15:10:07",
+   "leave_time": "2026-01-19T15:38:07",
+   "duration_min": 28
+  },
+  {
+   "registrant_id": "zoo_00126",
+   "email": "quentin.underhill@fieldstone.example",
+   "join_time": "2026-01-19T15:03:23",
+   "leave_time": "2026-01-19T15:21:23",
+   "duration_min": 18
+  },
+  {
+   "registrant_id": "zoo_00129",
+   "email": "Margaret.embers@yarrowdale.example",
+   "join_time": "2026-01-19T15:04:19",
+   "leave_time": "2026-01-19T15:59:19",
+   "duration_min": 55
+  },
+  {
+   "registrant_id": "zoo_00146",
+   "email": "katheryne.uzoma@birchcombe.example",
+   "join_time": "2026-01-19T15:06:04",
+   "leave_time": "2026-01-19T15:52:04",
+   "duration_min": 46
+  },
+  {
+   "registrant_id": "zoo_00160",
+   "email": "aiden.trevino@whinmoor.example",
+   "join_time": "2026-01-19T15:03:06",
+   "leave_time": "2026-01-19T15:13:06",
+   "duration_min": 10
+  },
+  {
+   "registrant_id": "zoo_00164",
+   "email": "evander.drummond@bluecliff.example",
+   "join_time": "2026-01-19T15:04:08",
+   "leave_time": "2026-01-19T15:31:08",
+   "duration_min": 27
+  },
+  {
+   "registrant_id": "zoo_00206",
+   "email": "rafael.embers@whinmoor.example",
+   "join_time": "2026-01-19T15:03:13",
+   "leave_time": "2026-01-19T15:16:13",
+   "duration_min": 13
+  },
+  {
+   "registrant_id": "zoo_00218",
+   "email": "Konrad.ashby@ashmoor.example",
+   "join_time": "2026-01-19T15:01:58",
+   "leave_time": "2026-01-19T15:15:58",
+   "duration_min": 14
+  },
+  {
+   "registrant_id": "zoo_00227",
+   "email": "evander.brandvold@yarrowdale.example",
+   "join_time": "2026-01-19T15:04:50",
+   "leave_time": "2026-01-19T15:22:50",
+   "duration_min": 18
+  },
+  {
+   "registrant_id": "zoo_00239",
+   "email": "tobias.yeoman@ambergate.example",
+   "join_time": "2026-01-19T15:08:25",
+   "leave_time": "2026-01-19T15:50:25",
+   "duration_min": 42
+  },
+  {
+   "registrant_id": "zoo_00265",
+   "email": "ivor.drummond@stonebridge.example",
+   "join_time": "2026-01-19T15:01:24",
+   "leave_time": "2026-01-19T15:19:24",
+   "duration_min": 18
+  },
+  {
+   "registrant_id": "zoo_00291",
+   "email": "neve.ostrander@jessamine.example",
+   "join_time": "2026-01-19T15:04:28",
+   "leave_time": "2026-01-19T16:01:28",
+   "duration_min": 57
+  },
+  {
+   "registrant_id": "zoo_00296",
+   "email": "margaet.castellan@alderbrook.example",
+   "join_time": "2026-01-19T15:02:40",
+   "leave_time": "2026-01-19T15:40:40",
+   "duration_min": 38
+  },
+  {
+   "registrant_id": "zoo_00321",
+   "email": "octavia.kilbride@alderbrook.example",
+   "join_time": "2026-01-19T15:01:10",
+   "leave_time": "2026-01-19T15:29:10",
+   "duration_min": 28
+  },
+  {
+   "registrant_id": "zoo_00331",
+   "email": "octavia.crispin@yarrowdale.example",
+   "join_time": "2026-01-19T15:05:25",
+   "leave_time": "2026-01-19T15:47:25",
+   "duration_min": 42
+  },
+  {
+   "registrant_id": "zoo_00358",
+   "email": "una.isaksen@violetbank.example",
+   "join_time": "2026-01-19T15:05:58",
+   "leave_time": "2026-01-19T15:44:58",
+   "duration_min": 39
+  },
+  {
+   "registrant_id": "zoo_00368",
+   "email": "aiden.wexford@fernhaven.example",
+   "join_time": "2026-01-19T15:05:55",
+   "leave_time": "2026-01-19T15:29:55",
+   "duration_min": 24
+  },
+  {
+   "registrant_id": "zoo_00394",
+   "email": "alexander.juniper@peatmoss.example",
+   "join_time": "2026-01-19T15:05:37",
+   "leave_time": "2026-01-19T16:01:37",
+   "duration_min": 56
+  },
+  {
+   "registrant_id": "zoo_00397",
+   "email": "delia.jessop+zoom@driftwood.example",
+   "join_time": "2026-01-19T15:02:50",
+   "leave_time": "2026-01-19T15:30:50",
+   "duration_min": 28
+  },
+  {
+   "registrant_id": "zoo_00437",
+   "email": "emeric.stanhope@hollowbrook.example",
+   "join_time": "2026-01-19T15:10:46",
+   "leave_time": "2026-01-19T15:25:46",
+   "duration_min": 15
+  },
+  {
+   "registrant_id": "zoo_00481",
+   "email": "ximena.oldfield@pinecrest.example",
+   "join_time": "2026-01-19T15:06:51",
+   "leave_time": "2026-01-19T15:32:51",
+   "duration_min": 26
+  },
+  {
+   "registrant_id": "zoo_00483",
+   "email": "HANA.VALDESPINO@NETTLEBED.EXAMPLE",
+   "join_time": "2026-01-19T15:12:19",
+   "leave_time": "2026-01-19T15:40:19",
+   "duration_min": 28
+  },
+  {
+   "registrant_id": "zoo_00502",
+   "email": "cormac.eastvale@gorsemere.example",
+   "join_time": "2026-01-19T15:07:46",
+   "leave_time": "2026-01-19T15:48:46",
+   "duration_min": 41
+  },
+  {
+   "registrant_id": "zoo_00523",
+   "email": "katherine.hargreave@heatherlea.example",
+   "join_time": "2026-01-19T15:03:18",
+   "leave_time": "2026-01-19T15:37:18",
+   "duration_min": 34
+  },
+  {
+   "registrant_id": "zoo_00532",
+   "email": "silas.abernathy@orchardlea.example",
+   "join_time": "2026-01-19T15:01:25",
+   "leave_time": "2026-01-19T15:58:25",
+   "duration_min": 57
+  },
+  {
+   "registrant_id": "zoo_00551",
+   "email": "nadia.lockhart@cedarmoor.example",
+   "join_time": "2026-01-19T15:10:07",
+   "leave_time": "2026-01-19T16:08:07",
+   "duration_min": 58
+  },
+  {
+   "registrant_id": "zoo_00563",
+   "email": "leona.xanthos+zoom@dovedale.example",
+   "join_time": "2026-01-19T15:12:52",
+   "leave_time": "2026-01-19T15:51:52",
+   "duration_min": 39
+  },
+  {
+   "registrant_id": "zoo_00566",
+   "email": "jonatan.zeller@fernhaven.example",
+   "join_time": "2026-01-19T15:07:16",
+   "leave_time": "2026-01-19T15:16:16",
+   "duration_min": 9
+  }
+ ],
+ "qa": [
+  {
+   "registrant_id": "zoo_00009",
+   "email": "aiden.eastvale@dewmoor.example",
+   "question": "Can you share the validation data for GPCRs?",
+   "time": "2026-01-19T15:15:00"
+  },
+  {
+   "registrant_id": "zoo_00096",
+   "email": "yara.eastvale@kittiwake.example",
+   "question": "What readout instrument do we need for OTI?",
+   "time": "2026-01-19T15:39:00"
+  },
+  {
+   "registrant_id": "zoo_00101",
+   "email": "caspar.brandvold@ashmoor.example",
+   "question": "Do you support custom target panels?",
+   "time": "2026-01-19T15:39:00"
+  },
+  {
+   "registrant_id": "zoo_00164",
+   "email": "evander.drummond@bluecliff.example",
+   "question": "Can the assay run in 384-well format?",
+   "time": "2026-01-19T15:18:00"
+  },
+  {
+   "registrant_id": "zoo_00239",
+   "email": "tobias.yeoman@ambergate.example",
+   "question": "Do you support custom target panels?",
+   "time": "2026-01-19T15:38:00"
+  },
+  {
+   "registrant_id": "zoo_00437",
+   "email": "emeric.stanhope@hollowbrook.example",
+   "question": "Does the reagent work with adherent and suspension cells?",
+   "time": "2026-01-19T15:36:00"
+  },
+  {
+   "registrant_id": "zoo_00523",
+   "email": "katherine.hargreave@heatherlea.example",
+   "question": "What readout instrument do we need for OTI?",
+   "time": "2026-01-19T15:47:00"
+  },
+  {
+   "registrant_id": "zoo_00563",
+   "email": "leona.xanthos+zoom@dovedale.example",
+   "question": "Is a CDA needed before we send compounds?",
+   "time": "2026-01-19T15:17:00"
+  }
+ ]
+}

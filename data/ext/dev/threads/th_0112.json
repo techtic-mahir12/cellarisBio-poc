@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0112",
+ "contact_email": "margarethe.lindqvist@uxbridge-research.example",
+ "subject": "Membrane transporters project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0112-m01",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "margarethe.lindqvist@uxbridge-research.example",
+   "sent_at": "2026-11-03T15:13:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Lindqvist,\n\nI hope this finds you well. I'm reaching out because Uxbridge Preclinical CRO is doing interesting work in targeted protein degradation, and MICRO-TAG® Reagents may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkfe37ed9746326c39a304bf44f0db4329bf53decb67293a14"
+  },
+  {
+   "id": "th_0112-m02",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "margarethe.lindqvist@uxbridge-research.example",
+   "sent_at": "2026-11-09T12:17:51",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Hi Margarethe,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-03, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Lindqvist,\n> \n> I hope this finds you well. I'm reaching out because Uxbridge Preclinical CRO is doing interesting work in targeted protein degradation, and MICRO-TAG® Reagents may fit some of the membrane transporters questions your team is working on.",
+   "graph_id": "AAMkd4d6e361cc13e475156f0912fad6a9c2b297294d7b4be6f3"
+  },
+  {
+   "id": "th_0112-m03",
+   "thread_id": "th_0112",
+   "from": "margarethe.lindqvist@uxbridge-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T12:30:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for targeted protein degradation work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.\n\nRegards,\nMargarethe Lindqvist\nProfessor | Uxbridge Preclinical CRO",
+   "graph_id": "AAMk200593ac5730b3d42d7e9a9edf84eaf0af246e703af0e57c"
+  }
+ ]
+}

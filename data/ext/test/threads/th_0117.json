@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0117",
+ "contact_email": "vincent_graf@windermerebio.example",
+ "subject": "OTI for chemical biology",
+ "messages": [
+  {
+   "id": "th_0117-m01",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "vincent_graf@windermerebio.example",
+   "sent_at": "2026-11-18T09:05:43",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for chemical biology",
+   "body": "Dear Vincent Graf,\n\nI hope this finds you well. I'm reaching out because Windermere Bio is doing interesting work in chemical biology, and OTI may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk308492fca88dff43ea5c7e8e73e0eee0c41f99dff29a676a"
+  },
+  {
+   "id": "th_0117-m02",
+   "thread_id": "th_0117",
+   "from": "vincent_graf@windermerebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-18T16:40:04",
+   "direction": "inbound",
+   "automated": true,
+   "subject": "Automatic reply: OTI for chemical biology",
+   "body": "I'm away at a conference this week and will reply when I'm back. This is an automated message.",
+   "graph_id": "AAMke477a14e1a34674106dd910ceace1b029fe9258878bc86c6"
+  },
+  {
+   "id": "th_0117-m03",
+   "thread_id": "th_0117",
+   "from": "elmar@cellarisbio.example",
+   "to": "vincent_graf@windermerebio.example",
+   "sent_at": "2026-11-23T08:10:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Vincent,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkfa479eae1af43509af0e4eb4e4b943f2369c72f154e7f8de"
+  }
+ ]
+}

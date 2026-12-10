@@ -1,0 +1,103 @@
+{
+ "thread_id": "th_0020",
+ "contact_email": "helena.tanaka@kirkwall-univ.example",
+ "subject": "MICRO-TAG® Services for inflammation biology",
+ "messages": [
+  {
+   "id": "th_0020-m01",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.tanaka@kirkwall-univ.example",
+   "sent_at": "2026-06-04T08:46:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for inflammation biology",
+   "body": "Dear Helena Tanaka,\n\nI came across your group's work on inflammation biology at Kirkwall Institute of Biochemistry and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkc14ec4f429a37a4f3f757c48aea4b0783a495a7896e3a703"
+  },
+  {
+   "id": "th_0020-m02",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.tanaka@kirkwall-univ.example",
+   "sent_at": "2026-06-10T12:40:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for inflammation biology",
+   "body": "Hi Helena,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-06-04, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Helena Tanaka,\n> \n> I came across your group's work on inflammation biology at Kirkwall Institute of Biochemistry and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMkd2966c043bd448841b83cb175df75603a63760b829f32683"
+  },
+  {
+   "id": "th_0020-m03",
+   "thread_id": "th_0020",
+   "from": "helena.tanaka@kirkwall-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-17T09:39:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for inflammation biology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nBest,\nHelena\n\nOn 2026-06-10, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Helena,\n> \n> A quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk36854bb7ee24d46e50c8211d4402434dbb90be853aebdaf0"
+  },
+  {
+   "id": "th_0020-m04",
+   "thread_id": "th_0020",
+   "from": "helena.tanaka@kirkwall-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-22T14:26:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for inflammation biology",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nHelena\n\nOn 2026-06-17, Helena Tanaka <helena.tanaka@kirkwall-univ.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on GPCRs this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?",
+   "graph_id": "AAMk9db7b30205ac808af83f8f20e93baa2a0cba28a51bfe4f1e"
+  },
+  {
+   "id": "th_0020-m05",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.tanaka@kirkwall-univ.example",
+   "sent_at": "2026-06-29T16:07:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for inflammation biology",
+   "body": "Dear Helena Tanaka,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar\n\nOn 2026-06-22, Helena Tanaka <helena.tanaka@kirkwall-univ.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMkeba4d581838acbcd35021047a5dd24586754bbb019543a27"
+  },
+  {
+   "id": "th_0020-m06",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.tanaka@kirkwall-univ.example",
+   "sent_at": "2026-07-01T11:53:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for inflammation biology",
+   "body": "Thanks Helena. Would Friday morning work for a 30-minute call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk893516a46b8e06e5d7f02fcae981b9dcb0dacadc47a98aef"
+  },
+  {
+   "id": "th_0020-m07",
+   "thread_id": "th_0020",
+   "from": "helena.tanaka@kirkwall-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-03T08:13:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for inflammation biology",
+   "body": "Could we move it by an hour? Something came up on our side.\n\nThanks,\nHelena\n\nHelena Tanaka\nScientist\nKirkwall Institute of Biochemistry\n\nOn 2026-07-01, Elmar <elmar@cellarisbio.example> wrote:\n> Thanks Helena. Would Friday morning work for a 30-minute call?\n> \n> Best regards,",
+   "graph_id": "AAMk7a011b1c059f9eb1330cda019db26dca2cc039fe175b236a"
+  },
+  {
+   "id": "th_0020-m08",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "helena.tanaka@kirkwall-univ.example",
+   "sent_at": "2026-07-23T12:26:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for inflammation biology",
+   "body": "Hi Helena,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-07-03, Helena Tanaka <helena.tanaka@kirkwall-univ.example> wrote:\n> Could we move it by an hour? Something came up on our side.\n> \n> Thanks,",
+   "graph_id": "AAMkd251c7a460fb8c6a5e3405d13d3dec8413dbb2070925b63b"
+  }
+ ]
+}

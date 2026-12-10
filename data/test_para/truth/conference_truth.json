@@ -1,0 +1,246 @@
+{
+ "images": {
+  "images/card_01.png": {
+   "name": "Emeric Northcott",
+   "affiliation": "Brightwater Biologics",
+   "email": "emeric.northcott@brightwater.example",
+   "research_topic": "orphan receptor deorphanisation",
+   "matched_true_person_id": null
+  },
+  "images/card_02.png": {
+   "name": "Alexander Ziegler",
+   "affiliation": "Larkspur Research Centre",
+   "email": "alexander.ziegler@larkspur.example",
+   "research_topic": "protease substrate mapping",
+   "matched_true_person_id": null
+  },
+  "images/card_03.png": {
+   "name": "Gideon Lindqvist",
+   "affiliation": "Heatherlea Discovery Labs",
+   "email": "gideon.lindqvist@heatherlea.example",
+   "research_topic": "GPCR signalling in neurons",
+   "matched_true_person_id": "P0269"
+  },
+  "images/card_04.png": {
+   "name": "Katherine Yoshimura",
+   "affiliation": "Aspenvale Contract Sciences",
+   "email": "katherine.yoshimura@aspenvale.example",
+   "research_topic": "protease substrate mapping",
+   "matched_true_person_id": null
+  },
+  "images/card_05.png": {
+   "name": "Konrad Gladstone",
+   "affiliation": "Corvane Therapeutics",
+   "email": "konrad.gladstone@corvane.example",
+   "research_topic": "antibody-drug target validation",
+   "matched_true_person_id": null
+  },
+  "images/card_06.png": {
+   "name": "Tobias Ashgrove",
+   "affiliation": "Ironbridge University Laboratory",
+   "email": "tobias.ashgrove@ironbridge.example",
+   "research_topic": "GPCR signalling in neurons",
+   "matched_true_person_id": "P0236"
+  },
+  "images/card_07.png": {
+   "name": "Kieran Fenwick",
+   "affiliation": "Hartsease Discovery Labs",
+   "email": "kieran.fenwick@hartsease.example",
+   "research_topic": "antibody-drug target validation",
+   "matched_true_person_id": null
+  },
+  "images/card_08.png": {
+   "name": "Kieran Jarvinen",
+   "affiliation": "Zinnia Contract Sciences",
+   "email": "kieran.jarvinen@zinnia.example",
+   "research_topic": "orphan receptor deorphanisation",
+   "matched_true_person_id": null
+  },
+  "images/card_09.png": {
+   "name": "Una Northcott",
+   "affiliation": "Violetbank Bio",
+   "email": "una.northcott@violetbank.example",
+   "research_topic": "antibody-drug target validation",
+   "matched_true_person_id": null
+  },
+  "images/card_10.png": {
+   "name": "Ulrich Hartwell",
+   "affiliation": "Pollenby Bio",
+   "email": "ulrich.hartwell@pollenby.example",
+   "research_topic": "fragment-based lead discovery",
+   "matched_true_person_id": null
+  },
+  "images/card_11.png": {
+   "name": "Kieran Holloway",
+   "affiliation": "Brightwater Biologics",
+   "email": "kieran.holloway@brightwater.example",
+   "research_topic": "ion channel screening",
+   "matched_true_person_id": "P0167"
+  },
+  "images/card_12.png": {
+   "name": "Aiden Inglis",
+   "affiliation": "Briarwood University Laboratory",
+   "email": "aiden.inglis@briarwood.example",
+   "research_topic": "kinase selectivity panels",
+   "matched_true_person_id": "P0145"
+  },
+  "images/card_13.png": {
+   "name": "Xavier Thackeray",
+   "affiliation": "Lavender Research Centre",
+   "email": "xavier.thackeray@lavender.example",
+   "research_topic": "allosteric modulator discovery",
+   "matched_true_person_id": null
+  },
+  "images/card_14.png": {
+   "name": "Helena Vanterpool",
+   "affiliation": "Heatherlea Discovery Labs",
+   "email": "helena.vanterpool@heatherlea.example",
+   "research_topic": "antibody-drug target validation",
+   "matched_true_person_id": null
+  },
+  "images/card_15.png": {
+   "name": "Aiden Haverford",
+   "affiliation": "Pollenby Bio",
+   "email": "aiden.haverford@pollenby.example",
+   "research_topic": "protease substrate mapping",
+   "matched_true_person_id": null
+  },
+  "images/card_16.png": {
+   "name": "Margaret Lindqvist",
+   "affiliation": "Tidewell Therapeutics",
+   "email": "margaret.lindqvist@tidewell.example",
+   "research_topic": "ion channel screening",
+   "matched_true_person_id": null
+  },
+  "images/card_17.png": {
+   "name": "Ivor Rosecrans",
+   "affiliation": "Teaselmere University Laboratory",
+   "email": "ivor.rosecrans@teaselmere.example",
+   "research_topic": "protease substrate mapping",
+   "matched_true_person_id": "P0076"
+  },
+  "images/card_18.png": {
+   "name": "Margaret Quantrill",
+   "affiliation": "Coldharbor Therapeutics",
+   "email": "margaret.quantrill@coldharbor.example",
+   "research_topic": "ligand-gated channel biophysics",
+   "matched_true_person_id": "P0131"
+  },
+  "images/card_19.png": {
+   "name": "Silas Yeoman",
+   "affiliation": "Nutfield Biosciences Department",
+   "email": "silas.yeoman@nutfield.example",
+   "research_topic": "microbiome metabolite sensing",
+   "matched_true_person_id": "P0048"
+  },
+  "images/card_20.png": {
+   "name": "Leona Ellingham",
+   "affiliation": "Saltmarsh Pharmaceuticals",
+   "email": "leona.ellingham@saltmarsh.example",
+   "research_topic": "kinase inhibitor profiling",
+   "matched_true_person_id": "P0260"
+  }
+ },
+ "csv_rows": {
+  "csv_001": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_002": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_003": {
+   "matched_true_person_id": "P0269",
+   "suppressed": false
+  },
+  "csv_004": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_005": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_006": {
+   "matched_true_person_id": "P0236",
+   "suppressed": false
+  },
+  "csv_007": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_008": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_009": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_010": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_011": {
+   "matched_true_person_id": "P0167",
+   "suppressed": false
+  },
+  "csv_012": {
+   "matched_true_person_id": "P0145",
+   "suppressed": false
+  },
+  "csv_013": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_014": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_015": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_016": {
+   "matched_true_person_id": null,
+   "suppressed": false
+  },
+  "csv_017": {
+   "matched_true_person_id": "P0076",
+   "suppressed": false
+  },
+  "csv_018": {
+   "matched_true_person_id": "P0131",
+   "suppressed": false
+  },
+  "csv_019": {
+   "matched_true_person_id": "P0048",
+   "suppressed": false
+  },
+  "csv_020": {
+   "matched_true_person_id": "P0260",
+   "suppressed": false
+  },
+  "csv_021": {
+   "matched_true_person_id": "P0118",
+   "suppressed": true
+  },
+  "csv_022": {
+   "matched_true_person_id": "P0272",
+   "suppressed": true
+  },
+  "csv_023": {
+   "matched_true_person_id": "P0036",
+   "suppressed": true
+  },
+  "csv_024": {
+   "matched_true_person_id": "P0052",
+   "suppressed": true
+  },
+  "csv_025": {
+   "matched_true_person_id": "P0157",
+   "suppressed": true
+  }
+ }
+}

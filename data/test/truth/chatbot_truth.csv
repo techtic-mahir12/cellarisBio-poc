@@ -1,0 +1,61 @@
+question_id,in_scope,expected_passage_ids,expected_keywords
+q_001,1,kb_008,selectivity profiling;hit confirmation
+q_002,1,kb_010,small detection tag
+q_003,1,kb_020,tracked from receipt to disposal
+q_004,1,kb_013,hek-type;cho-type
+q_005,1,kb_028,certificate of analysis;signal window
+q_006,1,kb_014,three parts;read luminescence
+q_007,1,kb_018,compound profiling;screening runs
+q_008,1,kb_006,plate readers;luminescence detection
+q_009,1,kb_012,stored frozen;protected from light
+q_010,0,,
+q_011,1,kb_022,submission sheet;dry powder
+q_012,0,,
+q_013,1,kb_003,384-well;adherent or suspension
+q_014,1,kb_020,confidentiality agreement
+q_015,1,kb_025,setup call;first plate
+q_016,1,kb_019,project size;cell system
+q_017,0,,
+q_018,1,kb_017,our scientists run the assays
+q_019,1,kb_002,gpcrs;ion channels
+q_020,0,,
+q_021,1,kb_017,contract offering;construct design
+q_022,1,kb_005,four steps;pilot plate
+q_023,0,,
+q_024,0,,
+q_025,1,kb_023,feasibility check;new targets
+q_026,1,kb_005,pilot plate
+q_027,1,kb_021,written report;scientific summary
+q_028,1,kb_011,pack sizes
+q_029,0,,
+q_030,1,kb_010,labelling kits;detection tag
+q_031,0,,
+q_032,1,kb_003,tagged version of the target;cell line supplied
+q_033,1,kb_026,analysis templates;csv or xlsx
+q_034,0,,
+q_035,1,kb_009,keeps cells intact;over time
+q_036,1,kb_030,live-cell kinetics
+q_037,1,kb_004,real time;dissociation
+q_038,0,,
+q_039,1,kb_007,curve-fit parameters
+q_040,1,kb_007,csv tables;pdf summary
+q_041,1,kb_016,run assays themselves;hand over
+q_042,1,kb_002,case by case
+q_043,1,kb_024,support team;application scientists
+q_044,0,,
+q_045,1,kb_011,positive-control construct;tag substrate
+q_046,1,kb_027,application notes;recorded sessions
+q_047,1,kb_014,protocol sheet
+q_048,1,kb_024,website form
+q_049,1,kb_018,scoping call
+q_050,1,kb_012,freeze-thaw
+q_051,1,kb_030,run the study
+q_052,0,,
+q_053,1,kb_001,without lysing
+q_054,1,kb_019,project plan
+q_055,1,kb_029,research use only;diagnostic
+q_056,1,kb_001,live cells;proximity-based
+q_057,1,kb_015,cell density;expression level
+q_058,0,,
+q_059,0,,
+q_060,0,,

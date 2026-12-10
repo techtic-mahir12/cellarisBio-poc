@@ -1,0 +1,199 @@
+{
+ "thread_id": "th_0040",
+ "contact_email": "omar.johansson@oakhurst-biosci.example",
+ "subject": "OTI for chemical biology",
+ "messages": [
+  {
+   "id": "th_0040-m01",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "omar.johansson@oakhurst-biosci.example",
+   "sent_at": "2026-09-07T14:01:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for chemical biology",
+   "body": "Dear Omar Johansson,\n\nI hope this finds you well. I'm reaching out because Oakhurst Biosciences is doing interesting work in chemical biology, and OTI may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk5cd145f02ca3723bd9d1292e5df4d6d9cfd70eaa8090d3d2"
+  },
+  {
+   "id": "th_0040-m02",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "omar.johansson@oakhurst-biosci.example",
+   "sent_at": "2026-09-11T15:43:30",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Omar,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk655eba80232d7460ceda6bfb69a16d767ebfc851c7f0674a"
+  },
+  {
+   "id": "th_0040-m03",
+   "thread_id": "th_0040",
+   "from": "omar.johansson@oakhurst-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-15T08:03:02",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on membrane transporters where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nThanks,\nOmar\n\nOmar Johansson\nPostdoctoral Fellow\nOakhurst Biosciences",
+   "graph_id": "AAMk94b0c7cb433e16985e7ddda22b8ff5e592f84bcebad58778"
+  },
+  {
+   "id": "th_0040-m04",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "omar.johansson@oakhurst-biosci.example",
+   "sent_at": "2026-09-21T15:03:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Thanks Omar. Would Friday morning work for a 30-minute call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk49272b703fe8857aa5dc2100622e4922c6516ec2ac492d1c"
+  },
+  {
+   "id": "th_0040-m05",
+   "thread_id": "th_0040",
+   "from": "omar.johansson@oakhurst-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-26T23:45:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Thanks, accepted. Talk then.\n\nBest,\nOmar",
+   "graph_id": "AAMk1f9aa97588a492daeb376d1449f5f1ab3c4a858951e431af"
+  },
+  {
+   "id": "th_0040-m06",
+   "thread_id": "th_0040",
+   "from": "omar.johansson@oakhurst-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-27T12:10:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nKind regards,\nOmar Johansson",
+   "graph_id": "AAMkab3bad653db6a13e517209d97470fc28712682979b3a9497"
+  },
+  {
+   "id": "th_0040-m07",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "omar.johansson@oakhurst-biosci.example",
+   "sent_at": "2026-09-28T07:28:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Omar,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-09-27, Omar Johansson <omar.johansson@oakhurst-biosci.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Kind regards,",
+   "graph_id": "AAMk35a820c1e485b3e6fa74099e4a193320a880117f5bb19841"
+  },
+  {
+   "id": "th_0040-m08",
+   "thread_id": "th_0040",
+   "from": "omar.johansson@oakhurst-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-30T13:12:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nKind regards,\nOmar Johansson\n\nOn 2026-09-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Omar,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk2572537cddcb5e231f500a967e98ee003a9e07fd29b8d159"
+  },
+  {
+   "id": "th_0040-m09",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "omar.johansson@oakhurst-biosci.example",
+   "sent_at": "2026-10-07T15:25:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Omar,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkd563b1c6c8888b25993ea8a8cc954adcc244d43b11109c8f",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0040-m10",
+   "thread_id": "th_0040",
+   "from": "omar.johansson@oakhurst-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T07:45:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nBest,\nOmar",
+   "graph_id": "AAMk4443207e85d5ce8f411c560f205a92e5929b0efdcf625916"
+  },
+  {
+   "id": "th_0040-m11",
+   "thread_id": "th_0040",
+   "from": "omar.johansson@oakhurst-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-18T16:05:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nThanks,\nOmar\n\nOmar Johansson\nPostdoctoral Fellow\nOakhurst Biosciences\n\nOn 2026-10-12, Omar Johansson <omar.johansson@oakhurst-biosci.example> wrote:\n> We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n> \n> Best,",
+   "graph_id": "AAMka6425a7996a8077f6c68d3020595fef138d7b1458f2c3486",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0040-m12",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "omar.johansson@oakhurst-biosci.example",
+   "sent_at": "2026-10-19T08:58:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Hi Omar,\n\nThank you for the detailed discussion. Attached is our proposal for the membrane transporters project, including scope, timeline and the quote for OTI.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-18, Omar Johansson <omar.johansson@oakhurst-biosci.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Thanks,",
+   "graph_id": "AAMk613967fe575cc093f90d773e1674a3e561058d32026fbdbb",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0040-m13",
+   "thread_id": "th_0040",
+   "from": "omar.johansson@oakhurst-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T11:44:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nOmar\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Omar,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the membrane transporters project, including scope, timeline and the quote for OTI.",
+   "graph_id": "AAMk2a198d2a11559cf684e40c87073e494a214394e0740d3cbd"
+  },
+  {
+   "id": "th_0040-m14",
+   "thread_id": "th_0040",
+   "from": "omar.johansson@oakhurst-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T09:49:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of May.\n\nKind regards,\nOmar Johansson",
+   "graph_id": "AAMk5b7cb2f780e0cd2e16fc9cf2ce37f3feffc834e30ffa76bc"
+  },
+  {
+   "id": "th_0040-m15",
+   "thread_id": "th_0040",
+   "from": "elmar@cellarisbio.example",
+   "to": "omar.johansson@oakhurst-biosci.example",
+   "sent_at": "2026-11-02T07:44:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for chemical biology",
+   "body": "Dear Omar Johansson,\n\nWe can reduce phase one to the core conditions and keep the delivery date. Revised quote attached.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-28, Omar Johansson <omar.johansson@oakhurst-biosci.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of May.\n> \n> Kind regards,",
+   "graph_id": "AAMk421c5e4e0a355d2b82cbadc4a35f25e2f029a1c98c79a059",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

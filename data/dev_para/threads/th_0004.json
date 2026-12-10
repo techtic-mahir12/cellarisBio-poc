@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0004",
+ "contact_email": "gabrielle.sandoval@halden.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0004-m01",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.sandoval@halden.example",
+   "sent_at": "2026-01-15T03:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Gabrielle,\n\nI'm the outreach lead at CellarisBio and thought your team at Halden Institute of Molecular Science might be interested in our MICRO-TAG® Services.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m02",
+   "thread_id": "th_0004",
+   "from": "gabrielle.sandoval@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T06:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe're currently looking into options for our kinase selectivity panels project and want to get more information about MICRO-TAG® Services.\n\nThanks,\nGabrielle"
+  },
+  {
+   "id": "th_0004-m03",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.sandoval@halden.example",
+   "sent_at": "2026-01-22T06:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Gabrielle,\n\nI've attached our usual confidentiality agreement for you to look over.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe are exploring different choices for the kinase selectivity panels and want to get more information about MICRO-TAG® Services.\n\nKind regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0004-m04",
+   "thread_id": "th_0004",
+   "from": "gabrielle.sandoval@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-26T07:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe've sent back the signed agreement. Looking forward to proceeding.\n\nBest,\nGabrielle Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m05",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.sandoval@halden.example",
+   "sent_at": "2026-02-02T07:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nAttached is our proposal for the kinase selectivity panels project, which includes the scope and pricing details.\n\n> We have returned the signed agreement.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m06",
+   "thread_id": "th_0004",
+   "from": "gabrielle.sandoval@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T07:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe proposed schedule doesn’t align with our timeline; can we begin in the second quarter instead?\n\nBest,\nGabrielle Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m07",
+   "thread_id": "th_0004",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.sandoval@halden.example",
+   "sent_at": "2026-02-10T13:04:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Gabrielle,\n\nI can provide a 10% discount for a larger order and initiate the project in April. Would this adjustment be suitable?\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0004-m08",
+   "thread_id": "th_0004",
+   "from": "gabrielle.sandoval@halden.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-12T13:04:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe current pricing is beyond our budget. Could we discuss reducing the costs for a bulk order?\n\nBest,\nGabrielle Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

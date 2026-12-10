@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0020",
+ "contact_email": "freya.dunmore@yarrowdale.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0020-m01",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "freya.dunmore@yarrowdale.example",
+   "sent_at": "2026-01-18T06:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Freya -\n\nI'm reaching out because your work on GPCR signalling in neurons looks like a good fit for MICRO-TAG® Services.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0020-m02",
+   "thread_id": "th_0020",
+   "from": "freya.dunmore@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-23T10:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\n> I'm reaching out because your work on GPCR signalling in neurons looks like a good fit for MICRO-TAG® Services.\n\nThanks,\nFreya\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0020-m03",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "freya.dunmore@yarrowdale.example",
+   "sent_at": "2026-01-24T15:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Freya,\n\nI have sent the CDA to your legal contact via e-signature; please let me know if it does not arrive.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0020-m04",
+   "thread_id": "th_0020",
+   "from": "freya.dunmore@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-27T17:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\nThanks,\nFreya\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0020-m05",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "freya.dunmore@yarrowdale.example",
+   "sent_at": "2026-01-29T22:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Freya,\n\nAttached is the proposal with timelines and pricing for your review.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0020-m06",
+   "thread_id": "th_0020",
+   "from": "freya.dunmore@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-02T00:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThe timing does not work for us as written; could you start in the second quarter instead?\n\n> Attached is the proposal with timelines and pricing for your review.\n\nFreya Dunmore\nGraduate Student, Yarrowdale Biosciences Department"
+  },
+  {
+   "id": "th_0020-m07",
+   "thread_id": "th_0020",
+   "from": "elmar@cellarisbio.example",
+   "to": "freya.dunmore@yarrowdale.example",
+   "sent_at": "2026-02-07T02:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Freya,\n\nLet me check what flexibility we have on the terms and revert tomorrow.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0020-m08",
+   "thread_id": "th_0020",
+   "from": "freya.dunmore@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T08:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThe price is above what we budgeted. Is there any room on the fee for a larger batch?\n\n> Let me check what flexibility we have on the terms and revert tomorrow.\n\nBest,\nFreya Dunmore\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

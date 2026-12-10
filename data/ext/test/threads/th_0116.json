@@ -1,0 +1,43 @@
+{
+ "thread_id": "th_0116",
+ "contact_email": "elif.rautenberg@wexford-ls.example",
+ "subject": "MICRO-TAG® Services for tumour microenvironment",
+ "messages": [
+  {
+   "id": "th_0116-m01",
+   "thread_id": "th_0116",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.rautenberg@wexford-ls.example",
+   "sent_at": "2026-11-12T14:38:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for tumour microenvironment",
+   "body": "Dear Dr. Rautenberg,\n\nI hope this finds you well. I'm reaching out because Wexford Pharma is doing interesting work in tumour microenvironment, and MICRO-TAG® Services may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkebaa386ec5a9ed42eacaf71950e42a6e0386c0a623d4e3cc"
+  },
+  {
+   "id": "th_0116-m02",
+   "thread_id": "th_0116",
+   "from": "elmar@cellarisbio.example",
+   "to": "elif.rautenberg@wexford-ls.example",
+   "sent_at": "2026-11-13T13:53:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for tumour microenvironment",
+   "body": "Hi Elif,\n\nA quick follow-up on MICRO-TAG® Services. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar\n\nOn 2026-11-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Rautenberg,\n> \n> I hope this finds you well. I'm reaching out because Wexford Pharma is doing interesting work in tumour microenvironment, and MICRO-TAG® Services may fit some of the GPCRs questions your team is working on.",
+   "graph_id": "AAMka4a5802cc3501d561041798a934a2eeff18870f5d9c2c4ee"
+  },
+  {
+   "id": "th_0116-m03",
+   "thread_id": "th_0116",
+   "from": "elif.rautenberg@wexford-ls.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-20T10:14:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for tumour microenvironment",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nRegards,\nElif Rautenberg\nDirector of Biology | Wexford Pharma",
+   "graph_id": "AAMke9a0acf45a83a113184280d1700ddec505894ecf0737372f"
+  }
+ ]
+}

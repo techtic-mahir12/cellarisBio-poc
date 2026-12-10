@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0009",
+ "contact_email": "yusuf.oyelaran@dovedale.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0009-m01",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.oyelaran@dovedale.example",
+   "sent_at": "2025-10-11T13:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Yusuf,\n\nI am responsible for outreach at CellarisBio, and I believe that your reagents might be of interest to Dovedale Biologics.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m02",
+   "thread_id": "th_0009",
+   "from": "yusuf.oyelaran@dovedale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-20T13:16:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Elmar,\n\nI appreciate your email. We are organizing a screen next quarter and require an improved readout; could you provide more details about your reagents?\n\nYusuf Oyelaran\nVP Research, Dovedale Biologics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0009-m03",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.oyelaran@dovedale.example",
+   "sent_at": "2025-10-22T18:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Yusuf,\n\nI wanted to verify if your reagents are pertinent to what we're working on at Dovedale Biologics.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0009-m04",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "yusuf.oyelaran@dovedale.example",
+   "sent_at": "2025-10-23T23:16:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Yusuf,\n\nI'm reaching out again regarding my previous message and would be glad to provide a brief summary of your reagents.\n\n> Just checking whether your reagents is of interest for the work at Dovedale Biologics.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

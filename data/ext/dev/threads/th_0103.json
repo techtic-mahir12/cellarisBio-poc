@@ -1,0 +1,97 @@
+{
+ "thread_id": "th_0103",
+ "contact_email": "mnatarajan@redfernbio.example",
+ "subject": "OTI for kinase signalling",
+ "messages": [
+  {
+   "id": "th_0103-m01",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "mnatarajan@redfernbio.example",
+   "sent_at": "2026-10-27T14:07:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for kinase signalling",
+   "body": "Dear Dr. Natarajan,\n\nI hope this finds you well. I'm reaching out because Redfern Bio is doing interesting work in kinase signalling, and OTI may fit some of the cytokine receptors questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk3a4c5335b34ac94fb29a8369ac0c54746e64a0c3d699d689"
+  },
+  {
+   "id": "th_0103-m02",
+   "thread_id": "th_0103",
+   "from": "mnatarajan@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T10:12:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for kinase signalling",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nThanks,\nMei\n\nMei Natarajan\nStaff Scientist\nRedfern Bio",
+   "graph_id": "AAMk8b48199d8a65212fc1643569b847f29d4f9f55eadc9bbe6b"
+  },
+  {
+   "id": "th_0103-m03",
+   "thread_id": "th_0103",
+   "from": "mnatarajan@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-06T13:32:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for kinase signalling",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nBest,\nMei",
+   "graph_id": "AAMk2e73c985884b570e91b6b147177ee2b955e8bf7f27362de5"
+  },
+  {
+   "id": "th_0103-m04",
+   "thread_id": "th_0103",
+   "from": "elmar@cellarisbio.example",
+   "to": "mnatarajan@redfernbio.example",
+   "sent_at": "2026-11-09T15:53:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for kinase signalling",
+   "body": "Dear Dr. Natarajan,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar\n\nOn 2026-11-06, Mei Natarajan <mnatarajan@redfernbio.example> wrote:\n> Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n> \n> Best,",
+   "graph_id": "AAMk1485a958fc7fa3727b916e02f3c06cabe79ac57f57d555dc",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0103-m05",
+   "thread_id": "th_0103",
+   "from": "mnatarajan@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T12:51:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for kinase signalling",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nRegards,\nMei Natarajan\nStaff Scientist | Redfern Bio\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Natarajan,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMkad784d5125d4351ef461034781f44321b3512ed1d6691832"
+  },
+  {
+   "id": "th_0103-m06",
+   "thread_id": "th_0103",
+   "from": "mnatarajan@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-17T08:42:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for kinase signalling",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest,\nMei",
+   "graph_id": "AAMkf44fa4c543e5166140735570e01e1c9549be315adbd0cbe3",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0103-m07",
+   "thread_id": "th_0103",
+   "from": "mnatarajan@redfernbio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T15:57:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for kinase signalling",
+   "body": "Dear Elmar,\n\nWe've decided not to pursue this project. Thanks for the proposal and the helpful discussions.\n\nThanks,\nMei\n\nMei Natarajan\nStaff Scientist\nRedfern Bio",
+   "graph_id": "AAMk8bd2353a106e13ee8b3f0c12fb6a3c0b88d58f1fbf35a659"
+  }
+ ]
+}

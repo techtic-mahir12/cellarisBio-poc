@@ -1,0 +1,223 @@
+{
+ "thread_id": "th_0009",
+ "contact_email": "wei.haddad@fromebio.example",
+ "subject": "Transcription factors project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0009-m01",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-06-18T16:14:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nI came across your group's work on tumour microenvironment at Frome Therapeutics and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd433ffb4912d61863e21d7235ec8b711887393ce8f2be9e0"
+  },
+  {
+   "id": "th_0009-m02",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-06-24T12:40:12",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Hi Wei,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkbc80f82bab83460a0bab705e83faf65aceec498bf4352239"
+  },
+  {
+   "id": "th_0009-m03",
+   "thread_id": "th_0009",
+   "from": "wei.haddad@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-30T14:07:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.\n\nBest wishes,\nWei\n\nOn 2025-06-24, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Wei,\n> \n> A quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMke92e8d0367a78aea6acf5a8f22940d4c972f7d1be15ca64d"
+  },
+  {
+   "id": "th_0009-m04",
+   "thread_id": "th_0009",
+   "from": "wei.haddad@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-01T15:55:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nWei Haddad\nAssociate Professor | Frome Therapeutics\n\nOn 2025-06-30, Wei Haddad <wei.haddad@fromebio.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Tuesday afternoon works.",
+   "graph_id": "AAMk5c43f40c32c2f59ea4af63d165a580617f81c51cfb7bee79"
+  },
+  {
+   "id": "th_0009-m05",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-07-07T09:48:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-07-01, Wei Haddad <wei.haddad@fromebio.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Regards,",
+   "graph_id": "AAMk13cd509353eba6eb836280f3b630c01f89158cec634e7e15"
+  },
+  {
+   "id": "th_0009-m06",
+   "thread_id": "th_0009",
+   "from": "wei.haddad@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-07T12:46:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with transcription factors in primary cells?\n\nRegards,\nWei Haddad\nAssociate Professor | Frome Therapeutics",
+   "graph_id": "AAMk4e6767d0ab54505846cede4a950b81ac85119bcabcf11371"
+  },
+  {
+   "id": "th_0009-m07",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-07-10T15:25:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Hi Wei,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk7cba45376de364bddc6cf2ddace923213d254c8443c208b0"
+  },
+  {
+   "id": "th_0009-m08",
+   "thread_id": "th_0009",
+   "from": "wei.haddad@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-14T08:15:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nWei Haddad\nAssociate Professor | Frome Therapeutics\n\nOn 2025-07-10, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Wei,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMke375d702da4d5840745ebdad7a89cd1b3c466014ab93c3e1"
+  },
+  {
+   "id": "th_0009-m09",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-07-22T09:03:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-07-14, Wei Haddad <wei.haddad@fromebio.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Regards,",
+   "graph_id": "AAMk9834c571059df20fc23ff106d7489a5bad3fec93aa4c79bb"
+  },
+  {
+   "id": "th_0009-m10",
+   "thread_id": "th_0009",
+   "from": "wei.haddad@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-23T07:12:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nWei\n\nOn 2025-07-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Haddad,\n> \n> Yes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMk2867c3b1113fd418bba7cdf203a93d336a38ec6079ce8149"
+  },
+  {
+   "id": "th_0009-m11",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-07-28T10:22:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk87c35fcf81426b16ef004552597b8649d2dbcd719250c1f4"
+  },
+  {
+   "id": "th_0009-m12",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-07-30T07:42:33",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Hi Wei,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkd8ec4800e50efc7ddc2217b78356bf777561f9186f0c89c6",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0009-m13",
+   "thread_id": "th_0009",
+   "from": "wei.haddad@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-04T12:48:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest,\nWei\n\nOn 2025-07-30, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Wei,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk2dabecf26ad0e6652afe85fa9e0b46f8d9cf748739a09241",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0009-m14",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-08-07T15:54:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Hi Wei,\n\nThank you for the detailed discussion. Attached is our proposal for the transcription factors project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar\n\nOn 2025-08-04, Wei Haddad <wei.haddad@fromebio.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Best,",
+   "graph_id": "AAMkd22734fa83eff13a0735af633d406b5b929110a77aa70782",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0009-m15",
+   "thread_id": "th_0009",
+   "from": "wei.haddad@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-12T10:42:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nBest wishes,\nWei\n\nOn 2025-08-07, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Wei,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the transcription factors project, including scope, timeline and the quote for MICRO-TAG® Reagents.",
+   "graph_id": "AAMk0146b56f9d0a0306b736071865a8df8cba96f9e6b6eb0196"
+  },
+  {
+   "id": "th_0009-m16",
+   "thread_id": "th_0009",
+   "from": "wei.haddad@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-18T09:11:37",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest,\nWei",
+   "graph_id": "AAMk35c639c50f23f34ba0dd5d91d10b3a612e80aee140f1bc1a",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0009-m17",
+   "thread_id": "th_0009",
+   "from": "elmar@cellarisbio.example",
+   "to": "wei.haddad@fromebio.example",
+   "sent_at": "2025-08-23T05:29:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Transcription factors project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk3e5cbbf45d96d6df88c2cf4e61501353895aabbc094fd7aa"
+  }
+ ]
+}

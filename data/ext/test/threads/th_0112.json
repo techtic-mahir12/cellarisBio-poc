@@ -1,0 +1,79 @@
+{
+ "thread_id": "th_0112",
+ "contact_email": "emma.haas@dalton-inst.example",
+ "subject": "CellarisBio x Dalton University Medical Center",
+ "messages": [
+  {
+   "id": "th_0112-m01",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "emma.haas@dalton-inst.example",
+   "sent_at": "2026-11-10T07:24:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Dalton University Medical Center",
+   "body": "Dear Dr. Haas,\n\nI came across your group's work on kinase signalling at Dalton University Medical Center and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkc6fce85411416abbd27aec83910430a3f4134b8c06b2d4ea"
+  },
+  {
+   "id": "th_0112-m02",
+   "thread_id": "th_0112",
+   "from": "emma.haas@dalton-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T14:55:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Dalton University Medical Center",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest,\nEmma\n\nOn 2026-11-10, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Haas,\n> \n> I came across your group's work on kinase signalling at Dalton University Medical Center and wanted to reach out. At CellarisBio we support teams working on epigenetic readers with MICRO-TAG® Services, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk2a67f44b1cb5565e3f074a394b3a11c041d70dfc6b3e5d63"
+  },
+  {
+   "id": "th_0112-m03",
+   "thread_id": "th_0112",
+   "from": "emma.haas@dalton-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T10:07:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Dalton University Medical Center",
+   "body": "Adding my colleague who runs the kinase signalling projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the epigenetic readers project.\n\nThanks,\nEmma\n\nEmma Haas\nSenior Scientist\nDalton University Medical Center\n\nOn 2026-11-13, Emma Haas <emma.haas@dalton-inst.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on epigenetic readers where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMkaf6d4ccc8a84b45180e43282124c856051aef804be14b764"
+  },
+  {
+   "id": "th_0112-m04",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "emma.haas@dalton-inst.example",
+   "sent_at": "2026-11-23T10:58:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Dalton University Medical Center",
+   "body": "Hi Emma,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-11-16, Emma Haas <emma.haas@dalton-inst.example> wrote:\n> Adding my colleague who runs the kinase signalling projects day to day.\n> \n> ---------- Forwarded message ---------",
+   "graph_id": "AAMkb1326cb5aa5399f3d44582cb8f5fe58e8a57197e555bd28b"
+  },
+  {
+   "id": "th_0112-m05",
+   "thread_id": "th_0112",
+   "from": "emma.haas@dalton-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-23T12:55:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Dalton University Medical Center",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nThanks,\nEmma\n\nEmma Haas\nSenior Scientist\nDalton University Medical Center\n\nOn 2026-11-23, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Emma,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMkee92c88703b1cd339b99517bb533b7611ce6eaf08bdf816c"
+  },
+  {
+   "id": "th_0112-m06",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "emma.haas@dalton-inst.example",
+   "sent_at": "2026-11-24T10:33:29",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Dalton University Medical Center",
+   "body": "Dear Dr. Haas,\n\nYes, we have worked on epigenetic readers in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkcbea825b4a08300da0e4da70f82e9e70bce529b341659614"
+  }
+ ]
+}

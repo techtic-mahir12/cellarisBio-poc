@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0056",
+ "contact_email": "ximena.hargreave@quillon.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0056-m01",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.hargreave@quillon.example",
+   "sent_at": "2025-12-31T16:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Ximena,\n\nWe specialize in supporting groups that focus on nuclear receptor pharmacology. Would it be beneficial to have a brief call to discuss the MICRO-TAG® reagent kits?\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m02",
+   "thread_id": "th_0056",
+   "from": "ximena.hargreave@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-07T22:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nSounds intriguing. Could you share how the MICRO-TAG® reagent kits might be integrated into a project like ours?\n\nXimena Hargreave\nHead of Discovery, Quillon Life Sciences"
+  },
+  {
+   "id": "th_0056-m03",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.hargreave@quillon.example",
+   "sent_at": "2026-01-14T22:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Ximena,\n\nI've sent the CDA to your legal department through e-signature; please inform me if it doesn't come through.\n\n> Interesting.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0056-m04",
+   "thread_id": "th_0056",
+   "from": "ximena.hargreave@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T00:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe've signed and returned the agreement. Eager to proceed with the next steps.\n\nBest,\nXimena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m05",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.hargreave@quillon.example",
+   "sent_at": "2026-01-31T04:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Ximena,\n\nAttached is a quote for the MICRO-TAG® reagent kits that addresses the compounds you mentioned.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m06",
+   "thread_id": "th_0056",
+   "from": "ximena.hargreave@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-07T04:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Elmar,\n\nOur funding limits are considerably lower than this quote. How can we work this out?\n\nBest,\nXimena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m07",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "ximena.hargreave@quillon.example",
+   "sent_at": "2026-02-09T07:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Ximena,\n\nI'm able to provide a 10% discount for larger volumes and could start in April. Would these adjustments be suitable?\n\nWarm regards,\nElmar"
+  },
+  {
+   "id": "th_0056-m08",
+   "thread_id": "th_0056",
+   "from": "ximena.hargreave@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-13T12:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Elmar,\n\nCould we modify the payment terms? Our finance team is requesting net 60.\n\n> I can offer a 10% volume discount and a start date in April.\n\nBest,\nXimena\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

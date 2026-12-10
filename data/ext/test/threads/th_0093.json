@@ -1,0 +1,166 @@
+{
+ "thread_id": "th_0093",
+ "contact_email": "cnovak@greystone-biosci.example",
+ "subject": "MICRO-TAG® Services for T-cell immunology",
+ "messages": [
+  {
+   "id": "th_0093-m01",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "cnovak@greystone-biosci.example",
+   "sent_at": "2026-10-23T16:03:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Services for T-cell immunology",
+   "body": "Hi Chloe,\n\nI'm Elmar from CellarisBio. Your recent work on T-cell immunology caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Services on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkd134cf8d49a8ed832d7fab3932d6a15a88569b936cefb295"
+  },
+  {
+   "id": "th_0093-m02",
+   "thread_id": "th_0093",
+   "from": "cnovak@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T14:00:30",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on transcription factors this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nKind regards,\nChloe Novak\n\nOn 2026-10-23, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Chloe,\n> \n> I'm Elmar from CellarisBio. Your recent work on T-cell immunology caught my attention, especially the transcription factors angle. We work with MICRO-TAG® Services on exactly this kind of question.",
+   "graph_id": "AAMk671bbfa05607b792fdcf36463d9ba509ada12e2179dfc04a"
+  },
+  {
+   "id": "th_0093-m03",
+   "thread_id": "th_0093",
+   "from": "cnovak@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T13:34:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nChloe Novak",
+   "graph_id": "AAMk083f9019f7d0c6848264fedb32ab2aed23476a55a3da89df"
+  },
+  {
+   "id": "th_0093-m04",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "cnovak@greystone-biosci.example",
+   "sent_at": "2026-11-05T09:19:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Hi Chloe,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk136d2038aa2115fbddc75c7ec06ebbea5d7e048c58135ddf"
+  },
+  {
+   "id": "th_0093-m05",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "cnovak@greystone-biosci.example",
+   "sent_at": "2026-11-09T11:29:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Hi Chloe,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk28141f1c1c0c4225c23edf2108c0407e2a68af62e1e548ba",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0093-m06",
+   "thread_id": "th_0093",
+   "from": "cnovak@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-12T11:26:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nChloe",
+   "graph_id": "AAMk7777969d572230f9b59c794816f77beac54ff4807bb26a62",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0093-m07",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "cnovak@greystone-biosci.example",
+   "sent_at": "2026-11-16T10:03:59",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Dear Chloe Novak,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-12, Chloe Novak <cnovak@greystone-biosci.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Best wishes,",
+   "graph_id": "AAMk0104b8a12149e2f7d4e41e81f610ac1119795ed86d7ff629",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0093-m08",
+   "thread_id": "th_0093",
+   "from": "cnovak@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-22T03:21:56",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nChloe",
+   "graph_id": "AAMkac596097dc51d328b8039837c53adc73072ed1742b3ed0e2"
+  },
+  {
+   "id": "th_0093-m09",
+   "thread_id": "th_0093",
+   "from": "cnovak@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-22T22:43:22",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of March.\n\nBest wishes,\nChloe\n\nOn 2026-11-22, Chloe Novak <cnovak@greystone-biosci.example> wrote:\n> Got it, thank you. I'll discuss it with the team at our next group meeting.\n> \n> Best wishes,",
+   "graph_id": "AAMk80d3aca50c2d1b83a1453e200048d3561231cd04fd42ef1d"
+  },
+  {
+   "id": "th_0093-m10",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "cnovak@greystone-biosci.example",
+   "sent_at": "2026-11-23T12:54:54",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Hi Chloe,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest regards,\nElmar\n\nOn 2026-11-22, Chloe Novak <cnovak@greystone-biosci.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of March.\n> \n> Best wishes,",
+   "graph_id": "AAMk6997bc5ab6af64d304317581543e010b842e9f51f03c8dde",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0093-m11",
+   "thread_id": "th_0093",
+   "from": "cnovak@greystone-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-26T09:02:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nKind regards,\nChloe Novak",
+   "graph_id": "AAMk3c2974c0144edd70e20c49025932f83ab1ef447c6dd903af"
+  },
+  {
+   "id": "th_0093-m12",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "cnovak@greystone-biosci.example",
+   "sent_at": "2026-11-30T13:12:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Services for T-cell immunology",
+   "body": "Hi Chloe,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkbcb0de9f565b333c58d1b4d00981c95f04b6b7963d9c7f24",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

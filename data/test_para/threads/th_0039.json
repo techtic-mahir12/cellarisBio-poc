@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0039",
+ "contact_email": "evander.jessop@quillon.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0039-m01",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.jessop@quillon.example",
+   "sent_at": "2025-10-06T20:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Evander,\n\nWe specialize in assisting teams focusing on nuclear receptor pharmacology screenings. Would it be beneficial to have a brief discussion regarding your MICRO-TAG® service options?\n\nSincerely,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0039-m02",
+   "thread_id": "th_0039",
+   "from": "evander.jessop@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-14T20:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nWe're considering a few different methods for the upcoming phase of our project. Interested in getting your perspective.\n\n> We help screening groups working on nuclear receptor pharmacology.\n\nEvander Jessop\nProcurement Manager, Quillon Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0039-m03",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.jessop@quillon.example",
+   "sent_at": "2025-10-19T22:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Evander,\n\nAttached you'll find all the project details and associated costs.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0039-m04",
+   "thread_id": "th_0039",
+   "from": "evander.jessop@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-23T04:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThe cost is over our allocated budget. Can the fee be adjusted if we increase the batch size?\n\nRegards,\nEvander Jessop\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0039-m05",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.jessop@quillon.example",
+   "sent_at": "2025-10-25T10:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Evander,\n\nWe could divide the project into two stages to better match your financial plan.\n\nSincerely,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0039-m06",
+   "thread_id": "th_0039",
+   "from": "evander.jessop@quillon.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-30T11:42:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hi Elmar,\n\nGreat news: we've received approval and will move forward. PO PO-63914 will be sent today.\n\nEvander Jessop\nProcurement Manager, Quillon Life Sciences\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0039-m07",
+   "thread_id": "th_0039",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.jessop@quillon.example",
+   "sent_at": "2025-11-01T11:42:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Evander,\n\nThanks for the update. We will confirm the start date and provide the onboarding information shortly.\n\nKind regards,\nElmar"
+  }
+ ]
+}

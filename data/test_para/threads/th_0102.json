@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0102",
+ "contact_email": "gabrielle.elphick@zinnia.example",
+ "subject": "Kinase screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0102-m01",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.elphick@zinnia.example",
+   "sent_at": "2026-01-02T04:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nI wanted to get in touch because I believe the OTI platform could align well with your research on kinase inhibitor profiling.\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0102-m02",
+   "thread_id": "th_0102",
+   "from": "gabrielle.elphick@zinnia.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-03T08:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour timing is perfect. We are currently working on a kinase inhibitor profiling project and have budget allocated for acquiring new tools.\n\nBest regards,\nGabrielle\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0102-m03",
+   "thread_id": "th_0102",
+   "from": "elmar@cellarisbio.example",
+   "to": "gabrielle.elphick@zinnia.example",
+   "sent_at": "2026-01-12T09:09:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hello Gabrielle,\n\nI appreciate the information. I will send over a summary of how the OTI platform can manage your needs along with some references.\n\nRegards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0102-m04",
+   "thread_id": "th_0102",
+   "from": "gabrielle.elphick@zinnia.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-15T14:09:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Kinase screening and CellarisBio",
+   "body": "Hi Elmar,\n\nCan you please provide the confidentiality agreement documents? Our legal team requires them before discussing the target.\n\n> Thanks for the context.\n\nBest regards,\nGabrielle"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0111",
+ "contact_email": "fiona.brandvold@oakhurst.example",
+ "subject": "Microbiome screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0111-m01",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.brandvold@oakhurst.example",
+   "sent_at": "2024-10-26T23:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Fiona -\n\nI lead outreach for CellarisBio and thought the OTI platform could be relevant to Oakhurst Biosciences Department.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m02",
+   "thread_id": "th_0111",
+   "from": "fiona.brandvold@oakhurst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-10-30T00:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThis is timely. We have a project on microbiome metabolite sensing and some budget set aside for new tools.\n\n> I lead outreach for CellarisBio and thought the OTI platform could be relevant to Oakhurst Biosciences Department.\n\nBest,\nFiona Brandvold\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m03",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.brandvold@oakhurst.example",
+   "sent_at": "2024-11-06T04:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Fiona,\n\nAttached is the proposal with timelines and pricing for your review.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0111-m04",
+   "thread_id": "th_0111",
+   "from": "fiona.brandvold@oakhurst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-11-14T08:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar -\n\nThe price is above what we budgeted. Is there any room on the fee for a larger batch?\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nAttached is the proposal with timelines and pricing for your review.\n\nFiona Brandvold\nProfessor, Oakhurst Biosciences Department\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m05",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.brandvold@oakhurst.example",
+   "sent_at": "2024-11-20T10:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hello Fiona,\n\nWe can split the work into two phases to fit your budget.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m06",
+   "thread_id": "th_0111",
+   "from": "fiona.brandvold@oakhurst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2024-11-25T11:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are happy to accept the proposal. Our purchase order PO-31176 is attached.\n\nBest,\nFiona Brandvold\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0111-m07",
+   "thread_id": "th_0111",
+   "from": "elmar@cellarisbio.example",
+   "to": "fiona.brandvold@oakhurst.example",
+   "sent_at": "2024-11-26T16:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Microbiome screening and CellarisBio",
+   "body": "Dear Fiona,\n\nWonderful news; I will set up the project team and share a schedule.\n\nKind regards,\nElmar"
+  }
+ ]
+}

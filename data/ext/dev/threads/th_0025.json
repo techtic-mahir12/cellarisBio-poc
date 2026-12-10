@@ -1,0 +1,196 @@
+{
+ "thread_id": "th_0025",
+ "contact_email": "mfitzgerald@sunhaven-biosci.example",
+ "subject": "CellarisBio x Sunhaven Bio",
+ "messages": [
+  {
+   "id": "th_0025-m01",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "mfitzgerald@sunhaven-biosci.example",
+   "sent_at": "2026-07-26T17:00:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Sunhaven Bio",
+   "body": "Dear Dr. Fitzgerald,\n\nI came across your group's work on tumour microenvironment at Sunhaven Bio and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk0986d7d0deccac50990bb37e63be46861affe7b81cc2eebd"
+  },
+  {
+   "id": "th_0025-m02",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "mfitzgerald@sunhaven-biosci.example",
+   "sent_at": "2026-07-27T09:03:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Hi Matthias,\n\nA quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?\n\nBest,\nElmar\n\nOn 2026-07-26, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Fitzgerald,\n> \n> I came across your group's work on tumour microenvironment at Sunhaven Bio and wanted to reach out. At CellarisBio we support teams working on transcription factors with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk311b7e4e54f27053b8deff6669a33762a64d7e937e1fb5db"
+  },
+  {
+   "id": "th_0025-m03",
+   "thread_id": "th_0025",
+   "from": "mfitzgerald@sunhaven-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-07-28T11:47:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nKind regards,\nMatthias Fitzgerald\n\nOn 2026-07-27, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Matthias,\n> \n> A quick follow-up on MICRO-TAG® Reagents. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk8e159a719d287cc2583c7429bbfbdb28e9c08ade99a3cc8f"
+  },
+  {
+   "id": "th_0025-m04",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "mfitzgerald@sunhaven-biosci.example",
+   "sent_at": "2026-07-31T16:48:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Hi Matthias,\n\nGreat - I've sent an invite for Thursday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar\n\nOn 2026-07-28, Matthias Fitzgerald <mfitzgerald@sunhaven-biosci.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.",
+   "graph_id": "AAMkdec7c81c12fa7e05e173bbdfe864adcd56ce0c5a88f325b1"
+  },
+  {
+   "id": "th_0025-m05",
+   "thread_id": "th_0025",
+   "from": "mfitzgerald@sunhaven-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-07T09:12:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Thanks, accepted. Talk then.\n\nBest wishes,\nMatthias",
+   "graph_id": "AAMkb1942948255f6fe62f72dab7b63f094fd8c3075baefc3bc1"
+  },
+  {
+   "id": "th_0025-m06",
+   "thread_id": "th_0025",
+   "from": "mfitzgerald@sunhaven-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-11T07:47:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Sunhaven Bio",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nMatthias Fitzgerald",
+   "graph_id": "AAMk17dbea9de0d4ea06bfd2dc581e0fcfaee09317a1447549c4"
+  },
+  {
+   "id": "th_0025-m07",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "mfitzgerald@sunhaven-biosci.example",
+   "sent_at": "2026-08-14T08:21:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Dear Dr. Fitzgerald,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-08-11, Matthias Fitzgerald <mfitzgerald@sunhaven-biosci.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Kind regards,",
+   "graph_id": "AAMkdd92d67efd7b7efdfe736d5ef5b3d44f92fb1a7fbe7bbc59"
+  },
+  {
+   "id": "th_0025-m08",
+   "thread_id": "th_0025",
+   "from": "mfitzgerald@sunhaven-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-19T12:18:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nKind regards,\nMatthias Fitzgerald",
+   "graph_id": "AAMk2d93ba52b63fba5d236827c3f30ddff08f5a73b23258e0ee"
+  },
+  {
+   "id": "th_0025-m09",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "mfitzgerald@sunhaven-biosci.example",
+   "sent_at": "2026-08-21T07:06:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Dear Dr. Fitzgerald,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMk858be6d6d22a9423882b76237ac8048fbd66626ab20b21d0",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0025-m10",
+   "thread_id": "th_0025",
+   "from": "mfitzgerald@sunhaven-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-24T15:01:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nKind regards,\nMatthias Fitzgerald",
+   "graph_id": "AAMkaecdac7e1e916ed4eb2b34831a324bb59fcf8b0fbf2daacc"
+  },
+  {
+   "id": "th_0025-m11",
+   "thread_id": "th_0025",
+   "from": "mfitzgerald@sunhaven-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-27T12:25:05",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest wishes,\nMatthias",
+   "graph_id": "AAMkd37564debeb8138b781a6108b2edbe2df087a56063065ddf",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0025-m12",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "mfitzgerald@sunhaven-biosci.example",
+   "sent_at": "2026-09-02T15:57:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Hi Matthias,\n\nThank you for the detailed discussion. Attached is our proposal for the transcription factors project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest,\nElmar",
+   "graph_id": "AAMk973f696d4b1989a03dfbfc10532748a77edadd7e708c7539",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0025-m13",
+   "thread_id": "th_0025",
+   "from": "mfitzgerald@sunhaven-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-07T07:55:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nMatthias",
+   "graph_id": "AAMka9b2494e20539bf1fb46e34b8ad40dcb84a833dc42f82d56"
+  },
+  {
+   "id": "th_0025-m14",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "mfitzgerald@sunhaven-biosci.example",
+   "sent_at": "2026-09-24T08:40:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Dear Dr. Fitzgerald,\n\nI wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkcb6d5691bbac0fa763b55f2a3f587a7071493daa5c81289c"
+  },
+  {
+   "id": "th_0025-m15",
+   "thread_id": "th_0025",
+   "from": "elmar@cellarisbio.example",
+   "to": "mfitzgerald@sunhaven-biosci.example",
+   "sent_at": "2026-10-12T12:43:32",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Sunhaven Bio",
+   "body": "Hi Matthias,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar\n\nOn 2026-09-24, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Fitzgerald,\n> \n> I wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.",
+   "graph_id": "AAMkcc340e4cdde0f25f31dfa81050eb16d500705f25ae51461d"
+  }
+ ]
+}

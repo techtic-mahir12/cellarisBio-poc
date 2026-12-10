@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0088",
+ "contact_email": "cormac.bannerman@eskmouth.example",
+ "subject": "Gpcr screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0088-m01",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.bannerman@eskmouth.example",
+   "sent_at": "2026-01-17T21:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hi Cormac,\n\nI lead outreach for CellarisBio and thought your contract service could be relevant to Eskmouth Life Sciences.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m02",
+   "thread_id": "th_0088",
+   "from": "cormac.bannerman@eskmouth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T23:48:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Dear Elmar,\n\nThis is timely. We have a project on GPCR signalling in neurons and some budget set aside for new tools.\n\nCormac Bannerman\nPostdoctoral Fellow, Eskmouth Life Sciences"
+  },
+  {
+   "id": "th_0088-m03",
+   "thread_id": "th_0088",
+   "from": "elmar@cellarisbio.example",
+   "to": "cormac.bannerman@eskmouth.example",
+   "sent_at": "2026-01-20T05:48:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Hello Cormac,\n\nHappy to explain: your contract service lets you read out activity directly. I can share a short deck.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0088-m04",
+   "thread_id": "th_0088",
+   "from": "cormac.bannerman@eskmouth.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-22T10:48:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Gpcr screening and CellarisBio",
+   "body": "Elmar,\n\nPlease send your standard confidentiality agreement; we cannot share sequence data without one.\n\nThanks,\nCormac\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

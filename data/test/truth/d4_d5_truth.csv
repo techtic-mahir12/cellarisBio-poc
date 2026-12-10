@@ -1,0 +1,11 @@
+case,true_person_id_a,true_person_id_b,expected
+D5,P0126,P0258,separate_no_review
+D5,P0049,P0182,separate_no_review
+D5,P0087,P0125,separate_no_review
+D5,P0149,P0011,separate_no_review
+D5,P0273,P0085,separate_no_review
+D4,P0001,,separate_pending_review
+D4,P0013,,separate_pending_review
+D4,P0114,,separate_pending_review
+D4,P0127,,separate_pending_review
+D4,P0236,,separate_pending_review

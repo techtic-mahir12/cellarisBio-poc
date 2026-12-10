@@ -1,0 +1,67 @@
+{
+ "thread_id": "th_0093",
+ "contact_email": "arautenberg@epsom-inst.example",
+ "subject": "CellarisBio x University of Epsom",
+ "messages": [
+  {
+   "id": "th_0093-m01",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "arautenberg@epsom-inst.example",
+   "sent_at": "2026-10-26T09:14:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x University of Epsom",
+   "body": "Dear Dr. Rautenberg,\n\nI hope this finds you well. I'm reaching out because University of Epsom is doing interesting work in kinase signalling, and MICRO-TAG® Services may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk7e3665511de9c9a407f64a58cca2f6ebfc54a20ec19c4b46"
+  },
+  {
+   "id": "th_0093-m02",
+   "thread_id": "th_0093",
+   "from": "arautenberg@epsom-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T11:35:16",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.\n\nRegards,\nAmara Rautenberg\nPrincipal Scientist | University of Epsom",
+   "graph_id": "AAMk9ee4ca0aa7b8a9452e57c507e272e133fea91016e16b94fc"
+  },
+  {
+   "id": "th_0093-m03",
+   "thread_id": "th_0093",
+   "from": "arautenberg@epsom-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-03T12:12:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x University of Epsom",
+   "body": "Looping in our lab manager for the practical details.\n\nKind regards,\nAmara Rautenberg\n\nOn 2026-10-27, Amara Rautenberg <arautenberg@epsom-inst.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for kinase signalling work next year and are comparing approaches. A call next week would be good - Wednesday afternoon works.",
+   "graph_id": "AAMkfca5383838f26c11eb82996ab8caafbec56789e48a24468c"
+  },
+  {
+   "id": "th_0093-m04",
+   "thread_id": "th_0093",
+   "from": "elmar@cellarisbio.example",
+   "to": "arautenberg@epsom-inst.example",
+   "sent_at": "2026-11-09T09:22:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Hi Amara,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMke7e8fa83eaab02aeaf0ad6c6b1b8a508ca04c194cce4ad8c"
+  },
+  {
+   "id": "th_0093-m05",
+   "thread_id": "th_0093",
+   "from": "arautenberg@epsom-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T11:18:53",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x University of Epsom",
+   "body": "Elmar, we chose a different approach in-house, so we won't move forward. Appreciate your help.\n\nBest,\nAmara\n\nOn 2026-11-09, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Amara,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk8d902e535a5581b982d824ae473dd19f419c0fe1ca5eade9"
+  }
+ ]
+}

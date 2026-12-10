@@ -1,0 +1,94 @@
+{
+ "thread_id": "th_0095",
+ "contact_email": "alina.roth@woodhall-med.example",
+ "subject": "MICRO-TAG® Reagents for stem cell differentiation",
+ "messages": [
+  {
+   "id": "th_0095-m01",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "alina.roth@woodhall-med.example",
+   "sent_at": "2026-10-26T12:03:50",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Dear Dr. Roth,\n\nI hope this finds you well. I'm reaching out because Woodhall Institute for Molecular Medicine is doing interesting work in stem cell differentiation, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMkbd690a47aac1aaf6c47b29d3e8f19f209ca232d4e693c09c"
+  },
+  {
+   "id": "th_0095-m02",
+   "thread_id": "th_0095",
+   "from": "alina.roth@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-30T13:35:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest wishes,\nAlina\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Roth,\n> \n> I hope this finds you well. I'm reaching out because Woodhall Institute for Molecular Medicine is doing interesting work in stem cell differentiation, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.",
+   "graph_id": "AAMk417534f0032005e1a09a9cd8ff653ddce2e0fd5d3b63674c"
+  },
+  {
+   "id": "th_0095-m03",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "alina.roth@woodhall-med.example",
+   "sent_at": "2026-11-03T13:39:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Hi Alina,\n\nGreat - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-30, Alina Roth <alina.roth@woodhall-med.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMka327e38d4763d78981f9104acf16393b8870ade5c782151e"
+  },
+  {
+   "id": "th_0095-m04",
+   "thread_id": "th_0095",
+   "from": "alina.roth@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-10T08:01:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Thanks, accepted. Talk then.\n\nRegards,\nAlina Roth\nStaff Scientist | Woodhall Institute for Molecular Medicine\n\nOn 2026-11-03, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Alina,\n> \n> Great - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.",
+   "graph_id": "AAMkadc07fe19801ea5b91787fc6b78e15a234983cf822f3e820"
+  },
+  {
+   "id": "th_0095-m05",
+   "thread_id": "th_0095",
+   "from": "alina.roth@woodhall-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-16T11:18:39",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nAlina Roth\nStaff Scientist | Woodhall Institute for Molecular Medicine\n\nOn 2026-11-10, Alina Roth <alina.roth@woodhall-med.example> wrote:\n> Thanks, accepted. Talk then.\n> \n> Regards,",
+   "graph_id": "AAMk131e944aed0698ac73e74fc597e363af9c456ddbafc90f83"
+  },
+  {
+   "id": "th_0095-m06",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "alina.roth@woodhall-med.example",
+   "sent_at": "2026-11-17T12:52:05",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Hi Alina,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk4047b5ea965f39449c45282093b1abc67186e749961f8cfd"
+  },
+  {
+   "id": "th_0095-m07",
+   "thread_id": "th_0095",
+   "from": "elmar@cellarisbio.example",
+   "to": "alina.roth@woodhall-med.example",
+   "sent_at": "2026-11-19T11:45:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for stem cell differentiation",
+   "body": "Hi Alina,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-17, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Alina,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk66636ca6c172b90485b52d922b29f5ec2df0c69ca7c2f647",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

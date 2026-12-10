@@ -1,0 +1,166 @@
+{
+ "thread_id": "th_0046",
+ "contact_email": "wolff@fenwick-research.example",
+ "subject": "CellarisBio x Fenwick Discovery Partners",
+ "messages": [
+  {
+   "id": "th_0046-m01",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "wolff@fenwick-research.example",
+   "sent_at": "2026-09-21T07:43:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Fenwick Discovery Partners",
+   "body": "Dear Clara Wolff,\n\nI hope this finds you well. I'm reaching out because Fenwick Discovery Partners is doing interesting work in neurodegeneration, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk4f9cd62a7a83c957dc46c7a5fc0b41d57830e6a62ebbe654"
+  },
+  {
+   "id": "th_0046-m02",
+   "thread_id": "th_0046",
+   "from": "wolff@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-24T16:55:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest,\nClara\n\nOn 2026-09-21, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Clara Wolff,\n> \n> I hope this finds you well. I'm reaching out because Fenwick Discovery Partners is doing interesting work in neurodegeneration, and MICRO-TAG® Reagents may fit some of the kinases questions your team is working on.",
+   "graph_id": "AAMkbdab6f9cd9a6ed26117cad91f93d71965fae0c7494dcb70a"
+  },
+  {
+   "id": "th_0046-m03",
+   "thread_id": "th_0046",
+   "from": "wolff@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-01T11:35:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nRegards,\nClara Wolff\nScientist | Fenwick Discovery Partners\n\nOn 2026-09-24, Clara Wolff <wolff@fenwick-research.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on kinases where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk858129fef53a00928f6e310c33f630d0fe8ed84f50e773c9"
+  },
+  {
+   "id": "th_0046-m04",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "wolff@fenwick-research.example",
+   "sent_at": "2026-10-05T15:36:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Dear Clara Wolff,\n\nYes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk7128a29b1283c313efee52ff8a1876d9ddc7c9456265ce49"
+  },
+  {
+   "id": "th_0046-m05",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "wolff@fenwick-research.example",
+   "sent_at": "2026-10-11T06:46:37",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Dear Clara Wolff,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-05, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Clara Wolff,\n> \n> Yes, we have worked on kinases in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkb23a4b2810a2c7ab5825e145d49d1b4d07328030ccce470b",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0046-m06",
+   "thread_id": "th_0046",
+   "from": "wolff@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-11T22:28:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nClara\n\nOn 2026-10-11, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Clara Wolff,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk39eac5cb38d68c8084b05ffd1b48e9d259e9ebe361f88c26",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0046-m07",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "wolff@fenwick-research.example",
+   "sent_at": "2026-10-12T08:19:01",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Dear Clara Wolff,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkf39ce7cf59de98d9c9f698dc0903abf7268317a3dde1479b",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0046-m08",
+   "thread_id": "th_0046",
+   "from": "wolff@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T10:04:26",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nThanks,\nClara\n\nClara Wolff\nScientist\nFenwick Discovery Partners\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Clara Wolff,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMk6662268a65802b16dc1759a5097f446e8c5ba63e340822f2"
+  },
+  {
+   "id": "th_0046-m09",
+   "thread_id": "th_0046",
+   "from": "wolff@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-22T14:54:16",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of January.\n\nThanks,\nClara\n\nClara Wolff\nScientist\nFenwick Discovery Partners",
+   "graph_id": "AAMkdc4236aee9d8a72818f1c42cc909713101d7fc5a23cf9922"
+  },
+  {
+   "id": "th_0046-m10",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "wolff@fenwick-research.example",
+   "sent_at": "2026-10-26T10:03:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Hi Clara,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest,\nElmar\n\nOn 2026-10-22, Clara Wolff <wolff@fenwick-research.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of January.\n> \n> Thanks,",
+   "graph_id": "AAMkf82a89eb222390d0288302341d0180ef2545f2bf44f8b78d",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0046-m11",
+   "thread_id": "th_0046",
+   "from": "wolff@fenwick-research.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-28T10:56:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of February.\n\nBest,\nClara\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Clara,\n> \n> Thanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.",
+   "graph_id": "AAMk0064c06fa2a87eee788d752857992463bc6d086b69de24b8"
+  },
+  {
+   "id": "th_0046-m12",
+   "thread_id": "th_0046",
+   "from": "elmar@cellarisbio.example",
+   "to": "wolff@fenwick-research.example",
+   "sent_at": "2026-11-02T16:12:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Fenwick Discovery Partners",
+   "body": "Hi Clara,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest regards,\nElmar\n\nOn 2026-10-28, Clara Wolff <wolff@fenwick-research.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of February.\n> \n> Best,",
+   "graph_id": "AAMk867fafbdefa775c57531afb041fa3231c571510bec7246a4",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

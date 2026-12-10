@@ -1,0 +1,139 @@
+{
+ "thread_id": "th_0061",
+ "contact_email": "karthik.andersson@verwood-biosci.example",
+ "subject": "OTI for single-cell proteomics",
+ "messages": [
+  {
+   "id": "th_0061-m01",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.andersson@verwood-biosci.example",
+   "sent_at": "2026-10-05T08:31:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for single-cell proteomics",
+   "body": "Hi Karthik,\n\nI'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the membrane transporters angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkfd926bcc6e1f12b3c7049cb0cc6d394e7727c5941ddb6831"
+  },
+  {
+   "id": "th_0061-m02",
+   "thread_id": "th_0061",
+   "from": "karthik.andersson@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-05T11:08:13",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for single-cell proteomics work next year and are comparing approaches. A call next week would be good - Monday afternoon works.\n\nRegards,\nKarthik Andersson\nPrincipal Scientist | Verwood Bio\n\nOn 2026-10-05, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Karthik,\n> \n> I'm Elmar from CellarisBio. Your recent work on single-cell proteomics caught my attention, especially the membrane transporters angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMka72906a8608aa4e13a3cbf5bfb3fcfa4b03472df516dcde8"
+  },
+  {
+   "id": "th_0061-m03",
+   "thread_id": "th_0061",
+   "from": "karthik.andersson@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-11T14:50:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "One more question - do you have experience with membrane transporters in primary cells?\n\nRegards,\nKarthik Andersson\nPrincipal Scientist | Verwood Bio",
+   "graph_id": "AAMk40bf89580bbe947c3de222be60ad7dcb091dbfb03963ae01"
+  },
+  {
+   "id": "th_0061-m04",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.andersson@verwood-biosci.example",
+   "sent_at": "2026-10-12T09:59:24",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "Hi Karthik,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar\n\nOn 2026-10-11, Karthik Andersson <karthik.andersson@verwood-biosci.example> wrote:\n> One more question - do you have experience with membrane transporters in primary cells?\n> \n> Regards,",
+   "graph_id": "AAMke83d2e4538bc73e0f8c91d8be825cdb533d46828eac99576"
+  },
+  {
+   "id": "th_0061-m05",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.andersson@verwood-biosci.example",
+   "sent_at": "2026-10-15T13:06:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "Dear Dr. Andersson,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk5ea91fec2f00b383b0bea74bb7a80918928873780eff7f24",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0061-m06",
+   "thread_id": "th_0061",
+   "from": "karthik.andersson@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T14:52:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nKarthik Andersson\n\nOn 2026-10-15, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Andersson,\n> \n> As discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.",
+   "graph_id": "AAMk9eb30a54efff793e228a4c81a0414634766c99f5e8bde2b5",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0061-m07",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.andersson@verwood-biosci.example",
+   "sent_at": "2026-10-23T10:24:28",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "Dear Dr. Andersson,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest,\nElmar",
+   "graph_id": "AAMke759d1b5f85cf6a1f7bdc9b69809fa606871f38e127c3110",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0061-m08",
+   "thread_id": "th_0061",
+   "from": "karthik.andersson@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T11:08:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nKind regards,\nKarthik Andersson\n\nOn 2026-10-23, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Andersson,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMkdb1d061236bfe43e62b33f567e042b44b1880377082ed6c8"
+  },
+  {
+   "id": "th_0061-m09",
+   "thread_id": "th_0061",
+   "from": "karthik.andersson@verwood-biosci.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T16:30:47",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n\nRegards,\nKarthik Andersson\nPrincipal Scientist | Verwood Bio\n\nOn 2026-10-27, Karthik Andersson <karthik.andersson@verwood-biosci.example> wrote:\n> Thanks Elmar, received. We'll review it internally and get back to you.\n> \n> Kind regards,",
+   "graph_id": "AAMk626b4f1a29d1eeb4abe632e37a020deda14bf992ee42c92b",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0061-m10",
+   "thread_id": "th_0061",
+   "from": "elmar@cellarisbio.example",
+   "to": "karthik.andersson@verwood-biosci.example",
+   "sent_at": "2026-11-05T17:27:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for single-cell proteomics",
+   "body": "Dear Dr. Andersson,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest,\nElmar\n\nOn 2026-11-02, Karthik Andersson <karthik.andersson@verwood-biosci.example> wrote:\n> We accept the revised proposal. The signed agreement is attached; please let us know the next steps.\n> \n> Regards,",
+   "graph_id": "AAMk24223c84d031d791d0d2e31dc325978434e8448de39adc01"
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "thread_id": "th_0014",
+ "contact_email": "cneumann@saltmarsh-ri.example",
+ "subject": "OTI for membrane protein biology",
+ "messages": [
+  {
+   "id": "th_0014-m01",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-04-01T12:08:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "OTI for membrane protein biology",
+   "body": "Dear Clara Neumann,\n\nI came across your group's work on membrane protein biology at Saltmarsh University Medical Center and wanted to reach out. At CellarisBio we support teams working on GPCRs with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMk5a8ab1265ce60eccbbf0821cdbc596290d1e0c6f80674a78"
+  },
+  {
+   "id": "th_0014-m02",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-04-06T14:01:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Hi Clara,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-04-01, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Clara Neumann,\n> \n> I came across your group's work on membrane protein biology at Saltmarsh University Medical Center and wanted to reach out. At CellarisBio we support teams working on GPCRs with OTI, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMkc90e0d03570ce4266dbb276348bad8db72e780a6b9b6ba8d"
+  },
+  {
+   "id": "th_0014-m03",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-10T11:11:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest,\nClara\n\nOn 2026-04-06, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Clara,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk6e66afe0194c294aacf4877cb19eb04ff01cd36dbdecd2f5"
+  },
+  {
+   "id": "th_0014-m04",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-04-15T13:03:40",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Thanks Clara. Would Thursday morning work for a 30-minute call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk653db75cbb45787226df1a72d2a5f7b695e30389396e70d2"
+  },
+  {
+   "id": "th_0014-m05",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-20T11:43:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Thanks, accepted. Talk then.\n\nThanks,\nClara\n\nClara Neumann\nPostdoctoral Fellow\nSaltmarsh University Medical Center",
+   "graph_id": "AAMkeee7d8c2cc33bbbcff6646305fa892648739dab4e7a6a44c"
+  },
+  {
+   "id": "th_0014-m06",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-23T16:02:27",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nBest,\nClara",
+   "graph_id": "AAMk9101db1ee9cca8f204a2b11ca64d79a0768c9fcfe80eeed6"
+  },
+  {
+   "id": "th_0014-m07",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-04-27T13:01:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Hi Clara,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd55eb063b1e2a32b72a47b787c1088f3fd831bfb86dc5b2e"
+  },
+  {
+   "id": "th_0014-m08",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-27T16:42:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: OTI for membrane protein biology",
+   "body": "Adding my colleague who runs the membrane protein biology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nThanks,\nClara\n\nClara Neumann\nPostdoctoral Fellow\nSaltmarsh University Medical Center\n\nOn 2026-04-27, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Clara,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMkb6acb5eb8475a034641c44afe30c4c242894a3e206be3600"
+  },
+  {
+   "id": "th_0014-m09",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-05-01T07:06:47",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Clara Neumann,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk390d585106653b193560175d740ef14f8ebaed7beff06a63"
+  },
+  {
+   "id": "th_0014-m10",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-05-04T09:24:16",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nThanks,\nClara\n\nClara Neumann\nPostdoctoral Fellow\nSaltmarsh University Medical Center",
+   "graph_id": "AAMke1587ed451af988c77a98ac872f5b52efba2674ba556661d"
+  },
+  {
+   "id": "th_0014-m11",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-05-05T07:45:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Clara Neumann,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-05-04, Clara Neumann <cneumann@saltmarsh-ri.example> wrote:\n> One more question - do you have experience with GPCRs in primary cells?\n> \n> Thanks,",
+   "graph_id": "AAMkeda0a547df53330e52240d86befefe83aa2ec8ca29480455"
+  },
+  {
+   "id": "th_0014-m12",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-05-11T14:47:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Clara Neumann,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMk37c59b4c3cb7036c20bbc34566e75e8f7c003517aa3df418",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0014-m13",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-05-18T12:25:55",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nBest,\nClara",
+   "graph_id": "AAMk6af4990bf077195f926350a44165747779d74c45cc43465f",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0014-m14",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-05-25T11:07:48",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Hi Clara,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for OTI.\n\nBest,\nElmar\n\nOn 2026-05-18, Clara Neumann <cneumann@saltmarsh-ri.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Best,",
+   "graph_id": "AAMk2a1f4e4cc305678c811fe2d4d60080746f8568bc0c2d9093",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0014-m15",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-01T10:58:33",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest,\nClara",
+   "graph_id": "AAMkf3b750cc1548fc43be7855ee6c26d5e12144d6c3adc96d11"
+  },
+  {
+   "id": "th_0014-m16",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-03T16:33:49",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nThanks,\nClara\n\nClara Neumann\nPostdoctoral Fellow\nSaltmarsh University Medical Center",
+   "graph_id": "AAMk8cf92a41215fad1e3f86c5d7bc3fca712816d661292004e5"
+  },
+  {
+   "id": "th_0014-m17",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-06-08T08:47:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Hi Clara,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest regards,\nElmar\n\nOn 2026-06-03, Clara Neumann <cneumann@saltmarsh-ri.example> wrote:\n> Our procurement team asks whether the payment terms could be split across two invoices.\n> \n> Thanks,",
+   "graph_id": "AAMk17760e7d74b1bd1b07fc6f85b930cc3458b196c2e14144e5",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0014-m18",
+   "thread_id": "th_0014",
+   "from": "cneumann@saltmarsh-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-16T16:31:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nKind regards,\nClara Neumann",
+   "graph_id": "AAMk454a73b831531719405e1d035211afe8f3779df09fe6c455",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0014-m19",
+   "thread_id": "th_0014",
+   "from": "elmar@cellarisbio.example",
+   "to": "cneumann@saltmarsh-ri.example",
+   "sent_at": "2026-06-18T08:01:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: OTI for membrane protein biology",
+   "body": "Dear Clara Neumann,\n\nMany thanks for the confirmation. Our project lead will be in touch to schedule the kickoff.\n\nBest regards,\nElmar\n\nOn 2026-06-16, Clara Neumann <cneumann@saltmarsh-ri.example> wrote:\n> Elmar, good news - we'd like to go ahead. Our PO is attached.\n> \n> Kind regards,",
+   "graph_id": "AAMk6f03a0a746b6a5de5cbb986b3b5485877e688fa5b900cd9b"
+  }
+ ]
+}

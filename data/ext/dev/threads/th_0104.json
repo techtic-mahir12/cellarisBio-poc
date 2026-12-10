@@ -1,0 +1,82 @@
+{
+ "thread_id": "th_0104",
+ "contact_email": "liesel.kimura@garston-ri.example",
+ "subject": "Gpcrs project - OTI",
+ "messages": [
+  {
+   "id": "th_0104-m01",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.kimura@garston-ri.example",
+   "sent_at": "2026-10-28T10:26:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - OTI",
+   "body": "Hi Liesel,\n\nI'm Elmar from CellarisBio. Your recent work on cell therapy caught my attention, especially the GPCRs angle. We work with OTI on exactly this kind of question.\n\nIf it's relevant, I'd be glad to share a short overview or set up a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk767ecb114af1bdd03404cd9125758de92a933bce5f2c8031"
+  },
+  {
+   "id": "th_0104-m02",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.kimura@garston-ri.example",
+   "sent_at": "2026-11-04T16:45:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Hi Liesel,\n\nA quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Liesel,\n> \n> I'm Elmar from CellarisBio. Your recent work on cell therapy caught my attention, especially the GPCRs angle. We work with OTI on exactly this kind of question.",
+   "graph_id": "AAMkf5cbd9388ebacb551c7762785c31f3ec5725bdcb83df68d8"
+  },
+  {
+   "id": "th_0104-m03",
+   "thread_id": "th_0104",
+   "from": "liesel.kimura@garston-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-11T12:17:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for cell therapy work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nKind regards,\nLiesel Kimura\n\nOn 2026-11-04, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Liesel,\n> \n> A quick follow-up on OTI. Would it help if I sent a short case summary instead of a call?",
+   "graph_id": "AAMk7069f36319740af91a66e068c02f431c3f2158fd125550e4"
+  },
+  {
+   "id": "th_0104-m04",
+   "thread_id": "th_0104",
+   "from": "liesel.kimura@garston-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-13T14:00:24",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nKind regards,\nLiesel Kimura",
+   "graph_id": "AAMk0ae0930e3e28eb99de4ca0286134ef40cca0a0da5d26c936"
+  },
+  {
+   "id": "th_0104-m05",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.kimura@garston-ri.example",
+   "sent_at": "2026-11-16T07:13:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Hi Liesel,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar",
+   "graph_id": "AAMkc58883f7651e71e8da0a15c1a9a2cd35721a493541799fc7"
+  },
+  {
+   "id": "th_0104-m06",
+   "thread_id": "th_0104",
+   "from": "elmar@cellarisbio.example",
+   "to": "liesel.kimura@garston-ri.example",
+   "sent_at": "2026-11-23T13:04:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - OTI",
+   "body": "Hi Liesel,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest,\nElmar\n\nOn 2026-11-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Liesel,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk6bbec61e71e0795da4a7e999881e87e0ee3ad63d2948f711",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

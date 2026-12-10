@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0098",
+ "contact_email": "alexander.brandvold@tidewell.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0098-m01",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.brandvold@tidewell.example",
+   "sent_at": "2026-01-13T04:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Alexander,\n\nWe assist teams focusing on identifying allosteric modulators. Would it be beneficial to have a quick call to discuss your contract service?\n\nBest regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0098-m02",
+   "thread_id": "th_0098",
+   "from": "alexander.brandvold@tidewell.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-20T10:23:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nYour email addresses an immediate issue we're facing. Can you explain what implementing a pilot would involve?\n\nAlexander Brandvold\nHead of Discovery, Tidewell Therapeutics\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0098-m03",
+   "thread_id": "th_0098",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.brandvold@tidewell.example",
+   "sent_at": "2026-01-22T13:23:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Alexander,\n\nAppreciate the insights. I'll provide a summary regarding your contract service operations along with several references soon.\n\nBest,\nElmar"
+  }
+ ]
+}

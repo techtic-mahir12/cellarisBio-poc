@@ -1,0 +1,84 @@
+{
+ "thread_id": "th_0091",
+ "contact_email": "theodora.gladstone@yarrowdale.example",
+ "subject": "Allosteric screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0091-m01",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.gladstone@yarrowdale.example",
+   "sent_at": "2026-01-04T09:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Theodora,\n\nI manage outreach efforts here at CellarisBio, and believe that OTI might be of interest to Yarrowdale Biosciences.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m02",
+   "thread_id": "th_0091",
+   "from": "theodora.gladstone@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-08T10:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Elmar,\n\nYour timing is perfect. Our team is set to make a platform decision by summer, so please send us the details.\n\n> I lead outreach for CellarisBio and thought OTI could be relevant to Yarrowdale Biosciences Department.\n\nTheodora Gladstone\nSenior Scientist, Yarrowdale Biosciences Department\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m03",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.gladstone@yarrowdale.example",
+   "sent_at": "2026-01-16T10:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Theodora,\n\nAttached is our proposal for the discovery of allosteric modulators, which includes both the scope and pricing.\n\n> Good timing.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m04",
+   "thread_id": "th_0091",
+   "from": "theodora.gladstone@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T10:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Elmar,\n\nThe schedule in the proposal doesn't work for us; could you start in Q2 instead?\n\n> Please find attached our proposal for the allosteric modulator discovery work, including scope and a quote.\n\nRegards,\nTheodora"
+  },
+  {
+   "id": "th_0091-m05",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.gladstone@yarrowdale.example",
+   "sent_at": "2026-01-27T10:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Theodora,\n\nWe can adjust the project into two stages to match your financial situation.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0091-m06",
+   "thread_id": "th_0091",
+   "from": "theodora.gladstone@yarrowdale.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-05T15:59:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are pleased to approve the proposal. Our purchase order, PO-39043, is enclosed.\n\nBest,\nTheodora Gladstone"
+  },
+  {
+   "id": "th_0091-m07",
+   "thread_id": "th_0091",
+   "from": "elmar@cellarisbio.example",
+   "to": "theodora.gladstone@yarrowdale.example",
+   "sent_at": "2026-02-07T19:59:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Allosteric screening and CellarisBio",
+   "body": "Hi Theodora,\n\nThank you for that. We will confirm the start date and send the onboarding information.\n\n> We are happy to accept the proposal.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

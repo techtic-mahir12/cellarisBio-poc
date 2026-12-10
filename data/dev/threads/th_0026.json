@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0026",
+ "contact_email": "evander.uzoma@juniperline.example",
+ "subject": "Nuclear screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0026-m01",
+   "thread_id": "th_0026",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.uzoma@juniperline.example",
+   "sent_at": "2026-02-10T10:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Dear Evander,\n\nWe help screening groups working on nuclear receptor pharmacology. Would a short call about MICRO-TAG® Reagents be useful?\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0026-m02",
+   "thread_id": "th_0026",
+   "from": "evander.uzoma@juniperline.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-14T16:20:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Elmar,\n\nYour message landed on a live problem for us. How would a pilot work in practice?\n\n> We help screening groups working on nuclear receptor pharmacology.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe help screening groups working on nuclear receptor pharmacology. Would a short call about MICRO-TAG® Reagents be useful?\n\nThanks,\nEvander\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0026-m03",
+   "thread_id": "th_0026",
+   "from": "elmar@cellarisbio.example",
+   "to": "evander.uzoma@juniperline.example",
+   "sent_at": "2026-02-15T20:20:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Nuclear screening and CellarisBio",
+   "body": "Hello Evander,\n\nThanks for the context. I'll send a summary of how MICRO-TAG® Reagents handles this and a few references.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

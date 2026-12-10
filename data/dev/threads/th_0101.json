@@ -1,0 +1,51 @@
+{
+ "thread_id": "th_0101",
+ "contact_email": "alexander.xanthos@briarwood.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0101-m01",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.xanthos@briarwood.example",
+   "sent_at": "2026-01-09T16:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Alexander -\n\nYour recent publication on fragment-based lead discovery caught my eye; your contract service may help your team at Briarwood Biosciences Department.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m02",
+   "thread_id": "th_0101",
+   "from": "alexander.xanthos@briarwood.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-16T17:10:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Elmar,\n\nGood timing. The group has funding for a platform decision by the summer; send details.\n\nThanks,\nAlexander\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0101-m03",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.xanthos@briarwood.example",
+   "sent_at": "2026-01-17T19:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Alexander,\n\nUnderstood; let me share a worked example from a similar group.\n\n> Good timing.\n\nKind regards,\nElmar"
+  },
+  {
+   "id": "th_0101-m04",
+   "thread_id": "th_0101",
+   "from": "elmar@cellarisbio.example",
+   "to": "alexander.xanthos@briarwood.example",
+   "sent_at": "2026-01-19T21:10:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Alexander,\n\nPlease find our standard confidentiality agreement attached for your review.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

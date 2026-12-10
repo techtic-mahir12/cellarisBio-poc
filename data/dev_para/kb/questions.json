@@ -1,0 +1,244 @@
+{
+ "questions": [
+  {
+   "id": "q_001",
+   "text": "Why would I pick OTI over a lysate endpoint assay?"
+  },
+  {
+   "id": "q_002",
+   "text": "Can I export my reagent assay data and analyse it myself?"
+  },
+  {
+   "id": "q_003",
+   "text": "What does the final deliverable of a service study look like?"
+  },
+  {
+   "id": "q_004",
+   "text": "How are my compounds and data kept confidential?"
+  },
+  {
+   "id": "q_005",
+   "text": "Which offering is best if I want you to run the whole study?"
+  },
+  {
+   "id": "q_006",
+   "text": "How can I watch ligand binding in cells without breaking them open?"
+  },
+  {
+   "id": "q_007",
+   "text": "Why is your product superior to the other labelling kits on the market?"
+  },
+  {
+   "id": "q_008",
+   "text": "What is the monthly fee for the services programme?"
+  },
+  {
+   "id": "q_009",
+   "text": "Can you send me a price list for the reagent kits?"
+  },
+  {
+   "id": "q_010",
+   "text": "Do I need special equipment to read OTI?"
+  },
+  {
+   "id": "q_011",
+   "text": "How many weeks will my screening campaign take from signature to report?"
+  },
+  {
+   "id": "q_012",
+   "text": "Is OTI better than the assay platforms from your competitors?"
+  },
+  {
+   "id": "q_013",
+   "text": "What are MICRO-TAG Reagents?"
+  },
+  {
+   "id": "q_014",
+   "text": "How much does an OTI screening campaign cost?"
+  },
+  {
+   "id": "q_015",
+   "text": "Can you guarantee my project will be finished by the end of next month?"
+  },
+  {
+   "id": "q_016",
+   "text": "Reagents or Services: how do I decide?"
+  },
+  {
+   "id": "q_017",
+   "text": "How many steps is the reagent protocol?"
+  },
+  {
+   "id": "q_018",
+   "text": "Is there written guidance supplied with the kit?"
+  },
+  {
+   "id": "q_019",
+   "text": "Can you build an assay for a target you have not done before?"
+  },
+  {
+   "id": "q_020",
+   "text": "Who answers technical questions?"
+  },
+  {
+   "id": "q_021",
+   "text": "Does a rival company's platform give worse data than yours?"
+  },
+  {
+   "id": "q_022",
+   "text": "What does OTI actually do?"
+  },
+  {
+   "id": "q_023",
+   "text": "My signal is weak, what should I check?"
+  },
+  {
+   "id": "q_024",
+   "text": "How do you make sure reagent lots are consistent?"
+  },
+  {
+   "id": "q_025",
+   "text": "Can OTI show how fast a compound binds and leaves?"
+  },
+  {
+   "id": "q_026",
+   "text": "Is our planned experiment compliant with the export regulations of my country?"
+  },
+  {
+   "id": "q_027",
+   "text": "Can I thaw and refreeze a kit several times?"
+  },
+  {
+   "id": "q_028",
+   "text": "Can you recommend a good restaurant near the conference venue?"
+  },
+  {
+   "id": "q_029",
+   "text": "Do I have to engineer my own cells for OTI?"
+  },
+  {
+   "id": "q_030",
+   "text": "Walk me through how an OTI project goes."
+  },
+  {
+   "id": "q_031",
+   "text": "Are samples traced while they are in your lab?"
+  },
+  {
+   "id": "q_032",
+   "text": "Is there a trial run before the full OTI screen?"
+  },
+  {
+   "id": "q_033",
+   "text": "We work on a protease. Is that something you support?"
+  },
+  {
+   "id": "q_034",
+   "text": "How should I store the reagents?"
+  },
+  {
+   "id": "q_035",
+   "text": "What is the weather like in Boston this week?"
+  },
+  {
+   "id": "q_036",
+   "text": "What plates and cell types does OTI work with?"
+  },
+  {
+   "id": "q_037",
+   "text": "Do the reagents come in different quantities?"
+  },
+  {
+   "id": "q_038",
+   "text": "Is there a web form for support requests?"
+  },
+  {
+   "id": "q_039",
+   "text": "Can you tell me whether we need an ethics licence to use these products in our lab?"
+  },
+  {
+   "id": "q_040",
+   "text": "Which cell lines work with the reagents?"
+  },
+  {
+   "id": "q_041",
+   "text": "Is there a discount if we order several kits?"
+  },
+  {
+   "id": "q_042",
+   "text": "What help do new OTI users get when starting out?"
+  },
+  {
+   "id": "q_043",
+   "text": "How do the reagents let me track my protein?"
+  },
+  {
+   "id": "q_044",
+   "text": "Which receptor families can OTI be set up for?"
+  },
+  {
+   "id": "q_045",
+   "text": "Who won the football match last night?"
+  },
+  {
+   "id": "q_046",
+   "text": "What does MICRO-TAG Services include?"
+  },
+  {
+   "id": "q_047",
+   "text": "How does a services engagement begin?"
+  },
+  {
+   "id": "q_048",
+   "text": "Do you offer any educational material?"
+  },
+  {
+   "id": "q_049",
+   "text": "Which product fits if I mainly need live-cell kinetics?"
+  },
+  {
+   "id": "q_050",
+   "text": "What are people usually using OTI for?"
+  },
+  {
+   "id": "q_051",
+   "text": "Can CellarisBio run the experiments on my behalf?"
+  },
+  {
+   "id": "q_052",
+   "text": "How do I send my compounds to you?"
+  },
+  {
+   "id": "q_053",
+   "text": "What file types come back with OTI results?"
+  },
+  {
+   "id": "q_054",
+   "text": "Who sets the schedule for a service project?"
+  },
+  {
+   "id": "q_055",
+   "text": "Can I use these products for patient diagnosis?"
+  },
+  {
+   "id": "q_056",
+   "text": "What affects turnaround for services work?"
+  },
+  {
+   "id": "q_057",
+   "text": "Will I get fitted curves or just raw numbers from OTI?"
+  },
+  {
+   "id": "q_058",
+   "text": "What is in a reagent kit?"
+  },
+  {
+   "id": "q_059",
+   "text": "What is the exact delivery date for a custom assay I order today?"
+  },
+  {
+   "id": "q_060",
+   "text": "What kinds of work are covered under the service?"
+  }
+ ]
+}

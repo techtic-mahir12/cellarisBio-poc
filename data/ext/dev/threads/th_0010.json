@@ -1,0 +1,250 @@
+{
+ "thread_id": "th_0010",
+ "contact_email": "andreas.haddad@quarryhill-inst.example",
+ "subject": "Gpcrs project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0010-m01",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-07-07T16:12:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nI came across your group's work on T-cell immunology at Quarry Hill Institute for Molecular Medicine and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk38b4c829fb7d86ebf7962e1d22f8bdceb1edb835788c34c8"
+  },
+  {
+   "id": "th_0010-m02",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-07-14T12:14:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nI wanted to check whether my earlier message reached you. If T-cell immunology is not a priority right now, no problem at all.\n\nBest regards,\nElmar\n\nOn 2025-07-07, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Haddad,\n> \n> I came across your group's work on T-cell immunology at Quarry Hill Institute for Molecular Medicine and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk2d2fc136eeaa6e8c26722fd583038cee6b10ce9db7a476e2"
+  },
+  {
+   "id": "th_0010-m03",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-17T13:35:06",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest,\nAndreas",
+   "graph_id": "AAMkfa708d7e759c6f20ffed3bb898e383f0af8fe63c28a426b9"
+  },
+  {
+   "id": "th_0010-m04",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-20T22:34:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest,\nAndreas\n\nOn 2025-07-17, Andreas Haddad <andreas.haddad@quarryhill-inst.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk606b0d58e625632810e3422761c95fcafd925fb85d3ef7b9"
+  },
+  {
+   "id": "th_0010-m05",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-07-21T12:42:46",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Andreas,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-07-20, Andreas Haddad <andreas.haddad@quarryhill-inst.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Best,",
+   "graph_id": "AAMk22b9f66c9c856e1db67baacc751e0b120ee1cce45f5c52a6"
+  },
+  {
+   "id": "th_0010-m06",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-07-28T08:36:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with GPCRs in primary cells?\n\nBest,\nAndreas",
+   "graph_id": "AAMk5ce56fe94d7fc4ce59298f6748041cc9392a542186c2dd91"
+  },
+  {
+   "id": "th_0010-m07",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-07-30T13:00:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nYes, we have worked on GPCRs in several cell systems. I'll prepare a short overview for our discussion.\n\nBest,\nElmar\n\nOn 2025-07-28, Andreas Haddad <andreas.haddad@quarryhill-inst.example> wrote:\n> One more question - do you have experience with GPCRs in primary cells?\n> \n> Best,",
+   "graph_id": "AAMk7fa0b6357ea981895200230cba98337bd59030643e678411"
+  },
+  {
+   "id": "th_0010-m08",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-04T13:54:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nAndreas",
+   "graph_id": "AAMk76ccfb721f3c6da2fde028d40a6c54def06baf02672477bb"
+  },
+  {
+   "id": "th_0010-m09",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-08-11T07:44:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Andreas,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar\n\nOn 2025-08-04, Andreas Haddad <andreas.haddad@quarryhill-inst.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMk4ff7e5544171b527147fd7224cf23b154bf7cd24e6277ee9"
+  },
+  {
+   "id": "th_0010-m10",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-08-15T12:00:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Andreas,\n\nGreat - I've sent an invite for Wednesday at 15:00 CET. Let me know if another time suits better.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk36049aa4038b94cea45a665d8a7a0abfab00f7eec7b6b4b6"
+  },
+  {
+   "id": "th_0010-m11",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-17T13:56:44",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks, accepted. Talk then.\n\nBest wishes,\nAndreas",
+   "graph_id": "AAMk8babf1adce77d269ada80f2bf55e8a529d3bca5b01b9938d"
+  },
+  {
+   "id": "th_0010-m12",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-08-18T07:43:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nAs discussed, please find our CDA attached. Let me know if your legal team prefers to use your own template.\n\nBest,\nElmar",
+   "graph_id": "AAMk2d78f370255704b274b20abb8f926f1947d279dd9d37d166",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m13",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-18T11:48:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nAndreas\n\nAndreas Haddad\nProfessor\nQuarry Hill Institute for Molecular Medicine",
+   "graph_id": "AAMkfffc39cf9ba3fd21fe376ce73b08163e5fee73c1b430321f",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m14",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-08-22T13:57:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Haddad,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nBest regards,\nElmar",
+   "graph_id": "AAMked86ab33ef371f7a2b18f793729f7dfd50c24fb0eff54f4e",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m15",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-25T16:54:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks Elmar, received. We'll review it internally and get back to you.\n\nThanks,\nAndreas\n\nAndreas Haddad\nProfessor\nQuarry Hill Institute for Molecular Medicine\n\nOn 2025-08-22, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Haddad,\n> \n> Please find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.",
+   "graph_id": "AAMkdc266a79f99dd9afedce6656b6ed0d972ee956bfd88fd841"
+  },
+  {
+   "id": "th_0010-m16",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-08-28T15:16:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Our procurement team asks whether the payment terms could be split across two invoices.\n\nBest wishes,\nAndreas",
+   "graph_id": "AAMk4cb7787c702febcdf7ba1fb56aee16d8aa55bde0cddec14c"
+  },
+  {
+   "id": "th_0010-m17",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-08-29T14:43:42",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Andreas,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkab0a70014c914f3f74e6669ab319cd1cf21840da254b6804",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m18",
+   "thread_id": "th_0010",
+   "from": "andreas.haddad@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-09-04T14:42:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nBest,\nAndreas",
+   "graph_id": "AAMkdb2086333ce21bc358ccc969012896af9043d467ea10de62",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0010-m19",
+   "thread_id": "th_0010",
+   "from": "elmar@cellarisbio.example",
+   "to": "andreas.haddad@quarryhill-inst.example",
+   "sent_at": "2025-09-08T05:35:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Andreas,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nBest regards,\nElmar\n\nOn 2025-09-04, Andreas Haddad <andreas.haddad@quarryhill-inst.example> wrote:\n> Elmar, good news - we'd like to go ahead. Our PO is attached.\n> \n> Best,",
+   "graph_id": "AAMkc8342ff3171554fb5637307bf25a85662e75524a68ed3a11"
+  }
+ ]
+}

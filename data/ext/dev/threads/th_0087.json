@@ -1,0 +1,124 @@
+{
+ "thread_id": "th_0087",
+ "contact_email": "fbraun@fromebio.example",
+ "subject": "Ion channels project - OTI",
+ "messages": [
+  {
+   "id": "th_0087-m01",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "fbraun@fromebio.example",
+   "sent_at": "2026-10-20T15:38:03",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ion channels project - OTI",
+   "body": "Dear Dr. Braun,\n\nI hope this finds you well. I'm reaching out because Frome Therapeutics is doing interesting work in tumour microenvironment, and OTI may fit some of the ion channels questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkc0f98c6421e6dbab9e0a5f618d72b200fc63c7fb65dd8f8f"
+  },
+  {
+   "id": "th_0087-m02",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "fbraun@fromebio.example",
+   "sent_at": "2026-10-26T11:48:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Felix,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest,\nElmar\n\nOn 2026-10-20, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Braun,\n> \n> I hope this finds you well. I'm reaching out because Frome Therapeutics is doing interesting work in tumour microenvironment, and OTI may fit some of the ion channels questions your team is working on.",
+   "graph_id": "AAMk05d4797792134e759ba15d305f69bfbe98e1c614bfb4cef1"
+  },
+  {
+   "id": "th_0087-m03",
+   "thread_id": "th_0087",
+   "from": "fbraun@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-29T14:26:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on ion channels this quarter and are evaluating options for the validation step. Could you tell me more about how OTI would work for us?\n\nBest wishes,\nFelix\n\nOn 2026-10-26, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Felix,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMkdd46f59bf59a98201ba20ab77e287fd2a40b0846dfdac0d2"
+  },
+  {
+   "id": "th_0087-m04",
+   "thread_id": "th_0087",
+   "from": "fbraun@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T08:36:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Ion channels project - OTI",
+   "body": "Looping in our lab manager for the practical details.\n\nThanks,\nFelix\n\nFelix Braun\nAssociate Professor\nFrome Therapeutics",
+   "graph_id": "AAMk652396849f8b477f8a18eca0f73d0e3f29592f48ed99effe"
+  },
+  {
+   "id": "th_0087-m05",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "fbraun@fromebio.example",
+   "sent_at": "2026-11-06T08:39:19",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Felix,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-11-02, Felix Braun <fbraun@fromebio.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Thanks,",
+   "graph_id": "AAMk137b5de37b564148c9f44b65273bc65a7ff8ce5a5ad66550"
+  },
+  {
+   "id": "th_0087-m06",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "fbraun@fromebio.example",
+   "sent_at": "2026-11-13T08:23:07",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Felix,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk1e531570fe1278b803517f192fc6eb78812d737f3597b1ea",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0087-m07",
+   "thread_id": "th_0087",
+   "from": "fbraun@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-20T12:41:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nRegards,\nFelix Braun\nAssociate Professor | Frome Therapeutics",
+   "graph_id": "AAMk8436b14cd49d74c91c56cadbabff633200363745de3c5828",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0087-m08",
+   "thread_id": "th_0087",
+   "from": "elmar@cellarisbio.example",
+   "to": "fbraun@fromebio.example",
+   "sent_at": "2026-11-23T09:12:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Hi Felix,\n\nThank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for OTI.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-11-20, Felix Braun <fbraun@fromebio.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Regards,",
+   "graph_id": "AAMk34334328277303271c23dcbe4f8fef8b5d84243b9388e525",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0087-m09",
+   "thread_id": "th_0087",
+   "from": "fbraun@fromebio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-27T12:38:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Ion channels project - OTI",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nRegards,\nFelix Braun\nAssociate Professor | Frome Therapeutics\n\nOn 2026-11-23, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Felix,\n> \n> Thank you for the detailed discussion. Attached is our proposal for the ion channels project, including scope, timeline and the quote for OTI.",
+   "graph_id": "AAMk7744274bc34364c87de64abc254f740d1d01ad0e4f27d9d2"
+  }
+ ]
+}

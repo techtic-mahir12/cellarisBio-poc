@@ -1,0 +1,190 @@
+{
+ "thread_id": "th_0017",
+ "contact_email": "ekimura@lowell-inst.example",
+ "subject": "Membrane transporters project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0017-m01",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "ekimura@lowell-inst.example",
+   "sent_at": "2026-04-09T11:47:31",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Kimura,\n\nI came across your group's work on kinase signalling at Lowell University Medical Center and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk620cac6b661e9347bfe45e751bf22bed414cae8c423217fb"
+  },
+  {
+   "id": "th_0017-m02",
+   "thread_id": "th_0017",
+   "from": "ekimura@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-17T15:05:08",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on membrane transporters this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nBest,\nElena\n\nOn 2026-04-09, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Kimura,\n> \n> I came across your group's work on kinase signalling at Lowell University Medical Center and wanted to reach out. At CellarisBio we support teams working on membrane transporters with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMk7c0e8e06237ddd61d64da1227fadc45da0a8bd7cb16e0364"
+  },
+  {
+   "id": "th_0017-m03",
+   "thread_id": "th_0017",
+   "from": "ekimura@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-04-22T11:24:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "One more question - do you have experience with membrane transporters in primary cells?\n\nThanks,\nElena\n\nElena Kimura\nPrincipal Investigator\nLowell University Medical Center",
+   "graph_id": "AAMk110654618f45119f7de993a7a88feb22fc2a48a280fcaf5f"
+  },
+  {
+   "id": "th_0017-m04",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "ekimura@lowell-inst.example",
+   "sent_at": "2026-04-23T12:28:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Hi Elena,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk660f7ae1d63ad22b8d82975d18f198cb6f4788f9ff4b649f"
+  },
+  {
+   "id": "th_0017-m05",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "ekimura@lowell-inst.example",
+   "sent_at": "2026-04-27T16:56:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Hi Elena,\n\nGreat - I've sent an invite for Monday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk7ade0bd0d55da0d3bc7c205a9c0fef7372069c6141ba89f1"
+  },
+  {
+   "id": "th_0017-m06",
+   "thread_id": "th_0017",
+   "from": "ekimura@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-05-04T08:29:07",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Thanks, accepted. Talk then.\n\nRegards,\nElena Kimura\nPrincipal Investigator | Lowell University Medical Center",
+   "graph_id": "AAMk5cf25193e1afc4c65060945c53f59b4da849f67aae292071"
+  },
+  {
+   "id": "th_0017-m07",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "ekimura@lowell-inst.example",
+   "sent_at": "2026-05-08T16:53:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Hi Elena,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkd3be59ea4ac19f345f84b902fbe1b98b732785f84be44b8b",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0017-m08",
+   "thread_id": "th_0017",
+   "from": "ekimura@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-05-11T12:19:20",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nBest wishes,\nElena",
+   "graph_id": "AAMk3daadac951ba9bcf99a152e72467d8fb09cb3f13819495e6",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0017-m09",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "ekimura@lowell-inst.example",
+   "sent_at": "2026-05-18T11:22:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Kimura,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk2a645c66eb818c740e5bf08eddd712b7592a48bdbf960d58",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0017-m10",
+   "thread_id": "th_0017",
+   "from": "ekimura@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-05-25T08:01:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nElena",
+   "graph_id": "AAMkc131592213995f2dd0de4cdeffac006426180a2bb6eb1d8d"
+  },
+  {
+   "id": "th_0017-m11",
+   "thread_id": "th_0017",
+   "from": "ekimura@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-05-26T07:14:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Elmar, we've reviewed the proposal. The scope looks right, but the price for phase two is above what we budgeted. Is there flexibility if we commit to both phases now?\n\nRegards,\nElena Kimura\nPrincipal Investigator | Lowell University Medical Center",
+   "graph_id": "AAMk9e5e6d0fedd636dea9950958c21078041c069dcc9cda2896"
+  },
+  {
+   "id": "th_0017-m12",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "ekimura@lowell-inst.example",
+   "sent_at": "2026-05-28T08:34:26",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Hi Elena,\n\nThanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk656152881a7ff634d5ee4955f613d7b1cb627c3ff727c802",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  },
+  {
+   "id": "th_0017-m13",
+   "thread_id": "th_0017",
+   "from": "ekimura@lowell-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-01T08:34:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Elmar, good news - we'd like to go ahead. Our PO is attached.\n\nThanks,\nElena\n\nElena Kimura\nPrincipal Investigator\nLowell University Medical Center\n\nOn 2026-05-28, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Elena,\n> \n> Thanks for the feedback. If both phases are committed now, we can offer a reduced rate on phase two. I've attached the revised quote.",
+   "graph_id": "AAMk921a890516a0a0797c386e4cd40eef6a93dc628f917b5c37",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0017-m14",
+   "thread_id": "th_0017",
+   "from": "elmar@cellarisbio.example",
+   "to": "ekimura@lowell-inst.example",
+   "sent_at": "2026-06-05T20:05:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Reagents",
+   "body": "Hi Elena,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk5912b4a98b2029415adf2fa1c482f3145d31945d9ef7bfc9"
+  }
+ ]
+}

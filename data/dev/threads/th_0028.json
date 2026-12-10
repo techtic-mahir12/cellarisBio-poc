@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0028",
+ "contact_email": "brigid.sandoval@kittiwake.example",
+ "subject": "Antibody-Drug screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0028-m01",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.sandoval@kittiwake.example",
+   "sent_at": "2025-12-18T01:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Brigid -\n\nYour recent publication on antibody-drug target validation caught my eye; your reagents may help your team at Kittiwake Research Centre.\n\nBest,\nElmar"
+  },
+  {
+   "id": "th_0028-m02",
+   "thread_id": "th_0028",
+   "from": "brigid.sandoval@kittiwake.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-22T05:36:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\n> Your recent publication on antibody-drug target validation caught my eye; your reagents may help your team at Kittiwake Research Centre.\n\nBest,\nBrigid Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m03",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.sandoval@kittiwake.example",
+   "sent_at": "2025-12-25T07:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Brigid,\n\nThanks for the context. I'll send a summary of how your reagents handles this and a few references.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe are weighing a couple of approaches for the next phase of our programme. Keen to hear yours.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0028-m04",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.sandoval@kittiwake.example",
+   "sent_at": "2025-12-31T09:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Brigid,\n\nI have put the full project plan and costs in the attached document.\n\n> Thanks for the context.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m05",
+   "thread_id": "th_0028",
+   "from": "brigid.sandoval@kittiwake.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-05T09:36:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThank you for the effort, but we have chosen a competitor for this work.\n\nBest,\nBrigid Sandoval\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0028-m06",
+   "thread_id": "th_0028",
+   "from": "elmar@cellarisbio.example",
+   "to": "brigid.sandoval@kittiwake.example",
+   "sent_at": "2026-01-06T14:36:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Antibody-Drug screening and CellarisBio",
+   "body": "Dear Brigid,\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

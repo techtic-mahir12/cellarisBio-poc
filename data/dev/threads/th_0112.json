@@ -1,0 +1,117 @@
+{
+ "thread_id": "th_0112",
+ "contact_email": "rosalind.dunmore@marrowfield.example",
+ "subject": "Phenotypic screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0112-m01",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.dunmore@marrowfield.example",
+   "sent_at": "2025-09-24T19:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Rosalind,\n\nQuick introduction: CellarisBio builds tools for teams like yours at Marrowfield Research Centre.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m02",
+   "thread_id": "th_0112",
+   "from": "rosalind.dunmore@marrowfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-01T21:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis is timely. We have a project on phenotypic screening of cardiac cells and some budget set aside for new tools.\n\n> Quick introduction: CellarisBio builds tools for teams like yours at Marrowfield Research Centre.\n\nThanks,\nRosalind\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m03",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.dunmore@marrowfield.example",
+   "sent_at": "2025-10-04T22:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Rosalind -\n\nAttached is our CDA for signature. Once it is countersigned we can discuss the target in detail.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m04",
+   "thread_id": "th_0112",
+   "from": "rosalind.dunmore@marrowfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-14T02:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Elmar,\n\nWe have returned the signed agreement. Looking forward to the next step.\n\n> Attached is our CDA for signature.\n\nThanks,\nRosalind"
+  },
+  {
+   "id": "th_0112-m05",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.dunmore@marrowfield.example",
+   "sent_at": "2025-10-18T06:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Rosalind -\n\nI have attached a quote for MICRO-TAG® Reagents covering the compounds you described.\n\nBest regards,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m06",
+   "thread_id": "th_0112",
+   "from": "rosalind.dunmore@marrowfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-19T10:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar -\n\nOur funding body caps spend per item well below this. What can you do?\n\nBest,\nRosalind Dunmore\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m07",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.dunmore@marrowfield.example",
+   "sent_at": "2025-10-22T12:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Rosalind,\n\nI can offer a 10% volume discount and a start date in April. Does that work?\n\n> Our funding body caps spend per item well below this.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m08",
+   "thread_id": "th_0112",
+   "from": "rosalind.dunmore@marrowfield.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-10-26T12:03:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hi Elmar,\n\nOur funding body caps spend per item well below this. What can you do?\n\nThanks,\nRosalind\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0112-m09",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.dunmore@marrowfield.example",
+   "sent_at": "2025-10-28T16:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Hello Rosalind,\n\nJust checking whether MICRO-TAG® Reagents is of interest for the work at Marrowfield Research Centre.\n\n> Our funding body caps spend per item well below this.\n\nBest regards,\nElmar Hartmann"
+  },
+  {
+   "id": "th_0112-m10",
+   "thread_id": "th_0112",
+   "from": "elmar@cellarisbio.example",
+   "to": "rosalind.dunmore@marrowfield.example",
+   "sent_at": "2025-10-29T17:03:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Phenotypic screening and CellarisBio",
+   "body": "Dear Rosalind,\n\nSharing one more resource on MICRO-TAG® Reagents in case it helps.\n\n> Just checking whether MICRO-TAG® Reagents is of interest for the work at Marrowfield Research Centre.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

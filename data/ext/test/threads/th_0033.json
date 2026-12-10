@@ -1,0 +1,67 @@
+{
+ "thread_id": "th_0033",
+ "contact_email": "efontaine@amberley-med.example",
+ "subject": "MICRO-TAG® Reagents for chemical biology",
+ "messages": [
+  {
+   "id": "th_0033-m01",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "efontaine@amberley-med.example",
+   "sent_at": "2026-08-17T14:04:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "MICRO-TAG® Reagents for chemical biology",
+   "body": "Dear Dr. Fontaine,\n\nI hope this finds you well. I'm reaching out because Amberley Cancer Research Centre is doing interesting work in chemical biology, and MICRO-TAG® Reagents may fit some of the ion channels questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkff3b0e5e611beeb8ad3e7c025266a0d43e5547b590f314b8"
+  },
+  {
+   "id": "th_0033-m02",
+   "thread_id": "th_0033",
+   "from": "efontaine@amberley-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-24T13:04:04",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for chemical biology",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on ion channels this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?\n\nBest,\nEmma",
+   "graph_id": "AAMk9b057f793f459555cfe452a19fd8b764b1f7aa9090de1b1e"
+  },
+  {
+   "id": "th_0033-m03",
+   "thread_id": "th_0033",
+   "from": "efontaine@amberley-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-08-31T11:30:41",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for chemical biology",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nRegards,\nEmma Fontaine\nDirector of Biology | Amberley Cancer Research Centre\n\nOn 2026-08-24, Emma Fontaine <efontaine@amberley-med.example> wrote:\n> Hi Elmar,\n> \n> Thanks for reaching out. Timing is good - we are setting up a new project on ion channels this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Reagents would work for us?",
+   "graph_id": "AAMk328348b975b0ddb76efe14e846ab7d2f62f89d59bceb51c0"
+  },
+  {
+   "id": "th_0033-m04",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "efontaine@amberley-med.example",
+   "sent_at": "2026-09-04T07:22:41",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for chemical biology",
+   "body": "Hi Emma,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk609815593025b52f5dd2305b1ea56cad8c709146350c9c7c"
+  },
+  {
+   "id": "th_0033-m05",
+   "thread_id": "th_0033",
+   "from": "elmar@cellarisbio.example",
+   "to": "efontaine@amberley-med.example",
+   "sent_at": "2026-09-21T13:15:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: MICRO-TAG® Reagents for chemical biology",
+   "body": "Hi Emma,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk4fe8d7138632c5afcde023731369a8991a6839bc54bfafd0"
+  }
+ ]
+}

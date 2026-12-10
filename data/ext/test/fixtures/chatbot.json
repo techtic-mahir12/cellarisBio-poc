@@ -1,0 +1,708 @@
+{
+ "site": "demo.cellarisbio-like.example",
+ "conversations": [
+  {
+   "id": "94f291d4-136d-466f-93b7-71c618503b64",
+   "started_at": "2026-11-17T00:27:29",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Will I get the webinar recording?",
+     "t": "2026-11-17T00:27:56"
+    },
+    {
+     "role": "user",
+     "text": "I'm Alina Ricci, professor at Ventnor Biologics.",
+     "t": "2026-11-17T00:28:22"
+    },
+    {
+     "role": "user",
+     "text": "We work on single-cell proteomics and I'm mostly interested in MICRO-TAG® Services.",
+     "t": "2026-11-17T00:29:19"
+    },
+    {
+     "role": "user",
+     "text": "Can someone send me more information?",
+     "t": "2026-11-17T00:29:39"
+    },
+    {
+     "role": "user",
+     "text": "My email is aricci@ventnor-tx.example",
+     "t": "2026-11-17T00:30:24"
+    }
+   ]
+  },
+  {
+   "id": "c34dba3d-6940-4e39-a090-6b072c6bf20a",
+   "started_at": "2026-09-10T02:59:02",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Can someone from your team meet me at a conference?",
+     "t": "2026-09-10T02:59:24"
+    },
+    {
+     "role": "user",
+     "text": "I'm Gustavo Fischer, professor at Ilford Life Sciences.",
+     "t": "2026-09-10T02:59:58"
+    },
+    {
+     "role": "user",
+     "text": "We work on single-cell proteomics and I'm mostly interested in MICRO-TAG® Reagents.",
+     "t": "2026-09-10T03:00:41"
+    },
+    {
+     "role": "user",
+     "text": "Can someone send me more information?",
+     "t": "2026-09-10T03:01:28"
+    },
+    {
+     "role": "user",
+     "text": "My email is gustavo_fischer@ilfordpharma.example",
+     "t": "2026-09-10T03:02:12"
+    }
+   ]
+  },
+  {
+   "id": "33cb2215-6fd5-4290-b1e0-6d3368eb1349",
+   "started_at": "2026-11-13T17:31:16",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "How do I ship samples for a services project?",
+     "t": "2026-11-13T17:31:34"
+    },
+    {
+     "role": "user",
+     "text": "I'm Hana Dvorak, vp research at Kendal Biosciences.",
+     "t": "2026-11-13T17:32:05"
+    },
+    {
+     "role": "user",
+     "text": "We work on tumour microenvironment and I'm mostly interested in MICRO-TAG® Reagents.",
+     "t": "2026-11-13T17:32:53"
+    },
+    {
+     "role": "user",
+     "text": "Can someone send me more information?",
+     "t": "2026-11-13T17:33:37"
+    },
+    {
+     "role": "user",
+     "text": "My email is hdvorak@kendalbio.example",
+     "t": "2026-11-13T17:34:03"
+    }
+   ]
+  },
+  {
+   "id": "d2f45c83-0602-48ca-81df-510cfdd23556",
+   "started_at": "2026-11-14T18:18:28",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Who answers technical questions about reagents?",
+     "t": "2026-11-14T18:18:52"
+    },
+    {
+     "role": "user",
+     "text": "I'm Maya Marchetti, office administrator at Corvane Biologics.",
+     "t": "2026-11-14T18:19:20"
+    },
+    {
+     "role": "user",
+     "text": "We work on kinase signalling and I'm mostly interested in OTI.",
+     "t": "2026-11-14T18:19:59"
+    },
+    {
+     "role": "user",
+     "text": "Can you send me some information?",
+     "t": "2026-11-14T18:20:40"
+    },
+    {
+     "role": "user",
+     "text": "My email is mmarchetti@corvanebio.example",
+     "t": "2026-11-14T18:21:38"
+    }
+   ]
+  },
+  {
+   "id": "7975fd5d-b5a0-46bc-83b5-9664c3b2238f",
+   "started_at": "2026-11-27T22:16:18",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "How do I get a quote?",
+     "t": "2026-11-27T22:16:28"
+    },
+    {
+     "role": "user",
+     "text": "What is your company's revenue?",
+     "t": "2026-11-27T22:17:14"
+    },
+    {
+     "role": "user",
+     "text": "Are you open to academic collaborations?",
+     "t": "2026-11-27T22:17:51"
+    }
+   ]
+  },
+  {
+   "id": "aae5ef09-7182-4aca-a7d1-fc33edeff481",
+   "started_at": "2026-10-06T18:34:54",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Can I pay with a purchase order?",
+     "t": "2026-10-06T18:35:03"
+    },
+    {
+     "role": "user",
+     "text": "I'm Julia Hahn, associate professor at Hexham Genomics.",
+     "t": "2026-10-06T18:36:04"
+    },
+    {
+     "role": "user",
+     "text": "We work on T-cell immunology and I'm mostly interested in MICRO-TAG® Reagents.",
+     "t": "2026-10-06T18:36:24"
+    },
+    {
+     "role": "user",
+     "text": "We'd need a custom project on transcription factors - who can I talk to?",
+     "t": "2026-10-06T18:37:22"
+    },
+    {
+     "role": "user",
+     "text": "My email is jhahn@hexhambio.example",
+     "t": "2026-10-06T18:37:50"
+    }
+   ]
+  },
+  {
+   "id": "c9850122-0f50-405b-a99e-dcd11a5b7156",
+   "started_at": "2026-11-28T23:06:58",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Is support available on weekends?",
+     "t": "2026-11-28T23:07:26"
+    },
+    {
+     "role": "user",
+     "text": "I'm Veronika Svensson, principal scientist at Elton Discovery Partners.",
+     "t": "2026-11-28T23:07:49"
+    },
+    {
+     "role": "user",
+     "text": "We work on chemical biology and I'm mostly interested in OTI.",
+     "t": "2026-11-28T23:08:40"
+    },
+    {
+     "role": "user",
+     "text": "Can someone send me more information?",
+     "t": "2026-11-28T23:09:22"
+    },
+    {
+     "role": "user",
+     "text": "My email is veronika.svensson@elton-cro.example",
+     "t": "2026-11-28T23:10:00"
+    }
+   ]
+  },
+  {
+   "id": "d6d82105-045f-4bca-8558-f9a2500ac9b2",
+   "started_at": "2026-11-14T13:50:02",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "What are MICRO-TAG Reagents?",
+     "t": "2026-11-14T13:50:17"
+    },
+    {
+     "role": "user",
+     "text": "I'm Andreas Lindgren, office administrator at Silverbirch Institute for Molecular Medicine.",
+     "t": "2026-11-14T13:51:12"
+    },
+    {
+     "role": "user",
+     "text": "We work on cell therapy and I'm mostly interested in OTI.",
+     "t": "2026-11-14T13:51:38"
+    },
+    {
+     "role": "user",
+     "text": "Can you send me some information?",
+     "t": "2026-11-14T13:52:30"
+    },
+    {
+     "role": "user",
+     "text": "My email is andreas.lindgren@silverbirch-inst.example",
+     "t": "2026-11-14T13:52:59"
+    }
+   ]
+  },
+  {
+   "id": "571d6a36-ac62-4b42-b7ec-6e02ef87d431",
+   "started_at": "2026-08-14T07:06:46",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Who answers technical questions about reagents?",
+     "t": "2026-08-14T07:07:07"
+    },
+    {
+     "role": "user",
+     "text": "I'm Teresa Venkataraman, vp research at Rosedale Biosciences.",
+     "t": "2026-08-14T07:07:54"
+    },
+    {
+     "role": "user",
+     "text": "We work on structural biology and I'm mostly interested in OTI.",
+     "t": "2026-08-14T07:08:29"
+    },
+    {
+     "role": "user",
+     "text": "Could you send me a quote for a pilot project?",
+     "t": "2026-08-14T07:09:11"
+    },
+    {
+     "role": "user",
+     "text": "My email is teresa.venkataraman@rosedale-biosci.example",
+     "t": "2026-08-14T07:09:49"
+    }
+   ]
+  },
+  {
+   "id": "04655c22-751e-452d-9f6c-675cd1e65e0f",
+   "started_at": "2026-11-08T23:04:49",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Is there a data sheet for each reagent?",
+     "t": "2026-11-08T23:04:59"
+    },
+    {
+     "role": "user",
+     "text": "I'm Wei Moreno, scientist at University of Gladstone.",
+     "t": "2026-11-08T23:05:53"
+    },
+    {
+     "role": "user",
+     "text": "We work on neurodegeneration and I'm mostly interested in OTI.",
+     "t": "2026-11-08T23:06:39"
+    },
+    {
+     "role": "user",
+     "text": "We'd need a custom project on kinases - who can I talk to?",
+     "t": "2026-11-08T23:07:13"
+    },
+    {
+     "role": "user",
+     "text": "My email is wmoreno@gladstone-univ.example",
+     "t": "2026-11-08T23:07:46"
+    }
+   ]
+  },
+  {
+   "id": "fd373cd7-3392-4d3a-8ad5-76e11593d4cc",
+   "started_at": "2026-09-13T08:49:39",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Can I use my institution's CDA template?",
+     "t": "2026-09-13T08:49:52"
+    },
+    {
+     "role": "user",
+     "text": "I'm Chloe Jung, vp research at University of Holloway.",
+     "t": "2026-09-13T08:50:40"
+    },
+    {
+     "role": "user",
+     "text": "We work on kinase signalling and I'm mostly interested in OTI.",
+     "t": "2026-09-13T08:51:11"
+    },
+    {
+     "role": "user",
+     "text": "Before sharing our target we need a CDA in place. Can you start that?",
+     "t": "2026-09-13T08:51:56"
+    },
+    {
+     "role": "user",
+     "text": "My email is chloe.jung@holloway-inst.example",
+     "t": "2026-09-13T08:52:45"
+    }
+   ]
+  },
+  {
+   "id": "f1020d1c-679e-439f-aa5f-94093bcd71a6",
+   "started_at": "2026-11-26T09:39:51",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Do reagents ship internationally?",
+     "t": "2026-11-26T09:40:09"
+    },
+    {
+     "role": "user",
+     "text": "What is the weather in Berlin today?",
+     "t": "2026-11-26T09:40:59"
+    }
+   ]
+  },
+  {
+   "id": "c8e07cfb-95ba-4597-85f0-192bdbcb9879",
+   "started_at": "2026-11-13T10:27:12",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "What do I receive at the end of an OTI project?",
+     "t": "2026-11-13T10:27:19"
+    },
+    {
+     "role": "user",
+     "text": "Can you send me a quote right now?",
+     "t": "2026-11-13T10:28:01"
+    },
+    {
+     "role": "user",
+     "text": "Who owns the results of a services project?",
+     "t": "2026-11-13T10:28:39"
+    }
+   ]
+  },
+  {
+   "id": "bda464bb-a364-4633-92e7-113d18f81078",
+   "started_at": "2026-08-05T19:11:11",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "How can I order MICRO-TAG Reagents?",
+     "t": "2026-08-05T19:11:28"
+    },
+    {
+     "role": "user",
+     "text": "I'm Aisha Johansson, principal investigator at Tamworth Cancer Research Centre.",
+     "t": "2026-08-05T19:12:16"
+    },
+    {
+     "role": "user",
+     "text": "We work on antibody engineering and I'm mostly interested in OTI.",
+     "t": "2026-08-05T19:12:37"
+    },
+    {
+     "role": "user",
+     "text": "Before sharing our target we need a CDA in place. Can you start that?",
+     "t": "2026-08-05T19:13:18"
+    },
+    {
+     "role": "user",
+     "text": "My email is aisha.johansson@tamworth-med.example",
+     "t": "2026-08-05T19:14:03"
+    }
+   ]
+  },
+  {
+   "id": "adf52fb5-f806-4b16-9e47-f81105f74158",
+   "started_at": "2026-11-16T13:37:05",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "How does the CDA process work?",
+     "t": "2026-11-16T13:37:19"
+    },
+    {
+     "role": "user",
+     "text": "Can you tell me the results other customers got?",
+     "t": "2026-11-16T13:38:12"
+    },
+    {
+     "role": "user",
+     "text": "What are the steps of an OTI project?",
+     "t": "2026-11-16T13:38:47"
+    }
+   ]
+  },
+  {
+   "id": "6c325357-9808-4fb4-a63c-ce6b0f05c5e3",
+   "started_at": "2026-08-04T19:38:11",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "How does an OTI project start?",
+     "t": "2026-08-04T19:38:24"
+    },
+    {
+     "role": "user",
+     "text": "I'm Arjun Kuhn, staff scientist at Orchard Vale University Medical Center.",
+     "t": "2026-08-04T19:39:02"
+    },
+    {
+     "role": "user",
+     "text": "We work on targeted protein degradation and I'm mostly interested in MICRO-TAG® Reagents.",
+     "t": "2026-08-04T19:39:39"
+    },
+    {
+     "role": "user",
+     "text": "Can someone send me more information?",
+     "t": "2026-08-04T19:40:36"
+    },
+    {
+     "role": "user",
+     "text": "My email is akuhn@orchardvale-ri.example",
+     "t": "2026-08-04T19:41:01"
+    }
+   ]
+  },
+  {
+   "id": "eb2eae7e-1ede-4f08-9215-170669940586",
+   "started_at": "2026-10-30T09:43:20",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "How is a services project scoped?",
+     "t": "2026-10-30T09:43:48"
+    },
+    {
+     "role": "user",
+     "text": "I'm Helena Morales, principal scientist at Jesmond Biologics.",
+     "t": "2026-10-30T09:44:28"
+    },
+    {
+     "role": "user",
+     "text": "We work on chemical biology and I'm mostly interested in MICRO-TAG® Services.",
+     "t": "2026-10-30T09:44:59"
+    },
+    {
+     "role": "user",
+     "text": "Can someone send me more information?",
+     "t": "2026-10-30T09:45:36"
+    },
+    {
+     "role": "user",
+     "text": "My email is helena.morales@jesmond-tx.example",
+     "t": "2026-10-30T09:46:24"
+    }
+   ]
+  },
+  {
+   "id": "aa714f75-a34d-404a-af36-c2fe704172f5",
+   "started_at": "2026-09-06T21:02:33",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Is there a data sheet for each reagent?",
+     "t": "2026-09-06T21:02:40"
+    },
+    {
+     "role": "user",
+     "text": "I'm Karthik Andersson, procurement specialist at Kirkwall Institute of Biochemistry.",
+     "t": "2026-09-06T21:03:24"
+    },
+    {
+     "role": "user",
+     "text": "We work on GPCR pharmacology and I'm mostly interested in OTI.",
+     "t": "2026-09-06T21:04:23"
+    },
+    {
+     "role": "user",
+     "text": "Can you send me some information?",
+     "t": "2026-09-06T21:04:41"
+    },
+    {
+     "role": "user",
+     "text": "My email is karthik.andersson@kirkwall-univ.example",
+     "t": "2026-09-06T21:05:33"
+    }
+   ]
+  },
+  {
+   "id": "e597ffbf-587a-439f-a4f0-342fa167881a",
+   "started_at": "2026-08-05T21:21:27",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "What does CellarisBio offer?",
+     "t": "2026-08-05T21:21:56"
+    },
+    {
+     "role": "user",
+     "text": "I'm Elena Banerjee, principal scientist at Upland Pharmaceuticals.",
+     "t": "2026-08-05T21:22:14"
+    },
+    {
+     "role": "user",
+     "text": "We work on kinase signalling and I'm mostly interested in MICRO-TAG® Services.",
+     "t": "2026-08-05T21:23:17"
+    },
+    {
+     "role": "user",
+     "text": "Can someone send me more information?",
+     "t": "2026-08-05T21:23:44"
+    },
+    {
+     "role": "user",
+     "text": "My email is elena_banerjee@upland-ls.example",
+     "t": "2026-08-05T21:24:30"
+    }
+   ]
+  },
+  {
+   "id": "13b46ba9-369a-4208-81cd-453625ea632a",
+   "started_at": "2026-11-15T09:09:38",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Can the results review include my whole team?",
+     "t": "2026-11-15T09:10:02"
+    },
+    {
+     "role": "user",
+     "text": "I'm Moritz Vanderberg, scientist at Garston Discovery Partners.",
+     "t": "2026-11-15T09:10:45"
+    },
+    {
+     "role": "user",
+     "text": "We work on tumour microenvironment and I'm mostly interested in MICRO-TAG® Services.",
+     "t": "2026-11-15T09:11:25"
+    },
+    {
+     "role": "user",
+     "text": "Could you send me a quote for a pilot project?",
+     "t": "2026-11-15T09:11:48"
+    },
+    {
+     "role": "user",
+     "text": "My email is mvanderberg@garston-research.example",
+     "t": "2026-11-15T09:12:23"
+    }
+   ]
+  },
+  {
+   "id": "29a10ba4-2f5e-4a07-90a6-a25c44ca9c91",
+   "started_at": "2026-09-13T12:27:37",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Is support available on weekends?",
+     "t": "2026-09-13T12:28:00"
+    },
+    {
+     "role": "user",
+     "text": "I'm Lukas Mensah, staff scientist at Marbury Pharmaceuticals.",
+     "t": "2026-09-13T12:28:33"
+    },
+    {
+     "role": "user",
+     "text": "We work on inflammation biology and I'm mostly interested in OTI.",
+     "t": "2026-09-13T12:29:08"
+    },
+    {
+     "role": "user",
+     "text": "Can someone send me more information?",
+     "t": "2026-09-13T12:29:48"
+    },
+    {
+     "role": "user",
+     "text": "My email is lukas.mensah@marburypharma.example",
+     "t": "2026-09-13T12:30:36"
+    }
+   ]
+  },
+  {
+   "id": "d81001bf-171f-4c47-a294-70c0371f8626",
+   "started_at": "2026-09-27T08:59:18",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Is OTI a product I can buy off the shelf?",
+     "t": "2026-09-27T08:59:23"
+    },
+    {
+     "role": "user",
+     "text": "What discount do academic labs get?",
+     "t": "2026-09-27T09:00:03"
+    },
+    {
+     "role": "user",
+     "text": "Can we publish results obtained with your services?",
+     "t": "2026-09-27T09:00:46"
+    }
+   ]
+  },
+  {
+   "id": "b3bf931a-c208-4826-b7ac-ef368701cea7",
+   "started_at": "2026-11-06T13:10:12",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "Can I book a consultation?",
+     "t": "2026-11-06T13:10:31"
+    },
+    {
+     "role": "user",
+     "text": "How do you compare with other tagging vendors?",
+     "t": "2026-11-06T13:11:10"
+    },
+    {
+     "role": "user",
+     "text": "Can the results review include my whole team?",
+     "t": "2026-11-06T13:11:46"
+    }
+   ]
+  },
+  {
+   "id": "1111dbbf-7f6f-4548-b888-b4644e2b19ea",
+   "started_at": "2026-09-29T12:25:00",
+   "page_url": "https://demo.cellarisbio-like.example/",
+   "turns": [
+    {
+     "role": "user",
+     "text": "How do I unsubscribe from the newsletter?",
+     "t": "2026-09-29T12:25:29"
+    },
+    {
+     "role": "user",
+     "text": "I'm Laura Albrecht, it manager at Clearwater Institute for Molecular Medicine.",
+     "t": "2026-09-29T12:25:52"
+    },
+    {
+     "role": "user",
+     "text": "We work on antibody engineering and I'm mostly interested in OTI.",
+     "t": "2026-09-29T12:26:48"
+    },
+    {
+     "role": "user",
+     "text": "Can you send me some information?",
+     "t": "2026-09-29T12:27:20"
+    },
+    {
+     "role": "user",
+     "text": "My email is lalbrecht@clearwater-ri.example",
+     "t": "2026-09-29T12:27:48"
+    }
+   ]
+  }
+ ]
+}

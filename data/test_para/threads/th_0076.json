@@ -1,0 +1,40 @@
+{
+ "thread_id": "th_0076",
+ "contact_email": "dalia.crispin@cresthaven.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0076-m01",
+   "thread_id": "th_0076",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.crispin@cresthaven.example",
+   "sent_at": "2026-01-13T08:47:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Dalia,\n\nI found your recent work on fragment-based lead discovery quite impressive. I believe MICRO-TAG® Services could be advantageous for Cresthaven Research Services.\n\nThanks,\nElmar"
+  },
+  {
+   "id": "th_0076-m02",
+   "thread_id": "th_0076",
+   "from": "dalia.crispin@cresthaven.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-18T14:47:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe're considering a few strategies for the next stage of our project. Interested in learning about your approach.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nI found your recent work on fragment-based lead discovery quite impressive. I believe MICRO-TAG® Services could be advantageous for Cresthaven Research Services.\n\nThanks,\nDalia\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0076-m03",
+   "thread_id": "th_0076",
+   "from": "elmar@cellarisbio.example",
+   "to": "dalia.crispin@cresthaven.example",
+   "sent_at": "2026-01-19T14:47:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Dalia,\n\nAppreciate the context. I'll share a brief overview of MICRO-TAG® Services and include a few references soon.\n\n---------- Forwarded message ----------\nFrom: a colleague\n\nWe're considering a few strategies for the next stage of our project. Interested in learning about your approach.\n\nThanks,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "thread_id": "th_0007",
+ "contact_email": "montgomery@quarryhill-inst.example",
+ "subject": "CellarisBio x Quarry Hill Institute for Molecular Medicine",
+ "messages": [
+  {
+   "id": "th_0007-m01",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "montgomery@quarryhill-inst.example",
+   "sent_at": "2025-04-14T07:02:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Dear Rosa Montgomery,\n\nI came across your group's work on stem cell differentiation at Quarry Hill Institute for Molecular Medicine and wanted to reach out. At CellarisBio we support teams working on transcription factors with OTI, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest,\nElmar",
+   "graph_id": "AAMk749ad787aa4e427ac3260b0d2a38ede7f2e3d5024d70325e"
+  },
+  {
+   "id": "th_0007-m02",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-04-14T16:13:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on transcription factors where we're stuck on specificity, and OTI sounds like it could help. What would a first project look like?\n\nBest wishes,\nRosa\n\nOn 2025-04-14, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Rosa Montgomery,\n> \n> I came across your group's work on stem cell differentiation at Quarry Hill Institute for Molecular Medicine and wanted to reach out. At CellarisBio we support teams working on transcription factors with OTI, and several groups with a similar focus have used it to shorten their early validation work.",
+   "graph_id": "AAMkaf39de2f7960845fe44335fff99a5e8c071a828dc5b52081"
+  },
+  {
+   "id": "th_0007-m03",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-04-21T16:36:17",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n\nBest wishes,\nRosa",
+   "graph_id": "AAMk839eefe82c011b89613a287b43dc4580863f1f0b96e967c1"
+  },
+  {
+   "id": "th_0007-m04",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "montgomery@quarryhill-inst.example",
+   "sent_at": "2025-04-25T12:52:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Hi Rosa,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2025-04-21, Rosa Montgomery <montgomery@quarryhill-inst.example> wrote:\n> Thanks Elmar. A quick question before our call: what sample amounts would you typically need?\n> \n> Best wishes,",
+   "graph_id": "AAMke5f5901053424d2b288c97d51149cdffe7d8ec7455e784f0"
+  },
+  {
+   "id": "th_0007-m05",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-04-30T10:16:14",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nRosa",
+   "graph_id": "AAMkb02fdd600fd08adc24d3c17691273d4b20e5771e1b437bf9"
+  },
+  {
+   "id": "th_0007-m06",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "montgomery@quarryhill-inst.example",
+   "sent_at": "2025-05-06T10:39:16",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Dear Rosa Montgomery,\n\nYes, we have worked on transcription factors in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb35c5de56fd4d4ae61f7d95239fb1b19f0e6dd45d037cd24"
+  },
+  {
+   "id": "th_0007-m07",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "montgomery@quarryhill-inst.example",
+   "sent_at": "2025-05-09T16:50:45",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Thanks Rosa. Would Monday morning work for a 30-minute call?\n\nBest,\nElmar",
+   "graph_id": "AAMk5511cae61445a6164e0042a499b131089d593636ac34a64e"
+  },
+  {
+   "id": "th_0007-m08",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-12T09:16:34",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Thanks, accepted. Talk then.\n\nThanks,\nRosa\n\nRosa Montgomery\nPostdoctoral Fellow\nQuarry Hill Institute for Molecular Medicine",
+   "graph_id": "AAMk38e3616b0fce650976e79565bc59705edc6c5a62becbbd2a"
+  },
+  {
+   "id": "th_0007-m09",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-16T11:41:45",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nKind regards,\nRosa Montgomery",
+   "graph_id": "AAMk1ab26d50e30e7572b12cfc6d11774b0953cdf6b5eb5791d5"
+  },
+  {
+   "id": "th_0007-m10",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "montgomery@quarryhill-inst.example",
+   "sent_at": "2025-05-23T10:47:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Hi Rosa,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk0ed02802484193fbdcfb1fc58bfc7d808317b39f9a41acba",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m11",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-05-26T15:12:15",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "We've received the CDA and it is being reviewed by our contracts office. Should be signed within a week or two.\n\nKind regards,\nRosa Montgomery\n\nOn 2025-05-23, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Rosa,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk3fa9ad09e3c167b9fa0b9289e156f9ad3272ffdaa2984c06"
+  },
+  {
+   "id": "th_0007-m12",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-02T14:44:50",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nRegards,\nRosa Montgomery\nPostdoctoral Fellow | Quarry Hill Institute for Molecular Medicine",
+   "graph_id": "AAMk813c24f9e564e1392dda074e81e486559e85e6d273064371",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m13",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "montgomery@quarryhill-inst.example",
+   "sent_at": "2025-06-09T08:27:15",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Hi Rosa,\n\nThank you for the detailed discussion. Attached is our proposal for the transcription factors project, including scope, timeline and the quote for OTI.\n\nBest regards,\nElmar",
+   "graph_id": "AAMka413d5fe3b012ed861f98fb3d19364f2fed8eadced1cd43e",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m14",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-15T12:49:48",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nRegards,\nRosa Montgomery\nPostdoctoral Fellow | Quarry Hill Institute for Molecular Medicine",
+   "graph_id": "AAMk157b78e578e093adc1fc48523736a045cb740edc273369ba"
+  },
+  {
+   "id": "th_0007-m15",
+   "thread_id": "th_0007",
+   "from": "montgomery@quarryhill-inst.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-06-16T07:56:19",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Approved on our side. Purchase order to follow from procurement today - please treat this email as confirmation.\n\nBest wishes,\nRosa",
+   "graph_id": "AAMkb9aa723900e981d67456338a6f71df1152fa29d9e6c51cfd",
+   "attachments": [
+    "PO.pdf"
+   ]
+  },
+  {
+   "id": "th_0007-m16",
+   "thread_id": "th_0007",
+   "from": "elmar@cellarisbio.example",
+   "to": "montgomery@quarryhill-inst.example",
+   "sent_at": "2025-06-20T14:18:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: CellarisBio x Quarry Hill Institute for Molecular Medicine",
+   "body": "Hi Rosa,\n\nThank you - we're looking forward to working with you. I'll send the kickoff details this week.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk9c031ac030ebee1c2548206c63d49629a83f1677e1272735"
+  }
+ ]
+}

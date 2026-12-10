@@ -1,0 +1,292 @@
+{
+ "event": {
+  "id": "conf_1",
+  "name": "Molecular Screening Summit (SYNTHETIC)",
+  "date": "2026-02-03",
+  "campaign_id": "conf_1"
+ },
+ "csv_rows": [
+  {
+   "row_id": "csv_001",
+   "name": "Wilhelmina Kowalczyk",
+   "email": "wilhelmina.kowalczyk@yarrowdale.example",
+   "affiliation": "Yarrowdale Biosciences Department",
+   "research_topic": "nuclear receptor pharmacology",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_002",
+   "name": "Tamsin Fairbourne",
+   "email": "tamsin.fairbourne@knollcrest.example",
+   "affiliation": "Knollcrest Biologics",
+   "research_topic": "kinase inhibitor profiling",
+   "kind": "card"
+  },
+  {
+   "row_id": "csv_003",
+   "name": "Nadia Vasquez",
+   "email": "nadia.vasquez@glenhollow.example",
+   "affiliation": "Glenhollow Discovery Labs",
+   "research_topic": "membrane transporter assays",
+   "kind": "card"
+  },
+  {
+   "row_id": "csv_004",
+   "name": "Margaret Winterbourne",
+   "email": "margaret.winterbourne@stonebridge.example",
+   "affiliation": "Stonebridge Life Sciences",
+   "research_topic": "GPCR signalling in neurons",
+   "kind": "card"
+  },
+  {
+   "row_id": "csv_005",
+   "name": "Rosalind Garrity",
+   "email": "rosalind.garrity@jadeport.example",
+   "affiliation": "Jadeport Pharma Group",
+   "research_topic": "phenotypic screening of cardiac cells",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_006",
+   "name": "Evander Nakamura-Reyes",
+   "email": "evander.nakamura-reyes@bluecliff.example",
+   "affiliation": "Bluecliff Contract Sciences",
+   "research_topic": "allosteric modulator discovery",
+   "kind": "card"
+  },
+  {
+   "row_id": "csv_007",
+   "name": "Gideon Kilbride",
+   "email": "gideon.kilbride@kinloch.example",
+   "affiliation": "Kinloch Preclinical Partners",
+   "research_topic": "ligand-gated channel biophysics",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_008",
+   "name": "Una Fairbourne",
+   "email": "una.fairbourne@whinmoor.example",
+   "affiliation": "Whinmoor Institute of Molecular Science",
+   "research_topic": "orphan receptor deorphanisation",
+   "kind": "card"
+  },
+  {
+   "row_id": "csv_009",
+   "name": "Delia Jocelyn-Marsh",
+   "email": "delia.jocelyn-marsh@fallowfield.example",
+   "affiliation": "Fallowfield Bio",
+   "research_topic": "allosteric modulator discovery",
+   "kind": "card"
+  },
+  {
+   "row_id": "csv_010",
+   "name": "Neve Oldfield",
+   "email": "neve.oldfield@briarwood.example",
+   "affiliation": "Briarwood Biosciences Department",
+   "research_topic": "kinase selectivity panels",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_011",
+   "name": "Rosalind Fairbourne",
+   "email": "rosalind.fairbourne@quietwater.example",
+   "affiliation": "Quietwater Preclinical Partners",
+   "research_topic": "nuclear receptor pharmacology",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_012",
+   "name": "Freya Crispin",
+   "email": "freya.crispin@quarrystone.example",
+   "affiliation": "Quarrystone Research Services",
+   "research_topic": "allosteric modulator discovery",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_013",
+   "name": "Gideon Oldfield",
+   "email": "gideon.oldfield@ironvale.example",
+   "affiliation": "Ironvale Institute of Molecular Science",
+   "research_topic": "nuclear receptor pharmacology",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_014",
+   "name": "Tamsin Tennyson",
+   "email": "tamsin.tennyson@ullswater.example",
+   "affiliation": "Ullswater Biosciences Department",
+   "research_topic": "microbiome metabolite sensing",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_015",
+   "name": "Sabine Embers",
+   "email": "sabine.embers@vervain.example",
+   "affiliation": "Vervain Institute of Molecular Science",
+   "research_topic": "phenotypic screening of cardiac cells",
+   "kind": "card"
+  },
+  {
+   "row_id": "csv_016",
+   "name": "Konrad Zeller",
+   "email": "konrad.zeller@vinecroft.example",
+   "affiliation": "Vinecroft Pharmaceuticals",
+   "research_topic": "membrane transporter assays",
+   "kind": "card"
+  },
+  {
+   "row_id": "csv_017",
+   "name": "Quentin Montrose",
+   "email": "quentin.montrose@northgate.example",
+   "affiliation": "Northgate Institute of Molecular Science",
+   "research_topic": "GPCR signalling in neurons",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_018",
+   "name": "Warren Yarrowby",
+   "email": "warren.yarrowby@silverfen.example",
+   "affiliation": "Silverfen Preclinical Partners",
+   "research_topic": "ligand-gated channel biophysics",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_019",
+   "name": "Ignatius Abernathy",
+   "email": "ignatius.abernathy@aspenvale.example",
+   "affiliation": "Aspenvale Research Services",
+   "research_topic": "microbiome metabolite sensing",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_020",
+   "name": "Ximena Valdespino",
+   "email": "ximena.valdespino@quietwater.example",
+   "affiliation": "Quietwater Preclinical Partners",
+   "research_topic": "nuclear receptor pharmacology",
+   "kind": "poster"
+  },
+  {
+   "row_id": "csv_021",
+   "name": "Priya Garrity",
+   "email": "priya.garrity@dewmoor.example",
+   "affiliation": "Dewmoor Research Services",
+   "research_topic": "kinase selectivity panels",
+   "kind": "list"
+  },
+  {
+   "row_id": "csv_022",
+   "name": "Ivor Drummond",
+   "email": "ivor.drummond@ravenscar.example",
+   "affiliation": "Ravenscar Therapeutics",
+   "research_topic": "ion channel screening",
+   "kind": "list"
+  },
+  {
+   "row_id": "csv_023",
+   "name": "Ivor Dellacroix",
+   "email": "ivor.dellacroix@brightwater.example",
+   "affiliation": "Brightwater University Laboratory",
+   "research_topic": "phenotypic screening of cardiac cells",
+   "kind": "list"
+  },
+  {
+   "row_id": "csv_024",
+   "name": "Magnus Eastvale",
+   "email": "magnus.eastvale@stonebridge.example",
+   "affiliation": "Stonebridge Life Sciences",
+   "research_topic": "kinase inhibitor profiling",
+   "kind": "list"
+  },
+  {
+   "row_id": "csv_025",
+   "name": "Otis Bellweather",
+   "email": "otis.bellweather@nettlebed.example",
+   "affiliation": "Nettlebed Contract Sciences",
+   "research_topic": "orphan receptor deorphanisation",
+   "kind": "list"
+  }
+ ],
+ "images": [
+  {
+   "file": "images/card_01.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_02.png",
+   "kind": "card"
+  },
+  {
+   "file": "images/card_03.png",
+   "kind": "card"
+  },
+  {
+   "file": "images/card_04.png",
+   "kind": "card"
+  },
+  {
+   "file": "images/card_05.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_06.png",
+   "kind": "card"
+  },
+  {
+   "file": "images/card_07.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_08.png",
+   "kind": "card"
+  },
+  {
+   "file": "images/card_09.png",
+   "kind": "card"
+  },
+  {
+   "file": "images/card_10.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_11.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_12.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_13.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_14.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_15.png",
+   "kind": "card"
+  },
+  {
+   "file": "images/card_16.png",
+   "kind": "card"
+  },
+  {
+   "file": "images/card_17.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_18.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_19.png",
+   "kind": "poster"
+  },
+  {
+   "file": "images/card_20.png",
+   "kind": "poster"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "thread_id": "th_0038",
+ "contact_email": "charlotte.hartmann@orchardvale-ri.example",
+ "subject": "Gpcrs project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0038-m01",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.hartmann@orchardvale-ri.example",
+   "sent_at": "2026-09-03T08:40:25",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Charlotte Hartmann,\n\nI came across your group's work on chemical biology at Orchard Vale University Medical Center and wanted to reach out. At CellarisBio we support teams working on GPCRs with MICRO-TAG® Reagents, and several groups with a similar focus have used it to shorten their early validation work.\n\nWould a 20-minute call in the next two weeks be useful?\n\nBest regards,\nElmar",
+   "graph_id": "AAMkb9095674d04c9bdbd5698ea22f15fd634868fc3d86bb61cd"
+  },
+  {
+   "id": "th_0038-m02",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.hartmann@orchardvale-ri.example",
+   "sent_at": "2026-09-07T13:09:18",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Charlotte Hartmann,\n\nI wanted to check whether my earlier message reached you. If chemical biology is not a priority right now, no problem at all.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk4993cb8ac3f921a3263ba23853327e687b00d6dec11a93cd"
+  },
+  {
+   "id": "th_0038-m03",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-10T12:21:12",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on GPCRs where we're stuck on specificity, and MICRO-TAG® Reagents sounds like it could help. What would a first project look like?\n\nBest wishes,\nCharlotte\n\nOn 2026-09-07, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Charlotte Hartmann,\n> \n> I wanted to check whether my earlier message reached you. If chemical biology is not a priority right now, no problem at all.",
+   "graph_id": "AAMkdc441381cacb38eb39369c3dba49552056186e05edd71d19"
+  },
+  {
+   "id": "th_0038-m04",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-15T16:00:52",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nKind regards,\nCharlotte Hartmann",
+   "graph_id": "AAMkcb55318bd957f89961ec6e37b978a210c353c749d11f25a8"
+  },
+  {
+   "id": "th_0038-m05",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.hartmann@orchardvale-ri.example",
+   "sent_at": "2026-09-17T07:17:11",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest,\nElmar\n\nOn 2026-09-15, Charlotte Hartmann <charlotte.hartmann@orchardvale-ri.example> wrote:\n> Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n> \n> Kind regards,",
+   "graph_id": "AAMk6b0a42fbdf508534df22743a5a3c7853ccd1079e0ae3ceee"
+  },
+  {
+   "id": "th_0038-m06",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.hartmann@orchardvale-ri.example",
+   "sent_at": "2026-09-18T10:48:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nGreat - I've sent an invite for Thursday at 15:00 CET. Let me know if another time suits better.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkc2ca1e59f4543f996d4de8620efc9cc1cb64750f4e30a394"
+  },
+  {
+   "id": "th_0038-m07",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-25T16:23:03",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Tuesday works. I'll bring my postdoc along as well.\n\nRegards,\nCharlotte Hartmann\nPostdoctoral Fellow | Orchard Vale University Medical Center",
+   "graph_id": "AAMk7db32137f882ebd4ce6522cb2d0465419a308a54d864a8cf"
+  },
+  {
+   "id": "th_0038-m08",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-09-28T13:50:28",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Adding my colleague who runs the chemical biology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nKind regards,\nCharlotte Hartmann",
+   "graph_id": "AAMkfe8250bbbee784129cec9004fdf57ac74935287745711c43"
+  },
+  {
+   "id": "th_0038-m09",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.hartmann@orchardvale-ri.example",
+   "sent_at": "2026-09-30T15:06:17",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk907cbe7f145e269a6f4dbdf0f80db2ef7bc26008c8eafb7d"
+  },
+  {
+   "id": "th_0038-m10",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-07T15:13:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Before we share our target details we'll need a CDA. Please send your template.\n\nRegards,\nCharlotte Hartmann\nPostdoctoral Fellow | Orchard Vale University Medical Center\n\nOn 2026-09-30, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Charlotte,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMkf87d0c19dafd0a3968a7118b27b10817ddc845c25c3efafd"
+  },
+  {
+   "id": "th_0038-m11",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.hartmann@orchardvale-ri.example",
+   "sent_at": "2026-10-12T13:23:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk0bdfd01143de733a35e847b89b5b990a78e0e72a46804181",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0038-m12",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T15:31:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nRegards,\nCharlotte Hartmann\nPostdoctoral Fellow | Orchard Vale University Medical Center\n\nOn 2026-10-12, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Charlotte,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk40e0179161b2179cafacb0f5eac69e73591381ea18539120"
+  },
+  {
+   "id": "th_0038-m13",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-18T19:00:57",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "The CDA is signed on our side - attached. Looking forward to the next step.\n\nKind regards,\nCharlotte Hartmann",
+   "graph_id": "AAMk04a326d48edbe19f5fba7212939dd6edeb49d31f331e2f30",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0038-m14",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.hartmann@orchardvale-ri.example",
+   "sent_at": "2026-10-19T07:30:38",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nThank you for the detailed discussion. Attached is our proposal for the GPCRs project, including scope, timeline and the quote for MICRO-TAG® Reagents.\n\nBest regards,\nElmar\n\nOn 2026-10-18, Charlotte Hartmann <charlotte.hartmann@orchardvale-ri.example> wrote:\n> The CDA is signed on our side - attached. Looking forward to the next step.\n> \n> Kind regards,",
+   "graph_id": "AAMk7ef84b45f7bdd22d4787b790941c7bb143fc063522f2224e",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0038-m15",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T07:37:18",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nKind regards,\nCharlotte Hartmann",
+   "graph_id": "AAMk8aab203471cfb18ae03e559b7501540c7ece3a0cdde21545"
+  },
+  {
+   "id": "th_0038-m16",
+   "thread_id": "th_0038",
+   "from": "charlotte.hartmann@orchardvale-ri.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-27T13:39:16",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of January.\n\nBest wishes,\nCharlotte",
+   "graph_id": "AAMk30a326a4b6beff844174529c0d928aa03cf2084c8719d622"
+  },
+  {
+   "id": "th_0038-m17",
+   "thread_id": "th_0038",
+   "from": "elmar@cellarisbio.example",
+   "to": "charlotte.hartmann@orchardvale-ri.example",
+   "sent_at": "2026-11-03T13:46:34",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Charlotte,\n\nSplitting the invoice is fine on our side. I've updated the terms.\n\nBest regards,\nElmar\n\nOn 2026-10-27, Charlotte Hartmann <charlotte.hartmann@orchardvale-ri.example> wrote:\n> Thanks for the proposal. Could we reduce the number of conditions in phase one and adjust the quote? We'd also need delivery before the end of January.\n> \n> Best wishes,",
+   "graph_id": "AAMk88545c738c9f9ab91b53fa42d66f653e25e92d52b0f4d533",
+   "attachments": [
+    "CellarisBio_Quote_rev.pdf"
+   ]
+  }
+ ]
+}

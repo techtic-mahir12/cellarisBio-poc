@@ -1,0 +1,55 @@
+{
+ "thread_id": "th_0074",
+ "contact_email": "ethan.schreiber@tamworth-med.example",
+ "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0074-m01",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan.schreiber@tamworth-med.example",
+   "sent_at": "2026-10-08T13:29:39",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Schreiber,\n\nI hope this finds you well. I'm reaching out because Tamworth Cancer Research Centre is doing interesting work in tumour microenvironment, and MICRO-TAG® Reagents may fit some of the epigenetic readers questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk165e00cf34ec0ac45c707de819c1a998a8b7041796d0435c"
+  },
+  {
+   "id": "th_0074-m02",
+   "thread_id": "th_0074",
+   "from": "elmar@cellarisbio.example",
+   "to": "ethan.schreiber@tamworth-med.example",
+   "sent_at": "2026-10-12T07:20:06",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Schreiber,\n\nI wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMke3548705f9fcd4b2e11f3e9e2b108a51528d038cd2c9d2bd"
+  },
+  {
+   "id": "th_0074-m03",
+   "thread_id": "th_0074",
+   "from": "ethan.schreiber@tamworth-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-20T11:48:43",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.\n\nRegards,\nEthan Schreiber\nAssociate Professor | Tamworth Cancer Research Centre",
+   "graph_id": "AAMkbd7e11afc210006efdfde49a4ad03c21280628a1fc311a9d"
+  },
+  {
+   "id": "th_0074-m04",
+   "thread_id": "th_0074",
+   "from": "ethan.schreiber@tamworth-med.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-26T11:31:09",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Epigenetic readers project - MICRO-TAG® Reagents",
+   "body": "Hi Elmar,\n\nThis is interesting, but our priorities shifted. Let's revisit in Q3.\n\nBest,\nEthan\n\nOn 2026-10-20, Ethan Schreiber <ethan.schreiber@tamworth-med.example> wrote:\n> Dear Elmar,\n> \n> This is relevant for us. We have budget allocated for tumour microenvironment work next year and are comparing approaches. A call next week would be good - Thursday afternoon works.",
+   "graph_id": "AAMkf11d2e138f54a98ab3bf5712fa60e4b2e53ab7642948ff6b"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "thread_id": "th_0067",
+ "contact_email": "grace.albrecht@dorking-univ.example",
+ "subject": "E3 ligases project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0067-m01",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "grace.albrecht@dorking-univ.example",
+   "sent_at": "2026-10-09T09:51:04",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "E3 ligases project - MICRO-TAG® Services",
+   "body": "Dear Grace Albrecht,\n\nI hope this finds you well. I'm reaching out because Dorking Institute of Biochemistry is doing interesting work in GPCR pharmacology, and MICRO-TAG® Services may fit some of the E3 ligases questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk11e4ef688493a7aa63d6d42c0c4cbc4276ffca8080cc4583"
+  },
+  {
+   "id": "th_0067-m02",
+   "thread_id": "th_0067",
+   "from": "grace.albrecht@dorking-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T12:59:25",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Hi Elmar,\n\nThanks for reaching out. Timing is good - we are setting up a new project on E3 ligases this quarter and are evaluating options for the validation step. Could you tell me more about how MICRO-TAG® Services would work for us?\n\nThanks,\nGrace\n\nGrace Albrecht\nResearch Associate\nDorking Institute of Biochemistry\n\nOn 2026-10-09, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Grace Albrecht,\n> \n> I hope this finds you well. I'm reaching out because Dorking Institute of Biochemistry is doing interesting work in GPCR pharmacology, and MICRO-TAG® Services may fit some of the E3 ligases questions your team is working on.",
+   "graph_id": "AAMkfc1f227acab87d47c1764a536d1abbd7bc27e4bb2edc82ee"
+  },
+  {
+   "id": "th_0067-m03",
+   "thread_id": "th_0067",
+   "from": "grace.albrecht@dorking-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-16T10:41:59",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: E3 ligases project - MICRO-TAG® Services",
+   "body": "Adding my colleague who runs the GPCR pharmacology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the E3 ligases project.\n\nThanks,\nGrace\n\nGrace Albrecht\nResearch Associate\nDorking Institute of Biochemistry",
+   "graph_id": "AAMk80bd7beae047378b75ebb15cbbd98e213896d6782dc99f2d"
+  },
+  {
+   "id": "th_0067-m04",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "grace.albrecht@dorking-univ.example",
+   "sent_at": "2026-10-19T09:22:20",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Hi Grace,\n\nGood question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.\n\nBest regards,\nElmar\n\nOn 2026-10-16, Grace Albrecht <grace.albrecht@dorking-univ.example> wrote:\n> Adding my colleague who runs the GPCR pharmacology projects day to day.\n> \n> ---------- Forwarded message ---------",
+   "graph_id": "AAMk6f3b212a7e261e42f214f4fdf90832b1740c14ac2e9a6df2"
+  },
+  {
+   "id": "th_0067-m05",
+   "thread_id": "th_0067",
+   "from": "grace.albrecht@dorking-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-21T15:40:01",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: E3 ligases project - MICRO-TAG® Services",
+   "body": "Looping in our lab manager for the practical details.\n\nBest,\nGrace\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Grace,\n> \n> Good question. It depends on the system, but we usually agree this in the scoping call. I'll bring an example readout so your colleague can see the format.",
+   "graph_id": "AAMk80397c0c2272de914ffb43680fe44ace8ebc20677bd3207a"
+  },
+  {
+   "id": "th_0067-m06",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "grace.albrecht@dorking-univ.example",
+   "sent_at": "2026-10-26T10:47:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Hi Grace,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest,\nElmar\n\nOn 2026-10-21, Grace Albrecht <grace.albrecht@dorking-univ.example> wrote:\n> Looping in our lab manager for the practical details.\n> \n> Best,",
+   "graph_id": "AAMk6525198abdb60f45c0508b6d67d6dc15063194cb5554f2e5"
+  },
+  {
+   "id": "th_0067-m07",
+   "thread_id": "th_0067",
+   "from": "grace.albrecht@dorking-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-11-02T08:26:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: E3 ligases project - MICRO-TAG® Services",
+   "body": "Thanks Elmar. We're not ready yet - maybe we can pick this up again in Q1 when the new postdocs start.\n\nKind regards,\nGrace Albrecht",
+   "graph_id": "AAMk98be717687d87bfd6ea1774d32ddce361c66dfb3c9ba5d76"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "thread_id": "th_0067",
+ "contact_email": "dpeters@yarrow-univ.example",
+ "subject": "Gpcrs project - MICRO-TAG® Reagents",
+ "messages": [
+  {
+   "id": "th_0067-m01",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "dpeters@yarrow-univ.example",
+   "sent_at": "2026-10-05T11:37:08",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Peters,\n\nI hope this finds you well. I'm reaching out because University of Yarrow is doing interesting work in T-cell immunology, and MICRO-TAG® Reagents may fit some of the GPCRs questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nBest,\nElmar",
+   "graph_id": "AAMk51524b0c50c4db68d6c74d8a17b24792df5251cbdc3b4d5c"
+  },
+  {
+   "id": "th_0067-m02",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "dpeters@yarrow-univ.example",
+   "sent_at": "2026-10-07T15:24:10",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Dr. Peters,\n\nI wanted to check whether my earlier message reached you. If T-cell immunology is not a priority right now, no problem at all.\n\nBest,\nElmar\n\nOn 2026-10-05, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Dr. Peters,\n> \n> I hope this finds you well. I'm reaching out because University of Yarrow is doing interesting work in T-cell immunology, and MICRO-TAG® Reagents may fit some of the GPCRs questions your team is working on.",
+   "graph_id": "AAMkf0e56b3ecabbe015654e356d8e74e2f0ba4582d70dd6e4c4"
+  },
+  {
+   "id": "th_0067-m03",
+   "thread_id": "th_0067",
+   "from": "dpeters@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-12T10:48:21",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Dear Elmar,\n\nThis is relevant for us. We have budget allocated for T-cell immunology work next year and are comparing approaches. A call next week would be good - Friday afternoon works.\n\nBest,\nDaniel",
+   "graph_id": "AAMk9eae53f6a0db6a0c4a967d33f84343d984b07dfc3dc26b2a"
+  },
+  {
+   "id": "th_0067-m04",
+   "thread_id": "th_0067",
+   "from": "dpeters@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-15T16:38:46",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Could you share an example of the readout you'd deliver? My colleague would like to see the format.\n\nBest wishes,\nDaniel",
+   "graph_id": "AAMk060324b9d7b1f7f7334e4da05371e48f990151a9b817f95d"
+  },
+  {
+   "id": "th_0067-m05",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "dpeters@yarrow-univ.example",
+   "sent_at": "2026-10-16T12:22:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Daniel,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nBest regards,\nElmar",
+   "graph_id": "AAMkcc59842e73cd032604d7d675f3fcabd1b8afc8030bf9c611"
+  },
+  {
+   "id": "th_0067-m06",
+   "thread_id": "th_0067",
+   "from": "dpeters@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-19T12:04:42",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Adding my colleague who runs the T-cell immunology projects day to day.\n\n---------- Forwarded message ---------\nSubject: CellarisBio\n\nPlease see Elmar's note below - could be useful for the GPCRs project.\n\nKind regards,\nDaniel Peters\n\nOn 2026-10-16, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Daniel,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMk18de15cbe808ddd0f373eb12557e822773995877c0dd7e59"
+  },
+  {
+   "id": "th_0067-m07",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "dpeters@yarrow-univ.example",
+   "sent_at": "2026-10-19T15:48:14",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Daniel,\n\nThanks for the question. I've noted it and will make sure we cover it properly.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-10-19, Daniel Peters <dpeters@yarrow-univ.example> wrote:\n> Adding my colleague who runs the T-cell immunology projects day to day.\n> \n> ---------- Forwarded message ---------",
+   "graph_id": "AAMk39420da4de8a16b7afde94f66ad319493937854d654656eb"
+  },
+  {
+   "id": "th_0067-m08",
+   "thread_id": "th_0067",
+   "from": "dpeters@yarrow-univ.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-10-23T12:03:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nThanks,\nDaniel\n\nDaniel Peters\nGroup Leader\nUniversity of Yarrow\n\nOn 2026-10-19, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Daniel,\n> \n> Thanks for the question. I've noted it and will make sure we cover it properly.",
+   "graph_id": "AAMkbc31aa4469e5be330a9e432583f345aef07636a66f402f3f"
+  },
+  {
+   "id": "th_0067-m09",
+   "thread_id": "th_0067",
+   "from": "elmar@cellarisbio.example",
+   "to": "dpeters@yarrow-univ.example",
+   "sent_at": "2026-10-30T13:13:13",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Gpcrs project - MICRO-TAG® Reagents",
+   "body": "Hi Daniel,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk82053fad0d40e719996a20b416426e97a940bc27e956a725",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  }
+ ]
+}

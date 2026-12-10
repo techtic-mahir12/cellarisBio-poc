@@ -1,0 +1,73 @@
+{
+ "thread_id": "th_0056",
+ "contact_email": "christopher.yoshimura@dunmere.example",
+ "subject": "Ligand-Gated screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0056-m01",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "christopher.yoshimura@dunmere.example",
+   "sent_at": "2026-01-21T07:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Christopher -\n\nYour recent publication on ligand-gated channel biophysics caught my eye; your MICRO-TAG® service offering may help your team at Dunmere Discovery Labs.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m02",
+   "thread_id": "th_0056",
+   "from": "christopher.yoshimura@dunmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-24T10:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are evaluating options for the ligand-gated channel biophysics work and would like to understand your MICRO-TAG® service offering.\n\nThanks,\nChristopher\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m03",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "christopher.yoshimura@dunmere.example",
+   "sent_at": "2026-01-26T11:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hello Christopher,\n\nGreat, I will put together a short note on how we would approach your project.\n\n> We are evaluating options for the ligand-gated channel biophysics work and would like to understand your MICRO-TAG® service offering.\n\nKind regards,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m04",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "christopher.yoshimura@dunmere.example",
+   "sent_at": "2026-02-01T14:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Christopher,\n\nI have put the full project plan and costs in the attached document.\n\nBest,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0056-m05",
+   "thread_id": "th_0056",
+   "from": "christopher.yoshimura@dunmere.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-02-09T17:29:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Elmar,\n\nWe are not going ahead with this; the project has been cancelled on our side.\n\nThanks,\nChristopher"
+  },
+  {
+   "id": "th_0056-m06",
+   "thread_id": "th_0056",
+   "from": "elmar@cellarisbio.example",
+   "to": "christopher.yoshimura@dunmere.example",
+   "sent_at": "2026-02-10T21:29:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Ligand-Gated screening and CellarisBio",
+   "body": "Hi Christopher -\n\nUnderstood, and thank you for the update. Please keep us in mind for future projects.\n\n> We are not going ahead with this; the project has been cancelled on our side.\n\nKind regards,\nElmar"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "thread_id": "th_0018",
+ "contact_email": "anakamura@whitbybio.example",
+ "subject": "Membrane transporters project - MICRO-TAG® Services",
+ "messages": [
+  {
+   "id": "th_0018-m01",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "anakamura@whitbybio.example",
+   "sent_at": "2026-05-26T15:38:57",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Anouk Nakamura,\n\nI hope this finds you well. I'm reaching out because Whitby Biologics is doing interesting work in tumour microenvironment, and MICRO-TAG® Services may fit some of the membrane transporters questions your team is working on.\n\nHappy to send a one-page summary if that's easier than a call.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMkd2445b6001d73ca2853d09e1720c1d89ae3731ade8b0d30c"
+  },
+  {
+   "id": "th_0018-m02",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "anakamura@whitbybio.example",
+   "sent_at": "2026-06-01T11:55:02",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Anouk,\n\nJust following up on my note below in case it got buried. Happy to keep it short.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk1d542bde9386fc0ac6c7702033be9409c542a212ff8f83d1"
+  },
+  {
+   "id": "th_0018-m03",
+   "thread_id": "th_0018",
+   "from": "anakamura@whitbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-08T16:43:40",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hello Elmar,\n\nYes, we're interested. Our team has a project on membrane transporters where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?\n\nBest,\nAnouk\n\nOn 2026-06-01, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Anouk,\n> \n> Just following up on my note below in case it got buried. Happy to keep it short.",
+   "graph_id": "AAMk8b15982c63af4860dc8c78519af8ccacdcb700ef15219133"
+  },
+  {
+   "id": "th_0018-m04",
+   "thread_id": "th_0018",
+   "from": "anakamura@whitbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-09T13:22:36",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "FW: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Looping in our lab manager for the practical details.\n\nRegards,\nAnouk Nakamura\nResearch Associate | Whitby Biologics\n\nOn 2026-06-08, Anouk Nakamura <anakamura@whitbybio.example> wrote:\n> Hello Elmar,\n> \n> Yes, we're interested. Our team has a project on membrane transporters where we're stuck on specificity, and MICRO-TAG® Services sounds like it could help. What would a first project look like?",
+   "graph_id": "AAMk70a101b88a72861239d44f91fea2ad842a0c9f393fe0bd07"
+  },
+  {
+   "id": "th_0018-m05",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "anakamura@whitbybio.example",
+   "sent_at": "2026-06-15T14:25:35",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Anouk Nakamura,\n\nYes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.\n\nBest regards,\nElmar",
+   "graph_id": "AAMk5d8f78ffecce2d717deed1f8088bd85d0e8fd0782d27868e"
+  },
+  {
+   "id": "th_0018-m06",
+   "thread_id": "th_0018",
+   "from": "anakamura@whitbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-17T14:28:23",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Elmar, our legal team asks that we put a CDA in place first. Could you send yours, or shall I send ours?\n\nKind regards,\nAnouk Nakamura\n\nOn 2026-06-15, Elmar <elmar@cellarisbio.example> wrote:\n> Dear Anouk Nakamura,\n> \n> Yes, we have worked on membrane transporters in several cell systems. I'll prepare a short overview for our discussion.",
+   "graph_id": "AAMkda3b2aad569618fd984a37dd07af98bf17c874223a3db913"
+  },
+  {
+   "id": "th_0018-m07",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "anakamura@whitbybio.example",
+   "sent_at": "2026-06-18T15:07:52",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Hi Anouk,\n\nBefore we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio",
+   "graph_id": "AAMk8ead3a716d8eeb544e2050f4d056730fd44b7e94e457309d",
+   "attachments": [
+    "CellarisBio_CDA.pdf"
+   ]
+  },
+  {
+   "id": "th_0018-m08",
+   "thread_id": "th_0018",
+   "from": "anakamura@whitbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-23T16:51:29",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Thanks - the CDA is with our legal department for signature now.\n\nBest,\nAnouk\n\nOn 2026-06-18, Elmar <elmar@cellarisbio.example> wrote:\n> Hi Anouk,\n> \n> Before we go into project details, I've attached our standard CDA. Once it's signed we can share the full method description.",
+   "graph_id": "AAMk920cec6d5e8543170eec58026228f7f2670d4d01506f1828"
+  },
+  {
+   "id": "th_0018-m09",
+   "thread_id": "th_0018",
+   "from": "anakamura@whitbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-26T10:55:35",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Please find the countersigned CDA attached. Happy to share the project details now.\n\nThanks,\nAnouk\n\nAnouk Nakamura\nResearch Associate\nWhitby Biologics",
+   "graph_id": "AAMk80c735157a93042ac72620b329fe4bca4595a6b6991a2864",
+   "attachments": [
+    "CDA_countersigned.pdf"
+   ]
+  },
+  {
+   "id": "th_0018-m10",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "anakamura@whitbybio.example",
+   "sent_at": "2026-06-29T09:34:56",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Anouk Nakamura,\n\nPlease find our proposal and quote attached. I've structured it in two phases so you can start with a smaller pilot.\n\nKind regards,\nElmar\n\nElmar | Business Development\nCellarisBio\n\nOn 2026-06-26, Anouk Nakamura <anakamura@whitbybio.example> wrote:\n> Please find the countersigned CDA attached. Happy to share the project details now.\n> \n> Thanks,",
+   "graph_id": "AAMkb7c52c1d28b9950a57e5ae010139177d3d143c084a82bea5",
+   "attachments": [
+    "CellarisBio_Proposal.pdf"
+   ]
+  },
+  {
+   "id": "th_0018-m11",
+   "thread_id": "th_0018",
+   "from": "anakamura@whitbybio.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-06-30T11:16:51",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Got it, thank you. I'll discuss it with the team at our next group meeting.\n\nBest wishes,\nAnouk",
+   "graph_id": "AAMk2a2fd77cc7096324b3a156e688b5c3b3f940a0193b283f02"
+  },
+  {
+   "id": "th_0018-m12",
+   "thread_id": "th_0018",
+   "from": "elmar@cellarisbio.example",
+   "to": "anakamura@whitbybio.example",
+   "sent_at": "2026-07-13T15:59:58",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "RE: Membrane transporters project - MICRO-TAG® Services",
+   "body": "Dear Anouk Nakamura,\n\nI wanted to check whether my earlier message reached you. If tumour microenvironment is not a priority right now, no problem at all.\n\nBest,\nElmar",
+   "graph_id": "AAMkf1dff7967cb921650a91758fdfa4940beec5036984f35d78"
+  }
+ ]
+}

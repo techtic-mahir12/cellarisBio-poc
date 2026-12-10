@@ -1,0 +1,95 @@
+{
+ "thread_id": "th_0022",
+ "contact_email": "ulrich.upshaw@meadowsweet.example",
+ "subject": "Fragment-Based screening and CellarisBio",
+ "messages": [
+  {
+   "id": "th_0022-m01",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "ulrich.upshaw@meadowsweet.example",
+   "sent_at": "2025-12-08T16:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Ulrich,\n\nDo you think it would be beneficial for us to exchange information about fragment-based lead discovery? Your OTI technology has been utilized for similar cases.\n\nBest,\nElmar Hartmann\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m02",
+   "thread_id": "th_0022",
+   "from": "ulrich.upshaw@meadowsweet.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-16T21:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar,\n\nThank you for reaching out. We are preparing for a screening next quarter, and we are seeking an improved readout method. Can you provide details on your OTI technology?\n\nUlrich Upshaw\nPostdoctoral Fellow, Meadowsweet Preclinical Partners\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m03",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "ulrich.upshaw@meadowsweet.example",
+   "sent_at": "2025-12-19T23:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Ulrich,\n\nI have attached our standard confidentiality agreement for you to review.\n\nBest regards,\nElmar"
+  },
+  {
+   "id": "th_0022-m04",
+   "thread_id": "th_0022",
+   "from": "ulrich.upshaw@meadowsweet.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2025-12-29T05:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hello Elmar -\n\nOur legal team has approved the CDA, and it's now awaiting signatures on our end.\n\n> Please find our standard confidentiality agreement attached for your review.\n\nBest,\nUlrich\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m05",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "ulrich.upshaw@meadowsweet.example",
+   "sent_at": "2026-01-04T08:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Ulrich,\n\nAttached is our proposal for the fragment-based lead discovery project, including the scope and a quotation.\n\n> Legal has approved the CDA and it is now under signature on our side.\n\nBest wishes,\nElmar"
+  },
+  {
+   "id": "th_0022-m06",
+   "thread_id": "th_0022",
+   "from": "ulrich.upshaw@meadowsweet.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-07T10:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hey Elmar -\n\nCan you modify the payment terms to net 60? Our finance department requires this.\n\n> Please find attached our proposal for the fragment-based lead discovery work, including scope and a quote.\n\nUlrich Upshaw\nPostdoctoral Fellow, Meadowsweet Preclinical Partners\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m07",
+   "thread_id": "th_0022",
+   "from": "elmar@cellarisbio.example",
+   "to": "ulrich.upshaw@meadowsweet.example",
+   "sent_at": "2026-01-14T10:58:00",
+   "direction": "outbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Ulrich,\n\nWe propose dividing the work into two stages to accommodate your financial plan.\n\nThank you,\nElmar\n\n-- \nThis email may contain confidential information intended only for the named recipient."
+  },
+  {
+   "id": "th_0022-m08",
+   "thread_id": "th_0022",
+   "from": "ulrich.upshaw@meadowsweet.example",
+   "to": "elmar@cellarisbio.example",
+   "sent_at": "2026-01-19T12:58:00",
+   "direction": "inbound",
+   "automated": false,
+   "subject": "Fragment-Based screening and CellarisBio",
+   "body": "Hi Elmar,\n\nThis year, we can only commit to processing half of the compounds. Can the offer be adjusted accordingly?\n\nUlrich Upshaw\nPostdoctoral Fellow, Meadowsweet Preclinical Partners"
+  }
+ ]
+}
