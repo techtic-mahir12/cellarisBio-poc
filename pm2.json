@@ -2,7 +2,7 @@
   "apps": [
     {
       "name": "CellarisBio-api",
-      "cwd": "/var/www/html/poc-starter/backend",
+      "cwd": "/var/www/html/cellarisBio-poc/backend",
       "script": ".venv/bin/uvicorn",
       "args": "app.main:app --host 0.0.0.0 --port 8100 --workers 2",
       "interpreter": "none",
@@ -12,8 +12,8 @@
       "watch": false,
       "max_memory_restart": "512M",
       "merge_logs": true,
-      "error_file": "/var/www/html/poc-starter/logs/api-err.log",
-      "out_file": "/var/www/html/poc-starter/logs/api-out.log",
+      "error_file": "/var/www/html/cellarisBio-poc/logs/api-err.log",
+      "out_file": "/var/www/html/cellarisBio-poc/logs/api-out.log",
       "log_date_format": "YYYY-MM-DD HH:mm:ss Z",
       "env": {
         "APP_ENV": "production",
@@ -23,7 +23,7 @@
     },
     {
       "name": "CellarisBio-web",
-      "cwd": "/var/www/html/poc-starter/frontend",
+      "cwd": "/var/www/html/cellarisBio-poc/frontend",
       "script": "npm",
       "args": "run preview -- --host 0.0.0.0 --port 4173",
       "interpreter": "none",
@@ -33,8 +33,8 @@
       "watch": false,
       "max_memory_restart": "256M",
       "merge_logs": true,
-      "error_file": "/var/www/html/poc-starter/logs/web-err.log",
-      "out_file": "/var/www/html/poc-starter/logs/web-out.log",
+      "error_file": "/var/www/html/cellarisBio-poc/logs/web-err.log",
+      "out_file": "/var/www/html/cellarisBio-poc/logs/web-out.log",
       "log_date_format": "YYYY-MM-DD HH:mm:ss Z",
       "env": {
         "NODE_ENV": "production"
