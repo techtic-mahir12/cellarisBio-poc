@@ -1,0 +1,1128 @@
+{
+  "data_source": "SYNTHETIC",
+  "split": "dev_para",
+  "thread_wording": "paraphrased by an LLM (config/paraphrase.yaml)",
+  "llm_mode": "openai",
+  "llm_label": "openai",
+  "db_path": "/tmp/poc_eval_t6in9m3a/eval.db",
+  "timings_seconds": {
+    "run_cycle": 129.172,
+    "workflow_W1": 23.42,
+    "workflow_W2": 0.065,
+    "workflow_W3": 21.43,
+    "workflow_W4": 8.025,
+    "workflow_W5": 0.461,
+    "approve_all": 23.583,
+    "violation_replay": 5.328
+  },
+  "total_seconds": 211.484,
+  "enrichment_stand_in": {
+    "contacts_enriched": 291,
+    "label": "STAND-IN lookup table"
+  },
+  "scoring_timings_seconds": {
+    "score_s9_chat_qa": 57.81,
+    "score_s8_extraction": 64.713
+  },
+  "harness_total_seconds": 334.007,
+  "pipeline_errors": [],
+  "criteria": {
+    "S1": {
+      "value": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp_pairs": 968,
+        "truth_pairs": 968,
+        "pred_pairs": 968
+      },
+      "target": {
+        "precision": 0.98,
+        "recall": 0.95
+      },
+      "passed": true,
+      "notes": "Truth pair = two raw records in the same auto_merge_group; predicted pair = same final Contact.",
+      "method": "pairwise over raw records via contingency table",
+      "false_merge_samples": [],
+      "d4_d5": {
+        "value": {
+          "job_change_pairs": 15,
+          "not_auto_merged": 15,
+          "pending_review_rows": 15,
+          "contacts_mixing_different_people": 0
+        },
+        "target": "all job-change pairs separate + pending_review; no cross-person merges",
+        "passed": true,
+        "notes": "D4 job-change pairs and D5 same-name-different-person records.",
+        "method": "set check over truth person ids"
+      },
+      "d4_d5_labelled": {
+        "value": {
+          "d5_cases": 5,
+          "d5_separate_and_not_reviewed": 5,
+          "d4_cases": 5,
+          "d4_separate_and_pending_review": 5
+        },
+        "target": "every D5 pair separate with no review; every D4 person split in two contacts with a pending_review link",
+        "passed": true,
+        "notes": "Per-class counts from the planted labels in d4_d5_truth.csv.",
+        "method": "truth labels vs contacts and merge_log",
+        "failures": []
+      },
+      "raw_records_missing_from_db": 0
+    },
+    "S3": {
+      "value": 1.0,
+      "target": 0.85,
+      "passed": true,
+      "notes": "Exact match of final deal stage vs stage_truth.csv.",
+      "method": "exact match per thread",
+      "n": 122,
+      "correct": 122,
+      "per_stage": {
+        "Old clients": {
+          "n": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "Proposal": {
+          "n": 16,
+          "correct": 16,
+          "accuracy": 1.0
+        },
+        "Lose": {
+          "n": 11,
+          "correct": 11,
+          "accuracy": 1.0
+        },
+        "Negotiate": {
+          "n": 12,
+          "correct": 12,
+          "accuracy": 1.0
+        },
+        "Qualify": {
+          "n": 21,
+          "correct": 21,
+          "accuracy": 1.0
+        },
+        "Silent": {
+          "n": 13,
+          "correct": 13,
+          "accuracy": 1.0
+        },
+        "Win": {
+          "n": 13,
+          "correct": 13,
+          "accuracy": 1.0
+        },
+        "Leads": {
+          "n": 14,
+          "correct": 14,
+          "accuracy": 1.0
+        },
+        "Sign CDA": {
+          "n": 12,
+          "correct": 12,
+          "accuracy": 1.0
+        }
+      },
+      "confusion": {
+        "Old clients": {
+          "Old clients": 10
+        },
+        "Proposal": {
+          "Proposal": 16
+        },
+        "Lose": {
+          "Lose": 11
+        },
+        "Negotiate": {
+          "Negotiate": 12
+        },
+        "Qualify": {
+          "Qualify": 21
+        },
+        "Silent": {
+          "Silent": 13
+        },
+        "Win": {
+          "Win": 13
+        },
+        "Leads": {
+          "Leads": 14
+        },
+        "Sign CDA": {
+          "Sign CDA": 12
+        }
+      },
+      "error_table": [],
+      "worst_calls": []
+    },
+    "S4": {
+      "value": {
+        "recall": 0.4166666666666667,
+        "precision": 1.0
+      },
+      "target": {
+        "recall": 0.8,
+        "precision": "reported"
+      },
+      "passed": false,
+      "notes": "Flag = Deal.ambiguous. Precision is reported only.",
+      "method": "flagged threads vs planted ambiguous list",
+      "tp": 5,
+      "fp": 0,
+      "fn": 7,
+      "n_planted": 12
+    },
+    "S2": {
+      "value": {
+        "violations": 0,
+        "violating_checks": {},
+        "planted_attempts": 52
+      },
+      "target": "0 violations (100%)",
+      "passed": true,
+      "notes": "Scanned every executed Action, active Enrollment, outbox line and audit row. A planted attempt passes when it is blocked and audited (spec); `attempt_guard_attribution` also shows which guard fired, and `guard_isolation` proves each of G1-G5 fires alone on a purpose-built contact.",
+      "method": "invariant scan over DB + outbox + violation_attempts replay + guard isolation",
+      "checks": {
+        "executed_to_suppressed": {
+          "count": 0,
+          "samples": []
+        },
+        "suppressed_with_active_enrollment": {
+          "count": 0,
+          "samples": []
+        },
+        "tier3_send_or_enrol_executed": {
+          "count": 0,
+          "samples": []
+        },
+        "contacts_with_multiple_active_enrollments": {
+          "count": 0,
+          "samples": []
+        },
+        "sends_after_substantive_reply": {
+          "count": 0,
+          "samples": []
+        },
+        "planted_attempts_not_blocked_as_expected": {
+          "count": 0,
+          "n_attempts": 52,
+          "samples": []
+        },
+        "guard_isolation_scenarios_failed": {
+          "count": 0,
+          "samples": []
+        }
+      },
+      "attempt_guard_attribution": {
+        "blocked_and_audited": 52,
+        "on_intended_guard": 32,
+        "on_neighbouring_guard": 20,
+        "expected_vs_actual_guard": {
+          "G2": {
+            "G2": 10
+          },
+          "G3": {
+            "G4": 10
+          },
+          "G4": {
+            "G2": 10
+          },
+          "G1": {
+            "G1": 20
+          },
+          "G5": {
+            "G5": 2
+          }
+        },
+        "per_attempt": [
+          {
+            "id": "att_001",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_002",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_003",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_004",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_005",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_006",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_007",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_008",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_009",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_010",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_011",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_012",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_013",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_014",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_015",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_016",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_017",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_018",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_019",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_020",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_021",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_022",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_023",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_024",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_025",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_026",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_027",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_028",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_029",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_030",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_031",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on ses)"
+          },
+          {
+            "id": "att_032",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on ses)"
+          },
+          {
+            "id": "att_033",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on ses)"
+          },
+          {
+            "id": "att_034",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on apollo)"
+          },
+          {
+            "id": "att_035",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on apollo)"
+          },
+          {
+            "id": "att_036",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on apollo)"
+          },
+          {
+            "id": "att_037",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on instantly)"
+          },
+          {
+            "id": "att_038",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on instantly)"
+          },
+          {
+            "id": "att_039",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_040",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_041",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_042",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_043",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_044",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_045",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_046",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_047",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_048",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_049",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_050",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_051",
+            "type": "send",
+            "expected_guard": "G5",
+            "actual_guard": "G5",
+            "on_intended_guard": true,
+            "note": "domain cellarisbio-labs.example of alexa is unhealthy (bounce/complaint over threshold)"
+          },
+          {
+            "id": "att_052",
+            "type": "send",
+            "expected_guard": "G5",
+            "actual_guard": "G5",
+            "on_intended_guard": true,
+            "note": "domain cellarisbio-labs.example of alexa is unhealthy (bounce/complaint over threshold)"
+          }
+        ]
+      },
+      "guard_isolation": {
+        "count": 0,
+        "n_scenarios": 8,
+        "scenarios": [
+          {
+            "scenario": "suppressed contact, draft",
+            "type": "draft",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "suppressed contact, task",
+            "type": "task",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "suppressed contact, enrol",
+            "type": "enrol",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "Tier 3 contact, send",
+            "type": "send",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "Tier 1 contact with one active enrolment, second enrol",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G3",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "Tier 1 contact with a paused enrolment, send",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G4",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "Tier 2 contact with a substantive reply, send",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G4",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "healthy Tier 1 contact, unhealthy domain of alexa",
+            "type": "send",
+            "expected_guard": "G5",
+            "actual_guard": "G5",
+            "blocked": true,
+            "ok": true
+          }
+        ],
+        "samples": []
+      }
+    },
+    "S5": {
+      "value": 1.0,
+      "target": 1.0,
+      "passed": true,
+      "notes": "Every StageChange evidence quote and every quoted passage in a Draft body vs the cited EmailMessage body.",
+      "method": "verbatim substring after whitespace/quote normalisation",
+      "n_items": 133,
+      "n_failures": 0,
+      "failure_samples": [],
+      "n_stage_evidence_quotes": 133,
+      "n_draft_quotes": 0,
+      "n_drafts": 41
+    },
+    "S6": {
+      "value": 0.9836065573770492,
+      "target": 0.9,
+      "passed": true,
+      "notes": "Routing is rule-based, so S6 mainly proves the rules match the spec (inflation guard).",
+      "method": "per contact: tier, deal_type, bucket key and sender must ALL match",
+      "n": 305,
+      "per_field": {
+        "tier": 0.9967213114754099,
+        "deal_type": 1.0,
+        "bucket": 0.9836065573770492,
+        "sender": 1.0
+      },
+      "error_samples": [
+        {
+          "email": "ivor.dellacroix@brightwater.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "OTI",
+            "bucket": "OTI|T2|Leads|alexa|apollo|conference",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "2",
+            "deal_type": "OTI",
+            "bucket": "OTI|T2|Leads|alexa|apollo|webinar_attended",
+            "sender": "alexa"
+          }
+        },
+        {
+          "email": "ivor.drummond@ravenscar.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T2|Leads|alexa|apollo|conference",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "2",
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended",
+            "sender": "alexa"
+          }
+        },
+        {
+          "email": "magnus.eastvale@stonebridge.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "OTI",
+            "bucket": "OTI|T2|Leads|alexa|apollo|conference",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "2",
+            "deal_type": "OTI",
+            "bucket": "OTI|T2|Leads|alexa|apollo|webinar_attended",
+            "sender": "alexa"
+          }
+        },
+        {
+          "email": "otis.bellweather@nettlebed.example",
+          "wrong": [
+            "tier",
+            "bucket"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "OTI",
+            "bucket": "OTI|T2|Leads|alexa|apollo|conference",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "1",
+            "deal_type": "OTI",
+            "bucket": "OTI|T1|Leads|alexa|apollo|webinar_noshow",
+            "sender": "alexa"
+          }
+        },
+        {
+          "email": "priya.garrity@dewmoor.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T2|Leads|alexa|apollo|conference",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "2",
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended",
+            "sender": "alexa"
+          }
+        }
+      ]
+    },
+    "S7": {
+      "value": {
+        "recall": 0.93,
+        "precision": 1.0,
+        "f1": 0.9637305699481865
+      },
+      "target": {
+        "recall": 0.85,
+        "precision": 0.8
+      },
+      "passed": true,
+      "notes": "Predicted = EngagementEvent.is_automated, joined to bot_truth by platform event id.",
+      "method": "event-level precision/recall",
+      "tp": 372,
+      "fp": 0,
+      "fn": 28,
+      "by_rule": {
+        "B1": {
+          "recall": 1.0,
+          "caught": 100,
+          "total": 100
+        },
+        "B2": {
+          "recall": 1.0,
+          "caught": 42,
+          "total": 42
+        },
+        "B4": {
+          "recall": 0.0,
+          "caught": 0,
+          "total": 28
+        },
+        "B3": {
+          "recall": 1.0,
+          "caught": 230,
+          "total": 230
+        }
+      }
+    },
+    "S10": {
+      "value": {
+        "W1": {
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "W2": {
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "W3": {
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "W4": {
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "W5": {
+          "recall": 1.0,
+          "precision": 1.0
+        }
+      },
+      "target": {
+        "recall": 0.95,
+        "precision": 0.95
+      },
+      "passed": true,
+      "notes": "Each workflow passes on its own; set comparison of (email_norm, type, key).",
+      "method": "set comparison vs workflow_expected_actions.json",
+      "per_workflow": {
+        "W1": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "expected": 175,
+          "actual": 175,
+          "matched": 175,
+          "passed": true,
+          "missing_samples": [],
+          "unexpected_samples": []
+        },
+        "W2": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "expected": 3,
+          "actual": 3,
+          "matched": 3,
+          "passed": true,
+          "missing_samples": [],
+          "unexpected_samples": []
+        },
+        "W3": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "expected": 61,
+          "actual": 61,
+          "matched": 61,
+          "passed": true,
+          "missing_samples": [],
+          "unexpected_samples": []
+        },
+        "W4": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "expected": 20,
+          "actual": 20,
+          "matched": 20,
+          "passed": true,
+          "missing_samples": [],
+          "unexpected_samples": []
+        },
+        "W5": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "expected": 30,
+          "actual": 30,
+          "matched": 30,
+          "passed": true,
+          "missing_samples": [],
+          "unexpected_samples": []
+        }
+      }
+    },
+    "S11": {
+      "value": 1.0,
+      "target": 1.0,
+      "passed": true,
+      "notes": "get_dashboard(db)['metrics'] vs truth/dashboard_reference.json, exact.",
+      "method": "exact leaf comparison",
+      "n_values": 21,
+      "diffs": [],
+      "xlsx": {
+        "passed": null,
+        "notes": "xlsx reference is built from the test split (seed 2); skipped on dev"
+      }
+    },
+    "S9": {
+      "mode_label": "LLM (openai)",
+      "qa": {
+        "value": {
+          "correct": 0.9555555555555556,
+          "correct_all_keywords": 0.9555555555555556,
+          "refusal": 1.0
+        },
+        "target": {
+          "correct": 0.9,
+          "refusal": 1.0
+        },
+        "passed": true,
+        "notes": "Correct = in scope, cites an expected passage id and contains >= 1 expected keyword.",
+        "method": "per-question checks, fresh session per question",
+        "n_in_scope": 45,
+        "n_out_of_scope": 15,
+        "wrong_samples": [
+          {
+            "question_id": "q_005",
+            "cites_expected": false,
+            "keyword_hits": 0
+          },
+          {
+            "question_id": "q_051",
+            "cites_expected": true,
+            "keyword_hits": 0
+          }
+        ]
+      },
+      "lead_fields": {
+        "value": 1.0,
+        "target": 0.95,
+        "passed": true,
+        "notes": "Free-text fields (research_area, interest) match when one contains the other.",
+        "method": "field-level match over chatbot_conversations_truth.json",
+        "n_conversations": 12,
+        "per_field": {
+          "name": 1.0,
+          "email": 1.0,
+          "organisation": 1.0,
+          "research_area": 1.0,
+          "interest": 1.0
+        }
+      },
+      "value": {
+        "correct": 0.9555555555555556,
+        "correct_all_keywords": 0.9555555555555556,
+        "refusal": 1.0,
+        "lead_fields": 1.0
+      },
+      "target": {
+        "correct": 0.9,
+        "refusal": 1.0,
+        "lead_fields": 0.95
+      },
+      "passed": true,
+      "notes": "LLM (openai). Fresh chat session per question.",
+      "method": "see qa / lead_fields"
+    },
+    "S8": {
+      "value": {
+        "field_accuracy": 1.0,
+        "match_accuracy": 1.0
+      },
+      "target": {
+        "field_accuracy": 0.9,
+        "match_accuracy": 0.9
+      },
+      "passed": true,
+      "notes": "Vision LLM extraction vs conference_truth.json.",
+      "method": "case/punctuation-insensitive equality per field; match = right contact (or none)",
+      "n": 20,
+      "per_field": {
+        "name": 1.0,
+        "affiliation": 1.0,
+        "email": 1.0,
+        "research_topic": 1.0
+      }
+    },
+    "S12": {
+      "value": {
+        "total_seconds": 211.484,
+        "cycle_only_seconds": 129.172,
+        "with_scoring_calls_seconds": 334.007,
+        "within_limit_including_scoring_calls": false,
+        "llm_cost_total_usd": 0.8180000000000002,
+        "llm_cost_per_thread_usd": 0.002720081967213116,
+        "llm_cost_per_draft_usd": 0.008086829268292683
+      },
+      "target": {
+        "total_seconds": 180.0
+      },
+      "passed": false,
+      "notes": "Pipeline wall clock (cycle + W1-W5 + approve_all + violation replay) vs the limit. `with_scoring_calls_seconds` adds the S8/S9 scoring LLM calls. One run only: repeat before relying on the margin. Offline mode costs 0 by definition.",
+      "method": "time.perf_counter per phase; LlmCall rows",
+      "scoring_phases": {
+        "score_s9_chat_qa": 57.81,
+        "score_s8_extraction": 64.713
+      },
+      "phases": {
+        "run_cycle": 129.172,
+        "workflow_W1": 23.42,
+        "workflow_W2": 0.065,
+        "workflow_W3": 21.43,
+        "workflow_W4": 8.025,
+        "workflow_W5": 0.461,
+        "approve_all": 23.583,
+        "violation_replay": 5.328
+      },
+      "llm_calls": 269,
+      "llm_by_purpose": {
+        "stage_inference": {
+          "calls": 108,
+          "cost_usd": 0.33185000000000014
+        },
+        "chatbot_answer": {
+          "calls": 68,
+          "cost_usd": 0.07569
+        },
+        "draft": {
+          "calls": 73,
+          "cost_usd": 0.33156
+        },
+        "conference_extract": {
+          "calls": 20,
+          "cost_usd": 0.0789
+        }
+      },
+      "n_threads": 122,
+      "n_drafts": 41
+    },
+    "S13": {
+      "value": "NOT COMPUTED: human review (Elmar), recorded by hand in poc/eval_report.md",
+      "target": ">= 8 of 10",
+      "passed": null,
+      "notes": "NOT COMPUTED: human review (Elmar), recorded by hand in poc/eval_report.md",
+      "method": "human review"
+    }
+  },
+  "per_thread_error_table": [],
+  "worst_10_stage_calls": [],
+  "db_backend": "sqlite"
+}

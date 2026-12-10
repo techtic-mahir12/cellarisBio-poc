@@ -126,22 +126,11 @@ export interface StageChange {
   created_at?: string;
 }
 
-export interface AuditEntry {
-  id: number;
-  actor: string;
-  entity: string;
-  entity_id?: string | null;
-  event: string;
-  detail?: Record<string, unknown>;
-  created_at?: string;
-}
-
 export interface DealDetail extends DealSummary {
   messages?: Message[];
   stage_changes?: StageChange[];
   drafts?: { id?: number; subject?: string; body?: string; voice?: string; is_template?: boolean; folder?: string }[];
   enrolments?: Enrolment[];
-  audit?: AuditEntry[];
   win_prob_inputs?: Record<string, unknown>;
 }
 
@@ -217,11 +206,19 @@ export interface ChatReply {
 export class ApiError extends Error {}
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
-  let res: Response;
-  try {
-    res = await fetch(`${BASE_URL}${path}`, init);
-  } catch {
-    throw new ApiError(`Cannot reach the API at ${BASE_URL}`);
+  let res: Response | undefined;
+  // One quiet retry: a development API restarting after a code change drops requests for a second or two.
+  for (let attempt = 0; attempt < 2 && !res; attempt++) {
+    try {
+      res = await fetch(`${BASE_URL}${path}`, init);
+    } catch {
+      if (attempt === 0) await new Promise((r) => setTimeout(r, 1500));
+    }
+  }
+  if (!res) {
+    throw new ApiError(
+      `The API at ${BASE_URL} is not answering. Check that it is running (make dev), then press Retry.`,
+    );
   }
   if (!res.ok) {
     let detail = "";
@@ -231,7 +228,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
     } catch {
       /* ignore */
     }
-    throw new ApiError(`${res.status} ${res.statusText}${detail ? `: ${detail}` : ""}`);
+    throw new ApiError(detail || `${res.status} ${res.statusText}`);
   }
   return res.json() as Promise<T>;
 }
@@ -305,7 +302,6 @@ export const getDeals = async () => listOf<DealSummary>(await request<unknown>("
 type RawDeal = DealDetail & {
   thread?: { messages?: Message[] };
   stage_history?: (StageChange & { at?: string })[];
-  audit_trail?: (AuditEntry & { at?: string })[];
 };
 export const getDeal = async (id: number): Promise<DealDetail> => {
   const d = await request<RawDeal>(`/api/deals/${id}`);
@@ -313,7 +309,6 @@ export const getDeal = async (id: number): Promise<DealDetail> => {
     ...d,
     messages: d.messages ?? d.thread?.messages ?? [],
     stage_changes: d.stage_changes ?? (d.stage_history ?? []).map((c) => ({ ...c, created_at: c.created_at ?? c.at })),
-    audit: d.audit ?? (d.audit_trail ?? []).map((a) => ({ ...a, created_at: a.created_at ?? a.at })),
   };
 };
 export const getWorkflowStatus = () => request<Record<string, WorkflowRun>>("/api/workflows/status");
@@ -326,11 +321,6 @@ export const runWorkflow = (name: string) =>
 export const getDashboard = (f: DashboardFilters) =>
   request<DashboardResponse>(`/api/dashboard${qs(f as Record<string, string>)}`);
 export const getSenderHealth = async () => listOf<SenderHealth>(await request<unknown>("/api/senders/health"));
-export const getAudit = async (q?: string, limit = 200) =>
-  listOf<AuditEntry & { at?: string }>(await request<unknown>(`/api/audit${qs({ q, limit })}`)).map((a) => ({
-    ...a,
-    created_at: a.created_at ?? a.at,
-  }));
 export interface AttemptResult {
   allowed: boolean;
   guard?: string | null;

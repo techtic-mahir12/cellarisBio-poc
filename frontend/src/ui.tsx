@@ -126,3 +126,66 @@ export function Page({ title, sub, actions, children }: { title: string; sub?: s
 export function Json({ value }: { value: unknown }) {
   return <pre className="json">{JSON.stringify(value, null, 2)}</pre>;
 }
+
+// ---------------------------------------------------------------- plain-language labels for engine codes
+export const dealTypeName = (t?: string | null) => (t ? DEAL_TYPE[t] ?? t : "");
+
+const GUARD: Record<string, string> = {
+  G1: "outreach stopped for this contact",
+  G2: "Tier 3 and Elmar are supervised only",
+  G3: "one active sequence per contact",
+  G4: "paused sequence or recent reply",
+  G5: "unhealthy sender",
+};
+/** "G4" -> "safety rule G4 (paused sequence or recent reply)". */
+export const guardLabel = (g?: string | null) => (g ? (GUARD[g] ? `safety rule ${g} (${GUARD[g]})` : `safety rule ${g}`) : "a safety rule");
+
+export const senderName = (k?: string | null) => (k ? k.charAt(0).toUpperCase() + k.slice(1) : "");
+
+const PLATFORM: Record<string, string> = {
+  apollo: "Apollo",
+  instantly: "Instantly",
+  ses: "SES",
+  outlook: "Outlook",
+  linkedin: "LinkedIn",
+  zoom: "Zoom",
+  conference: "Conference",
+  chatbot: "Chatbot",
+};
+export const platformName = (p?: string | null) => (p ? PLATFORM[p] ?? p : "");
+
+const CODE: Record<string, string> = {
+  webinar_attended: "webinar attended",
+  webinar_noshow: "webinar no-show",
+  chatbot_lead: "chatbot lead",
+  reply_followup: "reply follow-up",
+  custom_project: "a custom project",
+  opt_out: "opted out",
+  ses_followup: "SES follow-up",
+  conference_met: "met at a conference",
+  t3_stage: "deal at a supervised stage",
+  deal_stage: "deal stage",
+};
+const humanCode = (c: string) => CODE[c] ?? c.replace(/_/g, " ");
+
+/** Plain words for a reason written by the engine: no snake_case codes, internal flags or raw deal-type keys. */
+export function readable(text?: string | null): string {
+  if (!text) return "";
+  return text
+    .replace(/;?\s*llm_mode=\w+/g, "")
+    .replace(/\bas_of=(\S+)/g, "as of $1")
+    .replace(/asked for: (quote|cda)\b/g, (_, r: string) => `asked for: ${r === "cda" ? "a CDA" : "a quote"}`)
+    .replace(/ \| blocked (G\d): /g, (_, g: string) => `. Blocked by ${guardLabel(g)}: `)
+    .replace(/\b(OTI|MT_REAGENTS|MT_SERVICES)\b/g, (t) => DEAL_TYPE[t] ?? t)
+    .replace(/(?<![\w.@-])([a-z][a-z0-9]*(?:_[a-z][a-z0-9]*)+)(?![\w.-]*@)/g, (c) => humanCode(c));
+}
+
+/** "MT_REAGENTS|T2|Leads|alexa|apollo|conference" -> "MICRO-TAG® Reagents · Tier 2 · Leads · Alexa · Apollo · conference". */
+export function bucketLabel(key?: string | null): string {
+  if (!key) return "";
+  const p = key.split("|");
+  if (p.length !== 6 || !/^T\d$/.test(p[1])) return readable(key.replace(/\|/g, " · "));
+  return [dealTypeName(p[0]), `Tier ${p[1].slice(1)}`, p[2], senderName(p[3]), platformName(p[4]), humanCode(p[5])]
+    .filter(Boolean)
+    .join(" · ");
+}

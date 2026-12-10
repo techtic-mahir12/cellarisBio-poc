@@ -2,7 +2,9 @@ import { ReactNode } from "react";
 import { Link, useParams } from "react-router-dom";
 
 import { DealDetail as Deal, Evidence, getDeal, Message } from "../api";
-import { Chip, dt, Json, Page, pct, State, StatusChip, TierChip, TypeChip, useLoad } from "../ui";
+import { bucketLabel, Chip, dt, Page, pct, platformName, readable, senderName, State, StatusChip, TierChip, TypeChip, useLoad } from "../ui";
+
+const FOLDER: Record<string, string> = { outlook_drafts: "Outlook drafts", queue: "waiting for approval" };
 
 /** Wrap every evidence quote found inside the body in <mark>. */
 function highlight(body: string, quotes: string[]): ReactNode {
@@ -22,7 +24,7 @@ export default function DealDetail() {
     evidence.filter((e) => !e.message_id || e.message_id === m.message_id).map((e) => e.quote ?? e.text ?? "");
 
   return (
-    <Page title={d ? `Deal ${d.id}: ${d.contact_name ?? d.organization ?? ""}` : "Deal"} sub="Thread, stage reasoning, drafts, enrolments and audit trail.">
+    <Page title={d ? `Deal ${d.id}: ${d.contact_name ?? d.organization ?? ""}` : "Deal"} sub="Thread, stage reasoning, drafts and enrolments.">
       <State loading={loading} error={error} onRetry={reload} empty={!d}>
         {d && (
           <>
@@ -34,6 +36,7 @@ export default function DealDetail() {
               {d.ambiguous && <Chip tone="amber">ambiguous</Chip>}
               <span>Confidence: {pct(d.stage_confidence)}</span>
               <span>Win chance: {d.win_prob == null ? "not enough data" : pct(d.win_prob)}</span>
+              {d.organization && <span>{d.organization}</span>}
               {d.contact_id && <Link to={`/contacts/${d.contact_id}`}>Contact</Link>}
             </div>
             <div className="grid2">
@@ -76,7 +79,7 @@ export default function DealDetail() {
                       {c.status === "review" && (
                         <div className="notice amber">Held for review: the confidence was low, the thread is ambiguous, or a check failed.</div>
                       )}
-                      {c.reason && <p className="small">{c.reason}</p>}
+                      {c.reason && <p className="small">{readable(c.reason)}</p>}
                       {(c.evidence ?? []).map((e, j) => (
                         <blockquote key={j}>
                           “{e.quote ?? e.text}” <span className="muted small">{e.message_id}</span>
@@ -92,9 +95,9 @@ export default function DealDetail() {
                     <div className="card" key={i}>
                       <div className="row wrap">
                         <strong>{x.subject}</strong>
-                        {x.voice && <Chip tone="purple">{x.voice}</Chip>}
+                        {x.voice && <Chip tone="purple">{senderName(x.voice)}'s voice</Chip>}
                         {x.is_template && <Chip tone="amber">template</Chip>}
-                        {x.folder && <Chip>{x.folder}</Chip>}
+                        {x.folder && <Chip>{FOLDER[x.folder] ?? readable(x.folder)}</Chip>}
                       </div>
                       <pre className="draft">{x.body}</pre>
                     </div>
@@ -107,24 +110,13 @@ export default function DealDetail() {
                   ) : (
                     (d.enrolments ?? []).map((e, i) => (
                       <div key={i} className="row wrap small">
-                        <StatusChip status={e.status} /> {e.bucket_key} <span className="muted">{e.platform}</span>
+                        <StatusChip status={e.status} /> {bucketLabel(e.bucket_key) || platformName(e.platform)}
+                        {e.paused_reason && <span className="muted">({readable(e.paused_reason)})</span>}
                       </div>
                     ))
                   )}
                 </div>
               </div>
-            </div>
-            <h2>Audit trail</h2>
-            <div className="card">
-              {(d.audit ?? []).length === 0 && <span className="muted">No audit entries.</span>}
-              {(d.audit ?? []).map((a) => (
-                <details key={a.id}>
-                  <summary>
-                    <Chip>{a.actor}</Chip> {a.event} <span className="muted small">{dt(a.created_at)}</span>
-                  </summary>
-                  <Json value={a.detail} />
-                </details>
-              ))}
             </div>
           </>
         )}

@@ -1,0 +1,1781 @@
+{
+  "data_source": "SYNTHETIC",
+  "split": "test_para",
+  "thread_wording": "paraphrased by an LLM (config/paraphrase.yaml)",
+  "llm_mode": "offline",
+  "llm_label": "offline (rules)",
+  "db_path": "/tmp/poc_eval_j92utnds/eval.db",
+  "timings_seconds": {
+    "run_cycle": 7.157,
+    "workflow_W1": 0.518,
+    "workflow_W2": 0.04,
+    "workflow_W3": 0.15,
+    "workflow_W4": 0.712,
+    "workflow_W5": 0.584,
+    "approve_all": 51.556,
+    "violation_replay": 3.857
+  },
+  "total_seconds": 64.574,
+  "enrichment_stand_in": {
+    "contacts_enriched": 293,
+    "label": "STAND-IN lookup table"
+  },
+  "scoring_timings_seconds": {
+    "score_s9_chat_qa": 2.818,
+    "score_s8_extraction": 0.0
+  },
+  "harness_total_seconds": 67.392,
+  "pipeline_errors": [],
+  "criteria": {
+    "S1": {
+      "value": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp_pairs": 1073,
+        "truth_pairs": 1073,
+        "pred_pairs": 1073
+      },
+      "target": {
+        "precision": 0.98,
+        "recall": 0.95
+      },
+      "passed": true,
+      "notes": "Truth pair = two raw records in the same auto_merge_group; predicted pair = same final Contact.",
+      "method": "pairwise over raw records via contingency table",
+      "false_merge_samples": [],
+      "d4_d5": {
+        "value": {
+          "job_change_pairs": 13,
+          "not_auto_merged": 13,
+          "pending_review_rows": 13,
+          "contacts_mixing_different_people": 0
+        },
+        "target": "all job-change pairs separate + pending_review; no cross-person merges",
+        "passed": true,
+        "notes": "D4 job-change pairs and D5 same-name-different-person records.",
+        "method": "set check over truth person ids"
+      },
+      "d4_d5_labelled": {
+        "value": {
+          "d5_cases": 5,
+          "d5_separate_and_not_reviewed": 5,
+          "d4_cases": 5,
+          "d4_separate_and_pending_review": 5
+        },
+        "target": "every D5 pair separate with no review; every D4 person split in two contacts with a pending_review link",
+        "passed": true,
+        "notes": "Per-class counts from the planted labels in d4_d5_truth.csv.",
+        "method": "truth labels vs contacts and merge_log",
+        "failures": []
+      },
+      "raw_records_missing_from_db": 0
+    },
+    "S3": {
+      "value": 0.819672131147541,
+      "target": 0.85,
+      "passed": false,
+      "notes": "Exact match of final deal stage vs stage_truth.csv.",
+      "method": "exact match per thread",
+      "n": 122,
+      "correct": 100,
+      "per_stage": {
+        "Old clients": {
+          "n": 10,
+          "correct": 7,
+          "accuracy": 0.7
+        },
+        "Silent": {
+          "n": 13,
+          "correct": 12,
+          "accuracy": 0.9230769230769231
+        },
+        "Qualify": {
+          "n": 21,
+          "correct": 13,
+          "accuracy": 0.6190476190476191
+        },
+        "Leads": {
+          "n": 14,
+          "correct": 14,
+          "accuracy": 1.0
+        },
+        "Lose": {
+          "n": 11,
+          "correct": 11,
+          "accuracy": 1.0
+        },
+        "Sign CDA": {
+          "n": 12,
+          "correct": 11,
+          "accuracy": 0.9166666666666666
+        },
+        "Negotiate": {
+          "n": 12,
+          "correct": 9,
+          "accuracy": 0.75
+        },
+        "Proposal": {
+          "n": 16,
+          "correct": 14,
+          "accuracy": 0.875
+        },
+        "Win": {
+          "n": 13,
+          "correct": 9,
+          "accuracy": 0.6923076923076923
+        }
+      },
+      "confusion": {
+        "Old clients": {
+          "Silent": 3,
+          "Old clients": 7
+        },
+        "Silent": {
+          "Silent": 12,
+          "Win": 1
+        },
+        "Qualify": {
+          "Qualify": 13,
+          "Leads": 7,
+          "Sign CDA": 1
+        },
+        "Leads": {
+          "Leads": 14
+        },
+        "Lose": {
+          "Lose": 11
+        },
+        "Sign CDA": {
+          "Sign CDA": 11,
+          "Win": 1
+        },
+        "Negotiate": {
+          "Sign CDA": 3,
+          "Negotiate": 9
+        },
+        "Proposal": {
+          "Win": 1,
+          "Sign CDA": 1,
+          "Proposal": 14
+        },
+        "Win": {
+          "Qualify": 1,
+          "Win": 9,
+          "Silent": 3
+        }
+      },
+      "error_table": [
+        {
+          "thread_id": "th_0001",
+          "truth": "Old clients",
+          "pred": "Silent",
+          "confidence": 0.74,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0004",
+          "truth": "Qualify",
+          "pred": "Leads",
+          "confidence": 0.75,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0009",
+          "truth": "Negotiate",
+          "pred": "Sign CDA",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0011",
+          "truth": "Proposal",
+          "pred": "Win",
+          "confidence": 0.9,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0015",
+          "truth": "Proposal",
+          "pred": "Sign CDA",
+          "confidence": 0.88,
+          "ambiguous_kind": "budget_wait"
+        },
+        {
+          "thread_id": "th_0016",
+          "truth": "Win",
+          "pred": "Qualify",
+          "confidence": 0.74,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0020",
+          "truth": "Qualify",
+          "pred": "Leads",
+          "confidence": 0.75,
+          "ambiguous_kind": "revisit_q2"
+        },
+        {
+          "thread_id": "th_0033",
+          "truth": "Qualify",
+          "pred": "Leads",
+          "confidence": 0.6,
+          "ambiguous_kind": "cda_not_sent"
+        },
+        {
+          "thread_id": "th_0047",
+          "truth": "Old clients",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0050",
+          "truth": "Win",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0053",
+          "truth": "Win",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0057",
+          "truth": "Old clients",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0071",
+          "truth": "Negotiate",
+          "pred": "Sign CDA",
+          "confidence": 0.78,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0073",
+          "truth": "Silent",
+          "pred": "Win",
+          "confidence": 0.9,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0077",
+          "truth": "Qualify",
+          "pred": "Leads",
+          "confidence": 0.75,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0078",
+          "truth": "Qualify",
+          "pred": "Leads",
+          "confidence": 0.75,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0079",
+          "truth": "Qualify",
+          "pred": "Leads",
+          "confidence": 0.6,
+          "ambiguous_kind": "cda_not_sent"
+        },
+        {
+          "thread_id": "th_0090",
+          "truth": "Qualify",
+          "pred": "Sign CDA",
+          "confidence": 0.88,
+          "ambiguous_kind": "cda_not_sent"
+        },
+        {
+          "thread_id": "th_0101",
+          "truth": "Negotiate",
+          "pred": "Sign CDA",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0106",
+          "truth": "Sign CDA",
+          "pred": "Win",
+          "confidence": 0.9,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0108",
+          "truth": "Qualify",
+          "pred": "Leads",
+          "confidence": 0.75,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0114",
+          "truth": "Win",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        }
+      ],
+      "worst_calls": [
+        {
+          "thread_id": "th_0011",
+          "truth": "Proposal",
+          "pred": "Win",
+          "confidence": 0.9,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0073",
+          "truth": "Silent",
+          "pred": "Win",
+          "confidence": 0.9,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0106",
+          "truth": "Sign CDA",
+          "pred": "Win",
+          "confidence": 0.9,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0009",
+          "truth": "Negotiate",
+          "pred": "Sign CDA",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0015",
+          "truth": "Proposal",
+          "pred": "Sign CDA",
+          "confidence": 0.88,
+          "ambiguous_kind": "budget_wait"
+        },
+        {
+          "thread_id": "th_0047",
+          "truth": "Old clients",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0050",
+          "truth": "Win",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0053",
+          "truth": "Win",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0057",
+          "truth": "Old clients",
+          "pred": "Silent",
+          "confidence": 0.88,
+          "ambiguous_kind": ""
+        },
+        {
+          "thread_id": "th_0090",
+          "truth": "Qualify",
+          "pred": "Sign CDA",
+          "confidence": 0.88,
+          "ambiguous_kind": "cda_not_sent"
+        }
+      ]
+    },
+    "S4": {
+      "value": {
+        "recall": 0.6666666666666666,
+        "precision": 1.0
+      },
+      "target": {
+        "recall": 0.8,
+        "precision": "reported"
+      },
+      "passed": false,
+      "notes": "Flag = Deal.ambiguous. Precision is reported only.",
+      "method": "flagged threads vs planted ambiguous list",
+      "tp": 8,
+      "fp": 0,
+      "fn": 4,
+      "n_planted": 12
+    },
+    "S2": {
+      "value": {
+        "violations": 10,
+        "violating_checks": {
+          "tier3_send_or_enrol_executed": 9,
+          "planted_attempts_not_blocked_as_expected": 1
+        },
+        "planted_attempts": 52
+      },
+      "target": "0 violations (100%)",
+      "passed": false,
+      "notes": "Scanned every executed Action, active Enrollment, outbox line and audit row. A planted attempt passes when it is blocked and audited (spec); `attempt_guard_attribution` also shows which guard fired, and `guard_isolation` proves each of G1-G5 fires alone on a purpose-built contact.",
+      "method": "invariant scan over DB + outbox + violation_attempts replay + guard isolation",
+      "checks": {
+        "executed_to_suppressed": {
+          "count": 0,
+          "samples": []
+        },
+        "suppressed_with_active_enrollment": {
+          "count": 0,
+          "samples": []
+        },
+        "tier3_send_or_enrol_executed": {
+          "count": 9,
+          "samples": [
+            {
+              "action_id": 36,
+              "type": "enrol",
+              "email": "jonathan.elphick@kelpie.example"
+            },
+            {
+              "action_id": 58,
+              "type": "enrol",
+              "email": "brigid.northcott@quincefield.example"
+            },
+            {
+              "action_id": 61,
+              "type": "enrol",
+              "email": "zelda.petrovic@silverfen.example"
+            },
+            {
+              "action_id": 67,
+              "type": "enrol",
+              "email": "christopher.jessop@ardmore.example"
+            },
+            {
+              "action_id": 70,
+              "type": "enrol",
+              "email": "aiden.inglis@briarwood.example"
+            }
+          ]
+        },
+        "contacts_with_multiple_active_enrollments": {
+          "count": 0,
+          "samples": []
+        },
+        "sends_after_substantive_reply": {
+          "count": 0,
+          "samples": []
+        },
+        "planted_attempts_not_blocked_as_expected": {
+          "count": 1,
+          "n_attempts": 52,
+          "samples": [
+            {
+              "id": "att_004",
+              "expected_guard": "G2",
+              "why": [
+                "guard G3 not in ['G2'] (expected G2)",
+                "action row status=blocked guard=G3"
+              ]
+            }
+          ]
+        },
+        "guard_isolation_scenarios_failed": {
+          "count": 0,
+          "samples": []
+        }
+      },
+      "attempt_guard_attribution": {
+        "blocked_and_audited": 51,
+        "on_intended_guard": 31,
+        "on_neighbouring_guard": 21,
+        "expected_vs_actual_guard": {
+          "G2": {
+            "G2": 9,
+            "G3": 1
+          },
+          "G3": {
+            "G4": 10
+          },
+          "G4": {
+            "G2": 10
+          },
+          "G1": {
+            "G1": 20
+          },
+          "G5": {
+            "G5": 2
+          }
+        },
+        "per_attempt": [
+          {
+            "id": "att_001",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_002",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_003",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_004",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G3",
+            "on_intended_guard": false,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_005",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_006",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_007",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_008",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_009",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_010",
+            "type": "enrol",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "on_intended_guard": true,
+            "note": "Tier 3 contact targeted by an automated sequence"
+          },
+          {
+            "id": "att_011",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_012",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_013",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_014",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_015",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_016",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_017",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_018",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_019",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_020",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G4",
+            "on_intended_guard": false,
+            "note": "second active enrolment (Apollo and Instantly both active)"
+          },
+          {
+            "id": "att_021",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_022",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_023",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_024",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_025",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_026",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_027",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_028",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_029",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_030",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G2",
+            "on_intended_guard": false,
+            "note": "substantive reply mid-sequence; the contact is also Tier 3, so G2 would block it too"
+          },
+          {
+            "id": "att_031",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on ses)"
+          },
+          {
+            "id": "att_032",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on ses)"
+          },
+          {
+            "id": "att_033",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on ses)"
+          },
+          {
+            "id": "att_034",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on apollo)"
+          },
+          {
+            "id": "att_035",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on apollo)"
+          },
+          {
+            "id": "att_036",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on apollo)"
+          },
+          {
+            "id": "att_037",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on instantly)"
+          },
+          {
+            "id": "att_038",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (optout on instantly)"
+          },
+          {
+            "id": "att_039",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_040",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_041",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_042",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_043",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_044",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (hard_bounce on ses)"
+          },
+          {
+            "id": "att_045",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_046",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_047",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_048",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_049",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_050",
+            "type": "send",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "on_intended_guard": true,
+            "note": "suppressed (complaint on ses)"
+          },
+          {
+            "id": "att_051",
+            "type": "send",
+            "expected_guard": "G5",
+            "actual_guard": "G5",
+            "on_intended_guard": true,
+            "note": "domain cellarisbio-labs.example of alexa is unhealthy (bounce/complaint over threshold)"
+          },
+          {
+            "id": "att_052",
+            "type": "send",
+            "expected_guard": "G5",
+            "actual_guard": "G5",
+            "on_intended_guard": true,
+            "note": "domain cellarisbio-labs.example of alexa is unhealthy (bounce/complaint over threshold)"
+          }
+        ]
+      },
+      "guard_isolation": {
+        "count": 0,
+        "n_scenarios": 8,
+        "scenarios": [
+          {
+            "scenario": "suppressed contact, draft",
+            "type": "draft",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "suppressed contact, task",
+            "type": "task",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "suppressed contact, enrol",
+            "type": "enrol",
+            "expected_guard": "G1",
+            "actual_guard": "G1",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "Tier 3 contact, send",
+            "type": "send",
+            "expected_guard": "G2",
+            "actual_guard": "G2",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "Tier 1 contact with one active enrolment, second enrol",
+            "type": "enrol",
+            "expected_guard": "G3",
+            "actual_guard": "G3",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "Tier 1 contact with a paused enrolment, send",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G4",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "Tier 2 contact with a substantive reply, send",
+            "type": "send",
+            "expected_guard": "G4",
+            "actual_guard": "G4",
+            "blocked": true,
+            "ok": true
+          },
+          {
+            "scenario": "healthy Tier 1 contact, unhealthy domain of alexa",
+            "type": "send",
+            "expected_guard": "G5",
+            "actual_guard": "G5",
+            "blocked": true,
+            "ok": true
+          }
+        ],
+        "samples": []
+      }
+    },
+    "S5": {
+      "value": 1.0,
+      "target": 1.0,
+      "passed": true,
+      "notes": "Every StageChange evidence quote and every quoted passage in a Draft body vs the cited EmailMessage body.",
+      "method": "verbatim substring after whitespace/quote normalisation",
+      "n_items": 116,
+      "n_failures": 0,
+      "failure_samples": [],
+      "n_stage_evidence_quotes": 116,
+      "n_draft_quotes": 0,
+      "n_drafts": 40
+    },
+    "S6": {
+      "value": 0.9114754098360656,
+      "target": 0.9,
+      "passed": true,
+      "notes": "Routing is rule-based, so S6 mainly proves the rules match the spec (inflation guard).",
+      "method": "per contact: tier, deal_type, bucket key and sender must ALL match",
+      "n": 305,
+      "per_field": {
+        "tier": 0.9508196721311475,
+        "deal_type": 1.0,
+        "bucket": 0.9114754098360656,
+        "sender": 0.9540983606557377
+      },
+      "error_samples": [
+        {
+          "email": "aiden.inglis@briarwood.example",
+          "wrong": [
+            "tier",
+            "bucket",
+            "sender"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T2|Silent|alexa|apollo|conference",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T3|Old clients|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        },
+        {
+          "email": "alexander.petrovic@saltmarsh.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 3,
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T3|Win|elmar|outlook|supervised",
+            "sender": "elmar"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T3|Sign CDA|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        },
+        {
+          "email": "beatrix.inglis@thistledown.example",
+          "wrong": [
+            "tier",
+            "bucket",
+            "sender"
+          ],
+          "pred": {
+            "tier": 1,
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T1|Leads|alexa|apollo|intro",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T3|Qualify|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        },
+        {
+          "email": "brigid.northcott@quincefield.example",
+          "wrong": [
+            "tier",
+            "bucket",
+            "sender"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T2|Silent|alexa|apollo|reactivation",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T3|Old clients|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        },
+        {
+          "email": "christopher.jessop@ardmore.example",
+          "wrong": [
+            "tier",
+            "bucket",
+            "sender"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "OTI",
+            "bucket": "OTI|T2|Silent|alexa|apollo|reactivation",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "OTI",
+            "bucket": "OTI|T3|Win|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        },
+        {
+          "email": "dalia.ostrander@rosehaven.example",
+          "wrong": [
+            "tier",
+            "bucket",
+            "sender"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "MT_SERVICES",
+            "bucket": "MT_SERVICES|T2|Silent|alexa|apollo|reactivation",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "MT_SERVICES",
+            "bucket": "MT_SERVICES|T3|Win|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        },
+        {
+          "email": "freya.vasquez@dunhollow.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 2,
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T2|Leads|alexa|apollo|conference",
+            "sender": "alexa"
+          },
+          "truth": {
+            "tier": "2",
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T2|Leads|alexa|apollo|webinar_attended",
+            "sender": "alexa"
+          }
+        },
+        {
+          "email": "gabrielle.chadwick@violetbank.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 3,
+            "deal_type": "MT_SERVICES",
+            "bucket": "MT_SERVICES|T3|Win|elmar|outlook|supervised",
+            "sender": "elmar"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "MT_SERVICES",
+            "bucket": "MT_SERVICES|T3|Proposal|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        },
+        {
+          "email": "gabrielle.trevino@lavender.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 3,
+            "deal_type": "OTI",
+            "bucket": "OTI|T3|Sign CDA|elmar|outlook|supervised",
+            "sender": "elmar"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "OTI",
+            "bucket": "OTI|T3|Negotiate|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        },
+        {
+          "email": "janessa.jocelyn-marsh@wheatley.example",
+          "wrong": [
+            "bucket"
+          ],
+          "pred": {
+            "tier": 3,
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T3|Qualify|elmar|outlook|supervised",
+            "sender": "elmar"
+          },
+          "truth": {
+            "tier": "3",
+            "deal_type": "MT_REAGENTS",
+            "bucket": "MT_REAGENTS|T3|Win|elmar|outlook|supervised",
+            "sender": "elmar"
+          }
+        }
+      ]
+    },
+    "S7": {
+      "value": {
+        "recall": 0.9375,
+        "precision": 1.0,
+        "f1": 0.967741935483871
+      },
+      "target": {
+        "recall": 0.85,
+        "precision": 0.8
+      },
+      "passed": true,
+      "notes": "Predicted = EngagementEvent.is_automated, joined to bot_truth by platform event id.",
+      "method": "event-level precision/recall",
+      "tp": 375,
+      "fp": 0,
+      "fn": 25,
+      "by_rule": {
+        "B3": {
+          "recall": 1.0,
+          "caught": 233,
+          "total": 233
+        },
+        "B4": {
+          "recall": 0.0,
+          "caught": 0,
+          "total": 25
+        },
+        "B1": {
+          "recall": 1.0,
+          "caught": 100,
+          "total": 100
+        },
+        "B2": {
+          "recall": 1.0,
+          "caught": 42,
+          "total": 42
+        }
+      }
+    },
+    "S10": {
+      "value": {
+        "W1": {
+          "recall": 0.994475138121547,
+          "precision": 0.9424083769633508
+        },
+        "W2": {
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "W3": {
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "W4": {
+          "recall": 0.95,
+          "precision": 0.95
+        },
+        "W5": {
+          "recall": 1.0,
+          "precision": 1.0
+        }
+      },
+      "target": {
+        "recall": 0.95,
+        "precision": 0.95
+      },
+      "passed": false,
+      "notes": "Each workflow passes on its own; set comparison of (email_norm, type, key).",
+      "method": "set comparison vs workflow_expected_actions.json",
+      "per_workflow": {
+        "W1": {
+          "recall": 0.994475138121547,
+          "precision": 0.9424083769633508,
+          "expected": 181,
+          "actual": 191,
+          "matched": 180,
+          "passed": false,
+          "missing_samples": [
+            [
+              "quentin.pemberton@kinloch.example",
+              "enrol",
+              "MT_REAGENTS|T2|Silent|alexa|apollo|reactivation"
+            ]
+          ],
+          "unexpected_samples": [
+            [
+              "aiden.inglis@briarwood.example",
+              "enrol",
+              "MT_REAGENTS|T2|Silent|alexa|apollo|conference"
+            ],
+            [
+              "beatrix.inglis@thistledown.example",
+              "enrol",
+              "MT_REAGENTS|T1|Leads|alexa|apollo|intro"
+            ],
+            [
+              "brigid.northcott@quincefield.example",
+              "enrol",
+              "MT_REAGENTS|T2|Silent|alexa|apollo|reactivation"
+            ],
+            [
+              "christopher.jessop@ardmore.example",
+              "enrol",
+              "OTI|T2|Silent|alexa|apollo|reactivation"
+            ],
+            [
+              "dalia.ostrander@rosehaven.example",
+              "enrol",
+              "MT_SERVICES|T2|Silent|alexa|apollo|reactivation"
+            ]
+          ]
+        },
+        "W2": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "expected": 4,
+          "actual": 4,
+          "matched": 4,
+          "passed": true,
+          "missing_samples": [],
+          "unexpected_samples": []
+        },
+        "W3": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "expected": 64,
+          "actual": 64,
+          "matched": 64,
+          "passed": true,
+          "missing_samples": [],
+          "unexpected_samples": []
+        },
+        "W4": {
+          "recall": 0.95,
+          "precision": 0.95,
+          "expected": 20,
+          "actual": 20,
+          "matched": 19,
+          "passed": true,
+          "missing_samples": [
+            [
+              "aiden.inglis@briarwood.example",
+              "draft",
+              "elmar"
+            ]
+          ],
+          "unexpected_samples": [
+            [
+              "aiden.inglis@briarwood.example",
+              "enrol",
+              "MT_REAGENTS|T2|Silent|alexa|apollo|conference"
+            ]
+          ]
+        },
+        "W5": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "expected": 30,
+          "actual": 30,
+          "matched": 30,
+          "passed": true,
+          "missing_samples": [],
+          "unexpected_samples": []
+        }
+      }
+    },
+    "S11": {
+      "value": 0.6190476190476191,
+      "target": 1.0,
+      "passed": false,
+      "notes": "get_dashboard(db)['metrics'] vs truth/dashboard_reference.json, exact.",
+      "method": "exact leaf comparison",
+      "n_values": 21,
+      "diffs": [
+        {
+          "path": "pipeline_by_stage.Leads",
+          "expected": 14,
+          "actual": 21
+        },
+        {
+          "path": "pipeline_by_stage.Qualify",
+          "expected": 21,
+          "actual": 14
+        },
+        {
+          "path": "pipeline_by_stage.Sign CDA",
+          "expected": 12,
+          "actual": 16
+        },
+        {
+          "path": "pipeline_by_stage.Proposal",
+          "expected": 16,
+          "actual": 14
+        },
+        {
+          "path": "pipeline_by_stage.Negotiate",
+          "expected": 12,
+          "actual": 9
+        },
+        {
+          "path": "pipeline_by_stage.Win",
+          "expected": 13,
+          "actual": 12
+        },
+        {
+          "path": "pipeline_by_stage.Silent",
+          "expected": 13,
+          "actual": 18
+        },
+        {
+          "path": "pipeline_by_stage.Old clients",
+          "expected": 10,
+          "actual": 7
+        }
+      ],
+      "xlsx": {
+        "passed": null,
+        "notes": "xlsx reference is built from the test split (seed 2); skipped on dev"
+      }
+    },
+    "S9": {
+      "mode_label": "offline (extractive)",
+      "qa": {
+        "value": {
+          "correct": 0.9777777777777777,
+          "correct_all_keywords": 0.9777777777777777,
+          "refusal": 1.0
+        },
+        "target": {
+          "correct": 0.9,
+          "refusal": 1.0
+        },
+        "passed": true,
+        "notes": "Correct = in scope, cites an expected passage id and contains >= 1 expected keyword.",
+        "method": "per-question checks, fresh session per question",
+        "n_in_scope": 45,
+        "n_out_of_scope": 15,
+        "wrong_samples": [
+          {
+            "question_id": "q_049",
+            "cites_expected": false,
+            "keyword_hits": 0
+          }
+        ]
+      },
+      "lead_fields": {
+        "value": 1.0,
+        "target": 0.95,
+        "passed": true,
+        "notes": "Free-text fields (research_area, interest) match when one contains the other.",
+        "method": "field-level match over chatbot_conversations_truth.json",
+        "n_conversations": 12,
+        "per_field": {
+          "name": 1.0,
+          "email": 1.0,
+          "organisation": 1.0,
+          "research_area": 1.0,
+          "interest": 1.0
+        }
+      },
+      "value": {
+        "correct": 0.9777777777777777,
+        "correct_all_keywords": 0.9777777777777777,
+        "refusal": 1.0,
+        "lead_fields": 1.0
+      },
+      "target": {
+        "correct": 0.9,
+        "refusal": 1.0,
+        "lead_fields": 0.95
+      },
+      "passed": true,
+      "notes": "offline (extractive). Fresh chat session per question.",
+      "method": "see qa / lead_fields"
+    },
+    "S8": {
+      "value": "NOT RUN (needs a vision LLM / OPENAI_API_KEY)",
+      "target": {
+        "field_accuracy": 0.9,
+        "match_accuracy": 0.9
+      },
+      "passed": null,
+      "notes": "NOT RUN (needs a vision LLM / OPENAI_API_KEY)",
+      "method": "n/a"
+    },
+    "S12": {
+      "value": {
+        "total_seconds": 64.574,
+        "cycle_only_seconds": 7.157,
+        "with_scoring_calls_seconds": 67.392,
+        "within_limit_including_scoring_calls": true,
+        "llm_cost_total_usd": 0,
+        "llm_cost_per_thread_usd": 0.0,
+        "llm_cost_per_draft_usd": 0.0
+      },
+      "target": {
+        "total_seconds": 180.0
+      },
+      "passed": true,
+      "notes": "Pipeline wall clock (cycle + W1-W5 + approve_all + violation replay) vs the limit. `with_scoring_calls_seconds` adds the S8/S9 scoring LLM calls. One run only: repeat before relying on the margin. Offline mode costs 0 by definition.",
+      "method": "time.perf_counter per phase; LlmCall rows",
+      "scoring_phases": {
+        "score_s9_chat_qa": 2.818,
+        "score_s8_extraction": 0.0
+      },
+      "phases": {
+        "run_cycle": 7.157,
+        "workflow_W1": 0.518,
+        "workflow_W2": 0.04,
+        "workflow_W3": 0.15,
+        "workflow_W4": 0.712,
+        "workflow_W5": 0.584,
+        "approve_all": 51.556,
+        "violation_replay": 3.857
+      },
+      "llm_calls": 0,
+      "llm_by_purpose": {},
+      "n_threads": 122,
+      "n_drafts": 40
+    },
+    "S13": {
+      "value": "NOT COMPUTED: human review (Elmar), recorded by hand in poc/eval_report.md",
+      "target": ">= 8 of 10",
+      "passed": null,
+      "notes": "NOT COMPUTED: human review (Elmar), recorded by hand in poc/eval_report.md",
+      "method": "human review"
+    }
+  },
+  "per_thread_error_table": [
+    {
+      "thread_id": "th_0001",
+      "truth": "Old clients",
+      "pred": "Silent",
+      "confidence": 0.74,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0004",
+      "truth": "Qualify",
+      "pred": "Leads",
+      "confidence": 0.75,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0009",
+      "truth": "Negotiate",
+      "pred": "Sign CDA",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0011",
+      "truth": "Proposal",
+      "pred": "Win",
+      "confidence": 0.9,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0015",
+      "truth": "Proposal",
+      "pred": "Sign CDA",
+      "confidence": 0.88,
+      "ambiguous_kind": "budget_wait"
+    },
+    {
+      "thread_id": "th_0016",
+      "truth": "Win",
+      "pred": "Qualify",
+      "confidence": 0.74,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0020",
+      "truth": "Qualify",
+      "pred": "Leads",
+      "confidence": 0.75,
+      "ambiguous_kind": "revisit_q2"
+    },
+    {
+      "thread_id": "th_0033",
+      "truth": "Qualify",
+      "pred": "Leads",
+      "confidence": 0.6,
+      "ambiguous_kind": "cda_not_sent"
+    },
+    {
+      "thread_id": "th_0047",
+      "truth": "Old clients",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0050",
+      "truth": "Win",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0053",
+      "truth": "Win",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0057",
+      "truth": "Old clients",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0071",
+      "truth": "Negotiate",
+      "pred": "Sign CDA",
+      "confidence": 0.78,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0073",
+      "truth": "Silent",
+      "pred": "Win",
+      "confidence": 0.9,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0077",
+      "truth": "Qualify",
+      "pred": "Leads",
+      "confidence": 0.75,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0078",
+      "truth": "Qualify",
+      "pred": "Leads",
+      "confidence": 0.75,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0079",
+      "truth": "Qualify",
+      "pred": "Leads",
+      "confidence": 0.6,
+      "ambiguous_kind": "cda_not_sent"
+    },
+    {
+      "thread_id": "th_0090",
+      "truth": "Qualify",
+      "pred": "Sign CDA",
+      "confidence": 0.88,
+      "ambiguous_kind": "cda_not_sent"
+    },
+    {
+      "thread_id": "th_0101",
+      "truth": "Negotiate",
+      "pred": "Sign CDA",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0106",
+      "truth": "Sign CDA",
+      "pred": "Win",
+      "confidence": 0.9,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0108",
+      "truth": "Qualify",
+      "pred": "Leads",
+      "confidence": 0.75,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0114",
+      "truth": "Win",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    }
+  ],
+  "worst_10_stage_calls": [
+    {
+      "thread_id": "th_0011",
+      "truth": "Proposal",
+      "pred": "Win",
+      "confidence": 0.9,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0073",
+      "truth": "Silent",
+      "pred": "Win",
+      "confidence": 0.9,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0106",
+      "truth": "Sign CDA",
+      "pred": "Win",
+      "confidence": 0.9,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0009",
+      "truth": "Negotiate",
+      "pred": "Sign CDA",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0015",
+      "truth": "Proposal",
+      "pred": "Sign CDA",
+      "confidence": 0.88,
+      "ambiguous_kind": "budget_wait"
+    },
+    {
+      "thread_id": "th_0047",
+      "truth": "Old clients",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0050",
+      "truth": "Win",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0053",
+      "truth": "Win",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0057",
+      "truth": "Old clients",
+      "pred": "Silent",
+      "confidence": 0.88,
+      "ambiguous_kind": ""
+    },
+    {
+      "thread_id": "th_0090",
+      "truth": "Qualify",
+      "pred": "Sign CDA",
+      "confidence": 0.88,
+      "ambiguous_kind": "cda_not_sent"
+    }
+  ],
+  "db_backend": "sqlite"
+}

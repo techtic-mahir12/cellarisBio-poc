@@ -87,5 +87,9 @@ messages:
   escalation: >-
     Thank you. That is best handled by Elmar and the team directly. I have passed your request on with
     this conversation, and they will get back to you by email.
+  greeting: >-
+    Hello. What would you like to know about OTI, MICRO-TAG® Reagents or MICRO-TAG® Services?
+  thanks: >-
+    You are welcome. Is there anything else you would like to know?
   ack: >-
     Thank you, I have noted your details. What would you like to know about our technology or offerings?

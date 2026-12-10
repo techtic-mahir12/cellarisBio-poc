@@ -11,21 +11,72 @@ import {
   rejectAction,
   setTier2Review,
 } from "../api";
-import { Chip, Page, State, StatusChip, TierChip, useLoad } from "../ui";
+import { bucketLabel, Chip, dealTypeName, guardLabel, Page, readable, senderName, State, StatusChip, TierChip, useLoad } from "../ui";
+
+const EVIDENCE_KEY: Record<string, string> = {
+  tier: "Tier",
+  bucket_key: "Sequence",
+  icp_score: "ICP score",
+  engagement_adjusted: "Engagement (bot-adjusted)",
+  signals: "Signals",
+  as_of: "As of",
+  rule: "Rule",
+  detail: "Detail",
+  real_clicks: "Real clicks",
+  real_replies: "Real replies",
+  score: "Score",
+  campaign: "Campaign",
+  webinar: "Webinar",
+  questions: "Questions",
+  row_id: "Conference list row",
+  session: "Chat session",
+  enrollment_id: "Enrolment",
+  platform: "Platform",
+  external_ref: "Platform reference",
+};
+
+const ASKED_FOR: Record<string, string> = { quote: "a quote", cda: "a CDA", custom_project: "a custom project" };
+
+function leadText(l: Record<string, unknown>): string {
+  const parts = [
+    l.name,
+    l.email,
+    l.organisation,
+    l.research_area && `works on ${l.research_area}`,
+    (l.interest || l.deal_type) && `interested in ${dealTypeName(String(l.interest ?? l.deal_type))}`,
+    l.escalation_reason && `asked for ${ASKED_FOR[String(l.escalation_reason)] ?? readable(String(l.escalation_reason))}`,
+  ];
+  return parts.filter(Boolean).map(String).join(", ");
+}
+
+function valueText(k: string, v: unknown): string {
+  if (k === "bucket_key") return bucketLabel(String(v));
+  if (k === "lead" && v && typeof v === "object") return leadText(v as Record<string, unknown>);
+  if (typeof v === "boolean") return v ? "yes" : "no";
+  if (typeof v === "number") return Number.isInteger(v) ? String(v) : v.toFixed(1);
+  if (Array.isArray(v)) return v.map((x) => valueText("", x)).join("; ");
+  if (v && typeof v === "object") {
+    const on = Object.entries(v as Record<string, unknown>).filter(([, x]) => x !== null && x !== false && x !== "");
+    return on.length === 0 ? "none" : on.map(([kk, x]) => (x === true ? readable(kk) : `${readable(kk)} ${valueText(kk, x)}`)).join(", ");
+  }
+  return readable(String(v));
+}
 
 function evidenceText(e: Evidence | string): string {
-  if (typeof e === "string") return e;
+  if (typeof e === "string") return readable(e);
   const r = e as Record<string, unknown>;
   if (e.quote || e.text) return `${e.message_id ? `[${e.message_id}] ` : ""}${e.quote ?? e.text}`;
   if (Array.isArray(r.transcript)) {
-    const lead = r.lead && typeof r.lead === "object" ? ` Lead: ${JSON.stringify(r.lead)}.` : "";
+    const lead = r.lead && typeof r.lead === "object" ? ` Visitor: ${leadText(r.lead as Record<string, unknown>)}.` : "";
     return `Chat transcript.${lead}\n${(r.transcript as string[]).join("\n")}`;
   }
   return Object.entries(r)
     .filter(([, v]) => v !== null && v !== "")
-    .map(([k, v]) => `${k}: ${typeof v === "object" ? JSON.stringify(v) : String(v)}`)
+    .map(([k, v]) => (k === "lead" ? `Lead: ${valueText(k, v)}` : `${EVIDENCE_KEY[k] ?? readable(k)}: ${valueText(k, v)}`))
     .join(" · ");
 }
+
+type Decided = { status?: string; blocked_guard?: string | null; reason?: string | null; error?: string | null };
 
 const ACTION_LABEL: Record<string, string> = {
   draft: "Outlook draft",
@@ -44,7 +95,7 @@ function bodyOf(a: ActionItem): { field: string; value: string } {
   return { field: "", value: "" };
 }
 
-function ActionCard({ a, onChange, blocked }: { a: ActionItem; onChange: () => void; blocked: boolean }) {
+function ActionCard({ a, onChange, blocked }: { a: ActionItem; onChange: (msg: string) => void; blocked: boolean }) {
   const [open, setOpen] = useState(false);
   const [editing, setEditing] = useState(false);
   const b = bodyOf(a);
@@ -53,12 +104,12 @@ function ActionCard({ a, onChange, blocked }: { a: ActionItem; onChange: () => v
   const [err, setErr] = useState<string | null>(null);
   const ev = (a.evidence ?? []) as (Evidence | string)[];
 
-  const act = async (fn: () => Promise<unknown>) => {
+  const what = `${ACTION_LABEL[a.type] ?? readable(a.type)} for ${a.contact_name || a.contact_email || `contact ${a.contact_id}`}`;
+  const act = async (fn: () => Promise<string>) => {
     setBusy(true);
     setErr(null);
     try {
-      await fn();
-      onChange();
+      onChange(await fn());
     } catch (e) {
       setErr((e as Error).message);
     } finally {
@@ -71,11 +122,11 @@ function ActionCard({ a, onChange, blocked }: { a: ActionItem; onChange: () => v
       <div className="action-head">
         <div>
           <div className="action-who">
-            {ACTION_LABEL[a.type] ?? a.type} for{" "}
+            {ACTION_LABEL[a.type] ?? readable(a.type)} for{" "}
             <Link to={`/contacts/${a.contact_id}`}>{a.contact_name || a.contact_email || `contact ${a.contact_id}`}</Link>
           </div>
           <div className="row wrap small muted">
-            {a.sender_key && <span>Sender {a.sender_key}</span>}
+            {a.sender_key && <span>Sender {senderName(a.sender_key)}</span>}
             {a.workflow && <span>from {a.workflow === "cycle" ? "the cycle" : a.workflow}</span>}
             {a.deal_id ? <Link to={`/deals/${a.deal_id}`}>Open deal</Link> : null}
           </div>
@@ -83,10 +134,16 @@ function ActionCard({ a, onChange, blocked }: { a: ActionItem; onChange: () => v
         <span className="spacer" />
         <div className="row wrap">
           <TierChip tier={a.tier} />
-          {a.blocked_guard ? <Chip tone="red">Blocked by {a.blocked_guard}</Chip> : <StatusChip status={a.status} />}
+          {a.blocked_guard ? (
+            <Chip tone="red" title={guardLabel(a.blocked_guard)}>
+              Blocked by {a.blocked_guard}
+            </Chip>
+          ) : (
+            <StatusChip status={a.status} />
+          )}
         </div>
       </div>
-      {a.reason && <p className={blocked ? "reason block-reason" : "reason"}>{a.reason}</p>}
+      {a.reason && <p className={blocked ? "reason block-reason" : "reason"}>{readable(a.reason)}</p>}
       {(a.draft?.subject || typeof a.payload?.subject === "string") && (
         <div className="small">
           <strong>Subject:</strong> {a.draft?.subject ?? String(a.payload?.subject)}
@@ -115,10 +172,31 @@ function ActionCard({ a, onChange, blocked }: { a: ActionItem; onChange: () => v
       {err && <div className="inline-error">{err}</div>}
       {!blocked && a.status === "proposed" && (
         <div className="action-buttons">
-          <button className="btn primary" disabled={busy} onClick={() => act(() => approveAction(a.id))}>
+          <button
+            className="btn primary"
+            disabled={busy}
+            onClick={() =>
+              act(async () => {
+                const r = (await approveAction(a.id)) as Decided;
+                if (r.error) return `Accepted “${what}”, but it could not be carried out yet (${r.error}). It stays approved and can be retried.`;
+                if (r.status === "blocked")
+                  return `Accepted “${what}”, but ${guardLabel(r.blocked_guard)} stopped it. It is now under Blocked by safety rules.`;
+                return `Accepted and done: ${what}.`;
+              })
+            }
+          >
             Accept
           </button>
-          <button className="btn danger" disabled={busy} onClick={() => act(() => rejectAction(a.id))}>
+          <button
+            className="btn danger"
+            disabled={busy}
+            onClick={() =>
+              act(async () => {
+                await rejectAction(a.id);
+                return `Rejected: ${what}. Nothing was sent.`;
+              })
+            }
+          >
             Reject
           </button>
           {b.field &&
@@ -131,17 +209,30 @@ function ActionCard({ a, onChange, blocked }: { a: ActionItem; onChange: () => v
                     act(async () => {
                       await editAction(a.id, { [b.field]: text });
                       setEditing(false);
+                      return `Saved your edit to the ${ACTION_LABEL[a.type] ?? "item"} for ${a.contact_name || a.contact_email || "this contact"}.`;
                     })
                   }
                 >
                   Save edit
                 </button>
-                <button className="btn ghost" onClick={() => setEditing(false)}>
+                <button
+                  className="btn ghost"
+                  onClick={() => {
+                    setText(b.value);
+                    setEditing(false);
+                  }}
+                >
                   Cancel
                 </button>
               </>
             ) : (
-              <button className="btn" onClick={() => setEditing(true)}>
+              <button
+                className="btn"
+                onClick={() => {
+                  setText(b.value);
+                  setEditing(true);
+                }}
+              >
                 Edit
               </button>
             ))}
@@ -150,6 +241,8 @@ function ActionCard({ a, onChange, blocked }: { a: ActionItem; onChange: () => v
     </div>
   );
 }
+
+const PAGE = 50;
 
 export default function ApprovalQueue() {
   const [tab, setTab] = useState<"proposed" | "blocked">("proposed");
@@ -163,15 +256,18 @@ export default function ApprovalQueue() {
   }, []);
   const flipTier2 = async (on: boolean) => {
     setTier2(on);
+    setBulkErr(null);
     try {
       setTier2((await setTier2Review(on)).tier2_review);
       setMsg(on ? "Tier 2 review is on: from the next cycle, Tier 2 enrolments wait here." : "Tier 2 review is off: from the next cycle, Tier 2 enrolments go out without waiting here (the safety rules still apply).");
     } catch (e) {
-      setBulkErr((e as Error).message);
+      setTier2(!on); // the change did not save: show the setting as it still is
+      setBulkErr(`Could not change Tier 2 review: ${(e as Error).message}`);
     }
   };
   const [msg, setMsg] = useState<string | null>(null);
   const [bulkErr, setBulkErr] = useState<string | null>(null);
+  const [limit, setLimit] = useState(PAGE);
   const { data, error, loading, reload } = useLoad(() => getActions(), []);
 
   const all = data ?? [];
@@ -202,24 +298,28 @@ export default function ApprovalQueue() {
       }
     >
       <div className="tabs">
-        <button className={tab === "proposed" ? "active" : ""} onClick={() => setTab("proposed")}>
+        <button className={tab === "proposed" ? "active" : ""} onClick={() => (setTab("proposed"), setLimit(PAGE))}>
           Proposed <span className="count">{proposedCount}</span>
         </button>
-        <button className={tab === "blocked" ? "active" : ""} onClick={() => setTab("blocked")}>
+        <button className={tab === "blocked" ? "active" : ""} onClick={() => (setTab("blocked"), setLimit(PAGE))}>
           Blocked by safety rules <span className="count red">{blockedCount}</span>
         </button>
       </div>
       <div className="toolbar">
-        <select value={sender} onChange={(e) => setSender(e.target.value)}>
+        <select value={sender} aria-label="Sender" onChange={(e) => (setSender(e.target.value), setLimit(PAGE))}>
           <option value="">All senders</option>
           {senders.map((s) => (
-            <option key={s}>{s}</option>
+            <option key={s} value={s}>
+              {senderName(s)}
+            </option>
           ))}
         </select>
-        <select value={workflow} onChange={(e) => setWorkflow(e.target.value)}>
+        <select value={workflow} aria-label="Workflow" onChange={(e) => (setWorkflow(e.target.value), setLimit(PAGE))}>
           <option value="">All workflows</option>
           {workflows.map((s) => (
-            <option key={s}>{s}</option>
+            <option key={s} value={s}>
+              {s === "cycle" ? "Cycle" : s === "attempt" ? "Manual attempts" : s}
+            </option>
           ))}
         </select>
       </div>
@@ -233,10 +333,29 @@ export default function ApprovalQueue() {
         emptyText={tab === "blocked" ? "Nothing has been blocked. The safety rules have not had to stop anything." : "Nothing waiting for approval. To load data, go to Workflows and press Run cycle."}
       >
         <div className="stack">
-          {shown.map((a) => (
-            <ActionCard key={a.id} a={a} blocked={tab === "blocked"} onChange={reload} />
+          {shown.slice(0, limit).map((a) => (
+            <ActionCard
+              key={a.id}
+              a={a}
+              blocked={tab === "blocked"}
+              onChange={(m) => {
+                setBulkErr(null);
+                setMsg(m);
+                reload();
+              }}
+            />
           ))}
         </div>
+        {shown.length > limit && (
+          <div className="row">
+            <span className="muted small">
+              Showing {limit} of {shown.length}.
+            </span>
+            <button className="btn" onClick={() => setLimit(limit + PAGE)}>
+              Show {Math.min(PAGE, shown.length - limit)} more
+            </button>
+          </div>
+        )}
       </State>
     </Page>
   );

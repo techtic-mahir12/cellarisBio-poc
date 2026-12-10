@@ -533,6 +533,9 @@ def _run_scored(split: str, tmp: Path) -> dict:
     db.close()
 
     label = "offline (rules)" if mode == "offline" else mode
+    llm_ok = mode != "openai" or bool(res.get("S12", {}).get("llm_calls"))
+    if not llm_ok:  # every call failed (no credits, no network): the engine fell back to rules silently
+        label = "openai FAILED: 0 successful LLM calls, scores are the rules fallback"
     s3 = res["S3"]
     return {
         "data_source": "SYNTHETIC",
@@ -540,6 +543,7 @@ def _run_scored(split: str, tmp: Path) -> dict:
         "thread_wording": "paraphrased by an LLM (config/paraphrase.yaml)" if split.endswith("_para") else "template",
         "llm_mode": mode,
         "llm_label": label,
+        "llm_calls_succeeded": llm_ok,
         "db_path": str(tmp / "eval.db"),
         "timings_seconds": run.phases,
         "total_seconds": round(sum(run.phases.values()), 3),

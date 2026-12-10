@@ -8,7 +8,7 @@ import pytest
 
 from app.engine.dashboard import get_dashboard
 from app.models import Campaign, ChatSession, Contact, Deal, EngagementEvent
-from app.tenancy import add
+from app.tenancy import add, tq
 
 
 @pytest.fixture()
@@ -117,10 +117,70 @@ def test_filters(db, seeded):
     assert late["clicks_raw"] == 1 and late["delivered"] == 0
     only = get_dashboard(db, {"campaign": "ses_1"})["metrics"]
     assert set(only["campaign_delivery"]) == {"ses_1"} and only["webinar"]["registrants"] == 0
-    ch = get_dashboard(db, {"channel": "instantly"})["metrics"]
-    assert ch["unique_contacts"] == 1
+    # channel = contacts reached on that platform (a source record there), not only their main platform
+    from app.models import Contact, ContactSource
+    from app.tenancy import add, tq
+
+    n = lambda f: get_dashboard(db, f)["metrics"]["unique_contacts"]  # noqa: E731
+    assert n({"channel": "instantly"}) == 0  # no Instantly records yet
+    c = db.scalars(tq(Contact, Contact.primary_platform == "instantly")).first()
+    add(db, ContactSource(contact_id=c.id, platform="instantly", external_id="ins-1", raw_json={}))
+    db.flush()
+    assert get_dashboard(db, {"channel": "instantly"})["metrics"]["unique_contacts"] == 1
+    # a reversed date range reads the same as the right way round
+    feb = {"date_from": "2026-02-01", "date_to": "2026-02-28"}
+    feb_reversed = {"date_from": "2026-02-28", "date_to": "2026-02-01"}
+    assert n(feb) == n(feb_reversed)
 
 
 def test_empty_db_does_not_error(db):
     out = get_dashboard(db)
     assert out["metrics"]["unique_contacts"] == 0 and out["errors"] == []
+
+
+def test_filter_bar_options_and_combinations(db, seeded):
+    from app.models import Action, EmailMessage, Sender
+
+    deal = db.scalars(tq(Deal)).first()
+    add(
+        db,
+        EmailMessage(
+            deal_id=deal.id, thread_id="t1", message_id="m1", sender="a@x.example",
+            sent_at=datetime(2025, 12, 3, 9), direction="outbound", body="hi",
+        ),
+    )
+    add(db, Sender(key="elmar", name="Elmar", domain="x.example", channel="outlook"))
+    add(db, Sender(key="alexa", name="Alexa", domain="y.example", channel="apollo"))
+    add(db, Action(contact_id=seeded[0].id, type="task", status="proposed", key="call"))
+    add(db, Action(contact_id=seeded[3].id, type="task", status="approved", key="call"))
+    db.commit()
+    out = get_dashboard(db)
+    # the date range covers emails as well as events, since the date filter looks at both
+    assert out["data_range"] == {
+        "from": "2025-12-03",
+        "to": "2026-02-10",
+        "events_from": "2026-02-01",
+        "events_to": "2026-02-10",
+    }
+    assert [c["id"] for c in out["campaign_options"]] == ["ses_1", "web_1"]
+    assert out["actions"] == {"proposed": 1, "approved": 1}
+    # the sender filter narrows the sender health panel and the actions to that sender's contacts
+    alexa = get_dashboard(db, {"sender": "alexa"})
+    assert [s["key"] for s in alexa["sender_health"]["senders"]] == ["alexa"]
+    assert alexa["actions"] == {"proposed": 1}
+    # an email in December counts as activity for that contact's deal
+    dec = get_dashboard(db, {"date_from": "2025-12-01", "date_to": "2025-12-31"})
+    assert dec["metrics"]["unique_contacts"] == 1 and dec["pipeline_conversion"]["deals"] == 1
+    # combinations only ever narrow, and every panel answers
+    base = get_dashboard(db)["metrics"]["unique_contacts"]
+    for f in (
+        {"campaign": "ses_1", "date_from": "2026-02-05"},
+        {"channel": "zoom", "tier": 2},
+        {"campaign": "web_1", "sender": "alexa", "date_to": "2026-02-01"},
+        {"campaign": "nope"},
+    ):
+        r = get_dashboard(db, f)
+        assert r["errors"] == [] and r["metrics"]["unique_contacts"] <= base
+    late = get_dashboard(db, {"campaign": "ses_1", "date_from": "2026-02-05"})
+    assert late["metrics"]["unique_contacts"] == 1 and late["campaigns"][0]["clicks_raw"] == 1
+    assert get_dashboard(db, {"campaign": "nope"})["metrics"]["unique_contacts"] == 0

@@ -2,7 +2,7 @@
 model: ""            # empty = use settings.llm_model
 temperature: 0
 max_tokens: 2048
-parallel_calls: 8     # concurrent requests when a phase pre-fetches independent LLM calls
+parallel_calls: 16    # concurrent requests when a phase pre-fetches independent LLM calls (was 8; S12)
 # USD per million tokens (placeholder for gpt-4o; confirm against the current OpenAI price list).
 
 prices:

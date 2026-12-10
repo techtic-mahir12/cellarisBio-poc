@@ -281,6 +281,24 @@ def _sync_session(db: Session, session: ChatSession, cfg: dict) -> dict:
     return lead
 
 
+# Defaults for replies that depend on whether the visitor already gave an email (config/chatbot.yaml may override).
+_DEFAULT_MSGS = {
+    "escalation_need_contact": (
+        "Thank you. That is best handled by Elmar and the team directly. So that they can get back to you, "
+        "could you share your name and email?"
+    ),
+    "refusal_known_contact": (
+        "I can only answer questions about our technology and offerings from our approved knowledge, and I "
+        "cannot help with that one. Is there anything else you would like to know about OTI, MICRO-TAG® "
+        "Reagents or MICRO-TAG® Services?"
+    ),
+}
+
+
+def _msg(msgs: dict, key: str) -> str:
+    return str(msgs.get(key) or _DEFAULT_MSGS[key]).strip()
+
+
 def answer(db: Session, session_id: int | None, text: str) -> ChatReply:
     cfg = load_cfg("chatbot")
     session = db.get(ChatSession, session_id) if session_id else None
@@ -300,10 +318,12 @@ def answer(db: Session, session_id: int | None, text: str) -> ChatReply:
     r_cfg = cfg.get("retrieval", {})
     sources: list[str] = []
     in_scope = True
+    # The team can only follow up when it has an email: ask for it when missing, never ask twice.
+    has_email = bool((session.lead_json or {}).get("email") or _valid_email(text))
     if reason:
-        reply, in_scope = msgs["escalation"].strip(), False
+        reply, in_scope = _msg(msgs, "escalation" if has_email else "escalation_need_contact"), False
     elif _refusal_topic(text, cfg):
-        reply, in_scope = msgs["refusal"].strip(), False
+        reply, in_scope = _msg(msgs, "refusal_known_contact" if has_email else "refusal"), False
     else:
         hits = retrieve(db, text, int(r_cfg.get("k", 3)))
         on_topic = bool(hits) and hits[0][1] >= float(r_cfg.get("min_score", 0.1)) and (
@@ -312,10 +332,15 @@ def answer(db: Session, session_id: int | None, text: str) -> ChatReply:
         if not on_topic:
             strong = extract_lead([text], cfg)
             smalltalk = re.search(r"(?i)\b(thanks?|thank you|great|hello|hi|bye|cheers)\b", text)
-            if "?" not in text and (strong["email"] or strong["name"] or smalltalk):
-                reply = msgs["ack"].strip()
+            if "?" not in text and session.escalated and strong["email"]:
+                reply = msgs["escalation"].strip()  # the email the escalation was waiting for
+            elif "?" not in text and (strong["email"] or strong["name"]):
+                reply = msgs["ack"].strip()  # the visitor gave a name or email
+            elif "?" not in text and smalltalk:
+                thanks = re.search(r"(?i)\b(thanks?|thank you|cheers)\b", text)
+                reply = msgs.get("thanks" if thanks else "greeting", msgs["ack"]).strip()
             else:
-                reply, in_scope = msgs["refusal"].strip(), False
+                reply, in_scope = _msg(msgs, "refusal_known_contact" if has_email else "refusal"), False
         else:
             llm_out = _llm_answer(db, text, hits)
             if llm_out:

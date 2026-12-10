@@ -2,7 +2,6 @@ import { NavLink, Navigate, Route, Routes, useLocation } from "react-router-dom"
 
 import { testDataUrl } from "./api";
 import ApprovalQueue from "./pages/ApprovalQueue";
-import AuditLog from "./pages/AuditLog";
 import { ContactPage } from "./pages/Contacts";
 import Dashboard from "./pages/Dashboard";
 import DealDetail from "./pages/DealDetail";
@@ -14,7 +13,7 @@ import Workflows from "./pages/Workflows";
 // plus the demo website that hosts the chatbot widget (M7).
 const NAV: { title: string; links: [string, string][] }[] = [
   { title: "Daily work", links: [["/queue", "Approval queue"], ["/pipeline", "Pipeline"], ["/workflows", "Workflows"]] },
-  { title: "Overview", links: [["/dashboard", "Dashboard"], ["/audit", "Audit log"]] },
+  { title: "Overview", links: [["/dashboard", "Dashboard"]] },
   { title: "Website", links: [["/demo-site", "Demo website"]] },
 ];
 
@@ -64,7 +63,6 @@ export default function App() {
             <Route path="/contacts/:id" element={<ContactPage />} />
             <Route path="/workflows" element={<Workflows />} />
             <Route path="/dashboard" element={<Dashboard />} />
-            <Route path="/audit" element={<AuditLog />} />
             <Route path="*" element={<div className="state">This page does not exist. Use the menu on the left.</div>} />
           </Routes>
         </main>

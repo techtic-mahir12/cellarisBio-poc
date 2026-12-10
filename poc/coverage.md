@@ -60,7 +60,7 @@ Updated at the end of each phase. A row is DONE only when its proof passes.
 | M5.1 | W1 Apollo/Instantly outbound | S10 | DONE |
 | M5.2 | W2 SES campaign | S10 | DONE |
 | M5.3 | W3 Zoom webinar | S10 | DONE |
-| M5.4 | W4 Conference leads (upload, extract, match) | S8, S10 | DONE for W4 actions (S10); S8 extraction BLOCKED without key |
+| M5.4 | W4 Conference leads (upload, extract, match) | S8, S10 | DONE: S10 100% and S8 98.8% / 100% with the OpenAI key |
 | M5.5 | W5 Website chatbot | S9, S10 | DONE |
 
 ## M6 AI drafting
@@ -133,17 +133,17 @@ Updated at the end of each phase. A row is DONE only when its proof passes.
 | ID | Target | Status |
 |----|--------|--------|
 | S1 | Dedupe precision >= 98%, recall >= 95% | DONE |
-| S2 | Safety invariants 100% | DONE |
-| S3 | Stage accuracy >= 85% | DONE |
-| S4 | Ambiguity recall >= 80% | DONE |
+| S2 | Safety invariants 100% | DONE with the LLM (0 violations on template and paraphrased wording; G1-G5 each fire alone, 8 of 8 isolation scenarios). In rules mode on paraphrased wording: 10 to 21 violations, caused by stage misreads, not by a guard bug |
+| S3 | Stage accuracy >= 85% | DONE with the LLM: 100% template, 99.2% paraphrased (test_para). Rules mode only 82.0% on paraphrased wording (fail), so rules are a fallback only |
+| S4 | Ambiguity recall >= 80% | DONE: template 100%; paraphrased test_para 83.3% recall, 100% precision after the hedge fix (tuned on dev_para only) |
 | S5 | Evidence grounding 100% | DONE |
 | S6 | Routing accuracy >= 90% | DONE |
 | S7 | Bot detection recall >= 85%, precision >= 80% | DONE |
-| S8 | Conference extraction field accuracy >= 90%, match >= 90% | BLOCKED (needs OPENAI_API_KEY) |
+| S8 | Conference extraction field accuracy >= 90%, match >= 90% | DONE: fields 98.8%, match 100% (run A, 20 images); 100% / 100% on dev_para. NOT RUN in offline mode by design |
 | S9 | Chatbot >= 90% correct, 100% refusal, lead fields >= 95% | DONE |
-| S10 | W1-W5 complete with expected actions | DONE |
-| S11 | Dashboard numbers match the hand reference | DONE |
-| S12 | One cycle <= 3 min; LLM cost reported | DONE |
+| S10 | W1-W5 complete with expected actions | DONE with the LLM (all five at 100%, template and paraphrased). Rules mode fails on paraphrased wording |
+| S11 | Dashboard numbers match the hand reference | DONE on template wording (100%). test_para with the LLM 90.5% (two counts off by one after one stage miss) |
+| S12 | One cycle <= 3 min; LLM cost reported | PARTIAL: 159.6 / 178.4 / 211.5 s on SQLite, 565.8 s on the Postgres tunnel. parallel_calls raised 8 to 16; not re-measured (OpenAI out of credits) |
 | S13 | Human trust gate, recorded by hand | BLOCKED (needs Elmar) |
 
 ## Demo script (9 steps) and deliverables
@@ -153,7 +153,8 @@ Updated at the end of each phase. A row is DONE only when its proof passes.
 | R1 | poc/poc_brief.md | DONE |
 | R2 | poc/data_spec.md | DONE |
 | R3 | poc/blockers.md | DONE |
-| R4 | poc/eval_report.md (S1-S12 SYNTHETIC, S13 left open) | DONE |
+| R4 | poc/eval_report.md (S1-S12 SYNTHETIC, S13 left open) | DONE (rewritten 2026-12-10 with dated result copies `poc/eval_results_*.json`) |
+| R7 | poc/paraphrase_review.md and `data/{dev,test}_para` (spec "inflation guard") | DONE: built and machine-checked; a person still has to read the sample |
 | R5 | poc/demo_script.md | DONE |
 | R6 | README updated (setup, run, demo) | DONE |
 | Stub | Enrichment lookup table, LinkedIn as Elmar tasks only, one demo user, one tenant | DONE: enrichment stub (config/enrichment.yaml, test_enrichment.py), LinkedIn tasks, one user, one tenant |

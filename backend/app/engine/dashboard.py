@@ -1,8 +1,8 @@
 """Dashboard (S11): the `metrics` block of contracts section 3 plus extra panels, all computed from the DB.
 
-Filters (all optional): date_from, date_to (event time), sender, channel (platform), tier, deal_type, campaign
-(campaign external id). Contact filters (sender, tier, deal_type, channel as primary platform) restrict the
-contact set; date/campaign/channel also restrict events.
+Filters (all optional): date_from, date_to, sender, channel (platform), tier, deal_type, campaign (campaign
+external id). Every filter narrows one contact set that all panels use (see `_Data`); date, campaign and channel
+also narrow the events.
 """
 
 from __future__ import annotations
@@ -11,16 +11,20 @@ from collections import Counter, defaultdict
 from datetime import date, datetime
 from typing import Any
 
+from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app import config_store
 from app.clock import utcnow
 from app.models import (
+    TENANT_ID,
     Action,
     Campaign,
     ChatSession,
     Contact,
+    ContactSource,
     Deal,
+    EmailMessage,
     EngagementEvent,
     Organization,
 )
@@ -41,50 +45,81 @@ def _dt(value: Any, end: bool = False) -> datetime | None:
 
 
 class _Data:
-    """The filtered working set."""
+    """The filtered working set. Every filter narrows the contact set, and every panel works from that set:
+    sender / tier / deal type by the contact's routing; channel = reached on that platform; campaign = had an event
+    in that campaign; date range = had activity (an event or an email) in the range."""
 
     def __init__(self, db: Session, f: dict) -> None:
         self.f = f
         contacts = db.scalars(tq(Contact, Contact.status != "merged")).all()
         self.all_contacts = {c.id: c for c in contacts}
+        df, dt = _dt(f.get("date_from")), _dt(f.get("date_to"), end=True)
+        if df and dt and df > dt:  # a reversed range is read as the same range the right way round
+            df, dt = _dt(f.get("date_to")), _dt(f.get("date_from"), end=True)
+        self.df, self.dt = df, dt
 
         def ok(c: Contact) -> bool:
             return (
                 (not f.get("sender") or c.sender_key == f["sender"])
                 and (not f.get("tier") or c.tier == int(f["tier"]))
                 and (not f.get("deal_type") or c.deal_type == f["deal_type"])
-                and (not f.get("channel") or c.primary_platform == f["channel"])
             )
 
-        self.contact_filtered = any(f.get(k) for k in ("sender", "tier", "deal_type", "channel"))
-        self.contacts = {i: c for i, c in self.all_contacts.items() if ok(c)}
+        cands = {i: c for i, c in self.all_contacts.items() if ok(c)}
+        if f.get("channel"):
+            on_channel = set(
+                db.scalars(
+                    select(ContactSource.contact_id).where(
+                        ContactSource.tenant_id == TENANT_ID, ContactSource.platform == f["channel"]
+                    )
+                )
+            )
+            cands = {i: c for i, c in cands.items() if i in on_channel}
         self.campaigns = {c.id: c for c in db.scalars(tq(Campaign)).all()}
-        df, dt = _dt(f.get("date_from")), _dt(f.get("date_to"), end=True)
         camp_ids = (
             {i for i, c in self.campaigns.items() if c.external_id == f["campaign"]}
             if f.get("campaign")
             else None
         )
-        events = []
-        for e in db.scalars(tq(EngagementEvent)).all():
-            if df and e.ts < df or dt and e.ts > dt:
-                continue
-            if camp_ids is not None and e.campaign_id not in camp_ids:
-                continue
-            if f.get("channel") and e.platform != f["channel"]:
-                continue
-            if self.contact_filtered and e.contact_id not in self.contacts:
-                continue
-            events.append(e)
-        self.events = events
-        deals = db.scalars(tq(Deal)).all()
-        self.deals = [
-            d
-            for d in deals
-            if d.contact_id in self.all_contacts
-            and (not self.contact_filtered or d.contact_id in self.contacts)
-            and (not f.get("deal_type") or d.deal_type == f["deal_type"])
+        # date, campaign and channel narrow the events in SQL, so a filtered view loads only what it shows
+        conds = []
+        if df:
+            conds.append(EngagementEvent.ts >= df)
+        if dt:
+            conds.append(EngagementEvent.ts <= dt)
+        if camp_ids is not None:
+            conds.append(EngagementEvent.campaign_id.in_(camp_ids or [-1]))
+        if f.get("channel"):
+            conds.append(EngagementEvent.platform == f["channel"])
+        events = [
+            e
+            for e in db.scalars(tq(EngagementEvent, *conds)).all()
+            if e.contact_id is None or e.contact_id in cands
         ]
+        deals = [d for d in db.scalars(tq(Deal)).all() if d.contact_id in cands]
+        if f.get("deal_type"):
+            deals = [d for d in deals if d.deal_type == f["deal_type"]]
+        if df or dt:
+            active = {e.contact_id for e in events}
+            mconds = [EmailMessage.tenant_id == TENANT_ID]
+            if df:
+                mconds.append(EmailMessage.sent_at >= df)
+            if dt:
+                mconds.append(EmailMessage.sent_at <= dt)
+            emailed = set(db.scalars(select(EmailMessage.deal_id).where(*mconds).distinct()))
+            deals = [d for d in deals if d.id in emailed or d.contact_id in active]
+            with_deal = {d.contact_id for d in deals}
+            cands = {i: c for i, c in cands.items() if i in active or i in with_deal}
+        if camp_ids is not None:
+            in_camp = {e.contact_id for e in events}
+            cands = {i: c for i, c in cands.items() if i in in_camp}
+            deals = [d for d in deals if d.contact_id in cands]
+        self.contact_filtered = any(
+            f.get(k) for k in ("sender", "tier", "deal_type", "channel", "campaign", "date_from", "date_to")
+        )
+        self.contacts = cands
+        self.events = events
+        self.deals = deals
 
 
 def _distinct(events: list[EngagementEvent], etype: str) -> int:
@@ -302,6 +337,20 @@ def _forecast(d: _Data, cfg: dict) -> dict:
     }
 
 
+def _sender_health(db: Session, f: dict, domain_check) -> dict:
+    """Sender and domain health; with a sender filter, only that sender (the senders are not contacts)."""
+    out = domain_check.sender_health(db)
+    if f.get("sender"):
+        out["senders"] = [s for s in out.get("senders", []) if s.get("key") == f["sender"]]
+    return out
+
+
+def _actions(db: Session, d: _Data) -> dict:
+    """Actions by status, for the filtered contacts."""
+    rows = db.execute(select(Action.status, Action.contact_id).where(Action.tenant_id == TENANT_ID)).all()
+    return dict(Counter(st for st, cid in rows if not d.contact_filtered or cid in d.contacts))
+
+
 def get_dashboard(db: Session, filters: dict | None = None) -> dict:
     """`{"metrics": {...S11...}, "refreshed_at", "errors", "filters", ...extra panels}`."""
     f = {k: v for k, v in (filters or {}).items() if v not in (None, "")}
@@ -309,6 +358,33 @@ def get_dashboard(db: Session, filters: dict | None = None) -> dict:
     errors: list[str] = []
     d = _Data(db, f)
     out: dict[str, Any] = {"filters": f}
+    # what the filter bar offers: the dates the activity covers (events and emails, the two things the date
+    # filter looks at) and every campaign by name
+    ends = [
+        db.execute(select(func.min(col), func.max(col)).where(model.tenant_id == TENANT_ID)).one()
+        for model, col in ((EngagementEvent, EngagementEvent.ts), (EmailMessage, EmailMessage.sent_at))
+    ]
+    los = [lo for lo, _ in ends if lo is not None]
+    his = [hi for _, hi in ends if hi is not None]
+    day = lambda v: v.date().isoformat() if v is not None else None  # noqa: E731
+    out["data_range"] = {
+        "from": day(min(los)) if los else None,
+        "to": day(max(his)) if his else None,
+        "events_from": day(ends[0][0]),  # campaign events alone (emails often reach further back)
+        "events_to": day(ends[0][1]),
+    }
+    with_events = set(
+        db.scalars(
+            select(EngagementEvent.campaign_id)
+            .where(EngagementEvent.tenant_id == TENANT_ID, EngagementEvent.campaign_id.is_not(None))
+            .distinct()
+        )
+    )
+    out["campaign_options"] = [  # only campaigns that have activity, so a pick never shows an empty dashboard
+        {"id": c.external_id, "name": c.name or c.external_id, "platform": c.platform}
+        for c in sorted(d.campaigns.values(), key=lambda c: (c.platform, c.name or c.external_id))
+        if c.id in with_events
+    ]
 
     def panel(name: str, fn, default):
         try:
@@ -321,14 +397,14 @@ def get_dashboard(db: Session, filters: dict | None = None) -> dict:
     panel("prospecting", lambda: _prospecting(db, d, cfg), [])
     from app.engine import domain_check
 
-    panel("sender_health", lambda: domain_check.sender_health(db), {})
+    panel("sender_health", lambda: _sender_health(db, f, domain_check), {})
     panel("campaigns", lambda: _campaign_panel(d), [])
     panel("webinar", lambda: _webinar_panel(d), {})
     panel("chatbot", lambda: _chatbot_panel(db, d, cfg), {})
     panel("tasks", lambda: _tasks_panel(db, d, cfg), {})
     panel("pipeline_conversion", lambda: _conversion(d, cfg), {})
     panel("forecast", lambda: _forecast(d, cfg), {})
-    panel("actions", lambda: dict(Counter(a.status for a in db.scalars(tq(Action)).all())), {})
+    panel("actions", lambda: _actions(db, d), {})
     out["refreshed_at"] = utcnow().isoformat(timespec="seconds")
     out["errors"] = errors
     return out

@@ -164,6 +164,26 @@ def test_deals_list_pipeline_and_detail(client, seeded):
     assert client.get("/api/deals/9999").status_code == 404
 
 
+def test_deal_and_contact_pages_name_the_organisation_and_the_sequence(client, seeded, db):
+    from app.models import Enrollment, Organization, SequenceBucket
+
+    org = add(db, Organization(name="Roe Lab", domain="lab.example"))
+    bucket = add(
+        db,
+        SequenceBucket(
+            key=BUCKET, deal_type="OTI", tier=2, stage="Leads", sender_id="alexa", platform="apollo"
+        ),
+    )
+    db.flush()
+    db.get(Contact, seeded["dan"]).org_id = org.id
+    add(db, Enrollment(contact_id=seeded["dan"], bucket_id=bucket.id, platform="apollo", status="active"))
+    db.commit()
+    assert client.get("/api/deals").json()[0]["organization"] == "Roe Lab"  # the pipeline card shows it
+    d = client.get(f"/api/deals/{seeded['deal']}").json()
+    assert d["organization"] == "Roe Lab" and d["enrolments"][0]["bucket_key"] == BUCKET
+    assert client.get(f"/api/contacts/{seeded['dan']}").json()["enrolments"][0]["bucket_key"] == BUCKET
+
+
 def test_actions_list_filter(client, seeded):
     rows = client.get("/api/actions", params={"status": "proposed"}).json()
     assert len(rows) == 3 and rows[0]["contact"]["email"] == "ann@lab.example"
@@ -215,6 +235,9 @@ def test_conference_upload_offline_is_an_error_object(client, monkeypatch):
     assert r.status_code == 200
     body = r.json()
     assert body["ok"] is False and body["error"]["code"] == "needs_vision_llm" and body["stored_ref"]
+    # the page shows this message as is: say what happened, in plain words
+    assert body["needs_vision_llm"] is True and "vision LLM" in body["message"]
+    assert body["filename"] == "card.png"
 
 
 def test_chat(client, monkeypatch):

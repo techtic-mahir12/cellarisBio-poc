@@ -22,19 +22,40 @@ function Panel({ title, note, children }: { title: string; note?: string; childr
 const isNum = (v: unknown): v is number => typeof v === "number";
 const isRecord = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
 
-function Bars({ data, keys }: { data: Record<string, unknown>[]; keys: string[] }) {
-  const colors = [C1, C2, C3];
+/** Bar chart; a row's `full` (when given) is the tooltip title, so long names can be shortened on the axis. */
+function Bars({
+  data,
+  keys,
+  colors = [C1, C2, C3],
+  names = {},
+  tilt = false,
+}: {
+  data: Record<string, unknown>[];
+  keys: string[];
+  colors?: string[];
+  names?: Record<string, string>;
+  tilt?: boolean;
+}) {
   return (
     <div className="chart">
-      <ResponsiveContainer width="100%" height={220}>
-        <BarChart data={data} margin={{ top: 8, right: 8, left: -12, bottom: 0 }}>
+      <ResponsiveContainer width="100%" height={tilt ? 260 : 220}>
+        <BarChart data={data} margin={{ top: 8, right: 8, left: tilt ? 24 : -12, bottom: 0 }}>
           <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#e2e8f0" />
-          <XAxis dataKey="name" tick={{ fontSize: 11 }} interval={0} />
+          <XAxis
+            dataKey="name"
+            tick={{ fontSize: 11 }}
+            interval={0}
+            angle={tilt ? -25 : 0}
+            textAnchor={tilt ? "end" : "middle"}
+            height={tilt ? 70 : 30}
+          />
           <YAxis tick={{ fontSize: 11 }} allowDecimals={false} />
-          <Tooltip />
+          <Tooltip
+            labelFormatter={(l, p) => String((p?.[0]?.payload as Record<string, unknown> | undefined)?.full ?? l)}
+          />
           {keys.length > 1 && <Legend />}
           {keys.map((k, i) => (
-            <Bar key={k} dataKey={k} fill={colors[i % 3]} radius={[3, 3, 0, 0]} />
+            <Bar key={k} dataKey={k} name={names[k] ?? k} fill={colors[i % colors.length]} radius={[3, 3, 0, 0]} />
           ))}
         </BarChart>
       </ResponsiveContainer>
@@ -47,6 +68,13 @@ const num = (v: unknown): number | undefined => (typeof v === "number" ? v : und
 const pct = (v: unknown, d = 1) => (typeof v === "number" ? `${(v * 100).toFixed(d)}%` : "–");
 const money = (v: unknown) => (typeof v === "number" ? v.toLocaleString(undefined, { maximumFractionDigits: 0 }) : "–");
 const label = (k: string) => k.replace(/_/g, " ");
+const DEAL_TYPES: Record<string, string> = { OTI: "OTI", MT_REAGENTS: "MICRO-TAG® Reagents", MT_SERVICES: "MICRO-TAG® Services" };
+/** A deal type's name (the raw code only when it has none). */
+const dealTypeName = (v: unknown) => (v == null || v === "" ? "–" : DEAL_TYPES[String(v)] ?? String(v));
+const stageOrder = (k: string) => {
+  const i = (STAGES as readonly string[]).indexOf(k);
+  return i < 0 ? STAGES.length : i;
+};
 
 interface DomainRow {
   domain: string;
@@ -68,7 +96,21 @@ interface SenderRow {
   active_enrolments?: number;
   domains?: DomainRow[];
 }
+interface CampaignRow {
+  campaign: string;
+  name?: string | null;
+  platform?: string;
+  kind?: string;
+  delivered?: number;
+  opens_raw?: number;
+  opens_adjusted?: number;
+  clicks_raw?: number;
+  clicks_adjusted?: number;
+  replies_raw?: number;
+  replies_adjusted?: number;
+}
 interface Extra {
+  campaigns?: CampaignRow[];
   prospecting?: Rec[];
   sender_health?: { thresholds?: { bounce_rate?: number; complaint_rate?: number }; senders?: SenderRow[] };
   webinar?: Rec;
@@ -110,22 +152,93 @@ function countBy(rows: Rec[], key: string): Record<string, number> {
   return out;
 }
 
+/** A complete, plausible date. While a year is typed the box briefly holds 0002, 0020, 0202 before 2026; those
+ * (and 5-digit years the API rejects) are never sent. */
+const usableDate = (v: string) => /^\d{4}-\d{2}-\d{2}$/.test(v) && Number(v.slice(0, 4)) >= 1900 && Number(v.slice(0, 4)) <= 2100;
+
+/** A date box the page never writes into while someone is typing (a half-typed date reads as empty, and writing
+ * that back would wipe it). It reports complete dates at once, an emptied box at once, and when it loses focus
+ * with a half-typed or impossible date it drops that date from the filters and marks the box. */
+function DateField({
+  label,
+  min,
+  max,
+  onPick,
+  onInvalid,
+}: {
+  label: string;
+  min?: string;
+  max?: string;
+  onPick: (v: string) => void;
+  onInvalid: (bad: boolean) => void;
+}) {
+  const [bad, setBadState] = useState(false);
+  const setBad = (b: boolean) => {
+    setBadState(b);
+    onInvalid(b);
+  };
+  const read = (el: HTMLInputElement, final: boolean) => {
+    const v = el.value;
+    if (usableDate(v)) {
+      setBad(false);
+      onPick(v);
+    } else if (!v && !el.validity.badInput) {
+      setBad(false); // every part deleted: the filter goes at once
+      onPick("");
+    } else if (final) {
+      setBad(true);
+      onPick("");
+    }
+  };
+  return (
+    <label>
+      {label}
+      <input
+        type="date"
+        aria-label={label === "From" ? "From date" : "To date"}
+        aria-invalid={bad || undefined}
+        title={bad ? "Incomplete date: not applied" : undefined}
+        style={bad ? { borderColor: "#dc2626", outline: "1px solid #dc2626" } : undefined}
+        min={min}
+        max={max}
+        onChange={(e) => read(e.target, false)}
+        // deleting the parts one by one fires no change after the first (the value stays ""), so look on each key
+        onKeyUp={(e) => read(e.currentTarget, false)}
+        onBlur={(e) => read(e.target, true)}
+      />
+    </label>
+  );
+}
+
 export default function Dashboard() {
+  // Filters apply as soon as they change; the page keeps the last result on screen while the next one loads.
   const [f, setF] = useState<DashboardFilters>({});
-  const [applied, setApplied] = useState<DashboardFilters>({});
-  const { data, error, loading, reload } = useLoad(() => getDashboard(applied), [applied]);
-  const set = (k: keyof DashboardFilters, v: string) => setF((x) => ({ ...x, [k]: v }));
+  const [resetKey, setResetKey] = useState(0);
+  // date boxes holding a half-typed date (not applied): they keep Clear filters on screen so the boxes can be emptied
+  const [badDates, setBadDates] = useState<{ from?: boolean; to?: boolean }>({});
+  const { data, error, loading, reload } = useLoad(() => getDashboard(f), [JSON.stringify(f)]);
+  const set = (k: keyof DashboardFilters, v: string) => setF((x) => ({ ...x, [k]: v || undefined }));
+  const range = (
+    data as unknown as { data_range?: { from?: string; to?: string; events_from?: string | null; events_to?: string | null } }
+  )?.data_range;
+  const emailsWider = !!range?.events_from && (range.from !== range.events_from || range.to !== range.events_to);
+  const campaignOptions =
+    (data as unknown as { campaign_options?: { id: string; name: string; platform: string }[] })?.campaign_options ?? [];
+  const active = Object.values(f).filter(Boolean).length;
   const m = data?.metrics ?? {};
 
   const pipeline = STAGES.map((s) => ({ name: s, deals: m.pipeline_by_stage?.[s] ?? 0 }));
   const x = (data ?? {}) as unknown as Extra;
-  const campaignNames = Object.fromEntries(
-    ((data as unknown as { campaigns?: { campaign: string; name: string }[] })?.campaigns ?? []).map((c) => [c.campaign, c.name]),
-  );
-  const campaigns = Object.entries(m.campaign_delivery ?? {}).map(([id, v]) => ({
-    name: (campaignNames[id] ?? id).slice(0, 28),
-    ...v,
-  }));
+  const campaignRows = x.campaigns ?? [];
+  const campaignInfo = Object.fromEntries(campaignRows.map((c) => [c.campaign, c]));
+  // delivery campaigns (sequences and blasts) by id; the name is shown, the id only when there is no name
+  const campaigns = Object.entries(m.campaign_delivery ?? {}).map(([id, v]) => {
+    const name = campaignInfo[id]?.name || id;
+    return { id, name, short: name.length > 22 ? `${name.slice(0, 21)}…` : name, platform: campaignInfo[id]?.platform, ...v };
+  });
+  const otherCampaigns = campaignRows.filter((c) => !(c.campaign in (m.campaign_delivery ?? {})));
+  const reversed = !!(f.date_from && f.date_to && f.date_from > f.date_to);
+  const pickedCampaignMissing = !!f.campaign && !campaignOptions.some((c) => c.id === f.campaign);
   const w = (x.webinar ?? m.webinar ?? {}) as Rec;
   const senders = x.sender_health?.senders ?? [];
   const prospects = x.prospecting ?? [];
@@ -147,59 +260,84 @@ export default function Dashboard() {
         </>
       }
     >
-      <form
-        className="toolbar filters"
-        onSubmit={(e) => {
-          e.preventDefault();
-          setApplied(f);
-        }}
-      >
-        <label>
-          From <input type="date" value={f.date_from ?? ""} onChange={(e) => set("date_from", e.target.value)} />
-        </label>
-        <label>
-          To <input type="date" value={f.date_to ?? ""} onChange={(e) => set("date_to", e.target.value)} />
-        </label>
-        <select value={f.sender ?? ""} onChange={(e) => set("sender", e.target.value)}>
+      <div className="toolbar filters" role="group" aria-label="Dashboard filters">
+        <DateField
+          label="From"
+          key={`from-${resetKey}`}
+          min={range?.from}
+          max={f.date_to ?? range?.to}
+          onPick={(v) => set("date_from", v)}
+          onInvalid={(b) => setBadDates((x) => ({ ...x, from: b }))}
+        />
+        <DateField
+          label="To"
+          key={`to-${resetKey}`}
+          min={f.date_from ?? range?.from}
+          max={range?.to}
+          onPick={(v) => set("date_to", v)}
+          onInvalid={(b) => setBadDates((x) => ({ ...x, to: b }))}
+        />
+        <select value={f.sender ?? ""} onChange={(e) => set("sender", e.target.value)} aria-label="Sender">
           <option value="">All senders</option>
-          <option>elmar</option>
-          <option>alexa</option>
-          <option>amanda</option>
+          <option value="elmar">Elmar</option>
+          <option value="alexa">Alexa</option>
+          <option value="amanda">Amanda</option>
         </select>
-        <select value={f.channel ?? ""} onChange={(e) => set("channel", e.target.value)}>
+        <select value={f.channel ?? ""} onChange={(e) => set("channel", e.target.value)} aria-label="Channel">
           <option value="">All channels</option>
-          <option>outlook</option>
-          <option>apollo</option>
-          <option>instantly</option>
-          <option>ses</option>
+          <option value="apollo">Apollo</option>
+          <option value="instantly">Instantly</option>
+          <option value="ses">SES newsletter</option>
+          <option value="zoom">Zoom webinar</option>
+          <option value="outlook">Outlook email</option>
+          <option value="conference">Conference</option>
+          <option value="chatbot">Website chatbot</option>
         </select>
-        <select value={f.tier ?? ""} onChange={(e) => set("tier", e.target.value)}>
+        <select value={f.tier ?? ""} onChange={(e) => set("tier", e.target.value)} aria-label="Tier">
           <option value="">All tiers</option>
           <option value="1">Tier 1</option>
           <option value="2">Tier 2</option>
           <option value="3">Tier 3</option>
         </select>
-        <select value={f.deal_type ?? ""} onChange={(e) => set("deal_type", e.target.value)}>
+        <select value={f.deal_type ?? ""} onChange={(e) => set("deal_type", e.target.value)} aria-label="Deal type">
           <option value="">All deal types</option>
-          <option>OTI</option>
-          <option>MT_REAGENTS</option>
-          <option>MT_SERVICES</option>
+          <option value="OTI">OTI</option>
+          <option value="MT_REAGENTS">MICRO-TAG® Reagents</option>
+          <option value="MT_SERVICES">MICRO-TAG® Services</option>
         </select>
-        <input placeholder="Campaign" value={f.campaign ?? ""} onChange={(e) => set("campaign", e.target.value)} />
-        <button className="btn primary" type="submit">
-          Apply
-        </button>
-        <button
-          className="btn ghost"
-          type="button"
-          onClick={() => {
-            setF({});
-            setApplied({});
-          }}
-        >
-          Clear
-        </button>
-      </form>
+        <select value={f.campaign ?? ""} onChange={(e) => set("campaign", e.target.value)} aria-label="Campaign">
+          <option value="">All campaigns</option>
+          {pickedCampaignMissing && <option value={f.campaign}>{f.campaign} (no activity)</option>}
+          {campaignOptions.map((c) => (
+            <option key={c.id} value={c.id}>
+              {c.name} ({c.platform})
+            </option>
+          ))}
+        </select>
+        {(active > 0 || badDates.from || badDates.to) && (
+          <button
+            className="btn ghost"
+            type="button"
+            onClick={() => {
+              setF({});
+              setBadDates({});
+              setResetKey((k) => k + 1);
+            }}
+          >
+            {active > 0 ? `Clear filters (${active})` : "Clear filters"}
+          </button>
+        )}
+        {loading && data && <span className="muted small">Updating…</span>}
+      </div>
+      {range?.from && (
+        <p className="muted small" style={{ marginTop: -8 }}>
+          {emailsWider
+            ? `Campaign activity runs from ${range.events_from} to ${range.events_to}; with email threads, from ${range.from} to ${range.to}.`
+            : `Activity in the data runs from ${range.from} to ${range.to}.`}
+          {active > 0 ? " Every number below is for the filters you picked (sender and domain health follows the Sender filter only)." : ""}
+          {reversed ? ` From is after To, so the range shown is ${f.date_to} to ${f.date_from}.` : ""}
+        </p>
+      )}
       {(data?.errors ?? []).length > 0 && (
         <div className="notice red">
           {data?.errors?.map((e, i) => (
@@ -207,7 +345,10 @@ export default function Dashboard() {
           ))}
         </div>
       )}
-      <State loading={loading} error={error} onRetry={reload} empty={!data} emptyText="No dashboard data. Run a cycle first.">
+      <State loading={loading && !data} error={error} onRetry={reload} empty={!data} emptyText="No dashboard data yet. Go to Workflows and press Run cycle.">
+        {active > 0 && m.unique_contacts === 0 && (
+          <div className="notice amber">No contacts match these filters together. Remove one with the menus above, or press Clear filters.</div>
+        )}
         <div className="kpis">
           <div className="kpi">
             <div className="muted small">Unique contacts</div>
@@ -228,36 +369,71 @@ export default function Dashboard() {
         </div>
         <div className="grid2">
           <Panel title="Pipeline by stage" note="Deals per stage.">
-            <Bars data={pipeline} keys={["deals"]} />
+            {pipeline.every((p) => p.deals === 0) ? (
+              <div className="muted">No deals for these filters.</div>
+            ) : (
+              <Bars data={pipeline} keys={["deals"]} names={{ deals: "Deals" }} />
+            )}
           </Panel>
-          <Panel title="Campaign delivery and engagement" note="Opens and clicks, raw (grey) vs bot-adjusted.">
+          <Panel title="Campaign delivery and engagement" note="Email sequences and newsletters. Raw counts (light) include bot and scanner opens and clicks; adjusted (dark) leave them out.">
             {campaigns.length === 0 ? (
-              <div className="muted">No campaigns.</div>
+              <div className="muted">No email campaign activity for these filters.</div>
+            ) : (
+              <>
+                <Bars
+                  data={campaigns.map((c) => ({
+                    name: c.short,
+                    full: `${c.name}${c.platform ? ` (${c.platform})` : ""}`,
+                    opens_raw: c.opens_raw,
+                    opens_adjusted: c.opens_adjusted,
+                    clicks_raw: c.clicks_raw,
+                    clicks_adjusted: c.clicks_adjusted,
+                  }))}
+                  keys={["opens_raw", "opens_adjusted", "clicks_raw", "clicks_adjusted"]}
+                  colors={["#93c5fd", C2, "#99f6e4", C3]}
+                  names={{ opens_raw: "Opens raw", opens_adjusted: "Opens adjusted", clicks_raw: "Clicks raw", clicks_adjusted: "Clicks adjusted" }}
+                  tilt={campaigns.length > 3}
+                />
+                <table className="plain">
+                  <thead>
+                    <tr><th>Campaign</th><th>Delivered</th><th>Opens raw / adj.</th><th>Clicks raw / adj.</th><th>Replies</th></tr>
+                  </thead>
+                  <tbody>
+                    {campaigns.map((c) => (
+                      <tr key={c.id}>
+                        <td title={c.id}>{c.name} <span className="muted small">{c.platform ?? ""}</span></td>
+                        <td>{c.delivered}</td>
+                        <td>{c.opens_raw} / {c.opens_adjusted}</td>
+                        <td>{c.clicks_raw} / {c.clicks_adjusted}</td>
+                        <td>{campaignInfo[c.id]?.replies_adjusted ?? "–"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </>
+            )}
+            {f.campaign && otherCampaigns.length > 0 && (
+              <div className="small muted" style={{ marginTop: 6 }}>
+                {otherCampaigns.map((c) => c.name || c.campaign).join(", ")} is a {otherCampaigns[0].kind ?? "non-email"} campaign, so it has no
+                email delivery numbers; its contacts drive every other panel{otherCampaigns[0].kind === "webinar" ? ", and the webinar panels show it" : ""}.
+              </div>
+            )}
+          </Panel>
+          <Panel title="Webinar attendance" note="People, counted once each.">
+            {!m.webinar?.registrants && !m.webinar?.attendees && !m.webinar?.no_shows && !m.webinar?.qa_askers ? (
+              <div className="muted">No webinar activity for these filters.</div>
             ) : (
               <Bars
-                data={campaigns.flatMap((c) => [
-                  { name: `${c.name} opens`, raw: c.opens_raw, adjusted: c.opens_adjusted },
-                  { name: `${c.name} clicks`, raw: c.clicks_raw, adjusted: c.clicks_adjusted },
-                ])}
-                keys={["raw", "adjusted"]}
+                data={[
+                  { name: "Registrants", n: m.webinar?.registrants ?? 0 },
+                  { name: "Attendees", n: m.webinar?.attendees ?? 0 },
+                  { name: "No-shows", n: m.webinar?.no_shows ?? 0 },
+                  { name: "Q&A askers", n: m.webinar?.qa_askers ?? 0 },
+                ]}
+                keys={["n"]}
+                names={{ n: "People" }}
               />
             )}
-            {campaigns.map((c) => (
-              <div key={c.name} className="small muted">
-                {c.name}: {c.delivered} delivered
-              </div>
-            ))}
-          </Panel>
-          <Panel title="Webinar attendance">
-            <Bars
-              data={[
-                { name: "Registrants", n: m.webinar?.registrants ?? 0 },
-                { name: "Attendees", n: m.webinar?.attendees ?? 0 },
-                { name: "No-shows", n: m.webinar?.no_shows ?? 0 },
-                { name: "Q&A askers", n: m.webinar?.qa_askers ?? 0 },
-              ]}
-              keys={["n"]}
-            />
           </Panel>
         </div>
         <div className="stack">
@@ -268,10 +444,10 @@ export default function Dashboard() {
               <>
                 <div className="chips">
                   {Object.entries(countBy(prospects, "tier")).map(([k, v]) => (
-                    <Chip key={k}>Tier {k}: {v}</Chip>
+                    <Chip key={`tier-${k}`}>Tier {k}: {v}</Chip>
                   ))}
                   {Object.entries(countBy(prospects, "deal_type")).map(([k, v]) => (
-                    <Chip key={k} tone="blue">{k}: {v}</Chip>
+                    <Chip key={`type-${k}`} tone="blue">{dealTypeName(k === "unknown" ? null : k)}: {v}</Chip>
                   ))}
                 </div>
                 <table className="plain">
@@ -286,7 +462,7 @@ export default function Dashboard() {
                         </td>
                         <td>{String(p.org ?? "")}</td>
                         <td>{String(p.tier ?? "–")}</td>
-                        <td>{String(p.deal_type ?? "–")}</td>
+                        <td>{dealTypeName(p.deal_type)}</td>
                         <td>{num(p.icp_score)?.toFixed(1) ?? "–"}</td>
                         <td>{num(p.engagement_raw)?.toFixed(2) ?? "–"}</td>
                         <td>{num(p.engagement_adjusted)?.toFixed(2) ?? "–"}</td>
@@ -374,7 +550,7 @@ export default function Dashboard() {
             {Object.keys(fc?.by_stage ?? {}).length > 0 && (
               <table className="plain">
                 <tbody>
-                  {Object.entries(fc?.by_stage ?? {}).map(([k, v]) => (
+                  {Object.entries(fc?.by_stage ?? {}).sort(([a], [b]) => stageOrder(a) - stageOrder(b)).map(([k, v]) => (
                     <tr key={k}><td>{k}</td><td>{typeof v === "number" ? money(v) : JSON.stringify(v)}</td></tr>
                   ))}
                 </tbody>
@@ -396,7 +572,7 @@ export default function Dashboard() {
                       <td>{l.session_id}</td>
                       <td>{String(l.lead?.name ?? l.lead?.email ?? "anonymous")}</td>
                       <td>{String(l.lead?.organisation ?? "–")}</td>
-                      <td>{String(l.lead?.interest ?? l.lead?.escalation_reason ?? "–")}</td>
+                      <td>{l.lead?.interest ? dealTypeName(l.lead.interest) : String(l.lead?.escalation_reason ?? "–")}</td>
                       <td>
                         {l.qualified && <Chip tone="green">qualified</Chip>}
                         {l.escalated && <Chip tone="amber">escalated</Chip>}
@@ -407,7 +583,7 @@ export default function Dashboard() {
               </table>
             )}
           </Panel>
-          <Panel title="Tasks" note="Open tasks for Elmar by kind.">
+          <Panel title="Tasks" note="Follow-up and LinkedIn tasks for these contacts, by kind and status.">
             <div className="big">{tasks?.total ?? "–"}</div>
             <div className="muted small">By kind</div>
             <CountList data={tasks?.by_kind} empty="No open tasks." />

@@ -620,7 +620,7 @@ def get_contact(db: Session, contact_id: int) -> dict:
             {"id": d.id, "stage": d.stage, "deal_type": d.deal_type, "win_prob": d.win_prob}
             for d in db.scalars(tq(Deal, Deal.contact_id == c.id))
         ],
-        "enrolments": [_enrol_dict(e) for e in db.scalars(tq(Enrollment, Enrollment.contact_id == c.id))],
+        "enrolments": _enrol_list(db, c.id),
         "actions": [
             action_dict(db, a, with_draft=False)
             for a in db.scalars(tq(Action, Action.contact_id == c.id).order_by(Action.id))
@@ -647,26 +647,51 @@ def _count_by(events: list[EngagementEvent], adjusted: bool) -> dict:
     return out
 
 
-def _enrol_dict(e: Enrollment) -> dict:
+def _enrol_dict(e: Enrollment, buckets: dict[int, str] | None = None) -> dict:
+    """`buckets`: bucket id -> key, so the page can say which sequence (not only the platform)."""
     return {
         "id": e.id,
         "platform": e.platform,
         "status": e.status,
         "external_ref": e.external_ref,
         "bucket_id": e.bucket_id,
+        "bucket_key": (buckets or {}).get(e.bucket_id or 0),
         "paused_reason": e.paused_reason,
         "next_step_at": e.next_step_at.isoformat() if e.next_step_at else None,
     }
 
 
 # ---------------------------------------------------------------- deals ------------------------------------
-def _deal_row(db: Session, d: Deal, contacts: dict[int, Contact]) -> dict:
+def _bucket_keys(db: Session, enrolments: list[Enrollment]) -> dict[int, str]:
+    ids = {e.bucket_id for e in enrolments if e.bucket_id}
+    if not ids:
+        return {}
+    return {b.id: b.key for b in db.scalars(tq(SequenceBucket, SequenceBucket.id.in_(ids)))}
+
+
+def _enrol_list(db: Session, contact_id: int) -> list[dict]:
+    rows = db.scalars(tq(Enrollment, Enrollment.contact_id == contact_id).order_by(Enrollment.id)).all()
+    buckets = _bucket_keys(db, list(rows))
+    return [_enrol_dict(e, buckets) for e in rows]
+
+
+def _org_names(db: Session, contacts: dict[int, Contact]) -> dict[int, str]:
+    ids = {c.org_id for c in contacts.values() if c.org_id}
+    return {o.id: o.name for o in db.scalars(tq(Organization, Organization.id.in_(ids)))} if ids else {}
+
+
+def _deal_row(
+    db: Session, d: Deal, contacts: dict[int, Contact], orgs: dict[int, str] | None = None
+) -> dict:
     c = contacts.get(d.contact_id)
+    if orgs is None:
+        orgs = _org_names(db, {c.id: c} if c else {})
     return {
         "id": d.id,
         "contact_id": d.contact_id,
         "contact_name": f"{c.first_name} {c.last_name}".strip() if c else None,
         "contact_email": c.email_norm if c else None,
+        "organization": orgs.get(c.org_id or 0) if c else None,
         "tier": c.tier if c else None,
         "stage": d.stage,
         "deal_type": d.deal_type,
@@ -695,7 +720,8 @@ def list_deals(
     if in_review is not None:
         stmt = stmt.where(Deal.in_review == in_review)
     contacts = {c.id: c for c in db.scalars(tq(Contact))}
-    rows = [_deal_row(db, d, contacts) for d in db.scalars(stmt)]
+    orgs = _org_names(db, contacts)
+    rows = [_deal_row(db, d, contacts, orgs) for d in db.scalars(stmt)]
     return [r for r in rows if not tier or r["tier"] == int(tier)]
 
 
@@ -772,9 +798,7 @@ def get_deal(db: Session, deal_id: int) -> dict:
             }
             for x in drafts
         ],
-        "enrolments": [
-            _enrol_dict(e) for e in db.scalars(tq(Enrollment, Enrollment.contact_id == d.contact_id))
-        ],
+        "enrolments": _enrol_list(db, d.contact_id),
         "actions": [action_dict(db, a, with_draft=False) for a in actions],
         "audit_trail": [_audit_dict(r) for r in trail],
     }
@@ -977,21 +1001,32 @@ def upload_conference(db: Session, filename: str, data: bytes) -> dict:
     _audit.log(db, "user", "conference_upload", safe, "conference_upload", {"ref": ref, "bytes": len(data)})
     if not _vision_available():
         db.commit()
+        message = (
+            "Reading badges and business cards needs a vision LLM, which is not configured here "
+            "(set OPENAI_API_KEY). The image was stored and nothing was extracted or invented. "
+            "The conference list import (W4) works without it."
+        )
         return {
             "ok": False,
+            "filename": safe,
             "stored_ref": ref,
-            "error": {
-                "code": "needs_vision_llm",
-                "message": "Image extraction needs a vision LLM (set OPENAI_API_KEY). "
-                "The file was stored; the conference CSV import (W4) works offline.",
-            },
+            "needs_vision_llm": True,
+            "message": message,
+            "error": {"code": "needs_vision_llm", "message": message},
         }
     conference = _dep("conference")
     try:
         extracted = conference.extract_from_image(db, data, ref)
     except Exception as exc:
         db.commit()
-        return {"ok": False, "stored_ref": ref, "error": {"code": "extraction_failed", "message": str(exc)}}
+        message = f"The image could not be read: {exc}"
+        return {
+            "ok": False,
+            "filename": safe,
+            "stored_ref": ref,
+            "message": message,
+            "error": {"code": "extraction_failed", "message": message},
+        }
     matched = conference.match_contact(db, extracted)
     lead = add(
         db,
@@ -1011,6 +1046,7 @@ def upload_conference(db: Session, filename: str, data: bytes) -> dict:
             followup = {"error": str(exc)}
     return {
         "ok": True,
+        "filename": safe,
         "stored_ref": ref,
         "lead_id": lead.id,
         "extracted": extracted,

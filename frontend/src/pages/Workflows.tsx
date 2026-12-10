@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 import { ConferenceUploadResult, getWorkflowStatus, runCycle, runWorkflow, uploadConference, WorkflowRun } from "../api";
-import { Chip, dt, Json, Page, StatusChip } from "../ui";
+import { Chip, dt, Json, Page, readable, StatusChip } from "../ui";
 
 const WORKFLOWS: { name: string; label: string; desc: string }[] = [
   { name: "W1", label: "W1 Apollo + Instantly", desc: "Outbound sequences, enrolment by bucket." },
@@ -45,10 +45,10 @@ export default function Workflows() {
     }
   };
 
-  const onFiles = async (files: FileList | null) => {
-    if (!files) return;
+  const onFiles = async (files: File[]) => {
+    if (files.length === 0) return;
     setUploading(true);
-    for (const f of Array.from(files)) {
+    for (const f of files) {
       try {
         const res = await uploadConference(f);
         setUploads((u) => [{ name: f.name, res }, ...u]);
@@ -62,7 +62,9 @@ export default function Workflows() {
   const card = (key: string, title: string, desc: string, fn: () => Promise<WorkflowRun | Record<string, unknown>>, primary = false) => {
     const s = runs[key];
     const res = s?.result as Record<string, unknown> | undefined;
-    const created = res ? (res.actions_created ?? res.actions ?? res.proposed) : undefined;
+    // The status endpoint says actions_created; a fresh run says created (workflow) or counts.actions_proposed (cycle).
+    const counts = (res?.counts ?? {}) as Record<string, unknown>;
+    const created = res ? (res.actions_created ?? res.created ?? counts.actions_proposed ?? res.proposed) : undefined;
     return (
       <div className="card" key={key}>
         <div className="row">
@@ -78,10 +80,13 @@ export default function Workflows() {
         {s?.error && <div className="inline-error">{s.error}</div>}
         {res && (
           <>
-            {created !== undefined && (
+            {typeof created === "number" && (
               <div className="small">
-                Actions created: <strong>{typeof created === "object" ? JSON.stringify(created) : String(created)}</strong>
+                Actions created: <strong>{created}</strong>
               </div>
+            )}
+            {Array.isArray(res.errors) && res.errors.length > 0 && (
+              <div className="inline-error">{res.errors.length} rows could not be processed; see Result detail.</div>
             )}
             <details>
               <summary className="small">Result detail</summary>
@@ -102,29 +107,51 @@ export default function Workflows() {
       <h2>Conference images</h2>
       <div className="card">
         <p className="muted small">Upload badge or business-card photos. Extraction needs a vision LLM; without one the API says so and nothing is invented.</p>
-        <input type="file" accept="image/*" multiple disabled={uploading} onChange={(e) => onFiles(e.target.files)} />
+        <input type="file" accept="image/*" multiple disabled={uploading} onChange={(e) => {
+            void onFiles(Array.from(e.target.files ?? []));
+            e.target.value = ""; // choosing the same file again uploads it again
+          }} />
         {uploading && <div className="muted small">Uploading…</div>}
         {uploads.length === 0 && !uploading && <div className="muted small">No uploads yet.</div>}
-        {uploads.map((u, i) => (
+        {uploads.map((u, i) => {
+          // The API answers {ok: false, error: {code, message}} when it could not read the image (no vision LLM offline).
+          const r = u.res as (ConferenceUploadResult & { ok?: boolean; error?: { code?: string; message?: string } }) | undefined;
+          const failed = !!r && (r.ok === false || !!r.needs_vision_llm);
+          const msg = r?.message ?? r?.error?.message;
+          return (
           <div className="upload" key={i}>
             <strong>{u.name}</strong>
             {u.error && <div className="inline-error">{u.error}</div>}
-            {u.res?.needs_vision_llm && <div className="notice amber">{u.res.message ?? "This needs a vision LLM, which is not configured."}</div>}
-            {u.res && !u.res.needs_vision_llm && (
+            {failed && (
+              <div className="notice amber">
+                {msg ?? "This image could not be read: extraction needs a vision LLM, which is not configured. Nothing was extracted."}
+              </div>
+            )}
+            {r && !failed && Object.keys(r.extracted ?? {}).length === 0 && (
+              <div className="muted small">The image was stored, but no contact details could be read from it.</div>
+            )}
+            {r && !failed && (
               <table className="plain">
                 <tbody>
-                  {Object.entries(u.res.extracted ?? {}).map(([k, v]) => (
-                    <tr key={k}>
-                      <td>{k}</td>
-                      <td>{String(v)}</td>
-                      <td>{u.res?.confidence?.[k] !== undefined ? `${Math.round((u.res.confidence[k] ?? 0) * 100)}%` : ""}</td>
-                    </tr>
-                  ))}
+                  {Object.entries(r.extracted ?? {})
+                    .filter(([, v]) => v !== null && v !== "" && typeof v !== "object")
+                    .map(([k, v]) => {
+                      const conf = r.confidence?.[k] ?? (r.extracted?.confidence as Record<string, number> | undefined)?.[k];
+                      return (
+                        <tr key={k}>
+                          <td>{readable(k)}</td>
+                          <td>{String(v)}</td>
+                          <td>{typeof conf === "number" ? `${Math.round(conf * 100)}% sure` : ""}</td>
+                        </tr>
+                      );
+                    })}
                 </tbody>
               </table>
             )}
+            {r && !failed && r.matched_contact_id ? <div className="small">Matched an existing contact (#{r.matched_contact_id}).</div> : null}
           </div>
-        ))}
+          );
+        })}
       </div>
     </Page>
   );

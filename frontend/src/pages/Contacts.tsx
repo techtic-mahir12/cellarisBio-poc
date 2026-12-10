@@ -2,21 +2,32 @@ import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 
 import { AttemptResult, attemptAction, ContactDetail, getContact, suppressContact } from "../api";
-import { Chip, fmt, Page, personName, State, StatusChip, TierChip, TypeChip, useLoad } from "../ui";
+import { bucketLabel, Chip, fmt, guardLabel, Page, personName, platformName, readable, senderName, State, StatusChip, TierChip, TypeChip, useLoad } from "../ui";
+
+const SUPPRESSION_REASON: Record<string, string> = {
+  opt_out: "the contact opted out",
+  bounce: "the email bounced",
+  complaint: "a spam complaint",
+  manual: "stopped by a user",
+};
 
 export function ContactPage() {
   const { id } = useParams();
   const { data: c, error, loading, reload } = useLoad<ContactDetail>(() => getContact(Number(id)), [id]);
   const [res, setRes] = useState<AttemptResult | null>(null);
   const [err, setErr] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
   const email = c?.email ?? c?.email_norm ?? "";
   const run = async (fn: () => Promise<unknown>) => {
     setErr(null);
+    setBusy(true);
     try {
       await fn();
       reload();
     } catch (e) {
       setErr((e as Error).message);
+    } finally {
+      setBusy(false);
     }
   };
   const sender = c?.sender_key && c.sender_key !== "elmar" ? c.sender_key : "alexa";
@@ -24,6 +35,7 @@ export function ContactPage() {
     <>
       <button
         className="btn"
+        disabled={busy}
         title="Ask to put this contact in an automated sequence. The safety rules decide."
         onClick={() => run(async () => setRes(await attemptAction(email, "enrol", sender, sender === "amanda" ? "instantly" : "apollo")))}
       >
@@ -32,6 +44,7 @@ export function ContactPage() {
       {c.status !== "suppressed" && (
         <button
           className="btn danger"
+          disabled={busy}
           onClick={() => window.confirm(`Stop all outreach to ${email}? Every platform will be blocked.`) && run(() => suppressContact(email))}
         >
           Stop all outreach
@@ -52,22 +65,22 @@ export function ContactPage() {
               <TierChip tier={c.tier} />
               <TypeChip t={c.deal_type} />
               <StatusChip status={c.status} />
-              {c.sender_key && <Chip tone="purple">Sender: {c.sender_key}</Chip>}
+              {c.sender_key && <Chip tone="purple">Sender: {senderName(c.sender_key)}</Chip>}
               <span className="small">{c.email ?? c.email_norm}</span>
             </div>
             {res && (
               <div className={res.allowed ? "notice" : "notice red"}>
                 {res.allowed
                   ? "Enrolled: the sequence accepted this contact."
-                  : `Refused by ${res.guard ?? "a safety rule"}: ${res.reason ?? ""}. The refusal is in the audit log.`}
+                  : `Refused by ${guardLabel(res.guard)}: ${readable(res.reason) || "not allowed"}.`}
               </div>
             )}
             {err && <div className="inline-error">{err}</div>}
             {c.suppression && (
               <div className="notice red">
-                Outreach stopped ({c.suppression.reason}
-                {c.suppression.source_platform ? `, from ${c.suppression.source_platform}` : ""}). No platform will contact this
-                person.
+                Outreach stopped ({SUPPRESSION_REASON[c.suppression.reason] ?? readable(c.suppression.reason)}
+                {c.suppression.source_platform ? `, reported by ${platformName(c.suppression.source_platform)}` : ""}). No platform will
+                contact this person.
               </div>
             )}
             <div className="grid2">
@@ -101,7 +114,7 @@ export function ContactPage() {
                 {(c.sources ?? []).length === 0 && <span className="muted">No sources.</span>}
                 {(c.sources ?? []).map((s, i) => (
                   <div key={i} className="row wrap small">
-                    <Chip tone="blue">{s.platform}</Chip> <code>{s.external_id}</code>
+                    <Chip tone="blue">{platformName(s.platform)}</Chip> <code>{s.external_id}</code>
                     {(s.merge_rule || s.merge_reason) && <Chip tone="amber">{s.merge_rule} {s.merge_reason}</Chip>}
                   </div>
                 ))}
@@ -116,8 +129,8 @@ export function ContactPage() {
                 {(c.enrolments ?? []).length === 0 && <span className="muted">None.</span>}
                 {(c.enrolments ?? []).map((e, i) => (
                   <div key={i} className="row wrap small">
-                    <StatusChip status={e.status} /> {e.bucket_key} <span className="muted">{e.platform}</span>
-                    {e.paused_reason && <span className="muted">({e.paused_reason})</span>}
+                    <StatusChip status={e.status} /> {bucketLabel(e.bucket_key) || platformName(e.platform)}
+                    {e.paused_reason && <span className="muted">({readable(e.paused_reason)})</span>}
                   </div>
                 ))}
               </div>

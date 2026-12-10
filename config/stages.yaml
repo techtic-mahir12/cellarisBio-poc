@@ -31,7 +31,9 @@ llm:
     discussion of price, scope, terms or timing after a proposal; Win = explicit acceptance, PO or signed
     agreement; Lose = explicit decline or chosen competitor. Quote evidence VERBATIM from the cited message,
     never from quoted ">" lines, forwarded blocks or signatures. Set ambiguous=true when the thread is hedged
-    or contradictory. Reply with strict JSON only.
+    or contradictory, in particular when the latest reply: makes the next step wait on budget, funding or an
+    approval; says a CDA may be needed later but none has been sent or requested; or asks to revisit or
+    reconnect later. Reply with strict JSON only.
   schema_hint: >-
     {"stage": "Leads|Qualify|Sign CDA|Proposal|Negotiate|Win|Lose", "evidence": [{"message_id": "string",
     "quote": "verbatim string"}], "confidence": 0.0, "ambiguous": false, "reason": "short string"}
@@ -105,6 +107,27 @@ hedges:
   - could be needed
   - something we will want eventually
   - if the grant
+  # added 2026-12-10, tuned on data/dev_para only (paraphrased wording of the same three hedge kinds)
+  - touch base again
+  - circle back
+  - funding decision
+  - budget approval
+  - awaiting budget
+  - awaiting funding
+  - waiting to see if
+  - not determined
+  - not been decided
+  - based on the outcome
+  - might require
+  - may require
+  - at some later
+  - at some stage
+  - at some juncture
+  - not necessary yet
+  - haven't discussed
+  - haven't yet discussed
+  - have not discussed
+  - as of yet
 
 win_prob:
   base_rates: {Leads: 0.05, Qualify: 0.15, Sign CDA: 0.30, Proposal: 0.45, Negotiate: 0.65, Win: 1.0, Lose: 0.0, Silent: 0.05, Old clients: 0.30}

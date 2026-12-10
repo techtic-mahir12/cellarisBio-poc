@@ -171,3 +171,27 @@ def test_chat_visitor_is_placed_in_an_organisation_by_email_domain(db):
     assert c.org_id and db.get(Organization, c.org_id).name == "New Lab"
     again = chatbot._ensure_contact(db, {"email": "bob@new-lab.example", "name": "Bob Ray"})
     assert again.org_id == c.org_id  # the known organisation is reused, not duplicated
+
+
+def test_a_plain_greeting_is_greeted_not_treated_as_lead_details(db):
+    from app.engine import chatbot
+
+    r = chatbot.answer(db, None, "hi")
+    assert "noted your details" not in r.text and r.text.startswith("Hello")
+
+
+def test_escalation_asks_for_an_email_once_and_passes_the_request_on_when_it_arrives(db, kb):
+    r = chatbot.answer(db, None, "Can I get a quote for a custom project?")
+    assert not r.in_scope and "could you share your name and email" in r.text.lower()
+    assert "get back to you by email" not in r.text  # no promise the team cannot keep yet
+    r2 = chatbot.answer(db, r.session_id, "I'm Ada King, ada@kinglab.org")
+    assert "passed your request on" in r2.text
+    assert len(db.scalars(tq(Action, Action.key == "escalation")).all()) == 1
+
+
+def test_refusal_does_not_ask_again_for_an_email_already_given(db, kb):
+    r = chatbot.answer(db, None, "My name is Ada King, ada@kinglab.org")
+    r2 = chatbot.answer(db, r.session_id, "What is the weather in Paris today?")
+    assert not r2.in_scope and "email" not in r2.text.lower()
+    r3 = chatbot.answer(db, None, "What is the weather in Paris today?")
+    assert "name and email" in r3.text  # a new visitor is still offered the team
