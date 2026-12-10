@@ -2,7 +2,7 @@ import { ReactNode } from "react";
 import { Link, useParams } from "react-router-dom";
 
 import { DealDetail as Deal, Evidence, getDeal, Message } from "../api";
-import { bucketLabel, Chip, dt, Page, pct, platformName, readable, senderName, State, StatusChip, TierChip, TypeChip, useLoad } from "../ui";
+import { Chip, dt, enrolmentLabel, Page, pct, readable, senderName, State, StatusChip, TierChip, TypeChip, useLoad } from "../ui";
 
 const FOLDER: Record<string, string> = { outlook_drafts: "Outlook drafts", queue: "waiting for approval" };
 
@@ -110,8 +110,8 @@ export default function DealDetail() {
                   ) : (
                     (d.enrolments ?? []).map((e, i) => (
                       <div key={i} className="row wrap small">
-                        <StatusChip status={e.status} /> {bucketLabel(e.bucket_key) || platformName(e.platform)}
-                        {e.paused_reason && <span className="muted">({readable(e.paused_reason)})</span>}
+                        <StatusChip status={e.status} /> {enrolmentLabel(e)}
+                        {e.paused_reason && <span className="muted">Paused because: {readable(e.paused_reason)}</span>}
                       </div>
                     ))
                   )}

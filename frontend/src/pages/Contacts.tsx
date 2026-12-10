@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 
 import { AttemptResult, attemptAction, ContactDetail, getContact, suppressContact } from "../api";
-import { bucketLabel, Chip, fmt, guardLabel, Page, personName, platformName, readable, senderName, State, StatusChip, TierChip, TypeChip, useLoad } from "../ui";
+import { Chip, enrolmentLabel, fmt, guardLabel, Page, personName, platformName, readable, senderName, State, StatusChip, TierChip, TypeChip, useLoad } from "../ui";
 
 const SUPPRESSION_REASON: Record<string, string> = {
   opt_out: "the contact opted out",
@@ -129,8 +129,8 @@ export function ContactPage() {
                 {(c.enrolments ?? []).length === 0 && <span className="muted">None.</span>}
                 {(c.enrolments ?? []).map((e, i) => (
                   <div key={i} className="row wrap small">
-                    <StatusChip status={e.status} /> {bucketLabel(e.bucket_key) || platformName(e.platform)}
-                    {e.paused_reason && <span className="muted">({readable(e.paused_reason)})</span>}
+                    <StatusChip status={e.status} /> {enrolmentLabel(e)}
+                    {e.paused_reason && <span className="muted">Paused because: {readable(e.paused_reason)}</span>}
                   </div>
                 ))}
               </div>

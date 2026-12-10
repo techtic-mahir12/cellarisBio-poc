@@ -25,6 +25,7 @@ from app.engine import workflows as _workflows
 from app.models import (
     Action,
     AuditLog,
+    Campaign,
     ConferenceLead,
     Contact,
     ContactSource,
@@ -647,15 +648,22 @@ def _count_by(events: list[EngagementEvent], adjusted: bool) -> dict:
     return out
 
 
-def _enrol_dict(e: Enrollment, buckets: dict[int, str] | None = None) -> dict:
-    """`buckets`: bucket id -> key, so the page can say which sequence (not only the platform)."""
+def _enrol_dict(
+    e: Enrollment, buckets: dict[int, str] | None = None, campaigns: dict[str, str] | None = None
+) -> dict:
+    """`buckets`: bucket id -> key, so the page can say which sequence (not only the platform);
+    `campaigns`: campaign external id -> name, for enrolments imported from a platform campaign."""
+    key = (buckets or {}).get(e.bucket_id or 0)
+    parts = (key or "").split("|")
+    name = (campaigns or {}).get(parts[2]) if len(parts) == 3 and parts[0] == "campaign" else None
     return {
         "id": e.id,
         "platform": e.platform,
         "status": e.status,
         "external_ref": e.external_ref,
         "bucket_id": e.bucket_id,
-        "bucket_key": (buckets or {}).get(e.bucket_id or 0),
+        "bucket_key": key,
+        "campaign_name": name,
         "paused_reason": e.paused_reason,
         "next_step_at": e.next_step_at.isoformat() if e.next_step_at else None,
     }
@@ -672,7 +680,11 @@ def _bucket_keys(db: Session, enrolments: list[Enrollment]) -> dict[int, str]:
 def _enrol_list(db: Session, contact_id: int) -> list[dict]:
     rows = db.scalars(tq(Enrollment, Enrollment.contact_id == contact_id).order_by(Enrollment.id)).all()
     buckets = _bucket_keys(db, list(rows))
-    return [_enrol_dict(e, buckets) for e in rows]
+    ext = {k.split("|")[2] for k in buckets.values() if k.startswith("campaign|") and k.count("|") == 2}
+    campaigns: dict[str, str] = {}
+    if ext:
+        campaigns = {c.external_id: c.name for c in db.scalars(tq(Campaign, Campaign.external_id.in_(ext)))}
+    return [_enrol_dict(e, buckets, campaigns) for e in rows]
 
 
 def _org_names(db: Session, contacts: dict[int, Contact]) -> dict[int, str]:

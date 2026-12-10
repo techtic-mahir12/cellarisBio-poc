@@ -83,6 +83,9 @@ export default function Workflows() {
             {typeof created === "number" && (
               <div className="small">
                 Actions created: <strong>{created}</strong>
+                {typeof res.duplicates_skipped === "number" && res.duplicates_skipped > 0 && (
+                  <span className="muted"> ({res.duplicates_skipped} already proposed, not repeated)</span>
+                )}
               </div>
             )}
             {Array.isArray(res.errors) && res.errors.length > 0 && (

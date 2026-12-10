@@ -182,6 +182,17 @@ def test_deal_and_contact_pages_name_the_organisation_and_the_sequence(client, s
     d = client.get(f"/api/deals/{seeded['deal']}").json()
     assert d["organization"] == "Roe Lab" and d["enrolments"][0]["bucket_key"] == BUCKET
     assert client.get(f"/api/contacts/{seeded['dan']}").json()["enrolments"][0]["bucket_key"] == BUCKET
+    # an enrolment imported from a platform campaign is named by the campaign, not its platform id
+    from app.models import Campaign
+
+    add(db, Campaign(external_id="seq9", platform="apollo", kind="sequence", name="OTI intro"))
+    b2 = add(db, SequenceBucket(key="campaign|apollo|seq9", deal_type="OTI", tier=1, stage="Leads",
+                                sender_id="", platform="apollo"))
+    db.flush()
+    add(db, Enrollment(contact_id=seeded["dan"], bucket_id=b2.id, platform="apollo", status="done"))
+    db.commit()
+    rows = client.get(f"/api/contacts/{seeded['dan']}").json()["enrolments"]
+    assert [r["campaign_name"] for r in rows] == [None, "OTI intro"]
 
 
 def test_actions_list_filter(client, seeded):

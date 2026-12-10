@@ -186,3 +186,15 @@ python scripts/paraphrase_threads.py --split test      # rebuild data/test_para 
 - The harness now labels a run whose LLM calls all failed as `openai FAILED ... scores are the rules fallback`
   (`llm_calls_succeeded: false`), instead of reporting it as an OpenAI run.
 - To finish: add OpenAI credits, then `python eval/run_eval.py --split test_para` and `make eval` (about $0.8 each).
+
+## Update 2026-12-10 18:05: S4 fix and S12 attempt
+- **S4 fixed in rules mode.** Hedge phrases for waiting on budget or funding, a CDA possibly needed later, and
+  revisit later were added to `config/stages.yaml` (tuned on `dev_para` only: 12 of 12, 0 false flags; template
+  `dev` unchanged at 100%). The engine prompt now names these cases too. Held-out `test_para`, rules mode:
+  **83.3% recall (10 of 12), 100% precision, Pass** (was 66.7%). LLM mode keeps the rule flag, so it cannot be
+  lower, but it was not measured (next point). Result: `eval_results_2026-12-10_test_para_sqlite_rules_after_s4_fix.json`.
+- **S12 not re-measured.** `config/llm.yaml` `parallel_calls` was raised from 8 to 16 to shorten the LLM phases,
+  but the OpenAI account ran out of credits (HTTP 429 "no credits remaining"), so the run made 0 LLM calls and
+  its 610 s is retry time, not a valid timing. S12 stays "not reliably met" until credits are added and run A is
+  repeated.
+- **S11** follows stage accuracy; it was not tuned (doing so would mean tuning on `test`).

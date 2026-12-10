@@ -189,3 +189,10 @@ export function bucketLabel(key?: string | null): string {
     .filter(Boolean)
     .join(" · ");
 }
+
+/** What an enrolment is in: the routed sequence, or the platform campaign it was imported from. */
+export function enrolmentLabel(e: { bucket_key?: string | null; platform?: string; campaign_name?: string | null }): string {
+  if (e.campaign_name) return `${platformName(e.platform)} sequence “${e.campaign_name}”`;
+  if (e.bucket_key?.startsWith("campaign|")) return `${platformName(e.platform)} sequence`;
+  return bucketLabel(e.bucket_key) || `${platformName(e.platform)} sequence`;
+}
