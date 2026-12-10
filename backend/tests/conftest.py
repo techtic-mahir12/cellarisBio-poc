@@ -14,6 +14,9 @@ from app.db import Base, SessionLocal, engine  # noqa: E402
 @pytest.fixture()
 def db():
     """A fresh schema and session for one test."""
+    from app.engine.dashboard import clear_dashboard_cache
+
+    clear_dashboard_cache()
     Base.metadata.drop_all(bind=engine)
     Base.metadata.create_all(bind=engine)
     session = SessionLocal()
@@ -22,3 +25,4 @@ def db():
     finally:
         session.close()
         Base.metadata.drop_all(bind=engine)
+        clear_dashboard_cache()

@@ -1,4 +1,4 @@
-import { ReactNode, useState } from "react";
+import { ReactNode, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 
@@ -216,7 +216,16 @@ export default function Dashboard() {
   const [resetKey, setResetKey] = useState(0);
   // date boxes holding a half-typed date (not applied): they keep Clear filters on screen so the boxes can be emptied
   const [badDates, setBadDates] = useState<{ from?: boolean; to?: boolean }>({});
-  const { data, error, loading, reload } = useLoad(() => getDashboard(f), [JSON.stringify(f)]);
+  const forceRefresh = useRef(false);
+  const { data, error, loading, reload } = useLoad(() => {
+    const refresh = forceRefresh.current;
+    forceRefresh.current = false;
+    return getDashboard(f, refresh ? { refresh: true } : undefined);
+  }, [JSON.stringify(f)]);
+  const hardRefresh = () => {
+    forceRefresh.current = true; // bypass server cache for this load only
+    reload();
+  };
   const set = (k: keyof DashboardFilters, v: string) => setF((x) => ({ ...x, [k]: v || undefined }));
   const range = (
     data as unknown as { data_range?: { from?: string; to?: string; events_from?: string | null; events_to?: string | null } }
@@ -253,8 +262,11 @@ export default function Dashboard() {
       sub="One view across every channel. Raw counts include bot and scanner clicks; adjusted counts leave them out."
       actions={
         <>
-          <span className="muted small">Refreshed {dt(data?.refreshed_at)}</span>
-          <button className="btn" onClick={reload}>
+          <span className="muted small">
+            Refreshed {dt(data?.refreshed_at)}
+            {data?.cached ? " · cached" : ""}
+          </span>
+          <button className="btn" onClick={hardRefresh} disabled={loading}>
             Refresh
           </button>
         </>

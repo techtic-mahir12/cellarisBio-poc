@@ -85,7 +85,9 @@ def default_dataset_dir() -> Path:
 
 # ---------------------------------------------------------------- orchestration -------------------------
 def run_cycle(db: Session, dataset_dir: str | Path | None = None, trigger: str = "button") -> dict:
-    return _cycle.run_cycle(db, dataset_dir or default_dataset_dir(), trigger)
+    out = _cycle.run_cycle(db, dataset_dir or default_dataset_dir(), trigger)
+    _dashboard.clear_dashboard_cache()
+    return out
 
 
 def run_workflow(
@@ -867,8 +869,8 @@ def pipeline_changes(db: Session, since: datetime | date | str | None = None) ->
 
 
 # ---------------------------------------------------------------- dashboard, senders, audit
-def get_dashboard(db: Session, filters: dict | None = None) -> dict:
-    return _dashboard.get_dashboard(db, filters)
+def get_dashboard(db: Session, filters: dict | None = None, *, refresh: bool = False) -> dict:
+    return _dashboard.get_dashboard(db, filters, refresh=refresh)
 
 
 def sender_health(db: Session) -> dict:

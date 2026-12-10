@@ -32,6 +32,7 @@ def dashboard(
     tier: int | None = None,
     deal_type: str | None = None,
     campaign: str | None = None,
+    refresh: bool = False,
     db: Session = DB,
 ):
     filters = {
@@ -43,7 +44,7 @@ def dashboard(
         "deal_type": deal_type,
         "campaign": campaign,
     }
-    return services.get_dashboard(db, filters)
+    return services.get_dashboard(db, filters, refresh=refresh)
 
 
 @router.get("/senders/health")

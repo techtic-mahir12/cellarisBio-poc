@@ -7,6 +7,8 @@ also narrow the events.
 
 from __future__ import annotations
 
+import copy
+import time
 from collections import Counter, defaultdict
 from datetime import date, datetime
 from typing import Any
@@ -29,6 +31,18 @@ from app.models import (
     Organization,
 )
 from app.tenancy import tq
+
+# Filter-keyed responses: (monotonic_ts, payload). Cleared on cycle / explicit refresh.
+_CACHE: dict[str, tuple[float, dict[str, Any]]] = {}
+
+
+def clear_dashboard_cache() -> None:
+    """Drop every cached dashboard (call after a cycle or any bulk data change)."""
+    _CACHE.clear()
+
+
+def _cache_key(filters: dict) -> str:
+    return repr(tuple(sorted((k, str(v)) for k, v in filters.items() if v not in (None, ""))))
 
 
 def _dt(value: Any, end: bool = False) -> datetime | None:
@@ -351,10 +365,23 @@ def _actions(db: Session, d: _Data) -> dict:
     return dict(Counter(st for st, cid in rows if not d.contact_filtered or cid in d.contacts))
 
 
-def get_dashboard(db: Session, filters: dict | None = None) -> dict:
-    """`{"metrics": {...S11...}, "refreshed_at", "errors", "filters", ...extra panels}`."""
+def get_dashboard(db: Session, filters: dict | None = None, *, refresh: bool = False) -> dict:
+    """`{"metrics": {...S11...}, "refreshed_at", "errors", "filters", ...extra panels}`.
+
+    Results are cached briefly per filter set (`cache_ttl_seconds` in config/dashboard.yaml).
+    Pass `refresh=True` to recompute (used by the UI Refresh button).
+    """
     f = {k: v for k, v in (filters or {}).items() if v not in (None, "")}
     cfg = config_store.get("dashboard", db)
+    ttl = int(cfg.get("cache_ttl_seconds") or 0)
+    key = _cache_key(f)
+    if not refresh and ttl > 0:
+        hit = _CACHE.get(key)
+        if hit and (time.monotonic() - hit[0]) < ttl:
+            out = copy.deepcopy(hit[1])
+            out["cached"] = True
+            return out
+
     errors: list[str] = []
     d = _Data(db, f)
     out: dict[str, Any] = {"filters": f}
@@ -407,4 +434,7 @@ def get_dashboard(db: Session, filters: dict | None = None) -> dict:
     panel("actions", lambda: _actions(db, d), {})
     out["refreshed_at"] = utcnow().isoformat(timespec="seconds")
     out["errors"] = errors
+    out["cached"] = False
+    if ttl > 0:
+        _CACHE[key] = (time.monotonic(), copy.deepcopy(out))
     return out

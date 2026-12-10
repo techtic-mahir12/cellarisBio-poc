@@ -176,6 +176,7 @@ export interface DashboardResponse {
   };
   refreshed_at?: string;
   errors?: string[];
+  cached?: boolean;
 }
 
 export interface SenderHealth {
@@ -318,8 +319,11 @@ export const setTier2Review = (on: boolean) =>
 export const runCycle = () => request<Record<string, unknown>>("/api/cycles", json("POST"));
 export const runWorkflow = (name: string) =>
   request<WorkflowRun>(`/api/workflows/${name}/run`, json("POST", {}));
-export const getDashboard = (f: DashboardFilters) =>
-  request<DashboardResponse>(`/api/dashboard${qs(f as Record<string, string>)}`);
+export const getDashboard = (f: DashboardFilters, opts?: { refresh?: boolean }) => {
+  const params: Record<string, string> = { ...(f as Record<string, string>) };
+  if (opts?.refresh) params.refresh = "true";
+  return request<DashboardResponse>(`/api/dashboard${qs(params)}`);
+};
 export const getSenderHealth = async () => listOf<SenderHealth>(await request<unknown>("/api/senders/health"));
 export interface AttemptResult {
   allowed: boolean;

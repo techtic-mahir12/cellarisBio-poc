@@ -126,7 +126,8 @@ def test_filters(db, seeded):
     c = db.scalars(tq(Contact, Contact.primary_platform == "instantly")).first()
     add(db, ContactSource(contact_id=c.id, platform="instantly", external_id="ins-1", raw_json={}))
     db.flush()
-    assert get_dashboard(db, {"channel": "instantly"})["metrics"]["unique_contacts"] == 1
+    # refresh=True: the empty channel result above is still in the TTL cache
+    assert get_dashboard(db, {"channel": "instantly"}, refresh=True)["metrics"]["unique_contacts"] == 1
     # a reversed date range reads the same as the right way round
     feb = {"date_from": "2026-02-01", "date_to": "2026-02-28"}
     feb_reversed = {"date_from": "2026-02-28", "date_to": "2026-02-01"}
@@ -184,3 +185,15 @@ def test_filter_bar_options_and_combinations(db, seeded):
     late = get_dashboard(db, {"campaign": "ses_1", "date_from": "2026-02-05"})
     assert late["metrics"]["unique_contacts"] == 1 and late["campaigns"][0]["clicks_raw"] == 1
     assert get_dashboard(db, {"campaign": "nope"})["metrics"]["unique_contacts"] == 0
+
+
+def test_dashboard_cache_hit(seeded, db):
+    from app.engine.dashboard import clear_dashboard_cache
+
+    clear_dashboard_cache()
+    first = get_dashboard(db)
+    second = get_dashboard(db)
+    assert first["cached"] is False
+    assert second["cached"] is True
+    assert second["metrics"]["unique_contacts"] == first["metrics"]["unique_contacts"]
+    assert get_dashboard(db, refresh=True)["cached"] is False
